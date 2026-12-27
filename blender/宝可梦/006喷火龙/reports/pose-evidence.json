@@ -1,0 +1,86 @@
+{
+  "Idle-12": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 230.14,
+    "lowest_foot_m": -0.0
+  },
+  "Idle-26": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 230.14,
+    "lowest_foot_m": -0.0
+  },
+  "Walk-7": {
+    "locked_camera_azimuth_deg": 66,
+    "locked_camera_elevation_deg": 4,
+    "projected_floor_center_pixel_y": 232.61,
+    "lowest_foot_m": -0.0
+  },
+  "Walk-19": {
+    "locked_camera_azimuth_deg": 66,
+    "locked_camera_elevation_deg": 4,
+    "projected_floor_center_pixel_y": 232.61,
+    "lowest_foot_m": 0.0
+  },
+  "Run-5": {
+    "locked_camera_azimuth_deg": 66,
+    "locked_camera_elevation_deg": 4,
+    "projected_floor_center_pixel_y": 227.96,
+    "lowest_foot_m": 0.0
+  },
+  "Run-13": {
+    "locked_camera_azimuth_deg": 66,
+    "locked_camera_elevation_deg": 4,
+    "projected_floor_center_pixel_y": 227.96,
+    "lowest_foot_m": -0.0
+  },
+  "Jump-6": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 246.79,
+    "lowest_foot_m": -0.0
+  },
+  "Jump-16": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 246.79,
+    "lowest_foot_m": 0.414904
+  },
+  "Attack-7": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 234.56,
+    "lowest_foot_m": -0.0
+  },
+  "Attack-14": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 234.56,
+    "lowest_foot_m": -0.0
+  },
+  "Hit-6": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 237.3,
+    "lowest_foot_m": -0.0
+  },
+  "Hit-11": {
+    "locked_camera_azimuth_deg": 33,
+    "locked_camera_elevation_deg": 6,
+    "projected_floor_center_pixel_y": 237.3,
+    "lowest_foot_m": -0.0
+  },
+  "WingFold-1": {
+    "locked_camera_azimuth_deg": 0,
+    "locked_camera_elevation_deg": 0,
+    "projected_floor_center_pixel_y": 220.8,
+    "lowest_foot_m": -0.0
+  },
+  "WingFold-17": {
+    "locked_camera_azimuth_deg": 0,
+    "locked_camera_elevation_deg": 0,
+    "projected_floor_center_pixel_y": 220.8,
+    "lowest_foot_m": -0.0
+  }
+}

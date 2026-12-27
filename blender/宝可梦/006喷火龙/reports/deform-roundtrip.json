@@ -1,0 +1,165 @@
+{
+  "Idle": {
+    "frames_source": [
+      13,
+      26,
+      38
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 2.396447717305973e-06,
+      "Mandible": 5.204751848153168e-07,
+      "Tongue": 5.204753931253356e-07,
+      "Patagium.L": 6.529361695112778e-07,
+      "Patagium.R": 8.719407819704886e-07,
+      "Pupil.L": 5.479090306416224e-07,
+      "Pupil.R": 5.004660971089203e-07,
+      "Sclera.L": 6.537857940340133e-07,
+      "Sclera.R": 6.419616707723741e-07,
+      "LidLine.Upper.L": 6.605434495002478e-07,
+      "LidLine.Upper.R": 6.478150224472331e-07,
+      "Flame.Corona": 8.678567277527473e-07,
+      "Claw.Toe.2.L": 5.63076735182942e-07,
+      "Claw.Finger.2.R": 3.478711107352004e-07
+    }
+  },
+  "Walk": {
+    "frames_source": [
+      7,
+      13,
+      19
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 1.4768163401415511e-05,
+      "Mandible": 4.995779578161303e-07,
+      "Tongue": 4.995918471347816e-07,
+      "Patagium.L": 1.0293672108155812e-06,
+      "Patagium.R": 5.755784486480941e-07,
+      "Pupil.L": 9.731496493372735e-07,
+      "Pupil.R": 9.713225655396141e-07,
+      "Sclera.L": 9.780430246247016e-07,
+      "Sclera.R": 9.766798977955544e-07,
+      "LidLine.Upper.L": 9.780430246247016e-07,
+      "LidLine.Upper.R": 9.72122337239986e-07,
+      "Flame.Corona": 9.098254157587139e-07,
+      "Claw.Toe.2.L": 6.327403104494286e-07,
+      "Claw.Finger.2.R": 3.998401124775034e-07
+    }
+  },
+  "Run": {
+    "frames_source": [
+      5,
+      9,
+      13
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 2.6809611662943897e-05,
+      "Mandible": 6.078961537520067e-07,
+      "Tongue": 6.078961537520067e-07,
+      "Patagium.L": 5.057621821307283e-07,
+      "Patagium.R": 7.077659420393656e-07,
+      "Pupil.L": 8.367237532953296e-07,
+      "Pupil.R": 8.481889647697036e-07,
+      "Sclera.L": 7.37419309118904e-07,
+      "Sclera.R": 8.537012970091963e-07,
+      "LidLine.Upper.L": 7.545345366699793e-07,
+      "LidLine.Upper.R": 8.601468616522438e-07,
+      "Flame.Corona": 1.2629997790108377e-06,
+      "Claw.Toe.2.L": 6.535463266696402e-07,
+      "Claw.Finger.2.R": 2.7957056521316944e-07
+    }
+  },
+  "Jump": {
+    "frames_source": [
+      5,
+      16,
+      27
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 2.5929120913260644e-05,
+      "Mandible": 5.969770438674131e-07,
+      "Tongue": 5.990453293210942e-07,
+      "Patagium.L": 8.429369702178807e-07,
+      "Patagium.R": 1.1006704159152143e-06,
+      "Pupil.L": 1.0766024510972763e-06,
+      "Pupil.R": 9.555351461101412e-07,
+      "Sclera.L": 8.351299923182758e-07,
+      "Sclera.R": 9.555351461101412e-07,
+      "LidLine.Upper.L": 8.392410183148815e-07,
+      "LidLine.Upper.R": 9.579719996717828e-07,
+      "Flame.Corona": 2.0544156956212623e-06,
+      "Claw.Toe.2.L": 5.59934801699398e-07,
+      "Claw.Finger.2.R": 5.092623081992585e-07
+    }
+  },
+  "Attack": {
+    "frames_source": [
+      7,
+      14,
+      19
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 2.3416122276478108e-05,
+      "Mandible": 5.311878417530867e-07,
+      "Tongue": 5.263449680588602e-07,
+      "Patagium.L": 5.462855929083633e-07,
+      "Patagium.R": 6.9510363278929e-07,
+      "Pupil.L": 8.679846453196227e-07,
+      "Pupil.R": 7.450580596923828e-07,
+      "Sclera.L": 9.763388187218407e-07,
+      "Sclera.R": 8.534086384341927e-07,
+      "LidLine.Upper.L": 9.86857455360797e-07,
+      "LidLine.Upper.R": 8.720681004762371e-07,
+      "Flame.Corona": 1.382519424527073e-06,
+      "Claw.Toe.2.L": 6.75542133602465e-07,
+      "Claw.Finger.2.R": 4.2146848510894033e-07
+    }
+  },
+  "Hit": {
+    "frames_source": [
+      6,
+      11,
+      16
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 2.0984274222648218e-05,
+      "Mandible": 3.591767189858541e-07,
+      "Tongue": 3.588868187107545e-07,
+      "Patagium.L": 8.616943535090066e-07,
+      "Patagium.R": 5.462855929083633e-07,
+      "Pupil.L": 3.65306457046606e-07,
+      "Pupil.R": 2.5288109106536417e-07,
+      "Sclera.L": 2.497889789080651e-07,
+      "Sclera.R": 3.665201031043781e-07,
+      "LidLine.Upper.L": 2.7028258364226004e-07,
+      "LidLine.Upper.R": 3.65306457046606e-07,
+      "Flame.Corona": 1.1246181883879427e-06,
+      "Claw.Toe.2.L": 4.3394435445599976e-07,
+      "Claw.Finger.2.R": 2.457562461863554e-07
+    }
+  },
+  "WingFold": {
+    "frames_source": [
+      1,
+      13,
+      17,
+      25,
+      33
+    ],
+    "max_vertex_nearest_distance_m": {
+      "Skin.Continuous": 1.6987323760986328e-06,
+      "Mandible": 3.37174788087158e-07,
+      "Tongue": 3.2782554626464844e-07,
+      "Patagium.L": 6.419616707723741e-07,
+      "Patagium.R": 1.0460572704544214e-06,
+      "Pupil.L": 5.339525004377638e-07,
+      "Pupil.R": 5.206884506242319e-07,
+      "Sclera.L": 5.146836054077906e-07,
+      "Sclera.R": 5.407705101854817e-07,
+      "LidLine.Upper.L": 4.853754483134249e-07,
+      "LidLine.Upper.R": 5.479090306416224e-07,
+      "Flame.Corona": 1.451467950568905e-06,
+      "Claw.Toe.2.L": 4.901991953737001e-07,
+      "Claw.Finger.2.R": 4.814712530792806e-07
+    }
+  }
+}

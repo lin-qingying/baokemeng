@@ -1,0 +1,41 @@
+{
+  "dex": 6,
+  "species": "喷火龙",
+  "en": "Charizard",
+  "form": "ordinary",
+  "units": "m",
+  "height_official_m": 1.7,
+  "weight_official_kg": 90.5,
+  "forward_blender": "-Y",
+  "up_blender": "+Z",
+  "forward_gltf": "+Z",
+  "up_gltf": "+Y",
+  "root": "Creature.Rig",
+  "runtime": "exports/charizard.glb",
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit",
+    "WingFold"
+  ],
+  "source_bones": 59,
+  "deform_bones": 41,
+  "render_triangles": 38408,
+  "size_xyz_m": [
+    2.4315234422683716,
+    1.905466079711914,
+    1.6999997572547905
+  ],
+  "glb_sha256": "7fd0272ac50436fb9f9813f42a30a41ef114f0ab465442875c212696af9b4817",
+  "source_sha256": "bcea0ee14afb8d7cfe084f69ba7c2f51f876c44b2bacd50090171824adb0dc28",
+  "tested_animation_frames": 201,
+  "runtime_surface_roundtrip_max_m": 2.6809611662943897e-05,
+  "revision": "v2 head-neck proportions",
+  "anatomical_clearance_checks": 12,
+  "automated_checks": "passed",
+  "scope": "asset only; no game integration",
+  "visual_basis": "Pokédex artwork, HOME, published Scarlet/Violet screenshot, third-party 3DS turntable captures, licensed figure photography; no source model imported"
+}

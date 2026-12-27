@@ -1,0 +1,201 @@
+{
+  "method": "Every integer frame; evaluated triangle BVH against named non-adjacent anatomical sets. Intended root joins, fingers/nail roots, eyeball contact, lip and eyelid soft-tissue contact are excluded. Not a guarantee between frames. Triangle area ratio is only a stability indicator, not an orientation proof.",
+  "checks": [
+    "wing.distal_vs_trunk",
+    "wing.root_free_vs_trunk",
+    "wing.wings_each_other",
+    "hands_vs_trunk",
+    "elbows_vs_trunk",
+    "flame_vs_body",
+    "flame_vs_wings",
+    "wings_vs_distal_tail",
+    "wing_vs_forearms",
+    "tail_vs_hindfeet",
+    "hands_vs_hindfeet",
+    "upper_neck_and_head_vs_wings"
+  ],
+  "results": {
+    "Idle": {
+      "frames": 49,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.9105603098869324,
+        1.1203759908676147
+      ],
+      "wing_span_range_m": [
+        2.4315221309661865,
+        2.431523323059082
+      ],
+      "low_core_range_m": [
+        -1.5761497706989758e-07,
+        -9.798100109037478e-09
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.002388507127761841,
+        0.013723611831665039
+      ],
+      "upper_lid_travel_extents_m": [
+        0.03262093663215637,
+        0.00023797154426574707,
+        0.041919708251953125
+      ]
+    },
+    "Walk": {
+      "frames": 25,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.5121942758560181,
+        1.576019525527954
+      ],
+      "wing_span_range_m": [
+        2.431523323059082,
+        2.439114570617676
+      ],
+      "low_core_range_m": [
+        -4.470348358154297e-08,
+        0.021602800115942955
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.025919109582901,
+        0.010869383811950684
+      ],
+      "upper_lid_travel_extents_m": [
+        0.0,
+        0.02880534529685974,
+        0.015836596488952637
+      ]
+    },
+    "Run": {
+      "frames": 17,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.33950361609458923,
+        1.899640440940857
+      ],
+      "wing_span_range_m": [
+        2.4315226078033447,
+        2.445723056793213
+      ],
+      "low_core_range_m": [
+        -3.236345946788788e-08,
+        0.02421535551548004
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.024874746799468994,
+        0.06635630130767822
+      ],
+      "upper_lid_travel_extents_m": [
+        0.0,
+        0.027925878763198853,
+        0.07122397422790527
+      ]
+    },
+    "Jump": {
+      "frames": 31,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.2897796332836151,
+        2.155998945236206
+      ],
+      "wing_span_range_m": [
+        2.431522846221924,
+        2.451307773590088
+      ],
+      "low_core_range_m": [
+        -7.226171305774187e-08,
+        0.41490429639816284
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.04674658179283142,
+        0.38314640522003174
+      ],
+      "upper_lid_travel_extents_m": [
+        0.0,
+        0.05126160383224487,
+        0.3896099328994751
+      ]
+    },
+    "Attack": {
+      "frames": 25,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.46814772486686707,
+        1.850595235824585
+      ],
+      "wing_span_range_m": [
+        2.4315223693847656,
+        2.450336456298828
+      ],
+      "low_core_range_m": [
+        -1.022456785904069e-07,
+        1.8991158867720515e-08
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.4334954619407654,
+        0.581646203994751
+      ],
+      "upper_lid_travel_extents_m": [
+        0.0,
+        0.6110465973615646,
+        0.29256904125213623
+      ]
+    },
+    "Hit": {
+      "frames": 21,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.5722120404243469,
+        1.5702146291732788
+      ],
+      "wing_span_range_m": [
+        2.4315223693847656,
+        2.431523323059082
+      ],
+      "low_core_range_m": [
+        -1.3103422702442913e-07,
+        3.2371985980717e-08
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.26728376746177673,
+        0.0618586540222168
+      ],
+      "upper_lid_travel_extents_m": [
+        0.022101595997810364,
+        0.30708005279302597,
+        0.012761354446411133
+      ]
+    },
+    "WingFold": {
+      "frames": 33,
+      "crossings": {},
+      "body_triangle_area_ratios": [
+        0.8978663682937622,
+        1.1206505298614502
+      ],
+      "wing_span_range_m": [
+        0.9694763422012329,
+        2.431522846221924
+      ],
+      "low_core_range_m": [
+        -1.0811163519974798e-08,
+        -1.0811163519974798e-08
+      ],
+      "jaw_tip_travel_extents_m": [
+        0.0,
+        0.05322539806365967,
+        0.05883157253265381
+      ],
+      "upper_lid_travel_extents_m": [
+        0.0,
+        0.06635701656341553,
+        0.03533506393432617
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "glb_bytes": 1529340,
+  "importer_only_widgets_not_in_glb": [
+    "Icosphere"
+  ],
+  "roots": [
+    "Creature.Rig"
+  ],
+  "root_world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "joint_count": 41,
+  "hierarchy_exact": true,
+  "joints": [
+    "Chest",
+    "Eye.L",
+    "Eye.R",
+    "Flame",
+    "Foot.Leg.L",
+    "Foot.Leg.R",
+    "Hand.Arm.L",
+    "Hand.Arm.R",
+    "Hand.Wing.L",
+    "Hand.Wing.R",
+    "Head",
+    "Hips",
+    "Jaw",
+    "Lid.L",
+    "Lid.R",
+    "Lower.Arm.L",
+    "Lower.Arm.R",
+    "Lower.Leg.L",
+    "Lower.Leg.R",
+    "Lower.Wing.L",
+    "Lower.Wing.R",
+    "Neck",
+    "Neck.02",
+    "Root",
+    "Spine",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Tail.07",
+    "Tail.08",
+    "Upper.Arm.L",
+    "Upper.Arm.R",
+    "Upper.Leg.L",
+    "Upper.Leg.R",
+    "Upper.Wing.L",
+    "Upper.Wing.R",
+    "Wing.Ray.L",
+    "Wing.Ray.R"
+  ],
+  "helper_leaks": [],
+  "rest_bounds_m": [
+    [
+      -1.215761661529541,
+      -0.5293440818786621,
+      5.201034625201828e-08
+    ],
+    [
+      1.2157617807388306,
+      1.376121997833252,
+      1.6999998092651367
+    ]
+  ],
+  "rest_size_m": [
+    2.4315234422683716,
+    1.905466079711914,
+    1.6999997572547905
+  ],
+  "bbox_discrepancy_m": 4.76837158203125e-07,
+  "blender_front_nose_y": -0.46266479476502065,
+  "blender_back_flame_y": 1.1246149933195684,
+  "gltf_snout_z": 0.46196299046278,
+  "gltf_flame_z": -1.117254376411438,
+  "embedded_images": [
+    "Tail fire • branching tongues",
+    "Ventral marking • hand-defined"
+  ],
+  "materials": [
+    "Skin",
+    "Claw",
+    "Eye",
+    "Fire · living heat",
+    "Fire",
+    "Iris",
+    "Naris",
+    "Lip",
+    "Wing",
+    "WingFold",
+    "Pupil",
+    "Skin · ventral paint",
+    "Tongue"
+  ],
+  "forbidden_scene_objects": [],
+  "animations_source_vs_import_head_error_m": {
+    "Idle": 8.107108180961277e-07,
+    "Walk": 5.724839184373184e-07,
+    "Run": 6.536159574824962e-07,
+    "Jump": 9.429032814238295e-07,
+    "Attack": 8.107108180961277e-07,
+    "Hit": 8.107108180961277e-07,
+    "WingFold": 8.107108180961277e-07
+  },
+  "imported_frame_range": {
+    "Idle": [
+      0.0,
+      48.0
+    ],
+    "Walk": [
+      0.0,
+      24.0
+    ],
+    "Run": [
+      0.0,
+      16.0
+    ],
+    "Jump": [
+      0.0,
+      30.0
+    ],
+    "Attack": [
+      0.0,
+      24.0
+    ],
+    "Hit": [
+      0.0,
+      20.0
+    ],
+    "WingFold": [
+      0.0,
+      32.0
+    ]
+  },
+  "skin_weights_range": [
+    1,
+    4
+  ],
+  "max_weight_sum_error": 1.3026874512434006e-07
+}

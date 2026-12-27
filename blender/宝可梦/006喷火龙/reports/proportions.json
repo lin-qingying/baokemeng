@@ -1,0 +1,40 @@
+{
+  "method": "Neutral evaluated geometry in Blender XYZ; regional dimensions use named components or >0.51 total category weight. Bone arc lengths are joint-chain lengths, not official part data.",
+  "height_width_depth_m": [
+    1.7000000476837158,
+    2.431522846221924,
+    1.9054656028747559
+  ],
+  "head_skull_and_jaw_xyz_m": [
+    0.3724135160446167,
+    0.5336310863494873,
+    0.3625885248184204
+  ],
+  "trunk_xyz_m": [
+    0.8115697503089905,
+    0.7240622639656067,
+    0.8206542730331421
+  ],
+  "neck_chain_m": 0.4264138340950012,
+  "neck_midwidth_m": 0.256085604429245,
+  "horn_span_xyz_m": [
+    0.15132378041744232,
+    0.3724196255207062,
+    0.14760994911193848
+  ],
+  "horn_endpoint_chord_m": 0.3880751430988312,
+  "horn_tip_slope_deg": -11.475458145141602,
+  "arm_chain_m": 0.43850257247686386,
+  "leg_chain_m": 0.746821716427803,
+  "upper_arm_diameter_z_m": 0.2078324556350708,
+  "leg_upper_width_x_m": 0.258430153131485,
+  "tail_chain_m": 2.5845170617103577,
+  "tail_thickness_mid_m": 0.2398289442062378,
+  "eyes_center_span_m": 0.30331867933273315,
+  "eye_open_xyz_m": [
+    0.06065098196268082,
+    0.1689378321170807,
+    0.05175197124481201
+  ],
+  "wing_neutral_span_m": 2.431522846221924
+}

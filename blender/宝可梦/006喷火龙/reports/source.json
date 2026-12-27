@@ -1,0 +1,95 @@
+{
+  "source_meshes": 54,
+  "cage_vertices": 5507,
+  "cage_quads": 4978,
+  "cage_faces": 5079,
+  "cage_ngons": 93,
+  "evaluated_triangles": 38408,
+  "nonmanifold_edges": {},
+  "zero_area_cage_faces": {},
+  "material_count": 13,
+  "bones": 59,
+  "deform_bones": 41,
+  "controllers": 6,
+  "mechanisms": 6,
+  "pole_helpers": 6,
+  "subdivision_meshes": 46,
+  "morph_keys": 0,
+  "expressions": "Iris gaze and weighted opening with independently driven Lid.L/R; hinged Jaw",
+  "bounds_m": [
+    [
+      -1.2157615423202515,
+      -0.5293440222740173,
+      -1.0811163519974798e-08
+    ],
+    [
+      1.215761423110962,
+      1.3761215209960938,
+      1.7000000476837158
+    ]
+  ],
+  "dimensions_m": [
+    2.431522846221924,
+    1.9054656028747559,
+    1.7000000476837158
+  ],
+  "root_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "unbound_vertices": 0,
+  "ik_fk": {
+    "Arm.L": {
+      "IK_motion_m": 0.04310446677104244,
+      "FK_ignores_target_m": 1.4901161193847656e-08,
+      "FK_rotation_motion_m": 0.029878395157673297
+    },
+    "Arm.R": {
+      "IK_motion_m": 0.043104470822199724,
+      "FK_ignores_target_m": 1.4901161193847656e-08,
+      "FK_rotation_motion_m": 0.029878395157673297
+    },
+    "Leg.L": {
+      "IK_motion_m": 0.043104471834988986,
+      "FK_ignores_target_m": 5.1619136559035694e-08,
+      "FK_rotation_motion_m": 0.08880729792329584
+    },
+    "Leg.R": {
+      "IK_motion_m": 0.043104471834988986,
+      "FK_ignores_target_m": 5.1619136559035694e-08,
+      "FK_rotation_motion_m": 0.08880729792329584
+    },
+    "Wing.L": {
+      "IK_motion_m": 0.043099140857915566,
+      "FK_ignores_target_m": 2.0647654623614278e-07,
+      "FK_rotation_motion_m": 0.1397385392006557
+    },
+    "Wing.R": {
+      "IK_motion_m": 0.043099215813525056,
+      "FK_ignores_target_m": 2.2500259981366246e-07,
+      "FK_rotation_motion_m": 0.13973851254164898
+    }
+  }
+}

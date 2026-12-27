@@ -1,0 +1,434 @@
+{
+  "method": "Manual approximate projected landmarks in original pixel coordinates. H=skull projected horizontal extent without horns; Z=cranial projected vertical extent including jaws; N=horizontal neck cross section; T=projected shoulder-to-plantar vertical reference. Ratios do not correct perspective, orientation, foreshortening, pose mismatch, and 3DS image low resolution; approximately ±2–4 px reference landmarks. V1 and V2 use identical pose script and camera angle but automatically fit full silhouette; all dimensions divided by T. No claim of measured official 3D dimensions.",
+  "views": {
+    "HOME": {
+      "真实参考": {
+        "file": "references/home.png",
+        "skull_extent_px": [
+          [
+            173,
+            134
+          ],
+          [
+            259,
+            161
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            190,
+            116
+          ],
+          [
+            225,
+            185
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            241,
+            215
+          ],
+          [
+            278,
+            215
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            252,
+            269
+          ],
+          [
+            235,
+            470
+          ]
+        ],
+        "H_T": 0.428,
+        "Z_T": 0.343,
+        "N_T": 0.184,
+        "H_N": 2.324
+      },
+      "修正前 V1": {
+        "file": "reports/v1-projections/home-match.webp",
+        "skull_extent_px": [
+          [
+            188,
+            94
+          ],
+          [
+            257,
+            116
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            205,
+            79
+          ],
+          [
+            224,
+            138
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            220,
+            176
+          ],
+          [
+            259,
+            176
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            240,
+            220
+          ],
+          [
+            235,
+            414
+          ]
+        ],
+        "H_T": 0.356,
+        "Z_T": 0.304,
+        "N_T": 0.201,
+        "H_N": 1.769
+      },
+      "修正后 V2": {
+        "file": "../tmp/home-match.png",
+        "skull_extent_px": [
+          [
+            169,
+            94
+          ],
+          [
+            265,
+            140
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            186,
+            77
+          ],
+          [
+            213,
+            155
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            217,
+            181
+          ],
+          [
+            264,
+            181
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            238,
+            220
+          ],
+          [
+            236,
+            411
+          ]
+        ],
+        "H_T": 0.503,
+        "Z_T": 0.408,
+        "N_T": 0.246,
+        "H_N": 2.043
+      }
+    },
+    "3DS 近侧": {
+      "真实参考": {
+        "file": "references/pro/side.png",
+        "skull_extent_px": [
+          [
+            1,
+            46
+          ],
+          [
+            36,
+            48
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            23,
+            34
+          ],
+          [
+            12,
+            59
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            46,
+            67
+          ],
+          [
+            73,
+            67
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            56,
+            92
+          ],
+          [
+            70,
+            142
+          ]
+        ],
+        "H_T": 0.7,
+        "Z_T": 0.5,
+        "N_T": 0.54,
+        "H_N": 1.296
+      },
+      "修正前 V1": {
+        "file": "reports/v1-projections/pro-side.webp",
+        "skull_extent_px": [
+          [
+            22,
+            176
+          ],
+          [
+            70,
+            177
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            47,
+            160
+          ],
+          [
+            43,
+            187
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            82,
+            209
+          ],
+          [
+            115,
+            209
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            116,
+            236
+          ],
+          [
+            114,
+            344
+          ]
+        ],
+        "H_T": 0.444,
+        "Z_T": 0.25,
+        "N_T": 0.306,
+        "H_N": 1.455
+      },
+      "修正后 V2": {
+        "file": "../tmp/pro-side.png",
+        "skull_extent_px": [
+          [
+            22,
+            185
+          ],
+          [
+            84,
+            192
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            57,
+            163
+          ],
+          [
+            46,
+            202
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            90,
+            218
+          ],
+          [
+            124,
+            218
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            117,
+            234
+          ],
+          [
+            117,
+            340
+          ]
+        ],
+        "H_T": 0.585,
+        "Z_T": 0.368,
+        "N_T": 0.321,
+        "H_N": 1.824
+      }
+    },
+    "3DS 正面": {
+      "真实参考": {
+        "file": "references/pro/front.png",
+        "skull_extent_px": [
+          [
+            79,
+            26
+          ],
+          [
+            106,
+            26
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            91,
+            17
+          ],
+          [
+            92,
+            40
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            84,
+            51
+          ],
+          [
+            103,
+            51
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            93,
+            69
+          ],
+          [
+            94,
+            141
+          ]
+        ],
+        "H_T": 0.375,
+        "Z_T": 0.319,
+        "N_T": 0.264,
+        "H_N": 1.421
+      },
+      "修正前 V1": {
+        "file": "reports/v1-projections/pro-front.webp",
+        "skull_extent_px": [
+          [
+            212,
+            137
+          ],
+          [
+            267,
+            137
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            239,
+            113
+          ],
+          [
+            239,
+            155
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            219,
+            175
+          ],
+          [
+            260,
+            175
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            240,
+            211
+          ],
+          [
+            239,
+            411
+          ]
+        ],
+        "H_T": 0.275,
+        "Z_T": 0.21,
+        "N_T": 0.205,
+        "H_N": 1.341
+      },
+      "修正后 V2": {
+        "file": "../tmp/pro-front.png",
+        "skull_extent_px": [
+          [
+            201,
+            153
+          ],
+          [
+            278,
+            153
+          ]
+        ],
+        "cranial_height_px": [
+          [
+            239,
+            118
+          ],
+          [
+            239,
+            182
+          ]
+        ],
+        "neck_cut_px": [
+          [
+            214,
+            194
+          ],
+          [
+            266,
+            194
+          ]
+        ],
+        "shoulder_floor_px": [
+          [
+            240,
+            209
+          ],
+          [
+            239,
+            407
+          ]
+        ],
+        "H_T": 0.389,
+        "Z_T": 0.323,
+        "N_T": 0.263,
+        "H_N": 1.481
+      }
+    }
+  }
+}
