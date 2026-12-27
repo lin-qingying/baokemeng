@@ -1,0 +1,428 @@
+{
+  "official_height_m": 0.7,
+  "source_bounds_m": [
+    [
+      -0.18805672228336334,
+      -0.5113177299499512,
+      4.3655745685100555e-10
+    ],
+    [
+      0.18805673718452454,
+      0.284663587808609,
+      0.6999990940093994
+    ]
+  ],
+  "contact_center_m": [
+    -2.8912057243629608e-18,
+    -7.130438461899757e-10,
+    4.3655745685100555e-10
+  ],
+  "source_metric": [
+    "METRIC",
+    1.0
+  ],
+  "source_root_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_topology": {
+    "Shell • continuous crescent": {
+      "vertices": 1522,
+      "polygons": 1560,
+      "quads": 1480,
+      "tris_equivalent": 3040,
+      "modifiers": [
+        "SUBSURF",
+        "ARMATURE"
+      ]
+    },
+    "Eye.Pigment.L": {
+      "vertices": 231,
+      "polygons": 192,
+      "quads": 192,
+      "tris_equivalent": 384,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    },
+    "Eye.Pigment.R": {
+      "vertices": 231,
+      "polygons": 192,
+      "quads": 192,
+      "tris_equivalent": 384,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    }
+  },
+  "source_skin": {
+    "max_influences": 2,
+    "max_sum_error": 2.9802322387695312e-08,
+    "actually_weighted": [
+      "Abdomen.Tip",
+      "Root",
+      "Shell.Crown"
+    ],
+    "bad_joints": 0,
+    "armature_modifiers": true,
+    "blended_vertices": 400
+  },
+  "deform_parent_map": {
+    "Root": null,
+    "Shell.Crown": "Root",
+    "Abdomen.Tip": "Root"
+  },
+  "control_bones": [
+    "Target.Rock"
+  ],
+  "mechanism_bones": 0,
+  "helper_bones": 0,
+  "shape_keys": [
+    "Blink.L",
+    "Blink.R"
+  ],
+  "source_mats": [
+    "Cuticle · apple green",
+    "Eyelid edge · olive",
+    "Iris · half-lidded",
+    "Upper lid · cuticle"
+  ],
+  "source_bound_images": [
+    "cocoon-color.png",
+    "iris.png"
+  ],
+  "shell_open_or_multi_face_edges": 0,
+  "blink_independence": {
+    "L": [
+      0.043576061725616455,
+      0.00020080804824829102,
+      0.0
+    ],
+    "R": [
+      0.043576061725616455,
+      0.00020080804824829102,
+      0.0
+    ]
+  },
+  "rock_control_delta_m": 0.0699736550450325,
+  "source_clip_max_displacement_m": {
+    "Idle": 0.03839818388223648,
+    "Walk": 0.0864834263920784,
+    "Run": 0.11722864210605621,
+    "Jump": 0.15529687702655792,
+    "Attack": 0.019172267988324165,
+    "Hit": 0.0694899708032608
+  },
+  "glb": {
+    "file": "exports/metapod.glb",
+    "bytes": 611628,
+    "triangles": 13088,
+    "mesh_count": 3,
+    "joints": [
+      "Root",
+      "Shell.Crown",
+      "Abdomen.Tip"
+    ],
+    "animations": {
+      "Idle": 11,
+      "Walk": 11,
+      "Run": 11,
+      "Jump": 11,
+      "Attack": 11,
+      "Hit": 11
+    },
+    "images": [
+      {
+        "bufferView": 6,
+        "mimeType": "image/png",
+        "name": "iris"
+      },
+      {
+        "bufferView": 60,
+        "mimeType": "image/png",
+        "name": "cocoon-color"
+      }
+    ],
+    "forward_crownZ_rearTipZ": [
+      0.3431384265422821,
+      -0.2810477316379547
+    ],
+    "Y_range": [
+      -1.4551915228366852e-10,
+      0.6999990940093994
+    ],
+    "skin_sums_max_error": 0
+  },
+  "reimport": {
+    "bounds_m": [
+      [
+        -0.18805672228336334,
+        -0.5113177299499512,
+        3.5409659648877323e-09
+      ],
+      [
+        0.18805673718452454,
+        0.284663587808609,
+        0.6999990940093994
+      ]
+    ],
+    "root_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bones": {
+      "Root": null,
+      "Shell.Crown": "Root",
+      "Abdomen.Tip": "Root"
+    },
+    "skin": {
+      "max_influences": 2,
+      "max_sum_error": 3.725290298461914e-08,
+      "actually_weighted": [
+        "Abdomen.Tip",
+        "Root",
+        "Shell.Crown"
+      ],
+      "bad_joints": 0,
+      "armature_modifiers": true,
+      "blended_vertices": 1782
+    },
+    "materials": [
+      "Cuticle · apple green",
+      "Eyelid edge · olive",
+      "Iris · half-lidded",
+      "Upper lid · cuticle"
+    ],
+    "blink_keys": [
+      "Blink.L",
+      "Blink.R"
+    ],
+    "tracks": {
+      "Creature.Rig": [
+        "Hit",
+        "Attack",
+        "Jump",
+        "Run",
+        "Walk",
+        "Idle"
+      ],
+      "Eye.Pigment.L": [
+        "Hit",
+        "Attack",
+        "Jump",
+        "Run",
+        "Walk",
+        "Idle"
+      ],
+      "Eye.Pigment.R": [
+        "Hit",
+        "Attack",
+        "Jump",
+        "Run",
+        "Walk",
+        "Idle"
+      ]
+    }
+  },
+  "import_independent_full_blink_m": {
+    "L": [
+      0.04361158609390259,
+      0.0
+    ],
+    "R": [
+      0.04361170902848244,
+      0.0
+    ]
+  },
+  "neutral_bidirectional_error_m": 8.024520781191313e-08,
+  "all_frame_results": {
+    "Idle": {
+      "tested_every_integer_frame": 48,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.0010431731352582574,
+        0.012473666109144688
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.0010431617265567183,
+        0.012473669834434986
+      ],
+      "import_min_triangle_area": 2.0981159032373853e-09,
+      "min_z_over_all_import_frames": -6.868503987789154e-09,
+      "max_correspondence_error_m": 2.9803231882397085e-07
+    },
+    "Walk": {
+      "tested_every_integer_frame": 24,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.0010478978510946035,
+        0.011695568449795246
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.001047899597324431,
+        0.011695570312440395
+      ],
+      "import_min_triangle_area": 3.4606786325497296e-09,
+      "min_z_over_all_import_frames": -1.2922100722789764e-08,
+      "max_correspondence_error_m": 2.1493988811016607e-07
+    },
+    "Run": {
+      "tested_every_integer_frame": 18,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.0010478892363607883,
+        0.011695560067892075
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.0010478950571268797,
+        0.011695565655827522
+      ],
+      "import_min_triangle_area": 3.4603861998050434e-09,
+      "min_z_over_all_import_frames": 0.0,
+      "max_correspondence_error_m": 2.151093099200807e-07
+    },
+    "Jump": {
+      "tested_every_integer_frame": 28,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.001047895522788167,
+        0.011695570312440395
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.001047892146743834,
+        0.011695567518472672
+      ],
+      "import_min_triangle_area": 3.458921371546353e-09,
+      "min_z_over_all_import_frames": 0.0,
+      "max_correspondence_error_m": 2.980246733841341e-07
+    },
+    "Attack": {
+      "tested_every_integer_frame": 28,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.001044686883687973,
+        0.011695553548634052
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.0010447021340951324,
+        0.011695553548634052
+      ],
+      "import_min_triangle_area": 3.458835440284247e-09,
+      "min_z_over_all_import_frames": 0.0,
+      "max_correspondence_error_m": 3.0397660566450213e-07
+    },
+    "Hit": {
+      "tested_every_integer_frame": 20,
+      "source_nonadjacent_self_intersections": 0,
+      "import_nonadjacent_self_intersections": 0,
+      "source_contacts_unintended": 0,
+      "import_contacts_unintended": 0,
+      "source_eye_surface_gap_minmax_m": [
+        0.001043620053678751,
+        0.01222996599972248
+      ],
+      "import_eye_surface_gap_minmax_m": [
+        0.001043610624037683,
+        0.012229974381625652
+      ],
+      "import_min_triangle_area": 3.4606371102086086e-09,
+      "min_z_over_all_import_frames": -1.210719347000122e-08,
+      "max_correspondence_error_m": 2.546584028095822e-07
+    }
+  },
+  "frames_per_source_or_runtime": 166,
+  "checks": {
+    "source_height_and_contact": true,
+    "source_metric": true,
+    "source_unit_rig": true,
+    "continuous_closed_shell": true,
+    "source_skin": true,
+    "full_close_no_intersections_L": true,
+    "independent_blink_L": true,
+    "full_close_no_intersections_R": true,
+    "independent_blink_R": true,
+    "control_function": true,
+    "six_nonempty_source_anims": true,
+    "raw_glb_skin": true,
+    "raw_glb_allowlist": true,
+    "raw_axes": true,
+    "six_exported_clips": true,
+    "runtime_images_embedded": true,
+    "morph_animation_channels": true,
+    "reimport_height": true,
+    "reimport_unit_rig": true,
+    "reimport_shape_materials": true,
+    "reimport_source_joints": true,
+    "reimport_skin": true,
+    "reimport_direction": true,
+    "import_full_blink_independent_L": true,
+    "import_full_blink_independent_R": true,
+    "rest_geometry_roundtrip": true,
+    "Idle_metrics": true,
+    "Walk_metrics": true,
+    "Run_metrics": true,
+    "Jump_metrics": true,
+    "Attack_metrics": true,
+    "Hit_metrics": true
+  },
+  "passed": true
+}

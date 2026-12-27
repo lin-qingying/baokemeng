@@ -1,0 +1,56 @@
+{
+  "national_dex": "011",
+  "name_zh": "铁甲蛹",
+  "name_en": "Metapod",
+  "form": "standard | non-shiny",
+  "official_height_m": 0.7,
+  "official_weight_kg": 9.9,
+  "unit": "m",
+  "front_blender": "-Y",
+  "up_blender": "+Z",
+  "front_gltf": "+Z",
+  "up_gltf": "+Y",
+  "ground_contact": "posteroventral shell contact centre",
+  "status": "source, rig and GLB verified; official multi-view reference comparisons delivered. Not game integrated.",
+  "blend": "model.blend",
+  "runtime": "exports/metapod.glb",
+  "blender": "4.3.2",
+  "source_meshes": 3,
+  "source_armature": "Creature.Rig",
+  "source_joint_count": 4,
+  "runtime_weighted_joint_count": 3,
+  "embedded_textures": 2,
+  "morphs": [
+    "Blink.L",
+    "Blink.R"
+  ],
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "runtime_triangles": 13088,
+  "validated_frame_count_per_asset": 166,
+  "source_and_import_frame_tests_total": 332,
+  "source_cage_vertices": 1984,
+  "source_cage_quads": 1864,
+  "source_cage_faces": 1944,
+  "glb_height_m": 0.6999990904684334,
+  "glb_floor_m": 3.5409659648877323e-09,
+  "maximum_animated_roundtrip_error_m": 3.0397660566450213e-07,
+  "scope_limits": [
+    "No official calibrated orthographic model sheet, drawing-specific local proportions are estimates.",
+    "3DS 160×90 partial lower silhouette at UI for near-frontal view.",
+    "No game integration or platform performance testing."
+  ],
+  "reference_comparison": "renders/011-铁甲蛹-官方多角度对照.png",
+  "inspection_reports": [
+    "reports/verification.json",
+    "reports/landmarks.json",
+    "reports/silhouettes.json",
+    "reports/比例与结构.md"
+  ]
+}
