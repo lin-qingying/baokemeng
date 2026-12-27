@@ -1,0 +1,33 @@
+{
+  "national_dex": 4,
+  "name_zh": "小火龙",
+  "name_en": "Charmander",
+  "form": "standard non-shiny",
+  "official_height_m": 0.6,
+  "official_weight_kg": 8.5,
+  "front": "-Y",
+  "up": "+Z",
+  "root": "Creature.Rig",
+  "single_standard_form": true,
+  "source_meshes": 28,
+  "source_bones": 41,
+  "deform_bones": 29,
+  "triangles_runtime": 26840,
+  "six_actions": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "sampled_reimport_frames": 31,
+  "clearance_frames": 196,
+  "imported_glb_clearance_frames": 196,
+  "game_integrated": false,
+  "editor": "Blender 4.3.2",
+  "source": "model.blend",
+  "runtime": "exports/charmander.glb",
+  "review_image": "renders/comparison.png",
+  "author_review": "model, rig, export and documented reference comparison checked; no official source-mesh equivalence claim"
+}

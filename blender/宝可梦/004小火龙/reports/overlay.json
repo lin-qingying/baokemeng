@@ -1,0 +1,37 @@
+{
+  "dex-art": {
+    "render": "art-match",
+    "full_silhouette_iou": 0.6019,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "home": {
+    "render": "home-match",
+    "full_silhouette_iou": 0.6102,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "xy-near-front-mask": {
+    "render": "xy-game",
+    "full_silhouette_iou": 0.7496,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "pmd-south": {
+    "render": "front",
+    "full_silhouette_iou": 0.5611,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "scale-1": {
+    "render": "figure-quarter",
+    "full_silhouette_iou": 0.5976,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "scale-2": {
+    "render": "figure-side",
+    "full_silhouette_iou": 0.6419,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  },
+  "scale-3": {
+    "render": "figure-back",
+    "full_silhouette_iou": 0.7805,
+    "registration": "isotropic height; baseline; midpoint of X extrema within lower 12% support silhouette; not assumed anatomical foot centres; no warping or mirroring"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model.blend": "8eccf619cf819e6f29c492369c2143e300e7e3c61021f9dabe8b55c034d2f0be",
+  "exports/charmander.glb": "38cd5e7bc7c7bfaada090762f0e48f1cd47bc1866009f7841be22db7b3c6717c",
+  "renders/comparison.png": "7d8780eff9db0d581690cee92ed2c240f3e4e49ef3e871a359677e88bca57230",
+  "reports/verification.json": "0b1028bdd4e0ceace30b17349a12e20601bd20344319e2c1e7a0304ce4f67c4e",
+  "reports/clearance.json": "d639f860a3322fc0accf1b463e8d7a180dd9eff11a194d60c0cdd0e3ca2ab996",
+  "reports/clearance-glb.json": "9774602018e77f0569d4927aa2b69bb90e2abe6c3d2d2067978a6ab3ca5e0b4a",
+  "reports/topology.json": "18781575506cdd9daa6c6d3d93bc90bebda0b906539acad08de5d82853cc037f"
+}

@@ -1,0 +1,2024 @@
+{
+  "blender": "4.3.2",
+  "source_bounds_m": [
+    [
+      -0.20082099735736847,
+      -0.2081432342529297,
+      3.552713678800501e-14
+    ],
+    [
+      0.2008209377527237,
+      0.49736717343330383,
+      0.5999995470046997
+    ]
+  ],
+  "source_topology_by_mesh": {
+    "Brow.L": {
+      "vertices": 18,
+      "faces": 8,
+      "quads": 8,
+      "tris_equiv": 16,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Brow.R": {
+      "vertices": 18,
+      "faces": 8,
+      "quads": 8,
+      "tris_equiv": 16,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.L.1": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.L.2": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.L.3": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.R.1": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.R.2": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.R.3": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.L.1": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.L.2": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.L.3": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.R.1": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.R.2": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Foot.R.3": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.L.1": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.L.2": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.L.3": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.R.1": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.R.2": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Digit.Hand.R.3": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.L": {
+      "vertices": 382,
+      "faces": 324,
+      "quads": 324,
+      "tris_equiv": 648,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.R": {
+      "vertices": 382,
+      "faces": 324,
+      "quads": 324,
+      "tris_equiv": 648,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Fang.L": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Fang.R": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.L": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.R": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Skin · continuous head body limbs and tail": {
+      "vertices": 2152,
+      "faces": 2079,
+      "quads": 2072,
+      "tris_equiv": 4300,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "NODES",
+          null
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail flame · living crest": {
+      "vertices": 344,
+      "faces": 317,
+      "quads": 312,
+      "tris_equiv": 684,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    }
+  },
+  "source_skin": {
+    "meshes": 28,
+    "vertices": 4178,
+    "max_influences": 4,
+    "max_weight_sum_error": 4.0978193283081055e-08,
+    "blended_vertices": 1407,
+    "unused_mesh_vertex_groups": [],
+    "errors": []
+  },
+  "source_bones": 41,
+  "deform_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Eye.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Flame.Base",
+    "Flame.Tip",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R"
+  ],
+  "parent_map": {
+    "Root": null,
+    "Hips": "Root",
+    "Spine": "Hips",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "Jaw": "Head",
+    "Eye.L": "Head",
+    "Eye.R": "Head",
+    "Upper.Arm.L": "Chest",
+    "Lower.Arm.L": "Upper.Arm.L",
+    "End.Arm.L": "Lower.Arm.L",
+    "Upper.Arm.R": "Chest",
+    "Lower.Arm.R": "Upper.Arm.R",
+    "End.Arm.R": "Lower.Arm.R",
+    "Tail.01": "Hips",
+    "Tail.02": "Tail.01",
+    "Tail.03": "Tail.02",
+    "Tail.04": "Tail.03",
+    "Tail.05": "Tail.04",
+    "Tail.06": "Tail.05",
+    "Flame.Base": "Tail.06",
+    "Flame.Tip": "Flame.Base",
+    "Upper.Leg.L": "Hips",
+    "Lower.Leg.L": "Upper.Leg.L",
+    "End.Leg.L": "Lower.Leg.L",
+    "Upper.Leg.R": "Hips",
+    "Lower.Leg.R": "Upper.Leg.R",
+    "End.Leg.R": "Lower.Leg.R"
+  },
+  "ik_handle_count": 4,
+  "target_mechanisms": 4,
+  "pole_helpers": 4,
+  "blink_targets": 2,
+  "source_materials": [
+    "belly",
+    "claw",
+    "eye",
+    "fire",
+    "ink",
+    "mouth",
+    "skin",
+    "tailpaint",
+    "tongue"
+  ],
+  "source_images": [
+    "eye.png",
+    "tail-ventral.png",
+    "ventral.png"
+  ],
+  "root_location": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_ik_fk": {
+    "Arm.L": {
+      "IK_delta_target_error_m": [
+        0.010000020246364077,
+        2.6407552657197836e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.009181153157908266
+    },
+    "Arm.R": {
+      "IK_delta_target_error_m": [
+        0.009999990414955322,
+        1.9887608014105468e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.009181142657430617
+    },
+    "Leg.L": {
+      "IK_delta_target_error_m": [
+        0.009999998054719905,
+        2.014758778063947e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.02465504110618231
+    },
+    "Leg.R": {
+      "IK_delta_target_error_m": [
+        0.009999994052957598,
+        2.743847642588659e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.02465504110618231
+    }
+  },
+  "independent_controls_m": {
+    "Eye.L": [
+      0.0010000020265579224,
+      0.0
+    ],
+    "Eye.R": [
+      0.0010000020265579224,
+      0.0
+    ],
+    "Jaw": 0.010782807134091854,
+    "Tail.03": 0.03982888162136078,
+    "Flame.Tip": 0.019825894385576248
+  },
+  "source_blink_height_open_closed_other_delta_m": {
+    "L": [
+      0.09748327732086182,
+      0.01006627082824707,
+      0.0
+    ],
+    "R": [
+      0.0974770188331604,
+      0.010082632303237915,
+      0.0
+    ]
+  },
+  "GLB": {
+    "bytes": 1494072,
+    "triangles": 26840,
+    "meshes": 28,
+    "materials": 9,
+    "joints": [
+      "Root",
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Jaw",
+      "Eye.L",
+      "Eye.R",
+      "Upper.Arm.L",
+      "Lower.Arm.L",
+      "End.Arm.L",
+      "Upper.Arm.R",
+      "Lower.Arm.R",
+      "End.Arm.R",
+      "Tail.01",
+      "Tail.02",
+      "Tail.03",
+      "Tail.04",
+      "Tail.05",
+      "Tail.06",
+      "Flame.Base",
+      "Flame.Tip",
+      "Upper.Leg.L",
+      "Lower.Leg.L",
+      "End.Leg.L",
+      "Upper.Leg.R",
+      "Lower.Leg.R",
+      "End.Leg.R"
+    ],
+    "images": [
+      {
+        "bufferView": 91,
+        "mimeType": "image/png",
+        "name": "eye"
+      },
+      {
+        "bufferView": 143,
+        "mimeType": "image/png",
+        "name": "ventral"
+      },
+      {
+        "bufferView": 168,
+        "mimeType": "image/png",
+        "name": "tail-ventral"
+      }
+    ],
+    "animations": {
+      "Idle": 89,
+      "Walk": 89,
+      "Run": 89,
+      "Jump": 89,
+      "Attack": 89,
+      "Hit": 89
+    },
+    "weights": {
+      "rows": 21049,
+      "out_of_range_indices": 0,
+      "max_sum_error": 1.1920928955078125e-07,
+      "joint_names_actually_weighted": [
+        "Chest",
+        "End.Arm.L",
+        "End.Arm.R",
+        "End.Leg.L",
+        "End.Leg.R",
+        "Eye.L",
+        "Eye.R",
+        "Flame.Base",
+        "Flame.Tip",
+        "Head",
+        "Hips",
+        "Jaw",
+        "Lower.Arm.L",
+        "Lower.Arm.R",
+        "Lower.Leg.L",
+        "Lower.Leg.R",
+        "Neck",
+        "Spine",
+        "Tail.01",
+        "Tail.02",
+        "Tail.03",
+        "Tail.04",
+        "Tail.05",
+        "Tail.06",
+        "Upper.Arm.L",
+        "Upper.Arm.R",
+        "Upper.Leg.L",
+        "Upper.Leg.R"
+      ]
+    },
+    "Yup_+Z_forward_landmarks": {
+      "Head": [
+        7.4143029493711765e-09,
+        0.3582471013069153,
+        0.03917265310883522
+      ],
+      "Hips": [
+        7.4143029493711765e-09,
+        0.1333475410938263,
+        -0.05105815827846527
+      ],
+      "Eye.L": [
+        0.07762021571397781,
+        0.4945800006389618,
+        0.13602638244628906
+      ],
+      "Root": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "import": {
+    "bounds": [
+      [
+        -0.20082098245620728,
+        -0.2081432342529297,
+        -3.298555384390056e-08
+      ],
+      [
+        0.2008209377527237,
+        0.4973672926425934,
+        0.5999996662139893
+      ]
+    ],
+    "armature": "Creature.Rig",
+    "bones": 29,
+    "shape_targets": 2,
+    "skin": {
+      "meshes": 28,
+      "vertices": 21049,
+      "max_influences": 4,
+      "max_weight_sum_error": 1.446460373699665e-07,
+      "blended_vertices": 9341,
+      "errors": [],
+      "shared_skin_importer_empty_groups_per_mesh": {
+        "Brow.L": 28,
+        "Brow.R": 28,
+        "Claw.L.1": 28,
+        "Claw.L.2": 28,
+        "Claw.L.3": 28,
+        "Claw.R.1": 28,
+        "Claw.R.2": 28,
+        "Claw.R.3": 28,
+        "Digit.Foot.L.1": 28,
+        "Digit.Foot.L.2": 28,
+        "Digit.Foot.L.3": 28,
+        "Digit.Foot.R.1": 28,
+        "Digit.Foot.R.2": 28,
+        "Digit.Foot.R.3": 28,
+        "Digit.Hand.L.1": 28,
+        "Digit.Hand.L.2": 28,
+        "Digit.Hand.L.3": 28,
+        "Digit.Hand.R.1": 28,
+        "Digit.Hand.R.2": 28,
+        "Digit.Hand.R.3": 28,
+        "Readback.Eye.Pigment.L": 28,
+        "Readback.Eye.Pigment.R": 28,
+        "Fang.L": 28,
+        "Fang.R": 28,
+        "Nostril.L": 28,
+        "Nostril.R": 28,
+        "Skin · continuous head body limbs and tail": 5,
+        "Tail flame · living crest": 27
+      }
+    },
+    "nla": {
+      "Creature.Rig": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Creature.Rig",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Creature.Rig",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Creature.Rig",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Creature.Rig",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.L · cage": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.L · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.L · cage",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.L · cage",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.L · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.L · cage",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.L · cage",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.R · cage": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.R · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.R · cage",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.R · cage",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.R · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.R · cage",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.R · cage",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "sole_contact_xy_center_m": [
+      0.0,
+      4.284083843231201e-08
+    ],
+    "neutral_bidirectional_surface_max_m": 3.0034249220989295e-07,
+    "neutral_largest": [
+      [
+        3e-07,
+        "Tail flame · living crest"
+      ],
+      [
+        2e-07,
+        "Skin · continuous head body limbs and tail"
+      ],
+      [
+        2e-07,
+        "Digit.Hand.L.2"
+      ]
+    ]
+  },
+  "animation_reimport_comparison": {
+    "Idle:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    },
+    "Idle:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 4.87201873511367e-07,
+      "largest_objects": [
+        [
+          4.87201873511367e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.6724352980854746e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.112345723366161e-07,
+          "Digit.Hand.R.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.20961135625839233,
+          1.8795915934788354e-08
+        ],
+        [
+          0.20082077383995056,
+          0.46323534846305847,
+          0.6011556386947632
+        ]
+      ],
+      "extent_change_m": 0.03413194417953491
+    },
+    "Idle:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 3.698559680742619e-07,
+      "largest_objects": [
+        [
+          3.698559680742619e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.4305048757232726e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          3.1857223348197294e-07,
+          "Tail flame · living crest"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082086324691772,
+          -0.2081431895494461,
+          1.4393840785942302e-08
+        ],
+        [
+          0.20082074403762817,
+          0.5001541972160339,
+          0.6035996675491333
+        ]
+      ],
+      "extent_change_m": 0.003600001335144043
+    },
+    "Idle:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 3.6187606156090624e-07,
+      "largest_objects": [
+        [
+          3.6187606156090624e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.812814443586831e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.412251376426866e-07,
+          "Digit.Hand.R.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082084834575653,
+          -0.20698240399360657,
+          -7.491010478588578e-09
+        ],
+        [
+          0.20082078874111176,
+          0.5218022465705872,
+          0.6034526228904724
+        ]
+      ],
+      "extent_change_m": 0.024434953927993774
+    },
+    "Idle:37": {
+      "import_frame": 36,
+      "max_rest_correspondence_error_m": 3.7032927480140643e-07,
+      "largest_objects": [
+        [
+          3.7032927480140643e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.112345723366161e-07,
+          "Digit.Hand.R.1"
+        ],
+        [
+          2.9690352221223293e-07,
+          "Skin · continuous head body limbs and tail"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.2064722776412964,
+          1.8795915934788354e-08
+        ],
+        [
+          0.20082077383995056,
+          0.5276927947998047,
+          0.6023191809654236
+        ]
+      ],
+      "extent_change_m": 0.030325502157211304
+    },
+    "Idle:49": {
+      "import_frame": 48,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    },
+    "Walk:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Walk:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 1.646038867875177e-06,
+      "largest_objects": [
+        [
+          1.646038867875177e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.052355677686137e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7354894882591907e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082086324691772,
+          -0.21228867769241333,
+          3.246297808345844e-08
+        ],
+        [
+          0.20082083344459534,
+          0.4622828960418701,
+          0.6020826101303101
+        ]
+      ],
+      "extent_change_m": 0.03508439660072327
+    },
+    "Walk:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 1.343508301943075e-06,
+      "largest_objects": [
+        [
+          1.343508301943075e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.032271760934236e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.886559116177523e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.21668972074985504,
+          -1.2270028548755363e-08
+        ],
+        [
+          0.20082078874111176,
+          0.497957319021225,
+          0.5970966815948486
+        ]
+      ],
+      "extent_change_m": 0.008546486496925354
+    },
+    "Walk:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 1.956118012458319e-06,
+      "largest_objects": [
+        [
+          1.956118012458319e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          5.129550117999315e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.4142848903684353e-07,
+          "Digit.Hand.R.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.21228867769241333,
+          2.444082269903447e-08
+        ],
+        [
+          0.20082077383995056,
+          0.5210386514663696,
+          0.6020826101303101
+        ]
+      ],
+      "extent_change_m": 0.023671358823776245
+    },
+    "Walk:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Run:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Run:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 3.043815240744152e-06,
+      "largest_objects": [
+        [
+          3.043815240744152e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.052355677686137e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.9452916666959936e-07,
+          "Digit.Hand.R.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.22343049943447113,
+          3.226542588663506e-08
+        ],
+        [
+          0.20082078874111176,
+          0.4622828960418701,
+          0.5963479280471802
+        ]
+      ],
+      "extent_change_m": 0.03508439660072327
+    },
+    "Run:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 2.2958702174946666e-06,
+      "largest_objects": [
+        [
+          2.2958702174946666e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.032271760934236e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.499000686384534e-07,
+          "Digit.Hand.R.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.2384093552827835,
+          -1.2270028548755363e-08
+        ],
+        [
+          0.20082080364227295,
+          0.497957319021225,
+          0.5849531888961792
+        ]
+      ],
+      "extent_change_m": 0.03026612102985382
+    },
+    "Run:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 3.4127410799555946e-06,
+      "largest_objects": [
+        [
+          3.4127410799555946e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          5.129550117999315e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          4.0011767055148084e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082083344459534,
+          -0.22343049943447113,
+          2.874969595723087e-08
+        ],
+        [
+          0.20082075893878937,
+          0.5210386514663696,
+          0.5963479280471802
+        ]
+      ],
+      "extent_change_m": 0.023671358823776245
+    },
+    "Run:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Jump:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    },
+    "Jump:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 1.2877223980467534e-06,
+      "largest_objects": [
+        [
+          1.2877223980467534e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.2987977622033213e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.245067716761696e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20190547406673431,
+          -0.21127355098724365,
+          0.015546286478638649
+        ],
+        [
+          0.20190536975860596,
+          0.4631897509098053,
+          0.6049081087112427
+        ]
+      ],
+      "extent_change_m": 0.034177541732788086
+    },
+    "Jump:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 2.9588843517558416e-06,
+      "largest_objects": [
+        [
+          2.9588843517558416e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.401253252377501e-07,
+          "Digit.Hand.L.2"
+        ],
+        [
+          3.3692774081828247e-07,
+          "Digit.Hand.R.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20681880414485931,
+          -0.18833687901496887,
+          0.08597145229578018
+        ],
+        [
+          0.20681872963905334,
+          0.5001541972160339,
+          0.6794973611831665
+        ]
+      ],
+      "extent_change_m": 0.08597148528133403
+    },
+    "Jump:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 1.1864041198350606e-06,
+      "largest_objects": [
+        [
+          1.1864041198350606e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.115019922006468e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.665861131845304e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20307278633117676,
+          -0.2022302746772766,
+          0.03227784484624863
+        ],
+        [
+          0.20307274162769318,
+          0.5279243588447571,
+          0.6281885504722595
+        ]
+      ],
+      "extent_change_m": 0.03227787783180247
+    },
+    "Jump:35": {
+      "import_frame": 34,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    },
+    "Attack:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Attack:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 2.0845120616286295e-06,
+      "largest_objects": [
+        [
+          2.0845120616286295e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.199415061772015e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.1453893711841374e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082086324691772,
+          -0.18794411420822144,
+          -4.2819856105325016e-08
+        ],
+        [
+          0.20082074403762817,
+          0.4839530885219574,
+          0.6022759675979614
+        ]
+      ],
+      "extent_change_m": 0.020199120044708252
+    },
+    "Attack:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 4.23943265559501e-06,
+      "largest_objects": [
+        [
+          4.23943265559501e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.054238615935901e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.2001300692409131e-07,
+          "Digit.Hand.R.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082084834575653,
+          -0.2373737096786499,
+          -1.0592245303087111e-08
+        ],
+        [
+          0.20082080364227295,
+          0.48911553621292114,
+          0.578073263168335
+        ]
+      ],
+      "extent_change_m": 0.029230475425720215
+    },
+    "Attack:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 4.266418727638666e-06,
+      "largest_objects": [
+        [
+          4.266418727638666e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.971236424149538e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.6997432200914773e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082084834575653,
+          -0.23914629220962524,
+          -1.747841338328726e-08
+        ],
+        [
+          0.20082075893878937,
+          0.5012660026550293,
+          0.5809993147850037
+        ]
+      ],
+      "extent_change_m": 0.031003057956695557
+    },
+    "Attack:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 4.5174425622462877e-07,
+      "largest_objects": [
+        [
+          4.5174425622462877e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          3.8759134213250945e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.4913581907749176,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.006009101867675781
+    },
+    "Hit:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    },
+    "Hit:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 3.770746388909174e-06,
+      "largest_objects": [
+        [
+          3.770746388909174e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.217318121391145e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.3335903165389027e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.19772319495677948,
+          -0.16495580971240997,
+          -2.3765686307797296e-08
+        ],
+        [
+          0.19772310554981232,
+          0.4709795415401459,
+          0.6033686399459839
+        ]
+      ],
+      "extent_change_m": 0.043187424540519714
+    },
+    "Hit:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 3.470789124548901e-06,
+      "largest_objects": [
+        [
+          3.470789124548901e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.4795090186889865e-07,
+          "Digit.Hand.R.1"
+        ],
+        [
+          3.405330915029481e-07,
+          "Digit.Hand.R.3"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.19802571833133698,
+          -0.16932891309261322,
+          -8.7511438096044e-09
+        ],
+        [
+          0.19802571833133698,
+          0.5071418881416321,
+          0.6034524440765381
+        ]
+      ],
+      "extent_change_m": 0.03881432116031647
+    },
+    "Hit:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 3.642840624706878e-07,
+      "largest_objects": [
+        [
+          3.642840624706878e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.5276927947998047,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.030325502157211304
+    },
+    "Hit:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 3.0538294026882795e-07,
+      "largest_objects": [
+        [
+          3.0538294026882795e-07,
+          "Tail flame · living crest"
+        ],
+        [
+          2.7966981974714145e-07,
+          "Digit.Hand.L.1"
+        ],
+        [
+          2.582031868314516e-07,
+          "Digit.Hand.L.2"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.20082080364227295,
+          -0.2081431895494461,
+          -2.074042981803359e-08
+        ],
+        [
+          0.20082075893878937,
+          0.49443161487579346,
+          0.5999995470046997
+        ]
+      ],
+      "extent_change_m": 0.0029356777667999268
+    }
+  },
+  "checks": {
+    "metric": true,
+    "identity_root": true,
+    "source_height_ground": true,
+    "source_skin": true,
+    "IK_FK_Arm.L": true,
+    "IK_FK_Arm.R": true,
+    "IK_FK_Leg.L": true,
+    "IK_FK_Leg.R": true,
+    "independent_blink_L": true,
+    "independent_blink_R": true,
+    "independent_eye_motion_L": true,
+    "independent_eye_motion_R": true,
+    "dedicated_control_Jaw": true,
+    "dedicated_control_Tail.03": true,
+    "dedicated_control_Flame.Tip": true,
+    "glb_deform_only": true,
+    "no_studio_or_control_nodes": true,
+    "embedded_maps": true,
+    "six_clips": true,
+    "volumetric_flame_color_and_emission": true,
+    "eye_alpha_and_ventral_maps": true,
+    "GLB_raw_skin_indices_and_norms": true,
+    "glTF_forward_up": true,
+    "import_morph": true,
+    "import_height_ground": true,
+    "import_skin": true,
+    "hierarchy": true,
+    "mesh_names_preserved": true,
+    "import_materials": true,
+    "sole_origin": true,
+    "import_forward": true,
+    "neutral_geometry_matches": true,
+    "anim_geometry_Idle1": true,
+    "anim_geometry_Idle13": true,
+    "anim_geometry_Idle25": true,
+    "anim_geometry_Idle31": true,
+    "anim_geometry_Idle37": true,
+    "anim_geometry_Idle49": true,
+    "anim_geometry_Walk1": true,
+    "anim_geometry_Walk9": true,
+    "anim_geometry_Walk17": true,
+    "anim_geometry_Walk25": true,
+    "anim_geometry_Walk33": true,
+    "anim_geometry_Run1": true,
+    "anim_geometry_Run7": true,
+    "anim_geometry_Run13": true,
+    "anim_geometry_Run19": true,
+    "anim_geometry_Run25": true,
+    "anim_geometry_Jump1": true,
+    "anim_geometry_Jump9": true,
+    "anim_geometry_Jump18": true,
+    "anim_geometry_Jump26": true,
+    "anim_geometry_Jump35": true,
+    "anim_geometry_Attack1": true,
+    "anim_geometry_Attack8": true,
+    "anim_geometry_Attack15": true,
+    "anim_geometry_Attack22": true,
+    "anim_geometry_Attack29": true,
+    "anim_geometry_Hit1": true,
+    "anim_geometry_Hit7": true,
+    "anim_geometry_Hit13": true,
+    "anim_geometry_Hit19": true,
+    "anim_geometry_Hit25": true,
+    "hard_runtime_object_allowlist": true,
+    "import_rig_identity": true,
+    "materials_exact_names": true
+  },
+  "passed": true
+}

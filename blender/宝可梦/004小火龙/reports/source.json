@@ -1,0 +1,331 @@
+{
+  "height_m": 0.6,
+  "branch_relaxation_hit_counts": [
+    352,
+    267,
+    247,
+    207,
+    180,
+    163,
+    124,
+    76,
+    50,
+    32,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pose_fairing_hit_counts": [
+    211,
+    23,
+    1,
+    0,
+    0
+  ],
+  "normalization_factor": 0.9951308965682983,
+  "authoring_offset_before_normalization_m": [
+    -7.450580596923828e-09,
+    -0.024307982996106148,
+    0.0
+  ],
+  "collider_rest": [
+    -0.14133886992931366,
+    -0.04451632872223854,
+    0.0
+  ],
+  "mesh_count": 28,
+  "cage_vertices": 4178,
+  "cage_faces": 3780,
+  "cage_quads": 3688,
+  "bones": {
+    "Root": {
+      "parent": null,
+      "deform": true
+    },
+    "Hips": {
+      "parent": "Root",
+      "deform": true
+    },
+    "Spine": {
+      "parent": "Hips",
+      "deform": true
+    },
+    "Chest": {
+      "parent": "Spine",
+      "deform": true
+    },
+    "Neck": {
+      "parent": "Chest",
+      "deform": true
+    },
+    "Head": {
+      "parent": "Neck",
+      "deform": true
+    },
+    "Jaw": {
+      "parent": "Head",
+      "deform": true
+    },
+    "Eye.L": {
+      "parent": "Head",
+      "deform": true
+    },
+    "Eye.R": {
+      "parent": "Head",
+      "deform": true
+    },
+    "Upper.Arm.L": {
+      "parent": "Chest",
+      "deform": true
+    },
+    "Lower.Arm.L": {
+      "parent": "Upper.Arm.L",
+      "deform": true
+    },
+    "End.Arm.L": {
+      "parent": "Lower.Arm.L",
+      "deform": true
+    },
+    "Upper.Arm.R": {
+      "parent": "Chest",
+      "deform": true
+    },
+    "Lower.Arm.R": {
+      "parent": "Upper.Arm.R",
+      "deform": true
+    },
+    "End.Arm.R": {
+      "parent": "Lower.Arm.R",
+      "deform": true
+    },
+    "Tail.01": {
+      "parent": "Hips",
+      "deform": true
+    },
+    "Tail.02": {
+      "parent": "Tail.01",
+      "deform": true
+    },
+    "Tail.03": {
+      "parent": "Tail.02",
+      "deform": true
+    },
+    "Tail.04": {
+      "parent": "Tail.03",
+      "deform": true
+    },
+    "Tail.05": {
+      "parent": "Tail.04",
+      "deform": true
+    },
+    "Tail.06": {
+      "parent": "Tail.05",
+      "deform": true
+    },
+    "Flame.Base": {
+      "parent": "Tail.06",
+      "deform": true
+    },
+    "Flame.Tip": {
+      "parent": "Flame.Base",
+      "deform": true
+    },
+    "Upper.Leg.L": {
+      "parent": "Hips",
+      "deform": true
+    },
+    "Lower.Leg.L": {
+      "parent": "Upper.Leg.L",
+      "deform": true
+    },
+    "End.Leg.L": {
+      "parent": "Lower.Leg.L",
+      "deform": true
+    },
+    "Upper.Leg.R": {
+      "parent": "Hips",
+      "deform": true
+    },
+    "Lower.Leg.R": {
+      "parent": "Upper.Leg.R",
+      "deform": true
+    },
+    "End.Leg.R": {
+      "parent": "Lower.Leg.R",
+      "deform": true
+    },
+    "IK.Arm.L": {
+      "parent": "Root",
+      "deform": false
+    },
+    "Target.Arm.L": {
+      "parent": "IK.Arm.L",
+      "deform": false
+    },
+    "Pole.Arm.L": {
+      "parent": "Root",
+      "deform": false
+    },
+    "IK.Leg.L": {
+      "parent": "Root",
+      "deform": false
+    },
+    "Target.Leg.L": {
+      "parent": "IK.Leg.L",
+      "deform": false
+    },
+    "Pole.Leg.L": {
+      "parent": "Root",
+      "deform": false
+    },
+    "IK.Arm.R": {
+      "parent": "Root",
+      "deform": false
+    },
+    "Target.Arm.R": {
+      "parent": "IK.Arm.R",
+      "deform": false
+    },
+    "Pole.Arm.R": {
+      "parent": "Root",
+      "deform": false
+    },
+    "IK.Leg.R": {
+      "parent": "Root",
+      "deform": false
+    },
+    "Target.Leg.R": {
+      "parent": "IK.Leg.R",
+      "deform": false
+    },
+    "Pole.Leg.R": {
+      "parent": "Root",
+      "deform": false
+    }
+  },
+  "modifiers": {
+    "Skin · continuous head body limbs and tail": [
+      "SUBSURF",
+      "NODES",
+      "ARMATURE"
+    ],
+    "Digit.Hand.L.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Hand.L.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Hand.L.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.L.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.L.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.L.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.L.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.L.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.L.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Eye.Pigment.L": [
+      "ARMATURE"
+    ],
+    "Nostril.L": [
+      "ARMATURE"
+    ],
+    "Brow.L": [
+      "ARMATURE"
+    ],
+    "Fang.L": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Hand.R.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Hand.R.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Hand.R.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.R.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.R.1": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.R.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.R.2": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Digit.Foot.R.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Claw.R.3": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Eye.Pigment.R": [
+      "ARMATURE"
+    ],
+    "Nostril.R": [
+      "ARMATURE"
+    ],
+    "Brow.R": [
+      "ARMATURE"
+    ],
+    "Fang.R": [
+      "SUBSURF",
+      "ARMATURE"
+    ],
+    "Tail flame · living crest": [
+      "SUBSURF",
+      "ARMATURE"
+    ]
+  },
+  "runtime_materials": [
+    "belly",
+    "claw",
+    "eye",
+    "fire",
+    "ink",
+    "mouth",
+    "skin",
+    "tailpaint",
+    "tongue"
+  ]
+}
