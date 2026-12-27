@@ -1,0 +1,50 @@
+{
+  "zukan": {
+    "render": "art-match",
+    "intersection_over_union": 0.75596,
+    "source": "官方图鉴立绘",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "home": {
+    "render": "home-match",
+    "intersection_over_union": 0.76897,
+    "source": "HOME 游戏形象",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "pro-front": {
+    "render": "pro-front",
+    "intersection_over_union": 0.6821,
+    "source": "实机 · 近正面",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "pro-side": {
+    "render": "pro-side",
+    "intersection_over_union": 0.58036,
+    "source": "实机 · 近侧面",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "pro-quarter": {
+    "render": "pro-quarter",
+    "intersection_over_union": 0.56361,
+    "source": "实机 · 前斜",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "pro-back": {
+    "render": "pro-back",
+    "intersection_over_union": 0.61314,
+    "source": "实机 · 近背面",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "xy_back": {
+    "render": "xy-back",
+    "intersection_over_union": 0.56181,
+    "source": "战斗 · 后斜",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  },
+  "scale1": {
+    "render": "bandai-match",
+    "intersection_over_union": 0.50134,
+    "source": "授权实物 · 前侧",
+    "registration": "isotropic bbox height; floor; lateral centre of lowest 12% support bounds; no mirror, no deformation"
+  }
+}

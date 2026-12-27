@@ -1,0 +1,2142 @@
+{
+  "blender": "4.3.2",
+  "source_bounds_m": [
+    [
+      -0.4252788722515106,
+      -0.23028331995010376,
+      5.684341886080802e-14
+    ],
+    [
+      0.42527899146080017,
+      0.9249860048294067,
+      1.0999999046325684
+    ]
+  ],
+  "source_topology_by_mesh": {
+    "Claw.Foot.1.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Foot.1.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Foot.2.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Foot.2.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Foot.3.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Foot.3.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.1.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.1.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.2.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.2.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.3.L": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Hand.3.R": {
+      "vertices": 50,
+      "faces": 42,
+      "quads": 40,
+      "tris_equiv": 96,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.L": {
+      "vertices": 231,
+      "faces": 200,
+      "quads": 200,
+      "tris_equiv": 400,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.R": {
+      "vertices": 231,
+      "faces": 200,
+      "quads": 200,
+      "tris_equiv": 400,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.1.L": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.1.R": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.2.L": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.2.R": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.3.L": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Finger.3.R": {
+      "vertices": 30,
+      "faces": 22,
+      "quads": 20,
+      "tris_equiv": 56,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Naris.L": {
+      "vertices": 25,
+      "faces": 24,
+      "quads": 0,
+      "tris_equiv": 24,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Naris.R": {
+      "vertices": 25,
+      "faces": 24,
+      "quads": 0,
+      "tris_equiv": 24,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Skin · continuous head body limbs and tail": {
+      "vertices": 3102,
+      "faces": 3013,
+      "quads": 3006,
+      "tris_equiv": 6200,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Supraorbital ridge.L": {
+      "vertices": 69,
+      "faces": 44,
+      "quads": 44,
+      "tris_equiv": 88,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Supraorbital ridge.R": {
+      "vertices": 69,
+      "faces": 44,
+      "quads": 44,
+      "tris_equiv": 88,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail flame · fused tongues": {
+      "vertices": 423,
+      "faces": 389,
+      "quads": 384,
+      "tris_equiv": 842,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.1.L": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.1.R": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.2.L": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.2.R": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.3.L": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Toe.3.R": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tooth.1.L": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tooth.1.R": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tooth.2.L": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tooth.2.R": {
+      "vertices": 40,
+      "faces": 32,
+      "quads": 30,
+      "tris_equiv": 76,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    }
+  },
+  "source_skin": {
+    "meshes": 36,
+    "vertices": 5355,
+    "max_influences": 2,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "blended_vertices": 1895,
+    "unused_mesh_vertex_groups": [],
+    "errors": []
+  },
+  "source_bones": 41,
+  "deform_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Eye.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Flame.Base",
+    "Flame.Tip",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R"
+  ],
+  "parent_map": {
+    "Root": null,
+    "Hips": "Root",
+    "Spine": "Hips",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "Jaw": "Head",
+    "Eye.L": "Head",
+    "Eye.R": "Head",
+    "Upper.Arm.L": "Chest",
+    "Lower.Arm.L": "Upper.Arm.L",
+    "End.Arm.L": "Lower.Arm.L",
+    "Upper.Arm.R": "Chest",
+    "Lower.Arm.R": "Upper.Arm.R",
+    "End.Arm.R": "Lower.Arm.R",
+    "Tail.01": "Hips",
+    "Tail.02": "Tail.01",
+    "Tail.03": "Tail.02",
+    "Tail.04": "Tail.03",
+    "Tail.05": "Tail.04",
+    "Tail.06": "Tail.05",
+    "Flame.Base": "Tail.06",
+    "Flame.Tip": "Flame.Base",
+    "Upper.Leg.L": "Hips",
+    "Lower.Leg.L": "Upper.Leg.L",
+    "End.Leg.L": "Lower.Leg.L",
+    "Upper.Leg.R": "Hips",
+    "Lower.Leg.R": "Upper.Leg.R",
+    "End.Leg.R": "Lower.Leg.R"
+  },
+  "ik_handle_count": 4,
+  "target_mechanisms": 4,
+  "pole_helpers": 4,
+  "blink_targets": 2,
+  "source_materials": [
+    "belly",
+    "claw",
+    "eye",
+    "fire",
+    "ink",
+    "mouth",
+    "skin",
+    "tailpaint",
+    "tongue"
+  ],
+  "source_images": [
+    "eye.png",
+    "flame.png",
+    "tail-ventral.png",
+    "ventral.png"
+  ],
+  "root_location": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_ik_fk": {
+    "Arm.L": {
+      "IK_delta_target_error_m": [
+        0.009999990415128621,
+        6.214092417661949e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.04524987066718511
+    },
+    "Arm.R": {
+      "IK_delta_target_error_m": [
+        0.009999990414950985,
+        1.7572159193561605e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.04524987066718511
+    },
+    "Leg.L": {
+      "IK_delta_target_error_m": [
+        0.009999968223259348,
+        4.1524873691812074e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.04403829099838828
+    },
+    "Leg.R": {
+      "IK_delta_target_error_m": [
+        0.009999975499290171,
+        4.8607544417306367e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.04403829099838828
+    }
+  },
+  "source_blink_height_open_closed_other_delta_m": {
+    "L": [
+      0.07144540548324585,
+      0.01187276840209961,
+      0.0
+    ],
+    "R": [
+      0.07142680883407593,
+      0.011905312538146973,
+      0.0
+    ]
+  },
+  "GLB": {
+    "bytes": 2009296,
+    "triangles": 37036,
+    "meshes": 36,
+    "materials": 9,
+    "joints": [
+      "Root",
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Jaw",
+      "Eye.L",
+      "Eye.R",
+      "Upper.Arm.L",
+      "Lower.Arm.L",
+      "End.Arm.L",
+      "Upper.Arm.R",
+      "Lower.Arm.R",
+      "End.Arm.R",
+      "Tail.01",
+      "Tail.02",
+      "Tail.03",
+      "Tail.04",
+      "Tail.05",
+      "Tail.06",
+      "Flame.Base",
+      "Flame.Tip",
+      "Upper.Leg.L",
+      "Lower.Leg.L",
+      "End.Leg.L",
+      "Upper.Leg.R",
+      "Lower.Leg.R",
+      "End.Leg.R"
+    ],
+    "images": [
+      {
+        "bufferView": 56,
+        "mimeType": "image/png",
+        "name": "eye"
+      },
+      {
+        "bufferView": 108,
+        "mimeType": "image/png",
+        "name": "ventral"
+      },
+      {
+        "bufferView": 133,
+        "mimeType": "image/png",
+        "name": "tail-ventral"
+      },
+      {
+        "bufferView": 150,
+        "mimeType": "image/png",
+        "name": "flame"
+      }
+    ],
+    "animations": {
+      "Idle": 89,
+      "Walk": 89,
+      "Run": 89,
+      "Jump": 89,
+      "Attack": 89,
+      "Hit": 89
+    },
+    "weights": {
+      "rows": 30114,
+      "out_of_range_indices": 0,
+      "max_sum_error": 1.1920928955078125e-07,
+      "joint_names_actually_weighted": [
+        "Chest",
+        "End.Arm.L",
+        "End.Arm.R",
+        "End.Leg.L",
+        "End.Leg.R",
+        "Eye.L",
+        "Eye.R",
+        "Flame.Base",
+        "Flame.Tip",
+        "Head",
+        "Hips",
+        "Jaw",
+        "Lower.Arm.L",
+        "Lower.Arm.R",
+        "Lower.Leg.L",
+        "Lower.Leg.R",
+        "Neck",
+        "Spine",
+        "Tail.01",
+        "Tail.02",
+        "Tail.03",
+        "Tail.04",
+        "Tail.05",
+        "Tail.06",
+        "Upper.Arm.L",
+        "Upper.Arm.R",
+        "Upper.Leg.L",
+        "Upper.Leg.R"
+      ]
+    },
+    "Yup_+Z_forward_landmarks": {
+      "Head": [
+        0.0,
+        0.7414576411247253,
+        -0.04165445268154144
+      ],
+      "Hips": [
+        0.0,
+        0.2755416929721832,
+        -0.10177265852689743
+      ],
+      "Eye.L": [
+        0.10220091789960861,
+        0.8877451419830322,
+        0.06856223195791245
+      ],
+      "Root": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "import": {
+    "bounds": [
+      [
+        -0.42527878284454346,
+        -0.23028327524662018,
+        9.824999835927883e-08
+      ],
+      [
+        0.42527881264686584,
+        0.9249860644340515,
+        1.0999999046325684
+      ]
+    ],
+    "armature": "Creature.Rig",
+    "bones": 29,
+    "shape_targets": 2,
+    "skin": {
+      "meshes": 36,
+      "vertices": 30114,
+      "max_influences": 4,
+      "max_weight_sum_error": 1.043081283569336e-07,
+      "blended_vertices": 13779,
+      "errors": [],
+      "shared_skin_importer_empty_groups_per_mesh": {
+        "Claw.Foot.1.L": 28,
+        "Claw.Foot.1.R": 28,
+        "Claw.Foot.2.L": 28,
+        "Claw.Foot.2.R": 28,
+        "Claw.Foot.3.L": 28,
+        "Claw.Foot.3.R": 28,
+        "Claw.Hand.1.L": 28,
+        "Claw.Hand.1.R": 28,
+        "Claw.Hand.2.L": 28,
+        "Claw.Hand.2.R": 28,
+        "Claw.Hand.3.L": 28,
+        "Claw.Hand.3.R": 28,
+        "Readback.Eye.Pigment.L": 28,
+        "Readback.Eye.Pigment.R": 28,
+        "Finger.1.L": 28,
+        "Finger.1.R": 28,
+        "Finger.2.L": 28,
+        "Finger.2.R": 28,
+        "Finger.3.L": 28,
+        "Finger.3.R": 28,
+        "Naris.L": 28,
+        "Naris.R": 28,
+        "Skin · continuous head body limbs and tail": 5,
+        "Supraorbital ridge.L": 28,
+        "Supraorbital ridge.R": 28,
+        "Tail flame · fused tongues": 27,
+        "Toe.1.L": 28,
+        "Toe.1.R": 28,
+        "Toe.2.L": 28,
+        "Toe.2.R": 28,
+        "Toe.3.L": 28,
+        "Toe.3.R": 28,
+        "Tooth.1.L": 28,
+        "Tooth.1.R": 28,
+        "Tooth.2.L": 28,
+        "Tooth.2.R": 28
+      }
+    },
+    "nla": {
+      "Creature.Rig": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Creature.Rig",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Creature.Rig",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Creature.Rig",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Creature.Rig",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.L · cage": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.L · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.L · cage",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.L · cage",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.L · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.L · cage",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.L · cage",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.R · cage": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.R · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.R · cage",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.R · cage",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.R · cage",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.R · cage",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.R · cage",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "sole_contact_xy_center_m": [
+      0.0,
+      1.3969838619232178e-07
+    ],
+    "neutral_bidirectional_surface_max_m": 3.251903137879708e-07,
+    "neutral_largest": [
+      [
+        3e-07,
+        "Skin · continuous head body limbs and tail"
+      ],
+      [
+        3e-07,
+        "Finger.3.L"
+      ],
+      [
+        3e-07,
+        "Claw.Hand.3.L"
+      ]
+    ]
+  },
+  "animation_reimport_comparison": {
+    "Idle:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    },
+    "Idle:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 5.70346685435652e-07,
+      "largest_objects": [
+        [
+          5.70346685435652e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.8172865401975287e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.726317459040729e-07,
+          "Finger.3.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527881264686584,
+          -0.23132826387882233,
+          -1.1667093247069715e-07
+        ],
+        [
+          0.4252787232398987,
+          0.8791912794113159,
+          1.1073126792907715
+        ]
+      ],
+      "extent_change_m": 0.045794785022735596
+    },
+    "Idle:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.297834147517278e-07,
+      "largest_objects": [
+        [
+          6.297834147517278e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.339443648859742e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.3822399814198434e-07,
+          "Toe.3.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.383668859489262e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9306044578552246,
+          1.1059396266937256
+        ]
+      ],
+      "extent_change_m": 0.0059397220611572266
+    },
+    "Idle:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 6.769786295990343e-07,
+      "largest_objects": [
+        [
+          6.769786295990343e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.920204332847788e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.2886065898528614e-07,
+          "Finger.3.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527884244918823,
+          -0.22941303253173828,
+          -1.3091485584482143e-07
+        ],
+        [
+          0.4252786636352539,
+          0.9578437209129333,
+          1.1018872261047363
+        ]
+      ],
+      "extent_change_m": 0.032857656478881836
+    },
+    "Idle:37": {
+      "import_frame": 36,
+      "max_rest_correspondence_error_m": 7.440982017214992e-07,
+      "largest_objects": [
+        [
+          7.440982017214992e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.8172865401975287e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.726317459040729e-07,
+          "Finger.3.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527881264686584,
+          -0.2290051281452179,
+          -1.1667093247069715e-07
+        ],
+        [
+          0.4252787232398987,
+          0.9633324146270752,
+          1.0984420776367188
+        ]
+      ],
+      "extent_change_m": 0.03834635019302368
+    },
+    "Idle:49": {
+      "import_frame": 48,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    },
+    "Walk:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Walk:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 3.095149168075295e-06,
+      "largest_objects": [
+        [
+          3.095149168075295e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          7.99680208274367e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.772672698687529e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527884244918823,
+          -0.23956730961799622,
+          -1.0087845225825731e-07
+        ],
+        [
+          0.42527875304222107,
+          0.878535807132721,
+          1.1012604236602783
+        ]
+      ],
+      "extent_change_m": 0.046450257301330566
+    },
+    "Walk:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 8.002353411029617e-07,
+      "largest_objects": [
+        [
+          8.002353411029617e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          6.448950102821982e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.3348240435771004e-07,
+          "Toe.3.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4252788722515106,
+          -0.24921248853206635,
+          -1.4002358739162446e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9279095530509949,
+          1.0910797119140625
+        ]
+      ],
+      "extent_change_m": 0.018929213285446167
+    },
+    "Walk:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 2.807643340929644e-06,
+      "largest_objects": [
+        [
+          2.807643340929644e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          1.0919867463599076e-06,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.681069529193337e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527875304222107,
+          -0.23956730961799622,
+          1.99429592839806e-08
+        ],
+        [
+          0.42527881264686584,
+          0.9485421776771545,
+          1.1012604236602783
+        ]
+      ],
+      "extent_change_m": 0.023556113243103027
+    },
+    "Walk:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Run:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Run:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 5.6973954087879974e-06,
+      "largest_objects": [
+        [
+          5.6973954087879974e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          7.99680208274367e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.915689828521863e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527884244918823,
+          -0.25830090045928955,
+          -1.138567569114457e-07
+        ],
+        [
+          0.4252786934375763,
+          0.878535807132721,
+          1.1072192192077637
+        ]
+      ],
+      "extent_change_m": 0.046450257301330566
+    },
+    "Run:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 1.8035946141026216e-06,
+      "largest_objects": [
+        [
+          1.8035946141026216e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          8.002353411029617e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.668654358079948e-07,
+          "Finger.1.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4252789616584778,
+          -0.28622809052467346,
+          -1.4002358739162446e-07
+        ],
+        [
+          0.4252788722515106,
+          0.9279095530509949,
+          1.1012318134307861
+        ]
+      ],
+      "extent_change_m": 0.055944815278053284
+    },
+    "Run:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 4.751601409225259e-06,
+      "largest_objects": [
+        [
+          4.751601409225259e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          1.0919867463599076e-06,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.2936292743434024e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527899146080017,
+          -0.25830090045928955,
+          1.3749954064223857e-08
+        ],
+        [
+          0.4252786636352539,
+          0.9485421776771545,
+          1.1072192192077637
+        ]
+      ],
+      "extent_change_m": 0.028017625212669373
+    },
+    "Run:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Jump:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    },
+    "Jump:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 9.538198355585337e-07,
+      "largest_objects": [
+        [
+          9.538198355585337e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          4.933724540023832e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.4982013491789985e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4270685315132141,
+          -0.23653948307037354,
+          0.025651298463344574
+        ],
+        [
+          0.4270683825016022,
+          0.8789939880371094,
+          1.109990119934082
+        ]
+      ],
+      "extent_change_m": 0.04599207639694214
+    },
+    "Jump:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 1.3259731304060551e-06,
+      "largest_objects": [
+        [
+          1.3259731304060551e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          5.736947059631348e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.8628223819614504e-07,
+          "Finger.3.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4351755678653717,
+          -0.20011720061302185,
+          0.14185284078121185
+        ],
+        [
+          0.43517550826072693,
+          0.9306044578552246,
+          1.1994179487228394
+        ]
+      ],
+      "extent_change_m": 0.1418527425312135
+    },
+    "Jump:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 6.267351295718981e-07,
+      "largest_objects": [
+        [
+          6.267351295718981e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          6.187235044308181e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.392684331833152e-07,
+          "Finger.3.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42899465560913086,
+          -0.2215321809053421,
+          0.053258419036865234
+        ],
+        [
+          0.4289945065975189,
+          0.9638879895210266,
+          1.1364660263061523
+        ]
+      ],
+      "extent_change_m": 0.053258320786866875
+    },
+    "Jump:35": {
+      "import_frame": 34,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    },
+    "Attack:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Attack:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 9.943943268808653e-07,
+      "largest_objects": [
+        [
+          9.943943268808653e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          8.011019758669136e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.982985046808608e-07,
+          "Finger.3.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42527875304222107,
+          -0.19863112270832062,
+          -1.4419089211514802e-07
+        ],
+        [
+          0.4252786636352539,
+          0.9118630290031433,
+          1.0788363218307495
+        ]
+      ],
+      "extent_change_m": 0.03165215253829956
+    },
+    "Attack:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 1.7748809568729484e-06,
+      "largest_objects": [
+        [
+          1.7748809568729484e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          8.108477231871802e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.3328339554827835e-07,
+          "Naris.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2774430513381958,
+          -1.0080043466587085e-07
+        ],
+        [
+          0.4252787232398987,
+          0.9149486422538757,
+          1.1028579473495483
+        ]
+      ],
+      "extent_change_m": 0.04715977609157562
+    },
+    "Attack:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 1.9178553429810563e-06,
+      "largest_objects": [
+        [
+          1.9178553429810563e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          7.330402240768308e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.828527835343266e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4252789616584778,
+          -0.2802369296550751,
+          -9.717641091810947e-08
+        ],
+        [
+          0.42527875304222107,
+          0.921692967414856,
+          1.1101404428482056
+        ]
+      ],
+      "extent_change_m": 0.049953654408454895
+    },
+    "Attack:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 8.597595524406643e-07,
+      "largest_objects": [
+        [
+          8.597595524406643e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          5.902439852434327e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9127163887023926,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.012269675731658936
+    },
+    "Hit:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    },
+    "Hit:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 1.936076159836375e-06,
+      "largest_objects": [
+        [
+          1.936076159836375e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          6.123996740825532e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.982985046808608e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.4201676547527313,
+          -0.16328389942646027,
+          -1.472850783557078e-07
+        ],
+        [
+          0.4201676547527313,
+          0.8919692635536194,
+          1.0493512153625488
+        ]
+      ],
+      "extent_change_m": 0.06699937582015991
+    },
+    "Hit:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 1.7619480559005751e-06,
+      "largest_objects": [
+        [
+          1.7619480559005751e-06,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          6.492273882940935e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          4.308471659442148e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.42066690325737,
+          -0.17015297710895538,
+          -1.0921888815573766e-07
+        ],
+        [
+          0.42066690325737,
+          0.9421342015266418,
+          1.0548540353775024
+        ]
+      ],
+      "extent_change_m": 0.060130298137664795
+    },
+    "Hit:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 7.440982017214992e-07,
+      "largest_objects": [
+        [
+          7.440982017214992e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.934195831334364e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.210672900877398e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9633324146270752,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.03834635019302368
+    },
+    "Hit:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Tail flame · fused tongues"
+        ],
+        [
+          3.4661218251130776e-07,
+          "Skin · continuous head body limbs and tail"
+        ],
+        [
+          3.1372164244203304e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.425278902053833,
+          -0.2302832305431366,
+          -1.0736258104770968e-07
+        ],
+        [
+          0.42527875304222107,
+          0.9187995791435242,
+          1.0999996662139893
+        ]
+      ],
+      "extent_change_m": 0.006186485290527344
+    }
+  },
+  "checks": {
+    "metric": true,
+    "identity_root": true,
+    "source_height_ground": true,
+    "source_skin": true,
+    "IK_FK_Arm.L": true,
+    "IK_FK_Arm.R": true,
+    "IK_FK_Leg.L": true,
+    "IK_FK_Leg.R": true,
+    "independent_blink_L": true,
+    "independent_blink_R": true,
+    "glb_deform_only": true,
+    "no_studio_or_control_nodes": true,
+    "embedded_maps": true,
+    "six_clips": true,
+    "GLB_raw_skin_indices_and_norms": true,
+    "glTF_forward_up": true,
+    "import_morph": true,
+    "import_height_ground": true,
+    "import_skin": true,
+    "hierarchy": true,
+    "mesh_names_preserved": true,
+    "import_materials": true,
+    "sole_origin": true,
+    "import_forward": true,
+    "neutral_geometry_matches": true,
+    "anim_geometry_Idle1": true,
+    "anim_geometry_Idle13": true,
+    "anim_geometry_Idle25": true,
+    "anim_geometry_Idle31": true,
+    "anim_geometry_Idle37": true,
+    "anim_geometry_Idle49": true,
+    "anim_geometry_Walk1": true,
+    "anim_geometry_Walk9": true,
+    "anim_geometry_Walk17": true,
+    "anim_geometry_Walk25": true,
+    "anim_geometry_Walk33": true,
+    "anim_geometry_Run1": true,
+    "anim_geometry_Run7": true,
+    "anim_geometry_Run13": true,
+    "anim_geometry_Run19": true,
+    "anim_geometry_Run25": true,
+    "anim_geometry_Jump1": true,
+    "anim_geometry_Jump9": true,
+    "anim_geometry_Jump18": true,
+    "anim_geometry_Jump26": true,
+    "anim_geometry_Jump35": true,
+    "anim_geometry_Attack1": true,
+    "anim_geometry_Attack8": true,
+    "anim_geometry_Attack15": true,
+    "anim_geometry_Attack22": true,
+    "anim_geometry_Attack29": true,
+    "anim_geometry_Hit1": true,
+    "anim_geometry_Hit7": true,
+    "anim_geometry_Hit13": true,
+    "anim_geometry_Hit19": true,
+    "anim_geometry_Hit25": true,
+    "hard_runtime_object_allowlist": true,
+    "import_rig_identity": true,
+    "materials_exact_names": true
+  },
+  "passed": true
+}

@@ -1,0 +1,192 @@
+{
+  "per_clip": {
+    "Idle": {
+      "frames": 49,
+      "min_sole_LR_m": [
+        -2.7871429608694598e-08,
+        -3.34457013195788e-08
+      ],
+      "max_sole_LR_m": [
+        6.552636477863416e-08,
+        3.349638433292057e-08
+      ],
+      "highest_lower_sole_m": 3.349638433292057e-08,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    },
+    "Walk": {
+      "frames": 33,
+      "min_sole_LR_m": [
+        4.0427146075217024e-08,
+        5.684341886080802e-14
+      ],
+      "max_sole_LR_m": [
+        0.02805003710091114,
+        0.028050022199749947
+      ],
+      "highest_lower_sole_m": 1.45912025573125e-07,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    },
+    "Run": {
+      "frames": 25,
+      "min_sole_LR_m": [
+        9.381473375924543e-09,
+        -2.2351684947352624e-08
+      ],
+      "max_sole_LR_m": [
+        0.04785005748271942,
+        0.04785005375742912
+      ],
+      "highest_lower_sole_m": 1.5318688895149535e-07,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    },
+    "Jump": {
+      "frames": 35,
+      "min_sole_LR_m": [
+        -5.3155702062213095e-11,
+        -2.2351684947352624e-08
+      ],
+      "max_sole_LR_m": [
+        0.1418529748916626,
+        0.1418529748916626
+      ],
+      "highest_lower_sole_m": 0.1418529748916626,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    },
+    "Attack": {
+      "frames": 29,
+      "min_sole_LR_m": [
+        -1.1592270254823234e-08,
+        -2.915730590302701e-08
+      ],
+      "max_sole_LR_m": [
+        9.32261627895059e-08,
+        8.077967095232452e-08
+      ],
+      "highest_lower_sole_m": 8.077967095232452e-08,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    },
+    "Hit": {
+      "frames": 25,
+      "min_sole_LR_m": [
+        -1.3107381846566568e-09,
+        -3.402808346208985e-08
+      ],
+      "max_sole_LR_m": [
+        7.171937710381826e-08,
+        7.321595774101297e-08
+      ],
+      "highest_lower_sole_m": 6.291353571441505e-08,
+      "overlapping_triangle_pair_peaks": {
+        "Forearm.L/Head": 0,
+        "Forearm.L/Core": 0,
+        "Forearm.L/Leg.L": 0,
+        "Forearm.L/Leg.R": 0,
+        "Forearm.R/Head": 0,
+        "Forearm.R/Core": 0,
+        "Forearm.R/Leg.L": 0,
+        "Forearm.R/Leg.R": 0,
+        "Leg.L/Leg.R": 0,
+        "Flame/Core": 0,
+        "Flame/Forearm.L": 0,
+        "Flame/Forearm.R": 0,
+        "Flame/Leg.L": 0,
+        "Flame/Leg.R": 0,
+        "Flame/ProxTail": 0
+      }
+    }
+  },
+  "tested_region_pairs_times_frames": 2940,
+  "collision_hits": [],
+  "stance_errors": [],
+  "regions": {
+    "Head": 8544,
+    "Core": 14176,
+    "Forearm.L": 828,
+    "Leg.L": 2379,
+    "Forearm.R": 828,
+    "Leg.R": 2381,
+    "ProxTail": 1232
+  },
+  "method": "evaluated triangle overlap for non-adjacent anatomical regions. The contiguous branch junctions, eye films, planted digits, mouth interior and the flame junction are intentional local interfaces; this is not an all-pairs or arbitrary-pose guarantee.",
+  "passed": true
+}

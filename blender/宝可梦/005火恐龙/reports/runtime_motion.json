@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "clips": {
+    "source": {
+      "Idle": {
+        "integer_and_half_frames": 97,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Walk": {
+        "integer_and_half_frames": 65,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Run": {
+        "integer_and_half_frames": 49,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Jump": {
+        "integer_and_half_frames": 69,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Attack": {
+        "integer_and_half_frames": 57,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Hit": {
+        "integer_and_half_frames": 49,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      }
+    },
+    "glb_reimport": {
+      "Idle": {
+        "integer_and_half_frames": 97,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Walk": {
+        "integer_and_half_frames": 65,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Run": {
+        "integer_and_half_frames": 49,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Jump": {
+        "integer_and_half_frames": 69,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Attack": {
+        "integer_and_half_frames": 57,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      },
+      "Hit": {
+        "integer_and_half_frames": 49,
+        "skin_and_flame_self_crossings_peak": 0,
+        "nonadjacent_pairs_peak": 0
+      }
+    }
+  },
+  "sample_count_per_source": 386,
+  "nonadjacent_region_pairs_per_sample": 52,
+  "collision_hits": [],
+  "method": "actual evaluated triangles, canonical welded adjacency for GLB; both body skin and flame checked against self; hand claws & fingers vs core and legs, flame vs proximal tail, body and hands; deliberate attachments and mouth interior excluded from cross-part test."
+}

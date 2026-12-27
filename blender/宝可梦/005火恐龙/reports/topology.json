@@ -1,0 +1,293 @@
+{
+  "meshes": {
+    "Skin · continuous head body limbs and tail": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 24452,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Supraorbital ridge.L": {
+      "edit_boundary_edges": 48,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 88,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Supraorbital ridge.R": {
+      "edit_boundary_edges": 48,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 88,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.1.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.1.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.1.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.1.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.2.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.2.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.2.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.2.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.3.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.3.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.3.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.3.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tooth.1.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tooth.2.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.1.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.1.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.1.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.1.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.2.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.2.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.2.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.2.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Finger.3.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 200,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Hand.3.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Toe.3.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Claw.Foot.3.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 360,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tooth.1.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tooth.2.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 280,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tail flame · fused tongues": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 3240,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Eye.Pigment.L": {
+      "edit_boundary_edges": 60,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 400,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Naris.L": {
+      "edit_boundary_edges": 24,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 24,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Eye.Pigment.R": {
+      "edit_boundary_edges": 60,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 400,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Naris.R": {
+      "edit_boundary_edges": 24,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 24,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    }
+  },
+  "passed": true
+}

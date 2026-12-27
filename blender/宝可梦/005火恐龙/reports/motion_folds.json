@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "sampling": "all keyed frames, actual subdivided and skinned triangle intersection, exclude shared vertices only, skin + flame checked independently",
+  "results": {
+    "Skin \u00b7 continuous head body limbs and tail": {
+      "Idle": {
+        "frames": 49,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Walk": {
+        "frames": 33,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Run": {
+        "frames": 25,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Jump": {
+        "frames": 35,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Attack": {
+        "frames": 29,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Hit": {
+        "frames": 25,
+        "max_crossings": 0,
+        "affected_frames": 0
+      }
+    },
+    "Tail flame \u00b7 fused tongues": {
+      "Idle": {
+        "frames": 49,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Walk": {
+        "frames": 33,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Run": {
+        "frames": 25,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Jump": {
+        "frames": 35,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Attack": {
+        "frames": 29,
+        "max_crossings": 0,
+        "affected_frames": 0
+      },
+      "Hit": {
+        "frames": 25,
+        "max_crossings": 0,
+        "affected_frames": 0
+      }
+    }
+  },
+  "failures": []
+}

@@ -1,0 +1,90 @@
+{
+  "number": 5,
+  "slug": "charmeleon",
+  "name_zh": "火恐龙",
+  "name_en": "Charmeleon",
+  "form": "standard",
+  "shiny": false,
+  "dex_height_m": 1.1,
+  "dex_mass_kg": 19.0,
+  "unit_system": "METRIC",
+  "unit_scale": 1.0,
+  "height_m": 1.09999980638257,
+  "sole_z_m": 9.824999835927883e-08,
+  "coordinate": "Blender -Y forward +Z up / glTF +Z forward +Y up",
+  "root": {
+    "name": "Creature.Rig",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "box_m": [
+    0.850558,
+    1.155269,
+    1.1
+  ],
+  "source": "model.blend",
+  "export": "exports/charmeleon.glb",
+  "model_meshes": 36,
+  "cage_faces": 4894,
+  "cage_quads": 4778,
+  "runtime_triangles": 37036,
+  "runtime_images": [
+    {
+      "bufferView": 56,
+      "mimeType": "image/png",
+      "name": "eye"
+    },
+    {
+      "bufferView": 108,
+      "mimeType": "image/png",
+      "name": "ventral"
+    },
+    {
+      "bufferView": 133,
+      "mimeType": "image/png",
+      "name": "tail-ventral"
+    },
+    {
+      "bufferView": 150,
+      "mimeType": "image/png",
+      "name": "flame"
+    }
+  ],
+  "authoring_bones": 41,
+  "runtime_joints": 29,
+  "actions": {
+    "Idle": 89,
+    "Walk": 89,
+    "Run": 89,
+    "Jump": 89,
+    "Attack": 89,
+    "Hit": 89
+  },
+  "ik_fk": "1 = IK, 0 = FK",
+  "source_and_reimport_samples_each": 386,
+  "motion_pairs_per_sample": 52,
+  "source_reimport_max_sampled_vertex_error_m": 5.6973954087879974e-06,
+  "source_and_export_checks_passed": true,
+  "motion_collision_checks_passed": true,
+  "reference_angles": "Near front, side, front-quarter and rear from the same title Pokédex 3D Pro; not calibrated orthographic references.",
+  "game_integration": false,
+  "sheets": [
+    "renders/comparison.png",
+    "renders/turnaround.webp",
+    "renders/game-detail.webp",
+    "renders/motion.webp"
+  ]
+}
