@@ -1,5 +1,6 @@
 {
   "national_dex": 2,
+  "revision": "V2.1",
   "name_zh": "妙蛙草",
   "name_en": "Ivysaur",
   "form": "standard",
@@ -14,11 +15,11 @@
   "source_up": "+Z",
   "gltf_forward": "+Z",
   "gltf_up": "+Y",
-  "height_reimport_m": 1.0000000551993935,
-  "floor_reimport_m": -1.1480403827590635e-07,
+  "height_reimport_m": 1.000000324671376,
+  "floor_reimport_m": -8.625279690477328e-08,
   "foot_contact_origin_xy_m": [
-    -1.4901161193847656e-08,
-    8.940696716308594e-08
+    -5.960464477539063e-08,
+    4.470348358154297e-08
   ],
   "root_scale": [
     1,
@@ -26,13 +27,13 @@
     1
   ],
   "rig": "Creature.Rig",
-  "source_objects": 34,
-  "cage_vertices": 7974,
-  "cage_faces": 7422,
-  "cage_quads": 7368,
-  "runtime_triangles": 60528,
+  "source_objects": 42,
+  "cage_vertices": 11100,
+  "cage_faces": 10436,
+  "cage_quads": 10366,
+  "runtime_triangles": 85024,
   "runtime_image_count": 5,
-  "runtime_material_count": 12,
+  "runtime_material_count": 13,
   "source_bones": 45,
   "runtime_joints": 33,
   "animations": [
@@ -46,9 +47,32 @@
   "reimport_check": true,
   "tested_source_frames_including_rest": 187,
   "non_adjacent_structural_triangle_self_collision_at_sampled_frames": false,
-  "art_status": "multi-source visual pass with disclosed gaps: no published same-game calibrated front/side/back camera set; not a claim of precise official geometry or full art signoff",
+  "art_status": "V2.1 anatomical refinement independently reviewable against actual HOME, Pokédex 3D Pro same-video near views, and other sources; user/root art approval pending; documented residuals, not a claim of calibrated official geometry",
   "sha256": {
-    "model.blend": "315a416df3425d6bf5c947a5c9b6abc068671e7f30a9db5cd65730fc7902563a",
-    "exports/ivysaur.glb": "aa3b9271b653960d9d53c299da8cbd551454a52a54f04753f31b31275fd9d843"
+    "model.blend": "b0fde58397aedc615b32c0fa85762b1c42aacf529047a0607b6afdbeb9821fc4",
+    "exports/ivysaur.glb": "c2e43c055f11f26ba5a75cb4f91fdd5e85802bc6cc7afeb17dac80ce626290dc"
+  },
+  "script_sha256": {
+    "anatomy.py": "da26b9dc7c9ea6bca6c2645d8271140be022ce67091d4a71d53ac3e1cc9431a8",
+    "attachment_gate.py": "3e8b41053edb55e952114b48a55b90ad56276438f6b47e9accd83bf4700afd5b",
+    "boards.py": "5d796f24fa7112263ccdd778f170badb7830067605b29f0148e31e6478b40ca2",
+    "build.py": "3c8f5fd9f2c6e9fc1851b86397cf6a5ff442b8c99526316a49466ca0003d6ab9",
+    "check_leaf_pose.py": "3ff5d7067d39ee7edc560a1a03cbf8b0c68f39e1709908a2fd5251a9a2124cf6",
+    "export.py": "ba448cd001ff8090b4e970ae806e840fc5f14f09e0a1917d7bf746435703bca1",
+    "full_motion_gate.py": "5120ce0ee9ff62599e5697a1d92687851045740c02b85b3957a8859a752bc544",
+    "geometry.py": "7d45fc58ba472f20dc16011c661080efb51269f5e7fe6aeb6e01ef7060e51df0",
+    "measure_revision.py": "a10381b90f8293dd5fdaf59ca70076da1c7bf75e11304ca7c9f17c47bb3e3220",
+    "motion.py": "57de08a7f3e72eb15cb0d3a8d65142cd4342120bf5d5d493728614cff2e0c067",
+    "plant.py": "aa7ae7a84f383c1a3d66f72c9bfd160d0841601f56fcaa6ba6efe5206d049d19",
+    "projected_metrics.py": "1666d73810286329e7477e4b19c18c0bee68f76afbfdcf91c3d567ae01d6df59",
+    "render.py": "84c0bdb706298608d798ead7e7e75e421c08a8428352b1eff7c08643b92ba6d4",
+    "render_inspection.py": "b418c0894ca28572cb8c824beff9d9e09bed7c9de20e2391b8f592f2539ced91",
+    "report.py": "eaacaf4dcb504fb709d84962951c498c6e93a5b8b8e13d512fcc8c41d18355ef",
+    "review_boards.py": "33783670ec878669901683df497b5c9c85c9390915b53d505afc7d901af4bc25",
+    "rig.py": "2ff086d6c70e737c8f606c4009b57845bb0daabbe2c2117ea5b48e2e1aaa9c6d",
+    "skin.py": "7ec538f2b88d4811de846efdb9f682ca7ca1207d6b55ea95e938a2f794be3a9f",
+    "source_details.py": "7f41df69cd3a49aa35aefda2648b4165ba2471e6db948ca05af754b05dcecc63",
+    "verify.py": "753a031a644dcd443a21883b48669e65178ec4462dfd474ca893b1b1ef64bc9e",
+    "visual_report.py": "035c54986b0719dd52aee743c986c46c9610faf2d49ede3f3cf3f830716495fc"
   }
 }

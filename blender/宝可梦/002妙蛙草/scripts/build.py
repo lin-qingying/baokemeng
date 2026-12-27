@@ -13,40 +13,63 @@ G=[coll(n,fam) for n in ['01 · 主体','02 · 头部','03 · 四肢与翼','04 
 rg=coll('骨架 · Rig',sc.collection);studio=coll('检查 · Studio',sc.collection)
 rig=make_rig(rg)
 def drawEye(d,w,h):
- # white sclera at lateral edge; iris curves clipped by upper lid of triangular eye. Clean dark outline.
- d.rectangle((0,0,w,h),fill='#26383c');d.rectangle((0,h*.064,w,h*.936),fill='#fff8ed')
- d.ellipse((w*.12,-.42*h,w*.79,1.43*h),fill='#6c292e');d.ellipse((w*.135,-.40*h,w*.776,1.4*h),fill='#df5261')
- d.ellipse((w*.25,-.37*h,w*.50,.83*h),fill='#281e2a')
- d.rectangle((0,0,w,h*.055),fill='#26383c');d.rectangle((0,h*.948,w,h),fill='#425054');d.rectangle((w*.978,0,w,h),fill='#354448')
+ # HOME: ivory sclera is only the lateral band. Red iris reaches the medial
+ # triangular point. Dark oval pupil remains fully enclosed, not a clipped stripe.
+ d.rectangle((0,0,w,h),fill='#294144')
+ d.rectangle((w*.025,h*.058,w*.98,h*.944),fill='#d94859')
+ # Projected curved outer iris border, with a fine deep red rim.
+ def edge(y):return w*(.670+.040*math.sin(math.pi*y/h)-.035*(y/h-.5))
+ outer=[(edge(y),y) for y in range(0,h+1,3)]
+ d.polygon(outer+[(w,h),(w,0)],fill='#fff8ef')
+ d.line(outer,fill='#a23a45',width=max(2,int(w*.021)))
+ d.ellipse((w*.365,h*.170,w*.516,h*.830),fill='#201820')
+ # True UV-frame contour on the actual curved triangular surface.
+ d.rectangle((0,0,w,h*.050),fill='#294144');d.rectangle((0,h*.950,w,h),fill='#294144')
+ d.rectangle((0,0,w*.024,h),fill='#294144');d.rectangle((w*.981,0,w,h),fill='#294144')
 def drawLeaf(d,w,h):
- d.rectangle((0,0,w,h),fill='#438735')
- d.polygon([(0,h*.480),(.89*w,h*.499),(w*.99,h*.500),(.89*w,h*.504),(0,h*.52)],fill='#346e3e')
- for t in [.29,.44,.60,.76]:
-  for s in [-1,1]:
-   d.polygon([(t*w,h*.5),((t+.104)*w,h*(.50+s*.258)),((t+.03)*w,h*(.50+s*.050))],fill='#438643')
-M={k:material(n,col) for k,(n,col) in {'skin':('Dermis','5ac2d3'),'ivory':('Enamel & claws','f5efe7'),'ink':('Nostril','36575b'),'ear':('Inner ear','39464e'),'oral':('Mouth lining','593841'),'tongue':('Tongue','ce727e'),'bud':('Bud • rose','e13e6b'),'budshadow':('Bud • fold','ce3760'),'calyx':('Calyx','4c873f')}.items()}
-M['eye']=material('Eye • handpaint','df5261',texture('iris.png',512,256,drawEye),.55);M['leaf']=material('Leaf • handpaint','529945',texture('blade.png',768,384,drawLeaf))
+ # Four independent pigment tiles tied to the actual lobe stations; a restrained
+ # central rib and sparse curved secondaries, rather than repeated zig-zag.
+ h4=h/4
+ for idx,lf in enumerate(LEAVES):
+  name=lf[0];top=h-(idx+1)*h4
+  base=['#387d2c','#387e2b','#397d2e','#34782b'][idx]
+  d.rectangle((0,top,w,top+h4),fill=base)
+  def ymid(t):return top+h4*(.5+.027*sin(pi*t+idx*.36)*t)
+  rib=[(w*t,ymid(t)) for t in np.linspace(.018,.974,21)]
+  d.line(rib[:14],fill='#285d25',width=4);d.line(rib[12:],fill='#2d6828',width=2)
+  for side,spec in enumerate(MARGINS[name]):
+   # image top = positive v on the leaf; the two margin arrays are authored independently
+   sign=1 if side==0 else -1
+   take=[i for i in range(len(spec)) if (i+idx+side)%2==0]
+   for j,i in enumerate(take):
+    t0,cut,pk=spec[i];origin=max(.05,t0-.12-.019*((i+idx)%3));end=min(.974,t0+.012)
+    magnitude=(.23+.045*((i+side+2*idx)%3))*sign
+    midt=(origin+end)*.52
+    pts=[(origin*w,ymid(origin)),(midt*w,ymid(midt)+magnitude*h4*.42),(end*w,top+h4*.5+magnitude*h4)]
+    d.line(pts,fill='#2f6f28',width=2)
+M={k:material(n,col) for k,(n,col) in {'skin':('Dermis','59bdca'),'ivory':('Enamel & claws','f5efe7'),'ink':('Nostril','36575b'),'ear':('Inner ear','39464e'),'oral':('Mouth lining','593841'),'lipinner':('Recessed lip transition','5299a9'),'tongue':('Tongue','ce727e'),'bud':('Bud • rose','e13e6b'),'budshadow':('Bud • fold','ce3760'),'calyx':('Calyx','4c873f')}.items()}
+M['eye']=material('Eye • handpaint','df5261',texture('iris.png',512,256,drawEye),.55);M['leaf']=material('Leaf • handpaint','529945',texture('blade.png',768,1024,drawLeaf))
 eyes=build_anatomy(G,M);flora(G[3],M)
 parts=[o for g in G for o in g.objects]
 # Fourth registered-view correction: raise the facial mass by tipping the skull from the neck;
 # enlarge the triangular ears about their own bases. Apply to all sculpt controls + face shape keys.
-pivot=V((0,-.205,.44));HT=Matrix.Translation(V((0,0,.039))+pivot) @ Matrix.Rotation(-.127,4,'X') @ Matrix.Translation(-pivot)
+pivot=V((0,-.205,.44));HT=Matrix.Translation(V((0,0,.028))+pivot) @ Matrix.Rotation(-.082,4,'X') @ Matrix.Translation(-pivot)
 def earT(n):
- sign=1 if n.endswith('.L') else -1;c=V((.185*sign,-.30,.545));return Matrix.Translation(c)@Matrix.Scale(1.19,4)@Matrix.Translation(-c)
+ sign=1 if n.endswith('.L') else -1;c=V((.185*sign,-.30,.545));return Matrix.Translation(c)@Matrix.Scale(1.18,4)@Matrix.Translation(-c)
 for o in [*G[1].objects,*G[4].objects]:o.data.transform(HT@(earT(o.name) if o.name.startswith('Ear.') else Matrix.Identity(4)),shape_keys=True)
 # Bud sits among the upper blades, not above a visible pole. Its crown must be the highest point.
-BP=V((0,.125,.622));BT=Matrix.Translation(BP+V((0,-.036,0)))@Matrix.Diagonal((1.,1.,1.22,1.))@Matrix.Translation(-BP)
+BP=V((0,.125,.612));BT=Matrix.Translation(BP+V((0,-.083,0)))@Matrix.Diagonal((1.,1.,1.22,1.))@Matrix.Translation(-BP)
 for o in G[3].objects:
  if o.name=='Bud.Overlap':o.data.transform(BT)
- elif o.name=='Bud.Calyx':o.data.transform(Matrix.Translation((0,-.036,0)))
- else:o.data.transform(Matrix.Translation((0,-.036,.008)))
+ elif o.name.startswith('Bud.'):o.data.transform(BT)
+ else:o.data.transform(Matrix.Translation((0,-.083,.008)))
 bpy.context.view_layer.objects.active=rig;rig.select_set(True);bpy.ops.object.mode_set(mode='EDIT')
 for b in rig.data.edit_bones:
  if b.name=='Neck':b.tail=HT@b.tail
  if b.name in ('Head','Jaw') or b.name.startswith(('Eye.','Ear.')):
   tt=HT@(earT(b.name) if b.name.startswith('Ear.') else Matrix.Identity(4));b.head=tt@b.head;b.tail=tt@b.tail
  if b.name=='Bud.Crown':b.head=BT@b.head;b.tail=BT@b.tail
- if b.name.startswith('Leaf.'):b.head+=V((0,-.036,.008));b.tail+=V((0,-.036,.008))
+ if b.name.startswith('Leaf.'):b.head+=V((0,-.083,.008));b.tail+=V((0,-.083,.008))
  if b.name=='Bud.Base':b.tail=BT@b.tail
 bpy.ops.object.mode_set(mode='OBJECT')
 # neutral lowest point to apex in the export-evaluated meshes. Bake common scale and offset in data, not Object transforms.
@@ -55,7 +78,8 @@ def bounds(objs):
  for o in objs:
   ev=o.evaluated_get(dg);me=ev.to_mesh();arr=np.empty(len(me.vertices)*3,'f');me.vertices.foreach_get('co',arr);a.append(arr.reshape(-1,3));ev.to_mesh_clear()
  a=np.concatenate(a);return a.min(axis=0),a.max(axis=0)
-low,hi=bounds(parts);s=1./(hi[2]-low[2]);dg=bpy.context.evaluated_depsgraph_get();bodyev=bpy.data.objects['Body.Continuous'].evaluated_get(dg);bodyme=bodyev.to_mesh();verts=np.array([list(v.co) for v in bodyme.vertices]);contact=verts[verts[:,2]<verts[:,2].min()+.001];mid=(contact.max(axis=0)+contact.min(axis=0))/2;bodyev.to_mesh_clear();off=Vector((-float(mid[0]),-float(mid[1]),-float(low[2])));T=Matrix.Scale(s,4)@Matrix.Translation(off)
+low,hi=bounds(parts);s=1./(hi[2]-low[2]);dg=bpy.context.evaluated_depsgraph_get();bodyev=bpy.data.objects['Body.Continuous'].evaluated_get(dg);bodyme=bodyev.to_mesh();verts=np.array([list(v.co) for v in bodyme.vertices]);# threshold must be one *final* mm, i.e. 0.001/s in the unnormalised mesh.
+contact=verts[verts[:,2]<verts[:,2].min()+.001/s];mid=(contact.max(axis=0)+contact.min(axis=0))/2;bodyev.to_mesh_clear();off=Vector((-float(mid[0]),-float(mid[1]),-float(low[2])));T=Matrix.Scale(s,4)@Matrix.Translation(off)
 for o in parts:o.data.transform(T,shape_keys=True)
 # transform editable bones in edit mode
 bpy.context.view_layer.objects.active=rig;rig.select_set(True);bpy.ops.object.mode_set(mode='EDIT')

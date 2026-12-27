@@ -1,0 +1,18 @@
+{
+  "revision": "R10 V2 candidate",
+  "sha256": {
+    "model.blend": "b971ae05f794a1f9ce20fa600c3f46fdf589103a88250baf062f55e7cfe1dab6",
+    "exports/ivysaur.glb": "bdc40c04c6a9844dce9fe7630f0333d89e29f0c0ef98f73310a4eb76fe92f603"
+  },
+  "before_raw_sha256": {
+    "back.png": "b4ed3d7d144f315d2a3657bb9e0ee6d28fe75458e7eba7619b3d209feca19227",
+    "face.png": "79e9f0e5e0eec1bdfe800fa9665a029a029c1904edaf665197101c960961084f",
+    "front.png": "6e1be44964a6171f45327b0204f1124bbf1530a9fe5eff01299cdecdfd3f4961",
+    "home.png": "d95a7f3ceedf7652605d08052aab7b7312a7007a82434fcb4da3fb1078992bc0",
+    "plant.png": "ed942d9a99af25cb1c8384a3e30bf67422e143cf131f04361caec2935221e7cf",
+    "quarter.png": "f7754f11e10a058614c09e015668cda3ef26238b9cad29150191f03f15a9bed9",
+    "rear-quarter.png": "f9271ccab8736da3625ec21a7584c1c2de9f8ddb9e46347552445fa69372cda1",
+    "side.png": "29e70e4067740d5b35cdc4c8fdacb24d823214c2176d0fdafda662185c16f548"
+  },
+  "fixed_camera": "same canonical pose, original R10 560 px Cycles72, no denoise, no per-model recenter"
+}

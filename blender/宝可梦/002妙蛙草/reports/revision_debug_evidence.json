@@ -1,0 +1,153 @@
+{
+  "R1": {
+    "actual_self_gate_log_sha256": "283afd6e0f258197d9c13cd6cb0ffc98cd1a8e7ad4f401f74c74b2e7ed795003",
+    "frames_recorded": {
+      "Neutral": {
+        "frames": 1,
+        "hits": {}
+      },
+      "Idle": {
+        "frames": 49,
+        "hits": {}
+      },
+      "Walk": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Run": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Jump": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Attack": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Hit": {
+        "frames": 21,
+        "hits": {}
+      }
+    }
+  },
+  "R2": {
+    "actual_self_gate_log_sha256": "283afd6e0f258197d9c13cd6cb0ffc98cd1a8e7ad4f401f74c74b2e7ed795003",
+    "frames_recorded": {
+      "Neutral": {
+        "frames": 1,
+        "hits": {}
+      },
+      "Idle": {
+        "frames": 49,
+        "hits": {}
+      },
+      "Walk": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Run": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Jump": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Attack": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Hit": {
+        "frames": 21,
+        "hits": {}
+      }
+    }
+  },
+  "R3": {
+    "actual_self_gate_log_sha256": "283afd6e0f258197d9c13cd6cb0ffc98cd1a8e7ad4f401f74c74b2e7ed795003",
+    "frames_recorded": {
+      "Neutral": {
+        "frames": 1,
+        "hits": {}
+      },
+      "Idle": {
+        "frames": 49,
+        "hits": {}
+      },
+      "Walk": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Run": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Jump": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Attack": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Hit": {
+        "frames": 21,
+        "hits": {}
+      }
+    }
+  },
+  "R4": {
+    "actual_self_gate_log_sha256": "283afd6e0f258197d9c13cd6cb0ffc98cd1a8e7ad4f401f74c74b2e7ed795003",
+    "frames_recorded": {
+      "Neutral": {
+        "frames": 1,
+        "hits": {}
+      },
+      "Idle": {
+        "frames": 49,
+        "hits": {}
+      },
+      "Walk": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Run": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Jump": {
+        "frames": 33,
+        "hits": {}
+      },
+      "Attack": {
+        "frames": 25,
+        "hits": {}
+      },
+      "Hit": {
+        "frames": 21,
+        "hits": {}
+      }
+    }
+  },
+  "visual_iteration_decisions": [
+    {
+      "candidate": "R1",
+      "actual_observation": "corrected outer-only sclera, closed pupil, widened bud; close crop still dark short mouth-corner notch; side neck narrow"
+    },
+    {
+      "candidate": "R2",
+      "actual_observation": "short corner notch faded by recessed effect taper; thicker cervical geometry and narrower hind shank; retain visual side profile concern"
+    },
+    {
+      "candidate": "R3",
+      "actual_observation": "throat forward/down, posterior cheek narrower, tapered ear side; projected outer white share only 29.0% vs HOME 36%; eye apparent height 50 vs 44; all art evidence saved R3",
+      "geometry_checks": "real GLB and attachment gates passed"
+    },
+    {
+      "candidate": "R4 final",
+      "actual_observation": "only a measured eye geometry/pigment change: shift/lower height, wider external sclera, intact oval. No further speculative iteration."
+    }
+  ]
+}

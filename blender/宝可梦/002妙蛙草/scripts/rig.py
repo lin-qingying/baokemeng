@@ -3,14 +3,17 @@ from math import sin,cos,pi
 from mathutils import Vector,Matrix
 from geometry import *
 LABELS=['0 · 总控','1 · 躯干与颈','2 · 头部','3 · 四肢与附肢','4 · 尾 / 翼 / 饰','5 · IK 控制','6 · 辅助与极向']
-LEAVES=[('Lateral.L',.984,-.175,.69,.140,.32),('Lateral.R',-.997,-.075,.718,.145,.13),('Axial.Fore',.09,-.996,.432,.14,.025),('Axial.Hind',-.24,.971,.70,.117,-.325)]
+LEAVES=[('Lateral.L',.992,-.126,.69,.186,.145),('Lateral.R',-.985,-.17,.704,.189,.091),('Axial.Fore',.035,-.999,.418,.151,.04),('Axial.Hind',-.17,.986,.682,.169,-.127)]
 def limb(side,lim):
  s=1 if side=='L' else -1
- if lim=='Fore':return [(.205*s,-.20,.43),(.233*s,-.184,.25),(.244*s,-.24,.105),(.248*s,-.32,.036)]
- return [(.185*s,.27,.405),(.217*s,.237,.23),(.233*s,.287,.108),(.236*s,.232,.038)]
+ if lim=='Fore':return [(.222*s,-.20,.43),(.249*s,-.184,.25),(.269*s,-.24,.105),(.273*s,-.32,.036)]
+ return [(.185*s,.177,.374),(.224*s,.145,.213),(.233*s,.188,.108),(.236*s,.146,.038)]
 def leafpt(leaf,t):
  _,dx,dy,length,_,height=leaf
- return V((dx*length*t,.125+dy*length*t,.663+height*(.96*t+(.10 if height<0 else .15)*sin(pi*t))-.016*t*t))
+ n=leaf[0];sweep=(.052 if n.endswith('.L') else -.033 if n.endswith('.R') else .019 if 'Fore' in n else -.040)
+ sidecurve=sweep*sin(pi*t)*t**.35 + sweep*.37*t*t
+ droop=(.028 if 'Lateral' in n else .017 if 'Fore' in n else -.013)*smooth((t-.71)/.29)
+ return V((dx*length*t-dy*sidecurve,.125+dy*length*t+dx*sidecurve,.650+height*(.97*t)+.034*sin(pi*t)-.021*t*t-droop))
 def make_rig(col):
  arm=bpy.data.armatures.new('Creature.Rig');rig=bpy.data.objects.new('Creature.Rig',arm);col.objects.link(rig);bpy.context.view_layer.objects.active=rig;rig.select_set(True);bpy.ops.object.mode_set(mode='EDIT')
  cats={};defs={}
@@ -18,7 +21,7 @@ def make_rig(col):
   eb=arm.edit_bones.new(n);eb.head=a;eb.tail=z;eb.use_deform=deform
   if pa:eb.parent=arm.edit_bones[pa]
   cats[n]=g;defs[n]=(a,z,pa)
- b('Root',(0,0,0),(0,0,.15),g=0);b('Hips',(0,.28,.34),(0,.11,.38),'Root');b('Spine',(0,.11,.38),(0,-.075,.40),'Hips');b('Chest',(0,-.075,.40),(0,-.21,.43),'Spine');b('Neck',(0,-.21,.43),(0,-.295,.45),'Chest');b('Head',(0,-.295,.45),(0,-.54,.48),'Neck',2);b('Jaw',(0,-.265,.383),(0,-.57,.34),'Head',2)
+ b('Root',(0,0,0),(0,0,.15),g=0);b('Hips',(0,.190,.325),(0,.060,.382),'Root');b('Spine',(0,.060,.382),(0,-.075,.40),'Hips');b('Chest',(0,-.075,.40),(0,-.21,.43),'Spine');b('Neck',(0,-.21,.43),(0,-.295,.45),'Chest');b('Head',(0,-.295,.45),(0,-.54,.48),'Neck',2);b('Jaw',(0,-.265,.383),(0,-.57,.34),'Head',2)
  b('Bud.Base',(0,.125,.50),(0,.125,.69),'Spine',4);b('Bud.Crown',(0,.125,.69),(0,.14,.975),'Bud.Base',4)
  for leaf in LEAVES:
   n=leaf[0];b('Leaf.Base.'+n,leafpt(leaf,.035),leafpt(leaf,.43),'Bud.Base',4);b('Leaf.Tip.'+n,leafpt(leaf,.43),leafpt(leaf,1),'Leaf.Base.'+n,4)

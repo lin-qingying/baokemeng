@@ -21,10 +21,16 @@ reset(r);s.frame_set(0)
 if os.getenv('PREVIEW'):
  render('draft',-43,10,dim=480)
 else:
- for n,ang,elev in [('home-match',-42,5),('three-quarter',-45,7),('front',0,0),('side',90,0),('back',180,0),('figure-side',80,7),('figure-back',177,7),('figure-quarter',34,7),('xy-back',-143,5),('go-match',24,17),('art-match',-43,7)]:
+ for n,ang,elev in [('figure-side',80,7),('figure-back',177,7),('go-match',24,17)]:
   render(n,ang,elev)
- render('face-detail',-31,3,(0,-.36,.45),.95)
  reset(r);r.animation_data.action=bpy.data.actions['Attack'];s.frame_set(13);render('official-game-face',24,16,(0,-.30,.52),1.12)
  reset(r);s.frame_set(0)
  for n,f in [('Idle',34),('Walk',9),('Run',7),('Jump',17),('Attack',13),('Hit',11)]:
   reset(r);r.animation_data.action=bpy.data.actions[n];s.frame_set(f);render('motion-'+n,-40,8,(0,-.03,.53),1.65,480)
+
+# Side close-ups specifically check the newly filled cheek/neck during the
+# most relevant opening and recoil frames. Not duplicate whole-character plates.
+if not os.getenv('PREVIEW'):
+ for n,fr in [('Attack',13),('Hit',11)]:
+  reset(r);r.animation_data.action=bpy.data.actions[n];s.frame_set(fr)
+  render('neck-'+n,90,0,(0,-.20,.44),.95,520)

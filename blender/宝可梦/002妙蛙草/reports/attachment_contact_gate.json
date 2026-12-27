@@ -1,0 +1,196 @@
+{
+  "method": "BVH evaluated non-neighboring shell overlap between deliberate interfaces. Positive overlap checks attachment contact, not perfect tangent continuity, not no inter-object intersections. Fully contained objects would require separate visual/containment review.",
+  "frames": 187,
+  "pairs": {
+    "Neutral": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 391,
+        "maximum": 391,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 148,
+        "maximum": 148,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 150,
+        "maximum": 150,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Idle": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 387,
+        "maximum": 395,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 152,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 154,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 96,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 94,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Walk": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 383,
+        "maximum": 393,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 152,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 154,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Run": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 381,
+        "maximum": 399,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 152,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 154,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Jump": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 378,
+        "maximum": 393,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 154,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 156,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 102,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Attack": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 377,
+        "maximum": 391,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 156,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 158,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 64,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 64,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    },
+    "Hit": {
+      "Head.Cranium / Body.Continuous": {
+        "minimum": 386,
+        "maximum": 401,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.L": {
+        "minimum": 147,
+        "maximum": 154,
+        "zero_frames": []
+      },
+      "Head.Cranium / Ear.Shell.R": {
+        "minimum": 149,
+        "maximum": 156,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.L": {
+        "minimum": 64,
+        "maximum": 102,
+        "zero_frames": []
+      },
+      "Head.Cranium / Fang.R": {
+        "minimum": 64,
+        "maximum": 102,
+        "zero_frames": []
+      }
+    }
+  },
+  "passed": true
+}

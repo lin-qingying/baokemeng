@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent));from geometry import *;from motion import reset,SPECS
 from mathutils.bvhtree import BVHTree
 rig=bpy.data.objects['Creature.Rig'];s=bpy.context.scene
-selected=[o for o in s.objects if o.type=='MESH' and o.parent==rig and (o.name in ('Body.Continuous','Head.Cranium','Bud.Overlap') or o.name.startswith('Leaf.'))]
+selected=[o for o in s.objects if o.type=='MESH' and o.parent==rig and (o.name in ('Body.Continuous','Head.Cranium','Bud.Overlap') or o.name.startswith(('Leaf.','Bud.Sepal.')) or o.name=='Bud.Calyx')]
 prep={}
 def count(o):
  ev=o.evaluated_get(bpy.context.evaluated_depsgraph_get());m=ev.data

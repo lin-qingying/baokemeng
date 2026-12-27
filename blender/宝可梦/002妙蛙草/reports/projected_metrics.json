@@ -1,0 +1,121 @@
+{
+  "definition": "largest separated upper pink pigment component; visible green leaf pigment; normalized by actual alpha-trim height; not official part dimensions",
+  "values": {
+    "HOME": {
+      "bud_visible": {
+        "bbox_px": [
+          133,
+          0,
+          300,
+          143
+        ],
+        "w_over_height": 0.39952153110047844,
+        "h_over_height": 0.34210526315789475,
+        "visible_area_over_height_sq": 0.09402829605549323
+      },
+      "leaf_visible": {
+        "bbox_px": [
+          0,
+          20,
+          421,
+          306
+        ],
+        "w_over_height": 1.007177033492823,
+        "h_over_height": 0.6842105263157895,
+        "visible_area_over_height_sq": 0.18454820173530825
+      },
+      "silhouette_width_over_height": 1.0526315789473684,
+      "cropped_px": [
+        440,
+        418
+      ]
+    },
+    "R10": {
+      "bud_visible": {
+        "bbox_px": [
+          113,
+          0,
+          249,
+          147
+        ],
+        "w_over_height": 0.3617021276595745,
+        "h_over_height": 0.39095744680851063,
+        "visible_area_over_height_sq": 0.09502320054323223
+      },
+      "leaf_visible": {
+        "bbox_px": [
+          0,
+          62,
+          374,
+          185
+        ],
+        "w_over_height": 0.9946808510638298,
+        "h_over_height": 0.3271276595744681,
+        "visible_area_over_height_sq": 0.10765617926663648
+      },
+      "silhouette_width_over_height": 1.0159574468085106,
+      "cropped_px": [
+        382,
+        376
+      ]
+    },
+    "V21": {
+      "bud_visible": {
+        "bbox_px": [
+          103,
+          1,
+          254,
+          147
+        ],
+        "w_over_height": 0.4005305039787798,
+        "h_over_height": 0.38726790450928383,
+        "visible_area_over_height_sq": 0.10997051973911025
+      },
+      "leaf_visible": {
+        "bbox_px": [
+          0,
+          65,
+          369,
+          186
+        ],
+        "w_over_height": 0.9787798408488063,
+        "h_over_height": 0.3209549071618037,
+        "visible_area_over_height_sq": 0.09651091613956335
+      },
+      "silhouette_width_over_height": 0.9973474801061007,
+      "cropped_px": [
+        376,
+        377
+      ]
+    },
+    "V21_pose": {
+      "bud_visible": {
+        "bbox_px": [
+          77,
+          1,
+          228,
+          146
+        ],
+        "w_over_height": 0.4005305039787798,
+        "h_over_height": 0.38461538461538464,
+        "visible_area_over_height_sq": 0.10750093225168685
+      },
+      "leaf_visible": {
+        "bbox_px": [
+          0,
+          28,
+          338,
+          234
+        ],
+        "w_over_height": 0.896551724137931,
+        "h_over_height": 0.5464190981432361,
+        "visible_area_over_height_sq": 0.13085295752450238
+      },
+      "silhouette_width_over_height": 0.9283819628647215,
+      "cropped_px": [
+        350,
+        377
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "method": "independently cold imported fixed GLB triangle BVH every integer action frame; UV split vertices matched at rest tolerance 0.2um and evaluated position rechecked; tested per closed structural mesh only",
+  "objects": [
+    "Body.Continuous",
+    "Bud.Calyx",
+    "Bud.Overlap",
+    "Bud.Sepal.00",
+    "Bud.Sepal.01",
+    "Bud.Sepal.02",
+    "Bud.Sepal.03",
+    "Bud.Sepal.04",
+    "Bud.Sepal.05",
+    "Bud.Sepal.06",
+    "Bud.Sepal.07",
+    "Head.Cranium",
+    "Leaf.Axial.Fore",
+    "Leaf.Axial.Hind",
+    "Leaf.Lateral.L",
+    "Leaf.Lateral.R"
+  ],
+  "clips": {
+    "Neutral": {
+      "frames": 1,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Idle": {
+      "frames": 49,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Walk": {
+      "frames": 33,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Run": {
+      "frames": 25,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Jump": {
+      "frames": 33,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Attack": {
+      "frames": 25,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Hit": {
+      "frames": 21,
+      "nonadjacent_triangle_hits": {}
+    }
+  },
+  "max_duplicate_position_error_m": 0.0
+}

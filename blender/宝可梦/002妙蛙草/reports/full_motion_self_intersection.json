@@ -7,7 +7,16 @@
     "Leaf.Lateral.R",
     "Leaf.Axial.Fore",
     "Leaf.Axial.Hind",
-    "Bud.Overlap"
+    "Bud.Overlap",
+    "Bud.Calyx",
+    "Bud.Sepal.00",
+    "Bud.Sepal.01",
+    "Bud.Sepal.02",
+    "Bud.Sepal.03",
+    "Bud.Sepal.04",
+    "Bud.Sepal.05",
+    "Bud.Sepal.06",
+    "Bud.Sepal.07"
   ],
   "clips": {
     "Neutral": {
