@@ -21,6 +21,26 @@
     "trials": [
       [
         1.0,
+        [
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.85,
+        [
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.7,
+        [
+          "strain:Flipper.Arm.L"
+        ]
+      ],
+      [
+        0.55,
         []
       ]
     ],
@@ -30,6 +50,41 @@
     "trials": [
       [
         1.0,
+        [
+          "detach:Shell · carapace rim and plastron ↔ Tail · twin cloud plume",
+          "self:Flipper.Arm.L",
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.85,
+        [
+          "detach:Shell · carapace rim and plastron ↔ Tail · twin cloud plume",
+          "self:Flipper.Arm.L",
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.7,
+        [
+          "detach:Shell · carapace rim and plastron ↔ Tail · twin cloud plume",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.55,
+        [
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.4,
         []
       ]
     ],
@@ -39,6 +94,48 @@
     "trials": [
       [
         1.0,
+        [
+          "self:Flipper.Arm.L",
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.85,
+        [
+          "self:Flipper.Arm.L",
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.7,
+        [
+          "self:Flipper.Arm.L",
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.55,
+        [
+          "self:Flipper.Arm.R",
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.4,
+        [
+          "strain:Flipper.Arm.L",
+          "strain:Flipper.Arm.R"
+        ]
+      ],
+      [
+        0.25,
         []
       ]
     ],

@@ -1,0 +1,257 @@
+{
+  "method": "All pairs among 18 anatomical closed solids, evaluated exact triangle BVH; fixed rest-coordinate anatomical root zones; required positive surface contact; nonadjacent triangles of deforming solids tested, others rigid; decal distances, sampled frames (not continuous proof).",
+  "source_samples": 386,
+  "pair_count": 153,
+  "required_join_counts_min_max": {
+    "Shell · carapace rim and plastron ↔ Tail · twin cloud plume": [
+      308,
+      326
+    ],
+    "Shell · carapace rim and plastron ↔ Neck · collar": [
+      548,
+      588
+    ],
+    "Shell · carapace rim and plastron ↔ Flipper.Arm.L": [
+      214,
+      242
+    ],
+    "Shell · carapace rim and plastron ↔ Flipper.Arm.R": [
+      213,
+      232
+    ],
+    "Shell · carapace rim and plastron ↔ Foot.Leg.L": [
+      338,
+      352
+    ],
+    "Shell · carapace rim and plastron ↔ Foot.Leg.R": [
+      354,
+      364
+    ],
+    "Head · sculpted mouth pocket ↔ Neck · collar": [
+      510,
+      520
+    ],
+    "Head · sculpted mouth pocket ↔ Ear.Pinna.L": [
+      262,
+      266
+    ],
+    "Head · sculpted mouth pocket ↔ Ear.Pinna.R": [
+      256,
+      262
+    ],
+    "Head · sculpted mouth pocket ↔ Fang.L": [
+      60,
+      60
+    ],
+    "Head · sculpted mouth pocket ↔ Fang.R": [
+      58,
+      58
+    ],
+    "Neck · collar ↔ Flipper.Arm.L": [
+      204,
+      225
+    ],
+    "Neck · collar ↔ Flipper.Arm.R": [
+      199,
+      229
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.1": [
+      108,
+      108
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.2": [
+      92,
+      92
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.3": [
+      100,
+      100
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.1": [
+      108,
+      108
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.2": [
+      92,
+      92
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.3": [
+      94,
+      94
+    ]
+  },
+  "attachment_zone_criteria": {
+    "Shell · carapace rim and plastron ↔ Tail · twin cloud plume": [
+      "尾基穿过后下缘",
+      true
+    ],
+    "Shell · carapace rim and plastron ↔ Head · sculpted mouth pocket": [
+      "颈后/头下靠近壳前上，不允许脸部埋入",
+      false
+    ],
+    "Shell · carapace rim and plastron ↔ Neck · collar": [
+      "颈体与壳开口连续",
+      true
+    ],
+    "Shell · carapace rim and plastron ↔ Flipper.Arm.L": [
+      "短臂近端附着",
+      true
+    ],
+    "Shell · carapace rim and plastron ↔ Flipper.Arm.R": [
+      "短臂近端附着",
+      true
+    ],
+    "Shell · carapace rim and plastron ↔ Foot.Leg.L": [
+      "髋部附着",
+      true
+    ],
+    "Shell · carapace rim and plastron ↔ Foot.Leg.R": [
+      "髋部附着",
+      true
+    ],
+    "Head · sculpted mouth pocket ↔ Neck · collar": [
+      "颌后与颈体附着",
+      true
+    ],
+    "Head · sculpted mouth pocket ↔ Ear.Pinna.L": [
+      "耳根与颅体附着",
+      true
+    ],
+    "Head · sculpted mouth pocket ↔ Ear.Pinna.R": [
+      "耳根与颅体附着",
+      true
+    ],
+    "Head · sculpted mouth pocket ↔ Fang.L": [
+      "上颌牙根",
+      true
+    ],
+    "Head · sculpted mouth pocket ↔ Fang.R": [
+      "上颌牙根",
+      true
+    ],
+    "Neck · collar ↔ Flipper.Arm.L": [
+      "蓝色肩带与前肢肌肤连接",
+      true
+    ],
+    "Neck · collar ↔ Flipper.Arm.R": [
+      "蓝色肩带与前肢肌肤连接",
+      true
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.1": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.2": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ],
+    "Flipper.Arm.L ↔ Claw.Arm.L.3": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.1": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.2": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ],
+    "Flipper.Arm.R ↔ Claw.Arm.R.3": [
+      "三枚腕端短爪，齿根植入掌",
+      true
+    ]
+  },
+  "decal_distances": {
+    "Eye.Pigment.L": {
+      "max_abs_distance_m": 0.0066513619385659695,
+      "max_external_distance_m": 0.0013030389745836146
+    },
+    "Nostril.L": {
+      "max_abs_distance_m": 0.001102555077522993,
+      "max_external_distance_m": 0.0011025549611076713
+    },
+    "Cheek.L": {
+      "max_abs_distance_m": 0.0011025462299585342,
+      "max_external_distance_m": 0.0011025461764120337
+    },
+    "Eye.Pigment.R": {
+      "max_abs_distance_m": 0.006628892384469509,
+      "max_external_distance_m": 0.0013030208210693672
+    },
+    "Nostril.R": {
+      "max_abs_distance_m": 0.0011025507701560855,
+      "max_external_distance_m": 0.001102550727750895
+    },
+    "Cheek.R": {
+      "max_abs_distance_m": 0.0011025333078578115,
+      "max_external_distance_m": 0.0011025333205907373
+    }
+  },
+  "edge_stretch_ratio_min_max": {
+    "Head · sculpted mouth pocket": [
+      0.6528425216674805,
+      1.3408265113830566
+    ],
+    "Neck · collar": [
+      0.999983012676239,
+      1.0000171661376953
+    ],
+    "Tail · twin cloud plume": [
+      0.9026623964309692,
+      1.1000784635543823
+    ],
+    "Ear.Pinna.L": [
+      0.9721298813819885,
+      1.0291619300842285
+    ],
+    "Ear.Pinna.R": [
+      0.976158618927002,
+      1.0252711772918701
+    ],
+    "Flipper.Arm.L": [
+      0.3927767872810364,
+      1.4571828842163086
+    ],
+    "Flipper.Arm.R": [
+      0.3927766680717468,
+      1.4571799039840698
+    ],
+    "Foot.Leg.L": [
+      0.4330545663833618,
+      1.4151325225830078
+    ],
+    "Foot.Leg.R": [
+      0.49708127975463867,
+      1.3828015327453613
+    ]
+  },
+  "lowest_sole_m_min_max_by_clip": {
+    "Idle": [
+      -1.041642221366601e-07,
+      2.0973089931430877e-09
+    ],
+    "Walk": [
+      -8.371088711101038e-08,
+      4.909992412649444e-09
+    ],
+    "Run": [
+      -1.1637759911309331e-07,
+      1.7732880053245026e-08
+    ],
+    "Jump": [
+      -8.523138461669078e-08,
+      0.14615148305892944
+    ],
+    "Attack": [
+      -7.167411553155034e-08,
+      3.116524283086619e-08
+    ],
+    "Hit": [
+      -6.465317881065857e-08,
+      1.8342362295697967e-08
+    ]
+  },
+  "violations": {},
+  "passed": true
+}

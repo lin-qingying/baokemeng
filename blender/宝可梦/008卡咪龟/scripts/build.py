@@ -7,12 +7,8 @@ from motion import make_actions
 bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.unit_settings.system='METRIC';s.unit_settings.scale_length=1.;s.render.fps=24
 def col(n,parent):cc=bpy.data.collections.new(n);parent.children.link(cc);return cc
 top=col('模型 · Creature',s.collection);cols=[col(n,top) for n in ['01 · 主体','02 · 头部','03 · 四肢与翼','04 · 饰件','05 · 五官']]
-mats={n:material(n,h,t) for n,h,t in [('water','899ad2',None),('plastron','f4df9d','plastron.png'),('carapace','ac633b','carapace.png'),('rim','f5eee0',None),('fin','b5d9e5','fin.png'),('claw','f7f2e7',None),('mark','526eac',None),('ink','3b4c72',None),('eye','211e27','eye.png'),('mouth','623748',None),('tongue','b96f80',None),('soft line','48899c',None),('tail','899ad2','tail.png')]}
-C=Maker(cols,mats);ho=head(C);face(C,ho);ell(C,'Neck · collar',(0,-.056,.565),(.101,.085,.079),'water',1,'Neck');shell(C);limbs(C);ears(C);plume(C)
-# Additional head volume below the cheek line without shifting the crown / pinna insertions.
-for ob in C.obj:
- if ob.name.startswith(('Head ·','Eye.Pigment','Fang.','Cheek.','Nostril.')):
-  ob.data.transform(Matrix.Translation((0,0,.842))@Matrix.Diagonal((1.035,1.012,1.069,1))@Matrix.Translation((0,0,-.842)),shape_keys=True)
+mats={n:material(n,h,t) for n,h,t in [('water','7f92ca',None),('plastron','f4df9d','plastron.png'),('carapace','ac633b','carapace.png'),('rim','f5eee0',None),('fin','add1e5','fin.png'),('claw','f7f2e7',None),('mark','4764a7',None),('ink','3b4c72',None),('eye','211e27','eye.png'),('mouth','755361',None),('tongue','b96f80',None),('soft line','48899c',None),('tail','7f92ca','tail.png')]}
+C=Maker(cols,mats);ho=head(C);face(C,ho);collar(C);shell(C);limbs(C);ears(C);plume(C)
 def meshpts(ob):
  ev=ob.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();a=np.empty(len(me.vertices)*3,'f');me.vertices.foreach_get('co',a);ev.to_mesh_clear();return a.reshape(-1,3)
 bpy.context.view_layer.update();pts=np.concatenate([meshpts(o) for o in C.obj]);z0,z1=pts[:,2].min(),pts[:,2].max();sole=pts[pts[:,2]<z0+.0005];off=V(((sole[:,0].max()+sole[:,0].min())/2,(sole[:,1].max()+sole[:,1].min())/2,z0));fac=float(1.0/(z1-z0))

@@ -1,5 +1,6 @@
 {
   "dex": 8,
+  "revision": "V2",
   "slug": "wartortle",
   "name_zh": "卡咪龟",
   "form": "standard",
@@ -15,11 +16,11 @@
   "root": "Creature.Rig",
   "root_origin": "sole center",
   "type": "water",
-  "cage_vertices": 9456,
-  "cage_faces": 8880,
-  "cage_quads": 8732,
+  "cage_vertices": 13972,
+  "cage_faces": 13236,
+  "cage_quads": 13088,
   "mesh_objects": 24,
-  "GLB_triangles": 69616,
+  "GLB_triangles": 105104,
   "source_bones": 45,
   "deform_joints": 33,
   "controls": 4,
@@ -38,34 +39,39 @@
   "runtime_materials": 12,
   "source_bbox_m": [
     [
-      -0.3961784839630127,
-      -0.2806122899055481,
-      -3.175415486111888e-11
+      -0.3928934335708618,
+      -0.22328531742095947,
+      1.9028334463655483e-11
     ],
     [
-      0.3967622220516205,
-      0.6159176230430603,
+      0.3919253945350647,
+      0.6426565051078796,
       1.0
     ]
   ],
   "readback_bbox_m": [
     [
-      -0.39617833495140076,
-      -0.2806122303009033,
-      -2.7802633084661466e-08
+      -0.3928934335708618,
+      -0.22328528761863708,
+      -1.9539271534085856e-07
     ],
     [
-      0.39676207304000854,
-      0.6159177422523499,
-      1.0
+      0.3919253945350647,
+      0.6426565647125244,
+      1.000000238418579
     ]
   ],
-  "max_frame_surface_error_m": 9.961512432710151e-07,
-  "pose_samples_checked": 196,
+  "max_frame_surface_error_m": 7.386227593997319e-07,
+  "pose_samples_checked": 386,
+  "source_contact_samples": 386,
+  "source_pair_count": 153,
+  "source_attachment_pairs": 19,
+  "authoring_fps": 24,
+  "bake_fps": 48,
   "art_review": "multi-reference silhouette/appearance study, uncalibrated; reference pose and source differences documented",
   "game_integration": false,
   "sha256": {
-    "model.blend": "8a7ad5ccbf6d059c471105500f1659c93b30db6a04335140af989ba1ee1eaac0",
-    "exports/wartortle.glb": "8135901c15e178a3fbdd61783bf8b45f569a09bd84f1ef75325d2c3d5d3f3e07"
+    "model.blend": "67299a061dd4787597f6de0f565fce19c707b2931c6624a880e4acbc577390bd",
+    "exports/wartortle.glb": "6997e916932e379f6a14fab32743bedf9befd9d3185dd323fa79e0bd3a8def72"
   }
 }

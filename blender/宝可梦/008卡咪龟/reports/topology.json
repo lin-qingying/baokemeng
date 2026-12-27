@@ -2,14 +2,16 @@
   "meshes": {
     "Shell · carapace rim and plastron": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.052538655163202067,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 9184,
+      "evaluated_triangles": 22176,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Head · sculpted mouth pocket": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.030819831434662263,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 13568,
@@ -18,38 +20,43 @@
     },
     "Neck · collar": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.00711049472383266,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 1840,
+      "evaluated_triangles": 5520,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Ear.Pinna.L": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.0018303960180217182,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 3472,
+      "evaluated_triangles": 6336,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Ear.Pinna.R": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.0018304299800232405,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 3472,
+      "evaluated_triangles": 6336,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Flipper.Arm.L": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.0025949386410779643,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 2600,
+      "evaluated_triangles": 3456,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Claw.Arm.L.1": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.9291039641912787e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -58,6 +65,7 @@
     },
     "Claw.Arm.L.2": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.9292520852488584e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -66,6 +74,7 @@
     },
     "Claw.Arm.L.3": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.929110858567027e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -74,22 +83,25 @@
     },
     "Foot.Leg.L": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.004623995760363778,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 4032,
+      "evaluated_triangles": 6000,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Flipper.Arm.R": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.002592861298921697,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 2600,
+      "evaluated_triangles": 3456,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Claw.Arm.R.1": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.929103564742167e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -98,6 +110,7 @@
     },
     "Claw.Arm.R.2": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.9292513803323327e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -106,6 +119,7 @@
     },
     "Claw.Arm.R.3": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 2.9291128015315147e-05,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -114,22 +128,25 @@
     },
     "Foot.Leg.R": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.004628038315952109,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 4032,
+      "evaluated_triangles": 6000,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Tail · twin cloud plume": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 0.016541510449976697,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 20448,
+      "evaluated_triangles": 27888,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
     "Eye.Pigment.L": {
       "edit_boundary_edges": 92,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 400,
@@ -138,6 +155,7 @@
     },
     "Nostril.L": {
       "edit_boundary_edges": 28,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 28,
@@ -146,6 +164,7 @@
     },
     "Cheek.L": {
       "edit_boundary_edges": 28,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 28,
@@ -154,6 +173,7 @@
     },
     "Fang.L": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 9.1799298644901e-07,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,
@@ -162,6 +182,7 @@
     },
     "Eye.Pigment.R": {
       "edit_boundary_edges": 92,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 400,
@@ -170,6 +191,7 @@
     },
     "Nostril.R": {
       "edit_boundary_edges": 28,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 28,
@@ -178,6 +200,7 @@
     },
     "Cheek.R": {
       "edit_boundary_edges": 28,
+      "signed_closed_cage_volume_m3": null,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 28,
@@ -186,6 +209,7 @@
     },
     "Fang.R": {
       "edit_boundary_edges": 0,
+      "signed_closed_cage_volume_m3": 9.211302499855243e-07,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
       "evaluated_triangles": 432,

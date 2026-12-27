@@ -74,12 +74,11 @@ for bn,sign,x,threshold in [('Jaw',1,5,.006),('Tail.03',1,8,.006)]:
  reset(r);rot(r,bn,x=x);bpy.context.view_layer.update();q='Head · sculpted mouth pocket' if bn=='Jaw' else 'Tail · twin cloud plume';cc=cloud([o for o in parts if o.name==q]);dd=float(np.linalg.norm(cc[q]-target[q],axis=1).max());ind[bn]=dd;verify('dedicated_control_'+bn,dd>threshold)
 reset(r);report['independent_controls_m']=ind
 report['source_blink_height_open_closed_other_delta_m']=blinkcheck
-source_frames={};bonesets={};source_profiles={};frames={n:sorted(set([1,1+int((f-1)*.25),1+int((f-1)*.5),1+int((f-1)*.75),f]+([31] if n=='Idle' else []))) for n,f in SPECS.items()}
-frames={n:list(range(1,end+1)) for n,end in SPECS.items()}
+source_frames={};bonesets={};source_profiles={};frames={n:[i/2 for i in range(2,2*end+1)] for n,end in SPECS.items()}
 for nm,fs in frames.items():
  reset(r);r.animation_data.action=bpy.data.actions[nm]
  for fr in fs:
-  s.frame_set(fr);p=cloud(parts);source_frames[nm,fr]=p;source_profiles[nm,fr]=bound(p)
+  s.frame_set(int(fr),subframe=fr-int(fr));p=cloud(parts);source_frames[nm,fr]=p;source_profiles[nm,fr]=bound(p)
   bonesets[nm,fr]={pb.name:list(pb.head) for pb in r.pose.bones if pb.bone.use_deform}
 reset(r);s.frame_set(0);matcount=len(report['source_materials']);glb=D/'exports'/'wartortle.glb';bs=glb.read_bytes();sz=struct.unpack_from('<I',bs,12)[0];g=json.loads(bs[20:20+sz]);joints=[g['nodes'][j]['name'] for j in g['skins'][0]['joints']];report['GLB']={'bytes':len(bs),'triangles':sum(g['accessors'][p['indices']]['count']//3 for m in g['meshes'] for p in m['primitives']),'meshes':len(g['meshes']),'materials':len(g['materials']),'joints':joints,'images':[{k:v for k,v in im.items() if k in ('name','mimeType','bufferView','uri')} for im in g['images']],'animations':{a['name']:len(a['channels']) for a in g['animations']}}
 verify('glb_deform_only',len(g['skins'])==1 and set(joints)==set(defnames) and not set(x for x in joints if x.startswith(('IK.','Target.','Pole.'))));verify('no_studio_or_control_nodes',not any('Studio' in n.get('name','') or n.get('name','').startswith(('Inspection','Key','Soft fill','Rim','IK.','Target.','Pole.')) for n in g['nodes']) and not g.get('cameras') and not g.get('extensions',{}).get('KHR_lights_punctual'));verify('embedded_maps',len(g['images'])==len(report['source_images']) and all('bufferView' in im and not im.get('uri') for im in g['images']));verify('six_clips',set(report['GLB']['animations'])==set(SPECS))
@@ -92,6 +91,12 @@ def accessor(i):
  out=np.ndarray((a['count'],dim),dtype=dd,buffer=binview,offset=off,strides=(stride,dd.itemsize))
  if a.get('normalized',False) and dd.kind=='u':out=out.astype('f')/np.iinfo(dd).max
  return out
+durations={}
+for anim in g['animations']:
+ alltimes=np.concatenate([accessor(sp['input']).ravel() for sp in anim['samplers']]);duration=float(alltimes.max()-alltimes.min());durations[anim['name']]=duration
+ verify('duration_'+anim['name'],abs(duration-(SPECS[anim['name']]-1)/24.)<2e-5)
+report['GLB']['clip_durations_sec']=durations
+report['sampling']={'authoring_fps':24,'runtime_bake_fps':48,'source_integer_and_half_frames':len([f for n,fs in frames.items() for f in fs])}
 bad=0;rowcount=0;maxErr=0;used=set()
 for m in g['meshes']:
  for pr in m['primitives']:
@@ -107,7 +112,7 @@ def node_xyz(name):
   return world(pa[i])@m if i in pa else m
  return list(world(ix).translation)
 gfront=node_xyz('Head');grear=node_xyz('Hips');gup=node_xyz('Eye.L');groot=node_xyz('Root');report['GLB']['Yup_+Z_forward_landmarks']={'Head':gfront,'Hips':grear,'Eye.L':gup,'Root':groot};verify('glTF_forward_up',gfront[2]>grear[2]+.02 and gup[1]>groot[1]+.4)
-bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(glb));s=bpy.context.scene;s.render.fps=24;r=next(o for o in s.objects if o.type=='ARMATURE');pp=scene_mesh(r)
+bpy.ops.wm.read_factory_settings(use_empty=True);bpy.context.scene.render.fps=48;bpy.ops.import_scene.gltf(filepath=str(glb));s=bpy.context.scene;r=next(o for o in s.objects if o.type=='ARMATURE');pp=scene_mesh(r)
 # Blender importer creates hidden internal eye empties then suffixes the mesh object (mesh datablock keeps glTF name).
 for o in pp:
  if o.name.endswith(' · cage') and o.name.removesuffix(' · cage') in target:o.name='Readback.'+o.name.removesuffix(' · cage')
@@ -149,10 +154,10 @@ for nm,fs in frames.items():
  for x in ids:
   tr=next(t for t in x.animation_data.nla_tracks if t.name==nm);st=tr.strips[0];x.animation_data.action=st.action
  # imported clips may start at frame 0 or at frame 1; use true imported action frame range to align source.
- offs=r.animation_data.action.frame_range[0]-1.
+ offs=r.animation_data.action.frame_range[0]
  for fr in fs:
-  s.frame_set(int(round(fr+offs)));got=cloud(pp);key=(nm,fr);delta,top=correspondence(source_frames[key],got);moves=max(np.abs(np.array(bound(got))-np.array(bound(ip))).flat)
-  results[nm+':'+str(fr)]={'import_frame':int(round(fr+offs)),'max_rest_correspondence_error_m':delta,'largest_objects':top,'bounds_m':bound(got),'extent_change_m':float(moves)}
+  s.frame_set(int(round(2*(fr-1)+offs)));got=cloud(pp);key=(nm,fr);delta,top=correspondence(source_frames[key],got);moves=max(np.abs(np.array(bound(got))-np.array(bound(ip))).flat)
+  results[nm+':'+str(fr)]={'import_frame':int(round(2*(fr-1)+offs)),'max_rest_correspondence_error_m':delta,'largest_objects':top,'bounds_m':bound(got),'extent_change_m':float(moves)}
   verify('anim_geometry_'+nm+str(fr),delta<.00025)
 verify('hard_runtime_object_allowlist',all(n.get('name') in set(defnames)|set(target)|{'Creature.Rig'} for n in g['nodes']))
 verify('import_rig_identity',np.allclose(np.array(r.matrix_world),np.eye(4),atol=1e-6))

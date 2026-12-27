@@ -7,8 +7,8 @@ eyes=[o for o in parts if o.data.shape_keys];defs=[b.name for b in r.data.bones 
 samples={};shapes={}
 for nm,end in SPECS.items():
  reset(r);r.animation_data.action=bpy.data.actions[nm];samples[nm]=[];shapes[nm]=[]
- for fr in range(1,end+1):
-  s.frame_set(fr);dg=bpy.context.evaluated_depsgraph_get();er=r.evaluated_get(dg);local=[]
+ for twice in range(2,2*end+1):
+  s.frame_set(twice//2,subframe=(twice%2)/2);dg=bpy.context.evaluated_depsgraph_get();er=r.evaluated_get(dg);local=[]
   for n in defs:
    b=er.pose.bones[n];m=b.bone.matrix_local.inverted()
    if b.parent:m=m@b.parent.bone.matrix_local@b.parent.matrix.inverted()
@@ -29,6 +29,7 @@ for o in parts:
   if m.type in ('SUBSURF','NODES'):
    bpy.ops.object.modifier_apply(modifier=m.name)
 for a in list(bpy.data.actions):bpy.data.actions.remove(a)
+s.render.fps=48 # one key per half of the 24 fps source frame, same physical duration.
 def track(id,act,n):
  ad=id.animation_data_create();ad.action=None;t=ad.nla_tracks.new();t.name=n;strip=t.strips.new(n,1,act);t.mute=True
 def channel(a,path,ix,series,grp):

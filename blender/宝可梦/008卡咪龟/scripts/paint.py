@@ -14,42 +14,37 @@ def poly(d,p,col):d.polygon(px(interp(p,True)),fill=col)
 def line(d,p,col,w,smooth=False):d.line(px(interp(p) if smooth else p),fill=col,width=round(w*N),joint='curve')
 def out(im,n,size=384):
  im.resize((size,size),Image.Resampling.LANCZOS).save(D/(n+'.png'),optimize=True)
+from patterns import PLASTRON,CARAPACE,TAIL_PATHS
 def eye():
  a=Image.new('RGBA',(N,N));d=ImageDraw.Draw(a)
- # Sharp sloping upper eyelid only; the upper outer corner sits much higher than the inner corner.
- outline=[(.02,.43),(.23,.52),(.53,.66),(.91,.86),(.95,.69),(.943,.41),(.86,.13),(.65,.073),(.37,.080),(.19,.125),(.095,.25)]
- poly(d,outline,'#302833')
- poly(d,[(.072,.422),(.31,.519),(.64,.664),(.875,.795),(.905,.65),(.916,.408),(.824,.153),(.628,.094),(.398,.107),(.23,.143),(.122,.264)],'#fffaf1')
- ins=[(.264,.489),(.37,.532),(.59,.634),(.715,.695),(.758,.58),(.770,.393),(.741,.209),(.638,.114),(.477,.105),(.373,.139),(.295,.235)]
- poly(d,ins,'#985425')
- poly(d,[(.339,.517),(.45,.57),(.58,.627),(.628,.65),(.642,.51),(.641,.368),(.616,.264),(.564,.212),(.501,.218),(.438,.266),(.381,.355)],'#32242b')
- poly(d,[(.32,.21),(.37,.186),(.47,.155),(.59,.168),(.659,.21),(.649,.237),(.556,.211),(.463,.205),(.39,.235)],'#cc833a')
- poly(d,[(.351,.514),(.409,.544),(.459,.548),(.491,.522),(.493,.467),(.471,.421),(.429,.413),(.389,.431)],'#fffdf6')
- out(a,'eye',320)
+ # Organic sloped upper eyelid with tall oval iris, narrow inner corner;
+ # one contour replaces the overwide angular V1 shape.
+ outline=[(.055,.540),(.180,.580),(.370,.641),(.560,.732),(.800,.841),(.897,.851),(.934,.720),(.943,.555),(.918,.376),(.856,.211),(.762,.103),(.570,.068),(.379,.100),(.230,.190),(.123,.335)]
+ poly(d,outline,'#342d38')
+ scl=[(.094,.537),(.207,.578),(.390,.645),(.574,.730),(.805,.830),(.867,.819),(.893,.712),(.900,.556),(.880,.386),(.826,.229),(.746,.135),(.566,.101),(.393,.132),(.253,.223),(.160,.353)]
+ poly(d,scl,'#fffdf8')
+ iris=[(.315,.612),(.431,.663),(.549,.721),(.632,.744),(.713,.669),(.739,.516),(.716,.340),(.654,.201),(.552,.145),(.434,.181),(.360,.264),(.321,.403),(.300,.520)]
+ poly(d,iris,'#94532d')
+ poly(d,[(.313,.435),(.358,.294),(.434,.203),(.546,.163),(.634,.198),(.696,.298),(.702,.398),(.604,.397),(.52,.354),(.415,.395)],'#c47b3f')
+ poly(d,[(.376,.624),(.435,.664),(.539,.715),(.593,.699),(.633,.583),(.645,.441),(.614,.318),(.558,.240),(.474,.238),(.419,.299),(.388,.409),(.371,.530)],'#29242a')
+ poly(d,[(.397,.629),(.433,.652),(.473,.645),(.492,.607),(.487,.555),(.459,.519),(.419,.524),(.399,.565)],'#fffdf3')
+ out(a,'eye',384)
 eye()
 for kind in ['plastron','carapace','tail']:
- base={'plastron':'#f6df9b','carapace':'#995b43','tail':'#b8dce8'}[kind];im=Image.new('RGB',(N,N),base);d=ImageDraw.Draw(im)
+ base={'plastron':'#f5dd99','carapace':'#a66b49','tail':'#b7d9e8'}[kind];im=Image.new('RGB',(N,N),base);d=ImageDraw.Draw(im)
  if kind=='plastron':
-  lines=[[(.5,1.02),(.489,.763),(.497,.556),(.512,.381),(.555,.23)],[(0,.470),(.159,.401),(.346,.372),(.512,.381),(.722,.412),(.867,.471),(1,.533)],[(.555,.23),(.34,.149),(.222,.116)],[(.555,.23),(.74,.170),(.85,.135)]]
-  for l in lines:line(d,l,'#c2a875',.012,False);line(d,l,'#ad8d5f',.0045)
+  for n,l in enumerate(PLASTRON):
+   l=interp(l);line(d,[(x+.0015,y-.002) for x,y in l],'#f8e7b4',.018);line(d,l,'#bf9f66',.012);line(d,l,'#9c7843',.008)
  if kind=='carapace':
-  p=[(.50,.78),(.719,.66),(.734,.39),(.50,.251),(.266,.39),(.281,.66),(.50,.78)];lines=[p,[(.50,.78),(.50,1.05)],[(.719,.66),(.905,.75),(1.03,.717)],[(.734,.39),(.93,.31),(1.01,.33)],[(.5,.251),(.5,-.03)],[(.266,.39),(.07,.31),(-.01,.33)],[(.281,.66),(.095,.75),(-.03,.717)]]
-  for l in lines:
-   line(d,[(x+.002,y-.003) for x,y in l],'#c48652',.015);line(d,l,'#835035',.012);line(d,l,'#77462d',.005)
+  for l in CARAPACE:
+   line(d,[(x-.001,y-.002) for x,y in l],'#c2895c',.022);line(d,l,'#8b593b',.013);line(d,l,'#70442b',.009)
  if kind=='tail':
-  # Spiral in local Y/Z plane, picking up from the lower contour and rolling inwards.
-  curves=[[(.114,.166),(.220,.188),(.293,.241),(.332,.338),(.349,.465),(.356,.575),(.381,.634),(.416,.650),(.443,.638),(.452,.612),(.446,.587),(.427,.575),(.406,.579),(.397,.592),(.401,.603),(.413,.605)],[(.204,.162),(.289,.201),(.369,.261),(.432,.307),(.478,.343),(.499,.397),(.483,.433),(.448,.445),(.426,.426),(.427,.405),(.445,.398)]]
-  for raw in curves:
-   curve=interp([((y-.08)/.47,(z-.10)/.64) for y,z in raw])
+  for raw in TAIL_PATHS:
+   curve=interp([((y-.08)/.50,(z-.10)/.64) for y,z in raw])
    for i in range(len(curve)-1):
-    f=i/(len(curve)-2);w=.011*max(.035,math.sin(math.pi*f)**.52);d.line(px(curve[i:i+2]),fill='#81acbf',width=max(1,round(N*w)))
+    f=i/(len(curve)-2);w=.0070*max(.035,math.sin(math.pi*f)**.52)
+    d.line(px(curve[i:i+2]),fill='#92bcca',width=max(1,round(N*w)))
  out(im,kind,512)
-
-# Inner pinna furrow; UV follows the anterior face instead of projecting a generic forehead mark.
-im=Image.new('RGB',(N,N),'#b4d8e5');d=ImageDraw.Draw(im)
-for c,ofs,wd in [('#a9ccdc',.008,.026),('#8fb7c9',0,.012)]:
- pts=interp([(.57,.10),(.545,.20),(.536,.345),(.54,.51),(.565,.67),(.595,.805),(.61,.9)])
- for i in range(len(pts)-1):
-  q=i/(len(pts)-1);w=max(1,round(N*wd*(math.sin(math.pi*q)**.7)))
-  d.line(px([(x+ofs,y) for x,y in pts[i:i+2]]),fill=c,width=w)
-out(im,'fin',320)
+# True sculpted basin is slightly darker near the pinna's front inner region only.
+Y,X=np.meshgrid(np.linspace(1.,0.,N),np.linspace(0.,1.,N),indexing='ij');w=.24*np.exp(-((X-.27)/.14)**4-((Y-.50)/.32)**4);crease=.35*np.exp(-((X-.348)/.014)**2)*np.maximum(0,np.sin(np.pi*np.clip((Y-.12)/.82,0,1)))**1.5;c=np.array([178,211,229])[None,None,:]-w[:,:,None]*np.array([57,54,44])[None,None,:]-crease[:,:,None]*np.array([60,58,45])[None,None,:]
+out(Image.fromarray(np.uint8(c)),'fin',320)

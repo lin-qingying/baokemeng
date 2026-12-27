@@ -1,0 +1,155 @@
+{
+  "glb_sha256": "6997e916932e379f6a14fab32743bedf9befd9d3185dd323fa79e0bd3a8def72",
+  "identity_mesh_transforms": true,
+  "expected_orientation_mapping": "raw glTF X,Y,Z to Blender X,-Z,Y",
+  "triangle_multiset_total": 105104,
+  "mesh_count": 24,
+  "all_fixed_triangles_same": true,
+  "max_raw_to_import_position_m": 3.816559512870299e-07,
+  "meshes": {
+    "Cheek.L": {
+      "binary_index_triangle_count": 28,
+      "cold_import_triangle_count": 28,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Cheek.R": {
+      "binary_index_triangle_count": 28,
+      "cold_import_triangle_count": 28,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Claw.Arm.L.1": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 9.884312390795458e-08
+    },
+    "Claw.Arm.L.2": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    },
+    "Claw.Arm.L.3": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    },
+    "Claw.Arm.R.1": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 9.541398782175747e-08
+    },
+    "Claw.Arm.R.2": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    },
+    "Claw.Arm.R.3": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 8.940696716308594e-08
+    },
+    "Ear.Pinna.L": {
+      "binary_index_triangle_count": 6336,
+      "cold_import_triangle_count": 6336,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 3.816559512870299e-07
+    },
+    "Ear.Pinna.R": {
+      "binary_index_triangle_count": 6336,
+      "cold_import_triangle_count": 6336,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 2.767767739442206e-07
+    },
+    "Fang.L": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Fang.R": {
+      "binary_index_triangle_count": 432,
+      "cold_import_triangle_count": 432,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Flipper.Arm.L": {
+      "binary_index_triangle_count": 3456,
+      "cold_import_triangle_count": 3456,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 1.043081283569336e-07
+    },
+    "Flipper.Arm.R": {
+      "binary_index_triangle_count": 3456,
+      "cold_import_triangle_count": 3456,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 9.453727045638516e-08
+    },
+    "Foot.Leg.L": {
+      "binary_index_triangle_count": 6000,
+      "cold_import_triangle_count": 6000,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 1.7651940709129121e-07
+    },
+    "Foot.Leg.R": {
+      "binary_index_triangle_count": 6000,
+      "cold_import_triangle_count": 6000,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 1.6669373792410624e-07
+    },
+    "Head · sculpted mouth pocket": {
+      "binary_index_triangle_count": 13568,
+      "cold_import_triangle_count": 13568,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 1.2287812012345967e-07
+    },
+    "Neck · collar": {
+      "binary_index_triangle_count": 5520,
+      "cold_import_triangle_count": 5520,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    },
+    "Nostril.L": {
+      "binary_index_triangle_count": 28,
+      "cold_import_triangle_count": 28,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Nostril.R": {
+      "binary_index_triangle_count": 28,
+      "cold_import_triangle_count": 28,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 4.470348358154297e-08
+    },
+    "Shell · carapace rim and plastron": {
+      "binary_index_triangle_count": 22176,
+      "cold_import_triangle_count": 22176,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 3.332000986233652e-08
+    },
+    "Tail · twin cloud plume": {
+      "binary_index_triangle_count": 27888,
+      "cold_import_triangle_count": 27888,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 1.6066326224972727e-07
+    },
+    "Eye.Pigment.L": {
+      "binary_index_triangle_count": 400,
+      "cold_import_triangle_count": 400,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    },
+    "Eye.Pigment.R": {
+      "binary_index_triangle_count": 400,
+      "cold_import_triangle_count": 400,
+      "same_triangle_multiset": true,
+      "max_raw_to_import_position_m": 7.028863535651908e-08
+    }
+  }
+}

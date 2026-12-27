@@ -17,10 +17,10 @@ if os.getenv('DRAFT'):
  s.cycles.samples=42;render('draft',44,8,440);render('draft-front',0,0,380);render('draft-side',90,0,380)
 else:
  s.cycles.samples=68
- if not os.getenv('MATCH_ONLY'):
+ if not os.getenv('MATCH_ONLY') and not os.getenv('MOTION_ONLY'):
   for n,a,e in [('front',0,0),('side',90,0),('back',180,0),('three-quarter',45,0)]:render(n,a,e,520)
  from reference_pose import matched,SHOTS,fine_pose,blend_toward_rest
- if not os.getenv('STANDARD_ONLY'):
+ if not os.getenv('STANDARD_ONLY') and not os.getenv('MOTION_ONLY'):
   poses=json.loads((D/'reports'/'comparison_poses.json').read_text())
   for n in SHOTS:
    az,el=poses[n]['camera'];rigreset(r);s.frame_set(0);matched(r,n);fine_pose(r,n,poses[n]['control_adjustments']);blend_toward_rest(r,poses[n].get('collision_safe_relative_strength',1.));bpy.context.view_layer.update();render('match-'+n,az,el,460)

@@ -9,11 +9,11 @@ def make_rig(col,fac,off):
  b('Root',(0,0,0),(0,0,.058),g=0,normalize=False)
  body=[(0,.024,.190),(0,.016,.305),(0,-.002,.438),(0,-.047,.542),(0,-.070,.610),(0,-.103,.817)];parent='Root'
  for i,n in enumerate(['Hips','Spine','Chest','Neck','Head']):b(n,body[i],body[i+1],parent,2 if n=='Head' else 1);parent=n
- b('Jaw',(0,-.047,.587),(0,-.265,.568),'Head',2)
+ b('Jaw',(0,-.045,.564),(0,-.270,.549),'Head',2)
  for j in range(5):b('Tail.%02d'%(j+1),tail[j],tail[j+1],'Hips' if j==0 else 'Tail.%02d'%j,4)
  b('Shell',(0,.033,.260),(0,.018,.439),'Hips',1)
  for side,s in [('L',1),('R',-1)]:
-  b('Eye.'+side,(s*.115,-.234,.648),(s*.127,-.25,.648),'Head',2)
+  b('Eye.'+side,(s*.116,-.259,.636),(s*.127,-.278,.636),'Head',2)
   ee=ear(s)
   for j,k in enumerate(['Base','Mid','Tip']):b('Ear.'+k+'.'+side,ee[j],ee[j+1],('Head' if j==0 else 'Ear.'+['Base','Mid'][j-1]+'.'+side),4)
   for li in ['Arm','Leg']:

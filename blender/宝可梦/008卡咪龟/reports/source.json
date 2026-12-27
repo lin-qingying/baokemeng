@@ -1,20 +1,20 @@
 {
   "height_m": 1.0,
-  "normalization_factor": 1.0042002201080322,
+  "normalization_factor": 1.0022478103637695,
   "authoring_offset_before_normalization_m": [
-    2.9802322387695312e-08,
-    -0.001079542562365532,
-    0.003880004398524761
+    0.0,
+    -0.07226893305778503,
+    0.0020768591202795506
   ],
   "collider_rest": [
-    -0.2722463607788086,
-    -0.05254920572042465,
-    0.003880004398524761
+    -0.2449943721294403,
+    -0.09685545414686203,
+    0.0020768591202795506
   ],
   "mesh_count": 24,
-  "cage_vertices": 9456,
-  "cage_faces": 8880,
-  "cage_quads": 8732,
+  "cage_vertices": 13972,
+  "cage_faces": 13236,
+  "cage_quads": 13088,
   "bones": {
     "Root": {
       "parent": null,

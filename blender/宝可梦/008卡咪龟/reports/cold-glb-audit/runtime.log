@@ -1,0 +1,44 @@
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/agent/.config/blender').
+00:39:57 | INFO: Data are loaded, start creating Blender stuff
+00:39:57 | INFO: Blender create Mesh node Cheek.L
+00:39:57 | INFO: Blender create Mesh node Cheek.R
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.L.1
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.L.2
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.L.3
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.R.1
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.R.2
+00:39:57 | INFO: Blender create Mesh node Claw.Arm.R.3
+00:39:57 | INFO: Blender create Mesh node Ear.Pinna.L
+00:39:57 | INFO: Blender create Mesh node Ear.Pinna.R
+00:39:57 | INFO: Blender create Mesh node Fang.L
+00:39:57 | INFO: Blender create Mesh node Fang.R
+00:39:57 | INFO: Blender create Mesh node Flipper.Arm.L
+00:39:57 | INFO: Blender create Mesh node Flipper.Arm.R
+00:39:57 | INFO: Blender create Mesh node Foot.Leg.L
+00:39:57 | INFO: Blender create Mesh node Foot.Leg.R
+00:39:57 | INFO: Blender create Mesh node Head · sculpted mouth pocket
+00:39:57 | INFO: Blender create Mesh node Neck · collar
+00:39:57 | INFO: Blender create Mesh node Nostril.L
+00:39:57 | INFO: Blender create Mesh node Nostril.R
+00:39:57 | INFO: Blender create Mesh node Shell · carapace rim and plastron
+00:39:57 | INFO: Blender create Mesh node Tail · twin cloud plume
+00:39:58 | INFO: Blender create Mesh node Eye.Pigment.L
+00:39:58 | INFO: Blender create Mesh node Eye.Pigment.R
+00:39:58 | INFO: glTF import finished in 0.28s
+OPEN /workspace/scratch/5f98f9e4c3c7/dex008_work/v2/008卡咪龟/exports/wartortle.glb 6997e916932e379f6a14fab32743bedf9befd9d3185dd323fa79e0bd3a8def72 triangles 105104 vertices 53306 split copies 562
+REAL_GLB_CONTACTS 0 {}
+DONE Idle 97
+REAL_GLB_CONTACTS 97 {}
+DONE Walk 65
+REAL_GLB_CONTACTS 162 {}
+DONE Run 49
+REAL_GLB_CONTACTS 211 {}
+DONE Jump 69
+REAL_GLB_CONTACTS 280 {}
+DONE Attack 57
+REAL_GLB_CONTACTS 337 {}
+DONE Hit 49
+REAL_GLB_CONTACTS 386 {}
+Blender 4.3.2
+
+Blender quit
