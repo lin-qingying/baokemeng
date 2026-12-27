@@ -1,0 +1,129 @@
+{
+  "roundtrip_GLB": false,
+  "frames": 196,
+  "checks_per_frame": 18,
+  "regions": [
+    "Head",
+    "Shell",
+    "Tail",
+    "RolledEnd",
+    "Arm.L",
+    "Paddle.L",
+    "Arm.R",
+    "Paddle.R",
+    "Foot.L",
+    "Sole.L",
+    "Foot.R",
+    "Sole.R"
+  ],
+  "pairs": [
+    [
+      "Paddle.L",
+      "Shell"
+    ],
+    [
+      "Paddle.R",
+      "Shell"
+    ],
+    [
+      "Sole.L",
+      "Shell"
+    ],
+    [
+      "Sole.R",
+      "Shell"
+    ],
+    [
+      "RolledEnd",
+      "Shell"
+    ],
+    [
+      "Foot.L",
+      "Foot.R"
+    ],
+    [
+      "Arm.L",
+      "Arm.R"
+    ],
+    [
+      "Head",
+      "RolledEnd"
+    ],
+    [
+      "Arm.L",
+      "Head"
+    ],
+    [
+      "Paddle.L",
+      "Tail"
+    ],
+    [
+      "Foot.L",
+      "RolledEnd"
+    ],
+    [
+      "Arm.L",
+      "Foot.L"
+    ],
+    [
+      "Arm.L",
+      "Foot.R"
+    ],
+    [
+      "Arm.R",
+      "Head"
+    ],
+    [
+      "Paddle.R",
+      "Tail"
+    ],
+    [
+      "Foot.R",
+      "RolledEnd"
+    ],
+    [
+      "Arm.R",
+      "Foot.L"
+    ],
+    [
+      "Arm.R",
+      "Foot.R"
+    ]
+  ],
+  "intersections": {},
+  "foot_contact": {
+    "Idle": {
+      "sole_min_m": -1.898027335300867e-08,
+      "sole_peak_m": 1.0953634443922056e-08,
+      "peak_vertex_displacement_m": 0.02589508146047592
+    },
+    "Walk": {
+      "sole_min_m": -2.6430853949932498e-08,
+      "sole_peak_m": 4.134705378078252e-08,
+      "peak_vertex_displacement_m": 0.036481309682130814
+    },
+    "Run": {
+      "sole_min_m": -1.4902173717246114e-08,
+      "sole_peak_m": 2.981838775895085e-08,
+      "peak_vertex_displacement_m": 0.0409310907125473
+    },
+    "Jump": {
+      "sole_min_m": -2.2803249066782882e-08,
+      "sole_peak_m": 0.08597146719694138,
+      "peak_vertex_displacement_m": 0.09316518157720566
+    },
+    "Attack": {
+      "sole_min_m": -3.297142825431365e-08,
+      "sole_peak_m": 2.215938366134651e-08,
+      "peak_vertex_displacement_m": 0.07998254895210266
+    },
+    "Hit": {
+      "sole_min_m": -2.254006403745734e-08,
+      "sole_peak_m": 1.153168227574497e-08,
+      "peak_vertex_displacement_m": 0.08267156034708023
+    }
+  },
+  "inactive_clips": [],
+  "method": "Exact evaluated triangle/BVH intersections of named exposed regions; natural socket/neck and tail-base insertions intentionally excluded; contact check is global sole min.",
+  "passed": true
+}

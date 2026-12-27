@@ -1,0 +1,117 @@
+{
+  "meshes": {
+    "Shell · carapace rim and plastron": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 7488,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Head · sculpted mouth pocket": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 13056,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Neck · collar": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 1840,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Flipper.Arm.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 3756,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Foot.Leg.L": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 3040,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Flipper.Arm.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 3756,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Foot.Leg.R": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 3040,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Tail · rolled water curl": {
+      "edit_boundary_edges": 0,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 4000,
+      "nonadjacent_self_intersections_checked": true,
+      "nonadjacent_self_intersections": 0
+    },
+    "Eye.Pigment.L": {
+      "edit_boundary_edges": 84,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 300,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Nostril.L": {
+      "edit_boundary_edges": 20,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 20,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Brow.L": {
+      "edit_boundary_edges": 20,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 20,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Eye.Pigment.R": {
+      "edit_boundary_edges": 84,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 300,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Nostril.R": {
+      "edit_boundary_edges": 20,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 20,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    },
+    "Brow.R": {
+      "edit_boundary_edges": 20,
+      "multi_or_zero_faces_per_edge": 0,
+      "zero_area_cage_faces": 0,
+      "evaluated_triangles": 20,
+      "nonadjacent_self_intersections_checked": false,
+      "nonadjacent_self_intersections": 0
+    }
+  },
+  "passed": true
+}

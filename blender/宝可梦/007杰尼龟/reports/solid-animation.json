@@ -1,0 +1,14 @@
+{
+  "frames_per_mesh": 196,
+  "tested_meshes": [
+    "Head · sculpted mouth pocket",
+    "Flipper.Arm.L",
+    "Foot.Leg.L",
+    "Flipper.Arm.R",
+    "Foot.Leg.R",
+    "Tail · rolled water curl"
+  ],
+  "excluded": "Rigid single-bone neck and shell checked once in topology.json; conformal gaze/naris/brow surfaces are intentionally open. Cross-object tests in clearance-native.json.",
+  "intersections": {},
+  "passed": true
+}

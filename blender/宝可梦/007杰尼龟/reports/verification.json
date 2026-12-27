@@ -1,0 +1,1775 @@
+{
+  "blender": "4.3.2",
+  "source_bounds_m": [
+    [
+      -0.1780790388584137,
+      -0.15732847154140472,
+      -1.0125233984581428e-12
+    ],
+    [
+      0.1780790537595749,
+      0.31290528178215027,
+      0.5
+    ]
+  ],
+  "source_topology_by_mesh": {
+    "Brow.L": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Brow.R": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.L": {
+      "vertices": 194,
+      "faces": 150,
+      "quads": 150,
+      "tris_equiv": 300,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.R": {
+      "vertices": 194,
+      "faces": 150,
+      "quads": 150,
+      "tris_equiv": 300,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Flipper.Arm.L": {
+      "vertices": 480,
+      "faces": 461,
+      "quads": 458,
+      "tris_equiv": 956,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Flipper.Arm.R": {
+      "vertices": 480,
+      "faces": 461,
+      "quads": 458,
+      "tris_equiv": 956,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.Leg.L": {
+      "vertices": 400,
+      "faces": 362,
+      "quads": 360,
+      "tris_equiv": 796,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.Leg.R": {
+      "vertices": 400,
+      "faces": 362,
+      "quads": 360,
+      "tris_equiv": 796,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Head · sculpted mouth pocket": {
+      "vertices": 1664,
+      "faces": 1602,
+      "quads": 1600,
+      "tris_equiv": 3324,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Neck · collar": {
+      "vertices": 240,
+      "faces": 222,
+      "quads": 220,
+      "tris_equiv": 476,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.L": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.R": {
+      "vertices": 21,
+      "faces": 20,
+      "quads": 0,
+      "tris_equiv": 20,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Shell · carapace rim and plastron": {
+      "vertices": 960,
+      "faces": 914,
+      "quads": 912,
+      "tris_equiv": 1916,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail · rolled water curl": {
+      "vertices": 520,
+      "faces": 482,
+      "quads": 480,
+      "tris_equiv": 1036,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    }
+  },
+  "source_skin": {
+    "meshes": 14,
+    "vertices": 5616,
+    "max_influences": 2,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "blended_vertices": 1463,
+    "unused_mesh_vertex_groups": [],
+    "errors": []
+  },
+  "source_bones": 39,
+  "deform_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Eye.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Shell",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R"
+  ],
+  "parent_map": {
+    "Root": null,
+    "Hips": "Root",
+    "Spine": "Hips",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "Jaw": "Head",
+    "Eye.L": "Head",
+    "Eye.R": "Head",
+    "Upper.Arm.L": "Chest",
+    "Lower.Arm.L": "Upper.Arm.L",
+    "End.Arm.L": "Lower.Arm.L",
+    "Upper.Arm.R": "Chest",
+    "Lower.Arm.R": "Upper.Arm.R",
+    "End.Arm.R": "Lower.Arm.R",
+    "Tail.01": "Hips",
+    "Tail.02": "Tail.01",
+    "Tail.03": "Tail.02",
+    "Tail.04": "Tail.03",
+    "Tail.05": "Tail.04",
+    "Shell": "Hips",
+    "Upper.Leg.L": "Hips",
+    "Lower.Leg.L": "Upper.Leg.L",
+    "End.Leg.L": "Lower.Leg.L",
+    "Upper.Leg.R": "Hips",
+    "Lower.Leg.R": "Upper.Leg.R",
+    "End.Leg.R": "Lower.Leg.R"
+  },
+  "ik_handle_count": 4,
+  "target_mechanisms": 4,
+  "pole_helpers": 4,
+  "blink_targets": 2,
+  "source_materials": [
+    "carapace",
+    "eye",
+    "lid crease",
+    "mouth",
+    "plastron",
+    "rim",
+    "soft line",
+    "tail",
+    "tongue",
+    "water"
+  ],
+  "source_images": [
+    "carapace.png",
+    "eye.png",
+    "plastron.png",
+    "tail.png"
+  ],
+  "root_location": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_ik_fk": {
+    "Arm.L": {
+      "IK_delta_target_error_m": [
+        0.010000020246364077,
+        2.6407552657197836e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.015053645862543246
+    },
+    "Arm.R": {
+      "IK_delta_target_error_m": [
+        0.010000020246361301,
+        2.5334713065503992e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.015053645862543246
+    },
+    "Leg.L": {
+      "IK_delta_target_error_m": [
+        0.009999983138986526,
+        2.3634317406359166e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.01885822652639334
+    },
+    "Leg.R": {
+      "IK_delta_target_error_m": [
+        0.009999979137195525,
+        2.3707602287377892e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.01885822652639334
+    }
+  },
+  "independent_controls_m": {
+    "Eye.L": [
+      0.0010000169277191162,
+      0.0
+    ],
+    "Eye.R": [
+      0.0010000169277191162,
+      0.0
+    ],
+    "Jaw": 0.014457076787948608,
+    "Tail.03": 0.02390238642692566
+  },
+  "source_blink_height_open_closed_other_delta_m": {
+    "L": [
+      0.08017292618751526,
+      0.009443461894989014,
+      0.0
+    ],
+    "R": [
+      0.08017387986183167,
+      0.009443074464797974,
+      0.0
+    ]
+  },
+  "GLB": {
+    "bytes": 1458356,
+    "triangles": 40656,
+    "meshes": 14,
+    "materials": 10,
+    "joints": [
+      "Root",
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Jaw",
+      "Eye.L",
+      "Eye.R",
+      "Upper.Arm.L",
+      "Lower.Arm.L",
+      "End.Arm.L",
+      "Upper.Arm.R",
+      "Lower.Arm.R",
+      "End.Arm.R",
+      "Tail.01",
+      "Tail.02",
+      "Tail.03",
+      "Tail.04",
+      "Tail.05",
+      "Shell",
+      "Upper.Leg.L",
+      "Lower.Leg.L",
+      "End.Leg.L",
+      "Upper.Leg.R",
+      "Lower.Leg.R",
+      "End.Leg.R"
+    ],
+    "images": [
+      {
+        "bufferView": 17,
+        "mimeType": "image/png",
+        "name": "eye"
+      },
+      {
+        "bufferView": 96,
+        "mimeType": "image/png",
+        "name": "plastron"
+      },
+      {
+        "bufferView": 109,
+        "mimeType": "image/png",
+        "name": "carapace"
+      },
+      {
+        "bufferView": 116,
+        "mimeType": "image/png",
+        "name": "tail"
+      }
+    ],
+    "animations": {
+      "Idle": 83,
+      "Walk": 83,
+      "Run": 83,
+      "Jump": 83,
+      "Attack": 83,
+      "Hit": 83
+    },
+    "weights": {
+      "rows": 20828,
+      "out_of_range_indices": 0,
+      "max_sum_error": 0,
+      "joint_names_actually_weighted": [
+        "End.Arm.L",
+        "End.Arm.R",
+        "End.Leg.L",
+        "End.Leg.R",
+        "Eye.L",
+        "Eye.R",
+        "Head",
+        "Jaw",
+        "Lower.Arm.L",
+        "Lower.Arm.R",
+        "Lower.Leg.L",
+        "Lower.Leg.R",
+        "Neck",
+        "Shell",
+        "Tail.01",
+        "Tail.02",
+        "Tail.03",
+        "Tail.04",
+        "Tail.05",
+        "Upper.Arm.L",
+        "Upper.Arm.R",
+        "Upper.Leg.L",
+        "Upper.Leg.R"
+      ]
+    },
+    "Yup_+Z_forward_landmarks": {
+      "Head": [
+        0.0,
+        0.32055214047431946,
+        0.021334676072001457
+      ],
+      "Hips": [
+        0.0,
+        0.11610216647386551,
+        -0.01955532282590866
+      ],
+      "Eye.L": [
+        0.0708095133304596,
+        0.4192865490913391,
+        0.10211734473705292
+      ],
+      "Root": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "import": {
+    "bounds": [
+      [
+        -0.17807908356189728,
+        -0.1573285162448883,
+        6.432352961383003e-08
+      ],
+      [
+        0.17807912826538086,
+        0.31290537118911743,
+        0.5000000596046448
+      ]
+    ],
+    "armature": "Creature.Rig",
+    "bones": 27,
+    "shape_targets": 2,
+    "skin": {
+      "meshes": 14,
+      "vertices": 20828,
+      "max_influences": 3,
+      "max_weight_sum_error": 5.960464477539063e-08,
+      "blended_vertices": 6402,
+      "errors": [],
+      "shared_skin_importer_empty_groups_per_mesh": {
+        "Brow.L": 26,
+        "Brow.R": 26,
+        "Readback.Eye.Pigment.L": 26,
+        "Readback.Eye.Pigment.R": 26,
+        "Flipper.Arm.L": 24,
+        "Flipper.Arm.R": 24,
+        "Foot.Leg.L": 24,
+        "Foot.Leg.R": 24,
+        "Head · sculpted mouth pocket": 25,
+        "Neck · collar": 26,
+        "Nostril.L": 26,
+        "Nostril.R": 26,
+        "Shell · carapace rim and plastron": 26,
+        "Tail · rolled water curl": 22
+      }
+    },
+    "nla": {
+      "Creature.Rig": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Creature.Rig",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Creature.Rig",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Creature.Rig",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Creature.Rig",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.L": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.L.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.L.001",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.L.001",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.L.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.L.001",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.L.001",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.R": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.R.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.R.001",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.R.001",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.R.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.R.001",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.R.001",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "sole_contact_xy_center_m": [
+      7.450580596923828e-09,
+      1.4901161193847656e-08
+    ],
+    "neutral_bidirectional_surface_max_m": 2.5255161517634406e-07,
+    "neutral_largest": [
+      [
+        3e-07,
+        "Flipper.Arm.L"
+      ],
+      [
+        2e-07,
+        "Flipper.Arm.R"
+      ],
+      [
+        1e-07,
+        "Tail · rolled water curl"
+      ]
+    ]
+  },
+  "animation_reimport_comparison": {
+    "Idle:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    },
+    "Idle:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 2.7089802756563586e-07,
+      "largest_objects": [
+        [
+          2.7089802756563586e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.138718997457545e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          2.096779212479305e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807911336421967,
+          -0.15835677087306976,
+          -6.666046914460821e-08
+        ],
+        [
+          0.17807908356189728,
+          0.31264936923980713,
+          0.5013015270233154
+        ]
+      ],
+      "extent_change_m": 0.0013014674186706543
+    },
+    "Idle:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 2.1400163063844957e-07,
+      "largest_objects": [
+        [
+          2.1400163063844957e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8701736337334296e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -5.473802389133198e-08
+        ],
+        [
+          0.1780790537595749,
+          0.31360703706741333,
+          0.5036001205444336
+        ]
+      ],
+      "extent_change_m": 0.0036000609397888184
+    },
+    "Idle:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 1.840157608512527e-07,
+      "largest_objects": [
+        [
+          1.840157608512527e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.652618664138572e-07,
+          "Tail · rolled water curl"
+        ],
+        [
+          1.5485740334497677e-07,
+          "Flipper.Arm.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807911336421967,
+          -0.15650276839733124,
+          -7.340947405509723e-08
+        ],
+        [
+          0.17807906866073608,
+          0.312389612197876,
+          0.5033696889877319
+        ]
+      ],
+      "extent_change_m": 0.003369629383087158
+    },
+    "Idle:37": {
+      "import_frame": 36,
+      "max_rest_correspondence_error_m": 2.4374332951992983e-07,
+      "largest_objects": [
+        [
+          2.4374332951992983e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.1811248984704434e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          2.138718997457545e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807911336421967,
+          -0.15613706409931183,
+          -6.666046914460821e-08
+        ],
+        [
+          0.17807908356189728,
+          0.31061235070228577,
+          0.5022063851356506
+        ]
+      ],
+      "extent_change_m": 0.002293020486831665
+    },
+    "Idle:49": {
+      "import_frame": 48,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    },
+    "Walk:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Walk:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 2.7847636374644935e-07,
+      "largest_objects": [
+        [
+          2.7847636374644935e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.768770457350911e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.6676656855452165e-07,
+          "Flipper.Arm.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17586421966552734,
+          -0.16144680976867676,
+          -5.793030055656345e-08
+        ],
+        [
+          0.187261164188385,
+          0.3113839030265808,
+          0.503045380115509
+        ]
+      ],
+      "extent_change_m": 0.00918203592300415
+    },
+    "Walk:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 2.2806567301358882e-07,
+      "largest_objects": [
+        [
+          2.2806567301358882e-07,
+          "Flipper.Arm.R"
+        ],
+        [
+          2.107342425006209e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.6563932092594769e-07,
+          "Tail · rolled water curl"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.18383042514324188,
+          -0.165751114487648,
+          -5.150018012045621e-08
+        ],
+        [
+          0.1838304102420807,
+          0.30995237827301025,
+          0.4990329146385193
+        ]
+      ],
+      "extent_change_m": 0.008422598242759705
+    },
+    "Walk:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 3.061998370412766e-07,
+      "largest_objects": [
+        [
+          3.061998370412766e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.477808038747753e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.7006266261887504e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.187261164188385,
+          -0.16144680976867676,
+          -3.5551998678329255e-08
+        ],
+        [
+          0.17586417496204376,
+          0.3051086664199829,
+          0.503045380115509
+        ]
+      ],
+      "extent_change_m": 0.009182080626487732
+    },
+    "Walk:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Run:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Run:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 2.7567148208618164e-07,
+      "largest_objects": [
+        [
+          2.7567148208618164e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.1811248984704434e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.8460166018030577e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17452466487884521,
+          -0.1707647442817688,
+          -4.037494250042073e-08
+        ],
+        [
+          0.19449934363365173,
+          0.3113839030265808,
+          0.5000680685043335
+        ]
+      ],
+      "extent_change_m": 0.016420215368270874
+    },
+    "Run:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 1.961357440904976e-07,
+      "largest_objects": [
+        [
+          1.961357440904976e-07,
+          "Flipper.Arm.R"
+        ],
+        [
+          1.9599417555582477e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.6563932092594769e-07,
+          "Tail · rolled water curl"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.18989107012748718,
+          -0.1840784251689911,
+          -5.150018012045621e-08
+        ],
+        [
+          0.1898910254240036,
+          0.30995237827301025,
+          0.49240991473197937
+        ]
+      ],
+      "extent_change_m": 0.026749908924102783
+    },
+    "Run:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 2.736504143285856e-07,
+      "largest_objects": [
+        [
+          2.736504143285856e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.426877188099752e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.8566751691651007e-07,
+          "Flipper.Arm.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.19449937343597412,
+          -0.1707647442817688,
+          -3.1103084552341898e-09
+        ],
+        [
+          0.17452462017536163,
+          0.3051086664199829,
+          0.5000680685043335
+        ]
+      ],
+      "extent_change_m": 0.016420289874076843
+    },
+    "Run:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Jump:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    },
+    "Jump:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 2.712052378228691e-07,
+      "largest_objects": [
+        [
+          2.712052378228691e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.499000686384534e-07,
+          "Flipper.Arm.R"
+        ],
+        [
+          2.4160777911674813e-07,
+          "Head · sculpted mouth pocket"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.18030421435832977,
+          -0.16007104516029358,
+          0.015546255744993687
+        ],
+        [
+          0.18030422925949097,
+          0.31263190507888794,
+          0.505830705165863
+        ]
+      ],
+      "extent_change_m": 0.015546191421464073
+    },
+    "Jump:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 1.8763780929020868e-07,
+      "largest_objects": [
+        [
+          1.8763780929020868e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.6660004575896892e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          1.5346206794220052e-07,
+          "Tail · rolled water curl"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17596673965454102,
+          -0.14147667586803436,
+          0.08597145229578018
+        ],
+        [
+          0.17596668004989624,
+          0.31360703706741333,
+          0.5754247903823853
+        ]
+      ],
+      "extent_change_m": 0.08597138797225057
+    },
+    "Jump:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 2.863631323180016e-07,
+      "largest_objects": [
+        [
+          2.863631323180016e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.4541719767512404e-07,
+          "Tail · rolled water curl"
+        ],
+        [
+          2.337155819986947e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17910540103912354,
+          -0.15256230533123016,
+          0.03227784484624863
+        ],
+        [
+          0.17910540103912354,
+          0.31076282262802124,
+          0.527026355266571
+        ]
+      ],
+      "extent_change_m": 0.03227778052271901
+    },
+    "Jump:35": {
+      "import_frame": 34,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    },
+    "Attack:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Attack:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 2.461230224071187e-07,
+      "largest_objects": [
+        [
+          2.461230224071187e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.0981025272703846e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.6940857960889844e-07,
+          "Tail · rolled water curl"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17314349114894867,
+          -0.14033040404319763,
+          -5.844456296699718e-08
+        ],
+        [
+          0.1780790537595749,
+          0.31834444403648376,
+          0.4989261031150818
+        ]
+      ],
+      "extent_change_m": 0.016998112201690674
+    },
+    "Attack:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 2.4755667027420714e-07,
+      "largest_objects": [
+        [
+          2.4755667027420714e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          2.1126042781816068e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.9140888696256297e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.19548729062080383,
+          -0.18341751396656036,
+          -5.545874870449552e-08
+        ],
+        [
+          0.17907187342643738,
+          0.30825281143188477,
+          0.4840901792049408
+        ]
+      ],
+      "extent_change_m": 0.026088997721672058
+    },
+    "Attack:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 1.7916283923113951e-07,
+      "largest_objects": [
+        [
+          1.7916283923113951e-07,
+          "Tail · rolled water curl"
+        ],
+        [
+          1.6924465739975858e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.6726511375964037e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.1937156468629837,
+          -0.185051828622818,
+          -6.253473117112662e-08
+        ],
+        [
+          0.17860542237758636,
+          0.30093440413475037,
+          0.48743945360183716
+        ]
+      ],
+      "extent_change_m": 0.027723312377929688
+    },
+    "Attack:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31075167655944824,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0021536946296691895
+    },
+    "Hit:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    },
+    "Hit:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 2.417710618374258e-07,
+      "largest_objects": [
+        [
+          2.417710618374258e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.9314111909807252e-07,
+          "Tail · rolled water curl"
+        ],
+        [
+          1.8491854802960006e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.16342023015022278,
+          -0.13851334154605865,
+          -4.731466418661512e-08
+        ],
+        [
+          0.17110759019851685,
+          0.32039356231689453,
+          0.496918648481369
+        ]
+      ],
+      "extent_change_m": 0.01881517469882965
+    },
+    "Hit:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 1.564621925354004e-07,
+      "largest_objects": [
+        [
+          1.564621925354004e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.5359765370703826e-07,
+          "Flipper.Arm.R"
+        ],
+        [
+          1.523274733017388e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.16505534946918488,
+          -0.13867488503456116,
+          -3.627609856948766e-08
+        ],
+        [
+          0.17213964462280273,
+          0.3205947279930115,
+          0.49750298261642456
+        ]
+      ],
+      "extent_change_m": 0.01865363121032715
+    },
+    "Hit:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.8189184913808276e-07,
+          "Tail · rolled water curl"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.31061235070228577,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.002293020486831665
+    },
+    "Hit:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 2.154235829721074e-07,
+      "largest_objects": [
+        [
+          2.154235829721074e-07,
+          "Eye.Pigment.L"
+        ],
+        [
+          1.8585427596917725e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          1.5597359492858232e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.17807909846305847,
+          -0.1573285162448883,
+          -7.406340074567197e-08
+        ],
+        [
+          0.17807906866073608,
+          0.3118823766708374,
+          0.5000001192092896
+        ]
+      ],
+      "extent_change_m": 0.0010229945182800293
+    }
+  },
+  "checks": {
+    "metric": true,
+    "identity_root": true,
+    "source_height_ground": true,
+    "source_skin": true,
+    "IK_FK_Arm.L": true,
+    "IK_FK_Arm.R": true,
+    "IK_FK_Leg.L": true,
+    "IK_FK_Leg.R": true,
+    "independent_blink_L": true,
+    "independent_blink_R": true,
+    "independent_eye_motion_L": true,
+    "independent_eye_motion_R": true,
+    "dedicated_control_Jaw": true,
+    "dedicated_control_Tail.03": true,
+    "glb_deform_only": true,
+    "no_studio_or_control_nodes": true,
+    "embedded_maps": true,
+    "six_clips": true,
+    "eye_alpha_shell_tail_maps": true,
+    "GLB_raw_skin_indices_and_norms": true,
+    "glTF_forward_up": true,
+    "import_morph": true,
+    "import_height_ground": true,
+    "import_skin": true,
+    "hierarchy": true,
+    "mesh_names_preserved": true,
+    "import_materials": true,
+    "sole_origin": true,
+    "import_forward": true,
+    "neutral_geometry_matches": true,
+    "anim_geometry_Idle1": true,
+    "anim_geometry_Idle13": true,
+    "anim_geometry_Idle25": true,
+    "anim_geometry_Idle31": true,
+    "anim_geometry_Idle37": true,
+    "anim_geometry_Idle49": true,
+    "anim_geometry_Walk1": true,
+    "anim_geometry_Walk9": true,
+    "anim_geometry_Walk17": true,
+    "anim_geometry_Walk25": true,
+    "anim_geometry_Walk33": true,
+    "anim_geometry_Run1": true,
+    "anim_geometry_Run7": true,
+    "anim_geometry_Run13": true,
+    "anim_geometry_Run19": true,
+    "anim_geometry_Run25": true,
+    "anim_geometry_Jump1": true,
+    "anim_geometry_Jump9": true,
+    "anim_geometry_Jump18": true,
+    "anim_geometry_Jump26": true,
+    "anim_geometry_Jump35": true,
+    "anim_geometry_Attack1": true,
+    "anim_geometry_Attack8": true,
+    "anim_geometry_Attack15": true,
+    "anim_geometry_Attack22": true,
+    "anim_geometry_Attack29": true,
+    "anim_geometry_Hit1": true,
+    "anim_geometry_Hit7": true,
+    "anim_geometry_Hit13": true,
+    "anim_geometry_Hit19": true,
+    "anim_geometry_Hit25": true,
+    "hard_runtime_object_allowlist": true,
+    "import_rig_identity": true,
+    "materials_exact_names": true
+  },
+  "passed": true
+}

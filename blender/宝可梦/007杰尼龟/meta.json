@@ -1,0 +1,40 @@
+{
+  "dex": 7,
+  "name_zh": "杰尼龟",
+  "name_en": "Squirtle",
+  "form": "standard",
+  "type": [
+    "Water"
+  ],
+  "official_height_m": 0.5,
+  "official_weight_kg": 9.0,
+  "source": "model.blend",
+  "runtime": "exports/squirtle.glb",
+  "rig": "Creature.Rig",
+  "unit": "m",
+  "authoring_forward": "-Y",
+  "authoring_up": "+Z",
+  "gltf_forward": "+Z",
+  "gltf_up": "+Y",
+  "authoring_objects": 14,
+  "cage_quads": 5148,
+  "runtime_triangles": 40656,
+  "source_bones": 39,
+  "runtime_joints": 27,
+  "actions": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "embedded_images": [
+    "eye",
+    "plastron",
+    "carapace",
+    "tail"
+  ],
+  "runtime_validation_passed": true,
+  "engine_integration": false
+}

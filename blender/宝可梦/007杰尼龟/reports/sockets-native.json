@@ -1,0 +1,55 @@
+{
+  "frames": 196,
+  "pairs": {
+    "shell/arm-L": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "shell/arm-R": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "shell/leg-L": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "shell/leg-R": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "neck/shell": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "neck/head": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    },
+    "shell/tail": {
+      "touch_frames": 196,
+      "containment_frames": 0,
+      "separated_frames": 0,
+      "max_gap_m": 0.0,
+      "examples": []
+    }
+  },
+  "passed": true
+}

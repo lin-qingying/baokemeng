@@ -1,0 +1,50 @@
+{
+  "art": {
+    "silhouette_IoU": 0.7909,
+    "reference": "art.png",
+    "model_view": "art",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "home": {
+    "silhouette_IoU": 0.807,
+    "reference": "home.png",
+    "model_view": "home",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "pro-front": {
+    "silhouette_IoU": 0.773,
+    "reference": "pro-front.png",
+    "model_view": "pro-front",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "pro-side": {
+    "silhouette_IoU": 0.6918,
+    "reference": "pro-side.png",
+    "model_view": "pro-side",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "pro-back": {
+    "silhouette_IoU": 0.7834,
+    "reference": "pro-back.png",
+    "model_view": "pro-back",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "pro-quarter": {
+    "silhouette_IoU": 0.7892,
+    "reference": "pro-quarter.png",
+    "model_view": "pro-quarter",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "scale4": {
+    "silhouette_IoU": 0.6946,
+    "reference": "scale4.png",
+    "model_view": "bandai-side",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  },
+  "scale3": {
+    "silhouette_IoU": 0.8582,
+    "reference": "scale3.png",
+    "model_view": "figure-back",
+    "method": "same height / midpoint-X / bottom alignment, uniform scale only"
+  }
+}

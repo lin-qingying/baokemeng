@@ -1,0 +1,136 @@
+{
+  "embedded_png_rgba_check": {
+    "eye": {
+      "pixel_dimensions": [
+        256,
+        256
+      ],
+      "rgba_identical": true
+    },
+    "plastron": {
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "rgba_identical": true
+    },
+    "carapace": {
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "rgba_identical": true
+    },
+    "tail": {
+      "pixel_dimensions": [
+        512,
+        512
+      ],
+      "rgba_identical": true
+    }
+  },
+  "runtime_materials": {
+    "soft line": {
+      "base_image": null,
+      "base_rgba": [
+        0.06480326503515244,
+        0.25015828013420105,
+        0.3324515223503113,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "eye": {
+      "base_image": "eye",
+      "base_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alpha_mode": "BLEND"
+    },
+    "lid crease": {
+      "base_image": null,
+      "base_rgba": [
+        0.022173885256052017,
+        0.07818742096424103,
+        0.11697066575288773,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "water": {
+      "base_image": null,
+      "base_rgba": [
+        0.10224173218011856,
+        0.423267662525177,
+        0.6307571530342102,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "mouth": {
+      "base_image": null,
+      "base_rgba": [
+        0.12213877588510513,
+        0.0382043719291687,
+        0.06480326503515244,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "tongue": {
+      "base_image": null,
+      "base_rgba": [
+        0.48514994978904724,
+        0.15896083414554596,
+        0.2158605009317398,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "plastron": {
+      "base_image": "plastron",
+      "base_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "rim": {
+      "base_image": null,
+      "base_rgba": [
+        0.9301108717918396,
+        0.8631572127342224,
+        0.7529422044754028,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "carapace": {
+      "base_image": "carapace",
+      "base_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    },
+    "tail": {
+      "base_image": "tail",
+      "base_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alpha_mode": "OPAQUE"
+    }
+  },
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "art": "https://zukan.pokemon.co.jp/zukan-api/up/images/index/17388b7f608671656716ab509ee0fa05.png",
+  "home": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/7.png",
+  "xy-front": "https://play.pokemonshowdown.com/sprites/ani/squirtle.gif",
+  "xy-rear": "https://play.pokemonshowdown.com/sprites/ani-back/squirtle.gif",
+  "bandai2": "https://www.bandai.co.jp/candy/pokemonscaleworld/images/lineup/pokemon/007_2/mv/0_2.png",
+  "scale3": "https://www.bandai.co.jp/candy/pokemonscaleworld/images/lineup/pokemon/007/mv/0_3.png?4",
+  "pro": {
+    "video": "https://www.youtube.com/watch?v=nItfW0Nup7I",
+    "uploader": "Gym Leader Draven",
+    "hq1": "front",
+    "hq3": "quarter",
+    "storyboard_seconds": {
+      "8": "side",
+      "11": "back"
+    },
+    "storyboard_cell_px": [
+      160,
+      90
+    ]
+  },
+  "scale4": "https://www.bandai.co.jp/candy/pokemonscaleworld/images/lineup/pokemon/007/mv/0_4.png"
+}
