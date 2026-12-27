@@ -1,0 +1,71 @@
+{
+  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
+  "camera_specs_az_el": {
+    "front": [
+      0,
+      0
+    ],
+    "side": [
+      90,
+      0
+    ],
+    "rear": [
+      180,
+      0
+    ],
+    "three-quarter": [
+      45,
+      7
+    ],
+    "home-calibrated": [
+      0,
+      21
+    ],
+    "ref-pro-front": [
+      0,
+      -3
+    ],
+    "ref-pro-side": [
+      -90,
+      3
+    ],
+    "ref-pro-rear": [
+      180,
+      3
+    ],
+    "pro-calibrated-oblique": [
+      55,
+      10
+    ],
+    "ref-pro-top": [
+      0,
+      82
+    ],
+    "ref-bandai-1": [
+      49,
+      5
+    ],
+    "ref-bandai-2": [
+      83,
+      5
+    ],
+    "ref-bandai-3": [
+      180,
+      6
+    ],
+    "ref-go": [
+      -32,
+      20
+    ],
+    "ref-home": [
+      0,
+      17
+    ]
+  },
+  "orthographic_scale_m": 3.55,
+  "target": [
+    0,
+    0,
+    0.99
+  ]
+}

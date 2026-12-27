@@ -1,22 +1,56 @@
 {
-  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
-  "glb_sha256": "6a59c1d0295ae65a2bc8c8f7a6bf7c9ccb08dd7184916c509a60d78c2b238e17",
-  "checker_sha256": "7000e0274f6b1999b26af8aa8934509f98328f7e95c1aef8e79a96546ce0064b",
-  "method": "BVHTree overlap on evaluated triangle surfaces in world space; 6 leaves vs skull, torso, two ears, two eyes and four eyelid/line meshes, plus all six upper flower petals. Positive contacts to stalk and between each ear/skull intentionally expected. This detects surface crossings at integer and half-frame time samples, not a continuous collision proof for arbitrary poses.",
+  "source_blend_sha256": "a57c9eb0ebb13f43c85c3013c7b84da21ba2ac470d51258abc326560db344ac7",
+  "glb_sha256": "79fb20cda4bebe5b45fa7d54ef55423dac199fbcaa7fa49bc6403db70a23c995",
+  "checker_sha256": "12e5f877d19435d34259e7ef9122a8de601f4dd810ef32b3f2c8106ae887d34a",
+  "method": "BVHTree overlap on evaluated triangle surfaces in world space; 6 leaves vs skull, torso, two ears, two eyes and eight eyelid/line/crease meshes, plus all six upper flower petals. Also compares every adjacent and non-adjacent leaf pair and petal pair, excluding contact where at least one triangle centroid lies within the respective 0.33m stalk or 0.255m staminal attachment radius in the posed bone’s cross-sectional plane. Positive contacts to stalk and between each ear/skull intentionally expected. Also verifies that the mouth interior material triangles never cross the torso, and the tongue touches only the oral wall, not the exterior skull/torso. This detects surface crossings at integer and half-frame time samples, not a continuous collision proof for arbitrary poses.",
+  "checked_leaf_surfaces": [
+    "Bloom · Leaf.01",
+    "Bloom · Leaf.02",
+    "Bloom · Leaf.03",
+    "Bloom · Leaf.04",
+    "Bloom · Leaf.05",
+    "Bloom · Leaf.06"
+  ],
+  "checked_anatomy_and_upper_flower_surfaces": [
+    "Head · broad maxilla",
+    "Body · continuous shoulder hip and feet",
+    "Ear · pinna.L",
+    "Ear · pinna.R",
+    "Eye.Lid.L",
+    "Eye.Lid.R",
+    "Eye.Shadow.L",
+    "Eye.Shadow.R",
+    "Eye.Lower line.L",
+    "Eye.Lower line.R",
+    "Eye.Brow crease.L",
+    "Eye.Brow crease.R",
+    "Eye · iris and sclera.L",
+    "Eye · iris and sclera.R",
+    "Bloom · Petal.01",
+    "Bloom · Petal.02",
+    "Bloom · Petal.03",
+    "Bloom · Petal.04",
+    "Bloom · Petal.05",
+    "Bloom · Petal.06"
+  ],
+  "interplate_root_attachment_radii_m": {
+    "leaf": 0.33,
+    "petal": 0.255
+  },
   "blend": {
     "rest": {
       "leaf_anatomy_intersections": {},
       "leaf_stalk_contacts": {
-        "Bloom · Leaf.01": 494,
-        "Bloom · Leaf.02": 482,
-        "Bloom · Leaf.03": 482,
-        "Bloom · Leaf.04": 500,
-        "Bloom · Leaf.05": 482,
-        "Bloom · Leaf.06": 482
+        "Bloom · Leaf.01": 212,
+        "Bloom · Leaf.02": 208,
+        "Bloom · Leaf.03": 212,
+        "Bloom · Leaf.04": 216,
+        "Bloom · Leaf.05": 214,
+        "Bloom · Leaf.06": 208
       },
       "ear_skull_contacts": {
-        "Ear · pinna.L": 114,
-        "Ear · pinna.R": 114
+        "Ear · pinna.L": 136,
+        "Ear · pinna.R": 136
       }
     },
     "actions": {
@@ -25,48 +59,48 @@
         "midpoint_frames": 48,
         "samples": 97,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 478,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 206,
+        "min_ear_skull_triangle_pairs": 136
       },
       "Walk": {
         "integer_frames": 33,
         "midpoint_frames": 32,
         "samples": 65,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 136
       },
       "Run": {
         "integer_frames": 25,
         "midpoint_frames": 24,
         "samples": 49,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 112
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 135
       },
       "Jump": {
         "integer_frames": 33,
         "midpoint_frames": 32,
         "samples": 65,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 480,
-        "min_ear_skull_triangle_pairs": 112
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 134
       },
       "Attack": {
         "integer_frames": 27,
         "midpoint_frames": 26,
         "samples": 53,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 206,
+        "min_ear_skull_triangle_pairs": 135
       },
       "Hit": {
         "integer_frames": 23,
         "midpoint_frames": 22,
         "samples": 45,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 478,
-        "min_ear_skull_triangle_pairs": 111
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 134
       }
     },
     "fails": [],
@@ -76,16 +110,16 @@
     "rest": {
       "leaf_anatomy_intersections": {},
       "leaf_stalk_contacts": {
-        "Bloom · Leaf.01": 494,
-        "Bloom · Leaf.02": 482,
-        "Bloom · Leaf.03": 482,
-        "Bloom · Leaf.04": 500,
-        "Bloom · Leaf.05": 482,
-        "Bloom · Leaf.06": 482
+        "Bloom · Leaf.01": 212,
+        "Bloom · Leaf.02": 208,
+        "Bloom · Leaf.03": 212,
+        "Bloom · Leaf.04": 216,
+        "Bloom · Leaf.05": 214,
+        "Bloom · Leaf.06": 208
       },
       "ear_skull_contacts": {
-        "Ear · pinna.L": 114,
-        "Ear · pinna.R": 114
+        "Ear · pinna.L": 136,
+        "Ear · pinna.R": 136
       }
     },
     "actions": {
@@ -94,48 +128,48 @@
         "midpoint_frames": 48,
         "samples": 97,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 478,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 206,
+        "min_ear_skull_triangle_pairs": 136
       },
       "Walk": {
         "integer_frames": 33,
         "midpoint_frames": 32,
         "samples": 65,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 136
       },
       "Run": {
         "integer_frames": 25,
         "midpoint_frames": 24,
         "samples": 49,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 112
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 135
       },
       "Jump": {
         "integer_frames": 33,
         "midpoint_frames": 32,
         "samples": 65,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 480,
-        "min_ear_skull_triangle_pairs": 112
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 134
       },
       "Attack": {
         "integer_frames": 27,
         "midpoint_frames": 26,
         "samples": 53,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 476,
-        "min_ear_skull_triangle_pairs": 114
+        "min_leaf_stalk_triangle_pairs": 206,
+        "min_ear_skull_triangle_pairs": 135
       },
       "Hit": {
         "integer_frames": 23,
         "midpoint_frames": 22,
         "samples": 45,
         "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
-        "min_leaf_stalk_triangle_pairs": 478,
-        "min_ear_skull_triangle_pairs": 112
+        "min_leaf_stalk_triangle_pairs": 204,
+        "min_ear_skull_triangle_pairs": 134
       }
     },
     "fails": [],

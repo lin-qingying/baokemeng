@@ -1,0 +1,672 @@
+{
+  "method": "Whole-subject isotropic height alignment; common exact orthographic V1/V2 camera pairs. Visible color segmentation is image-space, not hidden anatomy or actual official dimensions. Y values measure from observed silhouette top.",
+  "comparisons": {
+    "home-front.png": {
+      "camera": "home-calibrated",
+      "V1_iou": 0.7776,
+      "V2_iou": 0.8289,
+      "reference": {
+        "alpha_bbox_px": [
+          34,
+          168,
+          476,
+          504
+        ],
+        "aspect": 1.3155,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0023,
+            0.2708,
+            1.0,
+            0.6369
+          ],
+          "petal": [
+            0.1403,
+            0.0,
+            0.8643,
+            0.3452
+          ],
+          "cyan": [
+            0.095,
+            0.4226,
+            0.905,
+            0.9851
+          ],
+          "bark": [
+            0.362,
+            0.1101,
+            0.6674,
+            0.5
+          ]
+        },
+        "leaf_width_over_model": 0.9977,
+        "petal_width_over_model": 0.724,
+        "cyan_width_over_model": 0.81,
+        "leaf_tip_y_over_height": 0.6369,
+        "leaf_upper_y_over_height": 0.2708,
+        "visible_bark_height_over_model": 0.3899
+      },
+      "V1": {
+        "alpha_bbox_px": [
+          71,
+          136,
+          589,
+          565
+        ],
+        "aspect": 1.2075,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2075,
+            1.0,
+            0.5291
+          ],
+          "petal": [
+            0.139,
+            0.0256,
+            0.8745,
+            0.3427
+          ],
+          "cyan": [
+            0.083,
+            0.4126,
+            0.917,
+            0.993
+          ],
+          "bark": [
+            0.3552,
+            0.1119,
+            0.6699,
+            0.345
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.7355,
+        "cyan_width_over_model": 0.834,
+        "leaf_tip_y_over_height": 0.5291,
+        "leaf_upper_y_over_height": 0.2075,
+        "visible_bark_height_over_model": 0.2331
+      },
+      "V2": {
+        "alpha_bbox_px": [
+          57,
+          134,
+          605,
+          569
+        ],
+        "aspect": 1.2598,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.246,
+            1.0,
+            0.5816
+          ],
+          "petal": [
+            0.1515,
+            0.0184,
+            0.8504,
+            0.3195
+          ],
+          "cyan": [
+            0.073,
+            0.3609,
+            0.9234,
+            0.977
+          ],
+          "bark": [
+            0.3303,
+            0.1103,
+            0.6679,
+            0.3448
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.6989,
+        "cyan_width_over_model": 0.8504,
+        "leaf_tip_y_over_height": 0.5816,
+        "leaf_upper_y_over_height": 0.246,
+        "visible_bark_height_over_model": 0.2345
+      },
+      "note": "公开 HOME 游戏渲染；同向正前、估计俯角21°。"
+    },
+    "art.png": {
+      "camera": "home-calibrated",
+      "V1_iou": 0.7631,
+      "V2_iou": 0.7978,
+      "reference": {
+        "alpha_bbox_px": [
+          22,
+          70,
+          453,
+          405
+        ],
+        "aspect": 1.2866,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0023,
+            0.2955,
+            0.993,
+            0.6
+          ],
+          "petal": [
+            0.1392,
+            0.0149,
+            0.8445,
+            0.4507
+          ],
+          "cyan": [
+            0.0974,
+            0.3045,
+            0.9049,
+            0.9761
+          ],
+          "bark": [
+            0.4176,
+            0.1104,
+            0.5754,
+            0.3881
+          ]
+        },
+        "leaf_width_over_model": 0.9907,
+        "petal_width_over_model": 0.7053,
+        "cyan_width_over_model": 0.8075,
+        "leaf_tip_y_over_height": 0.6,
+        "leaf_upper_y_over_height": 0.2955,
+        "visible_bark_height_over_model": 0.2777
+      },
+      "V1": {
+        "alpha_bbox_px": [
+          71,
+          136,
+          589,
+          565
+        ],
+        "aspect": 1.2075,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2075,
+            1.0,
+            0.5291
+          ],
+          "petal": [
+            0.139,
+            0.0256,
+            0.8745,
+            0.3427
+          ],
+          "cyan": [
+            0.083,
+            0.4126,
+            0.917,
+            0.993
+          ],
+          "bark": [
+            0.3552,
+            0.1119,
+            0.6699,
+            0.345
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.7355,
+        "cyan_width_over_model": 0.834,
+        "leaf_tip_y_over_height": 0.5291,
+        "leaf_upper_y_over_height": 0.2075,
+        "visible_bark_height_over_model": 0.2331
+      },
+      "V2": {
+        "alpha_bbox_px": [
+          57,
+          134,
+          605,
+          569
+        ],
+        "aspect": 1.2598,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.246,
+            1.0,
+            0.5816
+          ],
+          "petal": [
+            0.1515,
+            0.0184,
+            0.8504,
+            0.3195
+          ],
+          "cyan": [
+            0.073,
+            0.3609,
+            0.9234,
+            0.977
+          ],
+          "bark": [
+            0.3303,
+            0.1103,
+            0.6679,
+            0.3448
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.6989,
+        "cyan_width_over_model": 0.8504,
+        "leaf_tip_y_over_height": 0.5816,
+        "leaf_upper_y_over_height": 0.246,
+        "visible_bark_height_over_model": 0.2345
+      },
+      "note": "官方图鉴立绘；画稿不是相机标定截图。"
+    },
+    "scale-1.png": {
+      "camera": "ref-bandai-1",
+      "V1_iou": 0.7105,
+      "V2_iou": 0.6921,
+      "reference": {
+        "alpha_bbox_px": [
+          0,
+          0,
+          633,
+          510
+        ],
+        "aspect": 1.2412,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2608,
+            0.9874,
+            0.4235
+          ],
+          "petal": [
+            0.1596,
+            0.0078,
+            0.9368,
+            0.451
+          ],
+          "cyan": [
+            0.06,
+            0.351,
+            0.9984,
+            0.9941
+          ],
+          "bark": [
+            0.3507,
+            0.1118,
+            0.6319,
+            0.402
+          ]
+        },
+        "leaf_width_over_model": 0.9874,
+        "petal_width_over_model": 0.7772,
+        "cyan_width_over_model": 0.9384,
+        "leaf_tip_y_over_height": 0.4235,
+        "leaf_upper_y_over_height": 0.2608,
+        "visible_bark_height_over_model": 0.2902
+      },
+      "V1": {
+        "alpha_bbox_px": [
+          65,
+          142,
+          626,
+          533
+        ],
+        "aspect": 1.4348,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2558,
+            1.0,
+            0.4527
+          ],
+          "petal": [
+            0.1159,
+            0.0588,
+            0.8378,
+            0.4501
+          ],
+          "cyan": [
+            0.0517,
+            0.3632,
+            0.9501,
+            0.9974
+          ],
+          "bark": [
+            0.3654,
+            0.1279,
+            0.6649,
+            0.312
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.7219,
+        "cyan_width_over_model": 0.8984,
+        "leaf_tip_y_over_height": 0.4527,
+        "leaf_upper_y_over_height": 0.2558,
+        "visible_bark_height_over_model": 0.1841
+      },
+      "V2": {
+        "alpha_bbox_px": [
+          63,
+          141,
+          610,
+          531
+        ],
+        "aspect": 1.4026,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.1154,
+            1.0,
+            0.5513
+          ],
+          "petal": [
+            0.1463,
+            0.0462,
+            0.8702,
+            0.4513
+          ],
+          "cyan": [
+            0.0567,
+            0.4205,
+            0.9909,
+            1.0
+          ],
+          "bark": [
+            0.4406,
+            0.1103,
+            0.6069,
+            0.4897
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.7239,
+        "cyan_width_over_model": 0.9342,
+        "leaf_tip_y_over_height": 0.5513,
+        "leaf_upper_y_over_height": 0.1154,
+        "visible_bark_height_over_model": 0.3794
+      },
+      "note": "Bandai 官方授权商品约49°；补足局部，不冒称游戏原图。"
+    },
+    "scale-2.png": {
+      "camera": "ref-bandai-2",
+      "V1_iou": 0.7062,
+      "V2_iou": 0.6849,
+      "reference": {
+        "alpha_bbox_px": [
+          0,
+          0,
+          700,
+          507
+        ],
+        "aspect": 1.3807,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0014,
+            0.2604,
+            1.0,
+            0.4359
+          ],
+          "petal": [
+            0.2029,
+            0.0158,
+            0.8914,
+            0.4517
+          ],
+          "cyan": [
+            0.05,
+            0.3393,
+            0.9171,
+            0.998
+          ],
+          "bark": [
+            0.4029,
+            0.1105,
+            0.6114,
+            0.4043
+          ]
+        },
+        "leaf_width_over_model": 0.9986,
+        "petal_width_over_model": 0.6885,
+        "cyan_width_over_model": 0.8671,
+        "leaf_tip_y_over_height": 0.4359,
+        "leaf_upper_y_over_height": 0.2604,
+        "visible_bark_height_over_model": 0.2938
+      },
+      "V1": {
+        "alpha_bbox_px": [
+          71,
+          142,
+          570,
+          529
+        ],
+        "aspect": 1.2894,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.1182,
+            0.1163,
+            1.0,
+            0.491
+          ],
+          "petal": [
+            0.1984,
+            0.0543,
+            0.9238,
+            0.4522
+          ],
+          "cyan": [
+            0.0,
+            0.3979,
+            0.9679,
+            1.0
+          ],
+          "bark": [
+            0.4309,
+            0.1395,
+            0.6593,
+            0.3307
+          ]
+        },
+        "leaf_width_over_model": 0.8818,
+        "petal_width_over_model": 0.7254,
+        "cyan_width_over_model": 0.9679,
+        "leaf_tip_y_over_height": 0.491,
+        "leaf_upper_y_over_height": 0.1163,
+        "visible_bark_height_over_model": 0.1912
+      },
+      "V2": {
+        "alpha_bbox_px": [
+          77,
+          142,
+          585,
+          528
+        ],
+        "aspect": 1.3161,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0374,
+            0.0699,
+            1.0,
+            0.5622
+          ],
+          "petal": [
+            0.189,
+            0.0415,
+            0.9193,
+            0.272
+          ],
+          "cyan": [
+            0.002,
+            0.3886,
+            0.935,
+            1.0
+          ],
+          "bark": [
+            0.4134,
+            0.1114,
+            0.6398,
+            0.4534
+          ]
+        },
+        "leaf_width_over_model": 0.9626,
+        "petal_width_over_model": 0.7303,
+        "cyan_width_over_model": 0.933,
+        "leaf_tip_y_over_height": 0.5622,
+        "leaf_upper_y_over_height": 0.0699,
+        "visible_bark_height_over_model": 0.342
+      },
+      "note": "同组商品约83°；口姿与静止模型有差异。"
+    },
+    "scale-3.png": {
+      "camera": "ref-bandai-3",
+      "V1_iou": 0.7753,
+      "V2_iou": 0.7531,
+      "reference": {
+        "alpha_bbox_px": [
+          0,
+          0,
+          700,
+          481
+        ],
+        "aspect": 1.4553,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0014,
+            0.2765,
+            0.9986,
+            0.4844
+          ],
+          "petal": [
+            0.1457,
+            0.0333,
+            0.8586,
+            0.2703
+          ],
+          "cyan": [
+            0.1471,
+            0.4137,
+            0.8643,
+            1.0
+          ],
+          "bark": [
+            0.4271,
+            0.1227,
+            0.5771,
+            0.3493
+          ]
+        },
+        "leaf_width_over_model": 0.9972,
+        "petal_width_over_model": 0.7129,
+        "cyan_width_over_model": 0.7172,
+        "leaf_tip_y_over_height": 0.4844,
+        "leaf_upper_y_over_height": 0.2765,
+        "visible_bark_height_over_model": 0.2266
+      },
+      "V1": {
+        "alpha_bbox_px": [
+          71,
+          144,
+          589,
+          530
+        ],
+        "aspect": 1.342,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2487,
+            1.0,
+            0.5181
+          ],
+          "petal": [
+            0.1255,
+            0.044,
+            0.861,
+            0.3394
+          ],
+          "cyan": [
+            0.083,
+            0.4352,
+            0.917,
+            1.0
+          ],
+          "bark": [
+            0.3456,
+            0.1114,
+            0.6718,
+            0.3756
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.7355,
+        "cyan_width_over_model": 0.834,
+        "leaf_tip_y_over_height": 0.5181,
+        "leaf_upper_y_over_height": 0.2487,
+        "visible_bark_height_over_model": 0.2642
+      },
+      "V2": {
+        "alpha_bbox_px": [
+          55,
+          144,
+          603,
+          529
+        ],
+        "aspect": 1.4234,
+        "visible_projected_color_bounds_normalized": {
+          "leaf": [
+            0.0,
+            0.2935,
+            1.0,
+            0.5636
+          ],
+          "petal": [
+            0.1496,
+            0.0312,
+            0.8485,
+            0.3143
+          ],
+          "cyan": [
+            0.0748,
+            0.4364,
+            0.9288,
+            1.0
+          ],
+          "bark": [
+            0.3376,
+            0.1117,
+            0.6533,
+            0.4
+          ]
+        },
+        "leaf_width_over_model": 1.0,
+        "petal_width_over_model": 0.6989,
+        "cyan_width_over_model": 0.854,
+        "leaf_tip_y_over_height": 0.5636,
+        "leaf_upper_y_over_height": 0.2935,
+        "visible_bark_height_over_model": 0.2883
+      },
+      "note": "同组商品约180°；关注后躯体积与叶片根部。"
+    }
+  },
+  "pro_manual_landmarks_px": {
+    "frame003 front": {
+      "total_height": 55,
+      "leaf_width": 77,
+      "flower_width": 62,
+      "body_width": 60
+    },
+    "frame017 side": {
+      "total_height": 55,
+      "leaf_width": 90,
+      "flower_width": 60,
+      "body_width": 80
+    },
+    "frame024 rear": {
+      "total_height": 56,
+      "leaf_width": 90,
+      "flower_width": 62,
+      "body_width": 72
+    },
+    "method": "Approximate manual landmarks ±2 px on original 160×90 storyboard. Camera angle estimates, no alpha segmentation of JPEG background. These serve as constraints, not numerical ground truth."
+  },
+  "previous_review_R10_home_iou": 0.8364
+}

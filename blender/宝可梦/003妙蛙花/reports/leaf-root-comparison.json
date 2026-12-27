@@ -1,0 +1,29 @@
+{
+  "previous_R12": {
+    "source_blend_sha256": "6d2ca610ea7ffede4cb5f10eaa2403c5686ec3bed104577b1f89eb2d343de0e1",
+    "intersections": {
+      "Bloom · Leaf.01 <> Bloom · Leaf.02 outside attachment": 246,
+      "Bloom · Leaf.01 <> Bloom · Leaf.03 outside attachment": 17,
+      "Bloom · Leaf.01 <> Bloom · Leaf.05 outside attachment": 21,
+      "Bloom · Leaf.01 <> Bloom · Leaf.06 outside attachment": 214,
+      "Bloom · Leaf.02 <> Bloom · Leaf.03 outside attachment": 227,
+      "Bloom · Leaf.02 <> Bloom · Leaf.04 outside attachment": 15,
+      "Bloom · Leaf.02 <> Bloom · Leaf.06 outside attachment": 23,
+      "Bloom · Leaf.03 <> Bloom · Leaf.04 outside attachment": 347,
+      "Bloom · Leaf.03 <> Bloom · Leaf.05 outside attachment": 29,
+      "Bloom · Leaf.04 <> Bloom · Leaf.05 outside attachment": 358,
+      "Bloom · Leaf.04 <> Bloom · Leaf.06 outside attachment": 14,
+      "Bloom · Leaf.05 <> Bloom · Leaf.06 outside attachment": 252
+    },
+    "leaf_leaf_pairs_outside_radius": 1763,
+    "petal_petal_pairs_outside_radius": 0
+  },
+  "current": {
+    "source_blend_sha256": "a57c9eb0ebb13f43c85c3013c7b84da21ba2ac470d51258abc326560db344ac7",
+    "intersections": {},
+    "leaf_leaf_pairs_outside_radius": 0,
+    "petal_petal_pairs_outside_radius": 0
+  },
+  "method": "One neutral evaluated source sample each; same checker, both leaf triangle centroids outside .33m stalk-bone cross-sectional radius, .255m petal radius.",
+  "checker_sha256": "12e5f877d19435d34259e7ef9122a8de601f4dd810ef32b3f2c8106ae887d34a"
+}

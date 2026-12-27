@@ -1,11 +1,11 @@
 {
-  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
-  "glb_sha256": "6a59c1d0295ae65a2bc8c8f7a6bf7c9ccb08dd7184916c509a60d78c2b238e17",
-  "checker_sha256": "0a18fe2b3ebbdffa0ee5c2bb031a475a9aaa0f7fafb6b7d191daf397ed6da78d",
-  "triangles": 113524,
-  "runtime_vertices_including_UV_splits": 57089,
+  "source_blend_sha256": "a57c9eb0ebb13f43c85c3013c7b84da21ba2ac470d51258abc326560db344ac7",
+  "glb_sha256": "79fb20cda4bebe5b45fa7d54ef55423dac199fbcaa7fa49bc6403db70a23c995",
+  "checker_sha256": "acb4e04b8d93c981443f8c52aa5d1fb31a94388c953da86bbf2f5590a6fcf949",
+  "triangles": 163172,
+  "runtime_vertices_including_UV_splits": 82077,
   "runtime_bones": 51,
-  "runtime_meshes": 70,
+  "runtime_meshes": 76,
   "packed_images": [
     "leaf",
     "petal",
@@ -22,6 +22,7 @@
     "003 · Ivory",
     "003 · Inner ear",
     "003 · Eye",
+    "003 · Ocular skin crease",
     "003 · Mouth and nostril shadow",
     "003 · Gums",
     "003 · Tongue",
@@ -37,256 +38,1186 @@
   ],
   "rest_extent_blender_m": [
     [
-      -1.3930026292800903,
-      -1.3979382514953613,
-      -2.845117705874145e-07
+      -1.4685909748077393,
+      -1.361757516860962,
+      -1.1752816675425493e-07
     ],
     [
-      1.39311945438385,
-      1.3022302389144897,
-      2.0
+      1.4782856702804565,
+      1.3785929679870605,
+      2.000000238418579
     ]
   ],
   "total_height_m": 2.000000238418579,
-  "floor_z_m": -2.845117705874145e-07,
+  "floor_z_m": -1.1752816675425493e-07,
   "raw_gltf_axis_measurement": {
-    "nostril_min_Z": 1.3741350173950195,
-    "rump_max_Z": -1.1200909614562988,
-    "crown_min_Y": 1.746453881263733,
-    "claw_max_Y": 0.09549891203641891
+    "nostril_min_Z": 1.3448981046676636,
+    "rump_max_Z": -1.1115336418151855,
+    "crown_min_Y": 1.777490496635437,
+    "claw_max_Y": 0.13372698426246643
   },
-  "imported_skin_vertices_checked": 57089,
+  "imported_skin_vertices_checked": 82077,
   "weight_error_count": 0,
   "max_influences": 4,
   "rest_distance": {
-    "max_m": 1.491171497036703e-05,
+    "max_m": 1.4322024071589112e-05,
     "mesh": "Body · continuous shoulder hip and feet"
   },
   "pose_distance_per_frame": {
     "Idle": [
       {
-        "max_m": 1.3019770221944782e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 1.1980384897469776e-06,
+        "mesh": "Bloom · Leaf.04",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 1.519021225249162e-05
+        "max_visual_displacement_from_rest_m": 1.4120138075668365e-05
       },
       {
-        "max_m": 1.937380147865042e-06,
+        "max_m": 1.4745374983249349e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.0021734079346060753
+      },
+      {
+        "max_m": 1.451467937840789e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.00767033314332366
+      },
+      {
+        "max_m": 1.2013699688395718e-06,
+        "mesh": "Eye.Lower line.L",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.0149617251008749
+      },
+      {
+        "max_m": 1.4453357835009228e-06,
+        "mesh": "Eye.Lower line.R",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.02251690812408924
+      },
+      {
+        "max_m": 1.4745374983249349e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 6,
+        "max_visual_displacement_from_rest_m": 0.029108917340636253
+      },
+      {
+        "max_m": 1.56256282934919e-06,
+        "mesh": "Eye.Lower line.R",
+        "frame": 7,
+        "max_visual_displacement_from_rest_m": 0.034727878868579865
+      },
+      {
+        "max_m": 1.6115315020215348e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 8,
+        "max_visual_displacement_from_rest_m": 0.03984076529741287
+      },
+      {
+        "max_m": 1.9212684492231347e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 9,
+        "max_visual_displacement_from_rest_m": 0.045042768120765686
+      },
+      {
+        "max_m": 2.3769102881487925e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.050198011100292206
+      },
+      {
+        "max_m": 2.929973334175884e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.07455290108919144
+      },
+      {
+        "max_m": 3.473171545920195e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 12,
-        "max_visual_displacement_from_rest_m": 0.1139681488275528
+        "max_visual_displacement_from_rest_m": 0.11536786705255508
       },
       {
-        "max_m": 2.2071833427617094e-06,
+        "max_m": 3.871212811645819e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 13,
-        "max_visual_displacement_from_rest_m": 0.13295939564704895
+        "max_visual_displacement_from_rest_m": 0.13454504311084747
       },
       {
-        "max_m": 4.252402050042292e-06,
+        "max_m": 4.471298325370299e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 14,
+        "max_visual_displacement_from_rest_m": 0.11858846992254257
+      },
+      {
+        "max_m": 5.070579845778411e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.08089820295572281
+      },
+      {
+        "max_m": 5.619318471872248e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 16,
+        "max_visual_displacement_from_rest_m": 0.07180672138929367
+      },
+      {
+        "max_m": 5.909237188461702e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 17,
+        "max_visual_displacement_from_rest_m": 0.073264479637146
+      },
+      {
+        "max_m": 6.349542672978714e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 0.07415220886468887
+      },
+      {
+        "max_m": 6.7866171775676776e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 19,
+        "max_visual_displacement_from_rest_m": 0.07425864785909653
+      },
+      {
+        "max_m": 7.174728125391994e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 20,
+        "max_visual_displacement_from_rest_m": 0.07332507520914078
+      },
+      {
+        "max_m": 7.404423740808852e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 0.07110200077295303
+      },
+      {
+        "max_m": 7.61940646043513e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 0.06757573038339615
+      },
+      {
+        "max_m": 7.944890967337415e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 23,
+        "max_visual_displacement_from_rest_m": 0.06370135396718979
+      },
+      {
+        "max_m": 8.047462870308664e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 24,
-        "max_visual_displacement_from_rest_m": 0.05948507785797119
+        "max_visual_displacement_from_rest_m": 0.06049749627709389
       },
       {
-        "max_m": 2.211454784628586e-06,
+        "max_m": 7.950227882247418e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 25,
+        "max_visual_displacement_from_rest_m": 0.05887945741415024
+      },
+      {
+        "max_m": 8.047462870308664e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 26,
+        "max_visual_displacement_from_rest_m": 0.060118213295936584
+      },
+      {
+        "max_m": 7.944890967337415e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 27,
+        "max_visual_displacement_from_rest_m": 0.06390780955553055
+      },
+      {
+        "max_m": 7.61940646043513e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 28,
+        "max_visual_displacement_from_rest_m": 0.06880632787942886
+      },
+      {
+        "max_m": 7.404423740808852e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 29,
+        "max_visual_displacement_from_rest_m": 0.07330121099948883
+      },
+      {
+        "max_m": 7.174728125391994e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 30,
+        "max_visual_displacement_from_rest_m": 0.0761592835187912
+      },
+      {
+        "max_m": 6.7866171775676776e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 31,
+        "max_visual_displacement_from_rest_m": 0.07740533351898193
+      },
+      {
+        "max_m": 6.349542672978714e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 32,
+        "max_visual_displacement_from_rest_m": 0.07742797583341599
+      },
+      {
+        "max_m": 5.909237188461702e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 33,
+        "max_visual_displacement_from_rest_m": 0.07659687846899033
+      },
+      {
+        "max_m": 5.619318471872248e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 34,
+        "max_visual_displacement_from_rest_m": 0.07523121684789658
+      },
+      {
+        "max_m": 5.070579845778411e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 35,
+        "max_visual_displacement_from_rest_m": 0.07330508530139923
+      },
+      {
+        "max_m": 4.471298325370299e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 36,
+        "max_visual_displacement_from_rest_m": 0.07072263211011887
+      },
+      {
+        "max_m": 3.871212811645819e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 37,
-        "max_visual_displacement_from_rest_m": 0.06998509168624878
+        "max_visual_displacement_from_rest_m": 0.06763031333684921
       },
       {
-        "max_m": 1.3019770221944782e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 3.473171545920195e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 38,
+        "max_visual_displacement_from_rest_m": 0.06413278728723526
+      },
+      {
+        "max_m": 2.929973334175884e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 39,
+        "max_visual_displacement_from_rest_m": 0.05992818996310234
+      },
+      {
+        "max_m": 2.3769102881487925e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 40,
+        "max_visual_displacement_from_rest_m": 0.0552271343767643
+      },
+      {
+        "max_m": 1.9212684492231347e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 41,
+        "max_visual_displacement_from_rest_m": 0.05023666471242905
+      },
+      {
+        "max_m": 1.6115315020215348e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 42,
+        "max_visual_displacement_from_rest_m": 0.04507468268275261
+      },
+      {
+        "max_m": 1.1980384897469776e-06,
+        "mesh": "Bloom · Leaf.05",
+        "frame": 43,
+        "max_visual_displacement_from_rest_m": 0.03948526456952095
+      },
+      {
+        "max_m": 1.3328003660717513e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 44,
+        "max_visual_displacement_from_rest_m": 0.03311828896403313
+      },
+      {
+        "max_m": 1.3953092548035784e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 45,
+        "max_visual_displacement_from_rest_m": 0.02563377097249031
+      },
+      {
+        "max_m": 1.359195039185579e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 46,
+        "max_visual_displacement_from_rest_m": 0.01703963801264763
+      },
+      {
+        "max_m": 1.244581540049694e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 47,
+        "max_visual_displacement_from_rest_m": 0.00875150877982378
+      },
+      {
+        "max_m": 1.4745374983249349e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 48,
+        "max_visual_displacement_from_rest_m": 0.002482630545273423
+      },
+      {
+        "max_m": 1.1980384897469776e-06,
+        "mesh": "Bloom · Leaf.04",
         "frame": 49,
-        "max_visual_displacement_from_rest_m": 1.519021225249162e-05
+        "max_visual_displacement_from_rest_m": 1.4120138075668365e-05
       }
     ],
     "Walk": [
       {
-        "max_m": 1.242024063685676e-05,
+        "max_m": 2.2050995539757423e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 0.090041384100914
+        "max_visual_displacement_from_rest_m": 0.09826134145259857
       },
       {
-        "max_m": 3.0959967261878774e-05,
+        "max_m": 2.0086259610252455e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.09439324587583542
+      },
+      {
+        "max_m": 2.0369881895021535e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.0926758274435997
+      },
+      {
+        "max_m": 2.1188361642998643e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.10180472582578659
+      },
+      {
+        "max_m": 2.19417161133606e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.11299429833889008
+      },
+      {
+        "max_m": 2.956708885903936e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 6,
+        "max_visual_displacement_from_rest_m": 0.12342049926519394
+      },
+      {
+        "max_m": 3.8801386835984886e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 7,
+        "max_visual_displacement_from_rest_m": 0.13372142612934113
+      },
+      {
+        "max_m": 4.661395723815076e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 8,
-        "max_visual_displacement_from_rest_m": 0.15714819729328156
+        "max_visual_displacement_from_rest_m": 0.14334121346473694
       },
       {
-        "max_m": 3.167090471833944e-05,
+        "max_m": 5.0339396693743765e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 9,
-        "max_visual_displacement_from_rest_m": 0.16536493599414825
+        "max_visual_displacement_from_rest_m": 0.14825797080993652
       },
       {
-        "max_m": 7.679362170165405e-06,
+        "max_m": 4.863494177698158e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.14456228911876678
+      },
+      {
+        "max_m": 4.416929368744604e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.13525420427322388
+      },
+      {
+        "max_m": 3.798480975092389e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 12,
+        "max_visual_displacement_from_rest_m": 0.12319165468215942
+      },
+      {
+        "max_m": 3.0578226869693026e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 13,
+        "max_visual_displacement_from_rest_m": 0.11043176054954529
+      },
+      {
+        "max_m": 2.8685195502475835e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 14,
+        "max_visual_displacement_from_rest_m": 0.09852363914251328
+      },
+      {
+        "max_m": 2.797141314658802e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.09591786563396454
+      },
+      {
+        "max_m": 2.489862345100846e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 16,
-        "max_visual_displacement_from_rest_m": 0.09242486208677292
+        "max_visual_displacement_from_rest_m": 0.09832652658224106
       },
       {
-        "max_m": 3.167292379657738e-05,
+        "max_m": 2.199913615186233e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 17,
+        "max_visual_displacement_from_rest_m": 0.09826122969388962
+      },
+      {
+        "max_m": 2.046030931524001e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 0.09609478712081909
+      },
+      {
+        "max_m": 2.156659320462495e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 19,
+        "max_visual_displacement_from_rest_m": 0.09717468917369843
+      },
+      {
+        "max_m": 2.1188361642998643e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 20,
+        "max_visual_displacement_from_rest_m": 0.10180458426475525
+      },
+      {
+        "max_m": 2.150994805560913e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 0.11113516986370087
+      },
+      {
+        "max_m": 2.95553109026514e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 0.12342053651809692
+      },
+      {
+        "max_m": 3.903103061020374e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 23,
+        "max_visual_displacement_from_rest_m": 0.1345614641904831
+      },
+      {
+        "max_m": 4.668082692660391e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 24,
+        "max_visual_displacement_from_rest_m": 0.14376488327980042
+      },
+      {
+        "max_m": 5.021499237045646e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 25,
-        "max_visual_displacement_from_rest_m": 0.1653648465871811
+        "max_visual_displacement_from_rest_m": 0.14825811982154846
       },
       {
-        "max_m": 1.242024063685676e-05,
+        "max_m": 4.8449961468577385e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 26,
+        "max_visual_displacement_from_rest_m": 0.14413218200206757
+      },
+      {
+        "max_m": 4.3737829400924966e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 27,
+        "max_visual_displacement_from_rest_m": 0.1344127207994461
+      },
+      {
+        "max_m": 3.780955375987105e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 28,
+        "max_visual_displacement_from_rest_m": 0.12319161742925644
+      },
+      {
+        "max_m": 3.100639150943607e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 29,
+        "max_visual_displacement_from_rest_m": 0.11232013255357742
+      },
+      {
+        "max_m": 2.8631393433897756e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 30,
+        "max_visual_displacement_from_rest_m": 0.09852372854948044
+      },
+      {
+        "max_m": 2.601638698251918e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 31,
+        "max_visual_displacement_from_rest_m": 0.09292043745517731
+      },
+      {
+        "max_m": 2.188375401601661e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 32,
+        "max_visual_displacement_from_rest_m": 0.09567201882600784
+      },
+      {
+        "max_m": 2.2050995539757423e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 33,
-        "max_visual_displacement_from_rest_m": 0.09004134684801102
+        "max_visual_displacement_from_rest_m": 0.0982612818479538
       }
     ],
     "Run": [
       {
-        "max_m": 5.071525265520904e-06,
+        "max_m": 2.6643008823157288e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 0.1427982747554779
+        "max_visual_displacement_from_rest_m": 0.13703154027462006
       },
       {
-        "max_m": 2.933644827862736e-05,
+        "max_m": 1.9714096197276376e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.1298404335975647
+      },
+      {
+        "max_m": 2.582814522611443e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.13848209381103516
+      },
+      {
+        "max_m": 4.4324940972728655e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.1601407825946808
+      },
+      {
+        "max_m": 6.63500395603478e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.18366223573684692
+      },
+      {
+        "max_m": 7.627349987160414e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 6,
-        "max_visual_displacement_from_rest_m": 0.2487657517194748
+        "max_visual_displacement_from_rest_m": 0.2370917797088623
       },
       {
-        "max_m": 3.310605097794905e-05,
+        "max_m": 7.334396650549024e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 7,
-        "max_visual_displacement_from_rest_m": 0.25985854864120483
+        "max_visual_displacement_from_rest_m": 0.2464001625776291
       },
       {
-        "max_m": 1.3649384527525399e-05,
+        "max_m": 6.66926134726964e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 8,
+        "max_visual_displacement_from_rest_m": 0.23706215620040894
+      },
+      {
+        "max_m": 4.568617441691458e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 9,
+        "max_visual_displacement_from_rest_m": 0.19979092478752136
+      },
+      {
+        "max_m": 3.2040643418440595e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.1763056516647339
+      },
+      {
+        "max_m": 2.0344230506452732e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.1329072266817093
+      },
+      {
+        "max_m": 2.3675316697335802e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 12,
-        "max_visual_displacement_from_rest_m": 0.14121785759925842
+        "max_visual_displacement_from_rest_m": 0.11864694952964783
       },
       {
-        "max_m": 1.444232384528732e-05,
+        "max_m": 2.4973520339699462e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 13,
+        "max_visual_displacement_from_rest_m": 0.10864238440990448
+      },
+      {
+        "max_m": 2.6463521862751804e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 14,
+        "max_visual_displacement_from_rest_m": 0.11198324710130692
+      },
+      {
+        "max_m": 2.4381504772463813e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.13128136098384857
+      },
+      {
+        "max_m": 2.3379086997010745e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 16,
+        "max_visual_displacement_from_rest_m": 0.15584434568881989
+      },
+      {
+        "max_m": 2.8324202503426932e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 17,
+        "max_visual_displacement_from_rest_m": 0.1738452911376953
+      },
+      {
+        "max_m": 3.207995541743003e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 0.17995142936706543
+      },
+      {
+        "max_m": 3.199927959940396e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 19,
-        "max_visual_displacement_from_rest_m": 0.20234431326389313
+        "max_visual_displacement_from_rest_m": 0.18427535891532898
       },
       {
-        "max_m": 5.071525265520904e-06,
+        "max_m": 3.075508720939979e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 20,
+        "max_visual_displacement_from_rest_m": 0.17698347568511963
+      },
+      {
+        "max_m": 3.6153105611447245e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 0.17559929192066193
+      },
+      {
+        "max_m": 4.1708604840096086e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 0.1565159410238266
+      },
+      {
+        "max_m": 4.30301770393271e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 23,
+        "max_visual_displacement_from_rest_m": 0.1267688125371933
+      },
+      {
+        "max_m": 3.436191036598757e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 24,
+        "max_visual_displacement_from_rest_m": 0.12909716367721558
+      },
+      {
+        "max_m": 2.6643008823157288e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 25,
-        "max_visual_displacement_from_rest_m": 0.1427982747554779
+        "max_visual_displacement_from_rest_m": 0.13703158497810364
       }
     ],
     "Jump": [
       {
-        "max_m": 1.836413161981909e-06,
+        "max_m": 3.618260052462574e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 0.017832456156611443
+        "max_visual_displacement_from_rest_m": 0.017867665737867355
       },
       {
-        "max_m": 2.0819414203288034e-05,
+        "max_m": 6.436414423660608e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.0324917770922184
+      },
+      {
+        "max_m": 1.348838304693345e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.06708674877882004
+      },
+      {
+        "max_m": 2.142314588127192e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.10817138850688934
+      },
+      {
+        "max_m": 2.81655702565331e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.1436154842376709
+      },
+      {
+        "max_m": 3.2009033020585775e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 6,
+        "max_visual_displacement_from_rest_m": 0.16288398206233978
+      },
+      {
+        "max_m": 3.219119753339328e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 7,
+        "max_visual_displacement_from_rest_m": 0.14033572375774384
+      },
+      {
+        "max_m": 3.273868787800893e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 8,
-        "max_visual_displacement_from_rest_m": 0.14151930809020996
+        "max_visual_displacement_from_rest_m": 0.14243775606155396
       },
       {
-        "max_m": 2.6423780582263134e-05,
+        "max_m": 3.285897764726542e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 9,
+        "max_visual_displacement_from_rest_m": 0.22829391062259674
+      },
+      {
+        "max_m": 3.334990469738841e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.3181484341621399
+      },
+      {
+        "max_m": 3.429966454859823e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.3933238983154297
+      },
+      {
+        "max_m": 3.57127828465309e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 12,
+        "max_visual_displacement_from_rest_m": 0.45309123396873474
+      },
+      {
+        "max_m": 3.827184627880342e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 13,
+        "max_visual_displacement_from_rest_m": 0.49758750200271606
+      },
+      {
+        "max_m": 4.055595854879357e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 14,
+        "max_visual_displacement_from_rest_m": 0.5292868614196777
+      },
+      {
+        "max_m": 4.2430638131918386e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.5454113483428955
+      },
+      {
+        "max_m": 4.333368269726634e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 16,
-        "max_visual_displacement_from_rest_m": 0.5576090216636658
+        "max_visual_displacement_from_rest_m": 0.5476863384246826
       },
       {
-        "max_m": 2.6534315111348405e-05,
+        "max_m": 4.4150950998300686e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 17,
-        "max_visual_displacement_from_rest_m": 0.5564848780632019
+        "max_visual_displacement_from_rest_m": 0.5537718534469604
       },
       {
-        "max_m": 1.974805854842998e-05,
+        "max_m": 4.381683174869977e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 0.5644340515136719
+      },
+      {
+        "max_m": 4.233746949466877e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 19,
+        "max_visual_displacement_from_rest_m": 0.5739704966545105
+      },
+      {
+        "max_m": 4.04689199058339e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 20,
+        "max_visual_displacement_from_rest_m": 0.5688981413841248
+      },
+      {
+        "max_m": 3.8161590055096895e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 0.5474816560745239
+      },
+      {
+        "max_m": 3.49104157066904e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 0.5131155848503113
+      },
+      {
+        "max_m": 3.2962230761768296e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 23,
+        "max_visual_displacement_from_rest_m": 0.46117937564849854
+      },
+      {
+        "max_m": 3.1952204153640196e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 24,
+        "max_visual_displacement_from_rest_m": 0.38967636227607727
+      },
+      {
+        "max_m": 3.1616375053999946e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 25,
-        "max_visual_displacement_from_rest_m": 0.3044092357158661
+        "max_visual_displacement_from_rest_m": 0.29997411370277405
       },
       {
-        "max_m": 1.2534702591437963e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 3.199986895197071e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 26,
+        "max_visual_displacement_from_rest_m": 0.1980278640985489
+      },
+      {
+        "max_m": 3.169695264659822e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 27,
+        "max_visual_displacement_from_rest_m": 0.13647013902664185
+      },
+      {
+        "max_m": 3.124883005511947e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 28,
+        "max_visual_displacement_from_rest_m": 0.15993040800094604
+      },
+      {
+        "max_m": 2.5602248570066877e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 29,
+        "max_visual_displacement_from_rest_m": 0.12993310391902924
+      },
+      {
+        "max_m": 1.6064257579273544e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 30,
+        "max_visual_displacement_from_rest_m": 0.07904554158449173
+      },
+      {
+        "max_m": 7.718514098087326e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 31,
+        "max_visual_displacement_from_rest_m": 0.037669189274311066
+      },
+      {
+        "max_m": 2.7346777642378584e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 32,
+        "max_visual_displacement_from_rest_m": 0.01258337777107954
+      },
+      {
+        "max_m": 1.0994593822033494e-06,
+        "mesh": "Eye · iris and sclera.L",
         "frame": 33,
-        "max_visual_displacement_from_rest_m": 0.004206951707601547
+        "max_visual_displacement_from_rest_m": 0.004205462522804737
       }
     ],
     "Attack": [
       {
-        "max_m": 1.2091995813534595e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 1.3328003660717513e-06,
+        "mesh": "Bloom · Leaf.04",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 0.0010278932750225067
+        "max_visual_displacement_from_rest_m": 0.0011184813920408487
       },
       {
-        "max_m": 4.767067366628908e-06,
+        "max_m": 1.5078915112098912e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.015404988080263138
+      },
+      {
+        "max_m": 1.7377591348122223e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.04407479614019394
+      },
+      {
+        "max_m": 3.86558076570509e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.06482148915529251
+      },
+      {
+        "max_m": 6.439784556278028e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.08522403240203857
+      },
+      {
+        "max_m": 8.983312000054866e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 6,
+        "max_visual_displacement_from_rest_m": 0.10306203365325928
+      },
+      {
+        "max_m": 1.1348269254085608e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 7,
-        "max_visual_displacement_from_rest_m": 0.12498179078102112
+        "max_visual_displacement_from_rest_m": 0.11718247830867767
       },
       {
-        "max_m": 2.2410875317291357e-05,
+        "max_m": 1.2656166290980764e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 8,
+        "max_visual_displacement_from_rest_m": 0.12543031573295593
+      },
+      {
+        "max_m": 1.2203969163238071e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 9,
+        "max_visual_displacement_from_rest_m": 0.12261341512203217
+      },
+      {
+        "max_m": 1.2178616088931449e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.11332578212022781
+      },
+      {
+        "max_m": 1.4290827493823599e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.1236431822180748
+      },
+      {
+        "max_m": 2.0067411242052913e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 12,
+        "max_visual_displacement_from_rest_m": 0.20688241720199585
+      },
+      {
+        "max_m": 2.8100133931729943e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 13,
+        "max_visual_displacement_from_rest_m": 0.3008923828601837
+      },
+      {
+        "max_m": 3.250060763093643e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 14,
-        "max_visual_displacement_from_rest_m": 0.3657912611961365
+        "max_visual_displacement_from_rest_m": 0.36357900500297546
       },
       {
-        "max_m": 2.35329866882239e-06,
+        "max_m": 3.136099621769972e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.3733055889606476
+      },
+      {
+        "max_m": 2.705276529013645e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 16,
+        "max_visual_displacement_from_rest_m": 0.36604201793670654
+      },
+      {
+        "max_m": 1.928245364979375e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 17,
+        "max_visual_displacement_from_rest_m": 0.32380253076553345
+      },
+      {
+        "max_m": 1.1602101949392818e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 0.25929394364356995
+      },
+      {
+        "max_m": 6.115215910540428e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 19,
+        "max_visual_displacement_from_rest_m": 0.21347206830978394
+      },
+      {
+        "max_m": 2.992463350892649e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 20,
-        "max_visual_displacement_from_rest_m": 0.18408405780792236
+        "max_visual_displacement_from_rest_m": 0.18571962416172028
       },
       {
-        "max_m": 1.9430960946920095e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 1.3592001550932764e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 0.1646425873041153
+      },
+      {
+        "max_m": 1.2502775916800601e-06,
+        "mesh": "Bloom · Leaf.06",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 0.14499545097351074
+      },
+      {
+        "max_m": 1.4745421594852814e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 23,
+        "max_visual_displacement_from_rest_m": 0.1253417730331421
+      },
+      {
+        "max_m": 1.2502775916800601e-06,
+        "mesh": "Bloom · Leaf.06",
+        "frame": 24,
+        "max_visual_displacement_from_rest_m": 0.10300291329622269
+      },
+      {
+        "max_m": 1.3591962897407939e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 25,
+        "max_visual_displacement_from_rest_m": 0.06963372975587845
+      },
+      {
+        "max_m": 1.400392079631274e-06,
+        "mesh": "Bloom · Leaf.06",
+        "frame": 26,
+        "max_visual_displacement_from_rest_m": 0.024256767705082893
+      },
+      {
+        "max_m": 1.39148448852211e-06,
+        "mesh": "Bloom · Leaf.04",
         "frame": 27,
-        "max_visual_displacement_from_rest_m": 1.5337196600739844e-05
+        "max_visual_displacement_from_rest_m": 1.4888072655594442e-05
       }
     ],
     "Hit": [
       {
-        "max_m": 1.1324882507324219e-06,
-        "mesh": "Bloom · Leaf.06",
+        "max_m": 1.1411935929572792e-06,
+        "mesh": "Claw.Fore.L.1",
         "frame": 1,
-        "max_visual_displacement_from_rest_m": 0.0006392719224095345
+        "max_visual_displacement_from_rest_m": 0.0004847383825108409
       },
       {
-        "max_m": 7.61171168051078e-06,
+        "max_m": 1.3902072169003077e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 2,
+        "max_visual_displacement_from_rest_m": 0.0016674892976880074
+      },
+      {
+        "max_m": 1.7068173292500433e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 3,
+        "max_visual_displacement_from_rest_m": 0.008176538161933422
+      },
+      {
+        "max_m": 2.233584154964774e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 4,
+        "max_visual_displacement_from_rest_m": 0.025021931156516075
+      },
+      {
+        "max_m": 5.336217782314634e-06,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 5,
+        "max_visual_displacement_from_rest_m": 0.059483256191015244
+      },
+      {
+        "max_m": 1.0229318831989076e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 6,
-        "max_visual_displacement_from_rest_m": 0.15455399453639984
+        "max_visual_displacement_from_rest_m": 0.11711341142654419
       },
       {
-        "max_m": 1.592529224581085e-05,
+        "max_m": 1.6138012142619118e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 7,
+        "max_visual_displacement_from_rest_m": 0.18862393498420715
+      },
+      {
+        "max_m": 2.0168665287201293e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 8,
+        "max_visual_displacement_from_rest_m": 0.24109500646591187
+      },
+      {
+        "max_m": 2.1256473701214418e-05,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 9,
-        "max_visual_displacement_from_rest_m": 0.3316175043582916
+        "max_visual_displacement_from_rest_m": 0.2515774369239807
       },
       {
-        "max_m": 5.206735295359977e-06,
+        "max_m": 1.7831909644883126e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 10,
+        "max_visual_displacement_from_rest_m": 0.21220795810222626
+      },
+      {
+        "max_m": 1.255113966180943e-05,
+        "mesh": "Body · continuous shoulder hip and feet",
+        "frame": 11,
+        "max_visual_displacement_from_rest_m": 0.1439858227968216
+      },
+      {
+        "max_m": 7.165956048993394e-06,
         "mesh": "Body · continuous shoulder hip and feet",
         "frame": 12,
-        "max_visual_displacement_from_rest_m": 0.10556701570749283
+        "max_visual_displacement_from_rest_m": 0.07998788356781006
       },
       {
-        "max_m": 1.084609152712801e-06,
+        "max_m": 3.323059218018898e-06,
         "mesh": "Body · continuous shoulder hip and feet",
-        "frame": 17,
-        "max_visual_displacement_from_rest_m": 0.00033823715057224035
+        "frame": 13,
+        "max_visual_displacement_from_rest_m": 0.03670169413089752
       },
       {
-        "max_m": 1.3019770221944782e-06,
-        "mesh": "Bloom · Petal.02",
+        "max_m": 1.244581540049694e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 14,
+        "max_visual_displacement_from_rest_m": 0.01300526037812233
+      },
+      {
+        "max_m": 1.3902072169003077e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 15,
+        "max_visual_displacement_from_rest_m": 0.0032656167168170214
+      },
+      {
+        "max_m": 1.5497207641601562e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 16,
+        "max_visual_displacement_from_rest_m": 0.0009125226060859859
+      },
+      {
+        "max_m": 1.244581540049694e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 17,
+        "max_visual_displacement_from_rest_m": 0.00025678888778202236
+      },
+      {
+        "max_m": 1.3170468946555047e-06,
+        "mesh": "Eye.Lower line.L",
+        "frame": 18,
+        "max_visual_displacement_from_rest_m": 2.7903330192202702e-05
+      },
+      {
+        "max_m": 1.2839233249906101e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 19,
+        "max_visual_displacement_from_rest_m": 1.4316658052848652e-05
+      },
+      {
+        "max_m": 1.359195039185579e-06,
+        "mesh": "Bloom · Leaf.04",
+        "frame": 20,
+        "max_visual_displacement_from_rest_m": 1.4139749509922694e-05
+      },
+      {
+        "max_m": 1.1995202839898411e-06,
+        "mesh": "Eye · iris and sclera.L",
+        "frame": 21,
+        "max_visual_displacement_from_rest_m": 1.4162250408844557e-05
+      },
+      {
+        "max_m": 1.1995202839898411e-06,
+        "mesh": "Eye · iris and sclera.L",
+        "frame": 22,
+        "max_visual_displacement_from_rest_m": 1.4162250408844557e-05
+      },
+      {
+        "max_m": 1.1980384897469776e-06,
+        "mesh": "Bloom · Leaf.04",
         "frame": 23,
-        "max_visual_displacement_from_rest_m": 1.519021225249162e-05
+        "max_visual_displacement_from_rest_m": 1.4120138075668365e-05
       }
     ]
   },
-  "worst_pose_distance_m": 3.310605097794905e-05,
+  "worst_pose_distance_m": 7.627349987160414e-05,
   "tolerance_m": 0.0002,
   "root_identity": true,
   "deform_hierarchy_equal": true,

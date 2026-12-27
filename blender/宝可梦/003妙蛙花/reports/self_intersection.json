@@ -1,0 +1,357 @@
+{
+  "source_blend_sha256": "a57c9eb0ebb13f43c85c3013c7b84da21ba2ac470d51258abc326560db344ac7",
+  "glb_sha256": "79fb20cda4bebe5b45fa7d54ef55423dac199fbcaa7fa49bc6403db70a23c995",
+  "checker_sha256": "52780ef99af2f577545452577827d366ad5f426e832eef7c5e0318aad62308ed",
+  "method": "BVHTree actual triangulated evaluated world mesh self-overlap; reject pairs of distinct triangles without shared physical vertex (distance <=0.01 mm). Core head, torso and tongue all 190 integer frames per environment; ears, leaf and petal plates at rest and six action peaks. Pairwise different-surface full integer+midpoint gate separate.",
+  "blend": {
+    "rest": {
+      "Head · broad maxilla": 0,
+      "Body · continuous shoulder hip and feet": 0,
+      "Mouth · tongue": 0,
+      "Ear · pinna.L": 0,
+      "Ear · pinna.R": 0,
+      "Bloom · Leaf.01": 0,
+      "Bloom · Leaf.02": 0,
+      "Bloom · Leaf.03": 0,
+      "Bloom · Leaf.04": 0,
+      "Bloom · Leaf.05": 0,
+      "Bloom · Leaf.06": 0,
+      "Bloom · Petal.01": 0,
+      "Bloom · Petal.02": 0,
+      "Bloom · Petal.03": 0,
+      "Bloom · Petal.04": 0,
+      "Bloom · Petal.05": 0,
+      "Bloom · Petal.06": 0
+    },
+    "actions": {
+      "Idle": {
+        "core_frames": 49,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 13,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Walk": {
+        "core_frames": 33,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 9,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Run": {
+        "core_frames": 25,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 7,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Jump": {
+        "core_frames": 33,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 17,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Attack": {
+        "core_frames": 27,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 14,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Hit": {
+        "core_frames": 23,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 9,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  "glb": {
+    "rest": {
+      "Head · broad maxilla": 0,
+      "Body · continuous shoulder hip and feet": 0,
+      "Mouth · tongue": 0,
+      "Ear · pinna.L": 0,
+      "Ear · pinna.R": 0,
+      "Bloom · Leaf.01": 0,
+      "Bloom · Leaf.02": 0,
+      "Bloom · Leaf.03": 0,
+      "Bloom · Leaf.04": 0,
+      "Bloom · Leaf.05": 0,
+      "Bloom · Leaf.06": 0,
+      "Bloom · Petal.01": 0,
+      "Bloom · Petal.02": 0,
+      "Bloom · Petal.03": 0,
+      "Bloom · Petal.04": 0,
+      "Bloom · Petal.05": 0,
+      "Bloom · Petal.06": 0
+    },
+    "actions": {
+      "Idle": {
+        "core_frames": 49,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 13,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Walk": {
+        "core_frames": 33,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 9,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Run": {
+        "core_frames": 25,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 7,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Jump": {
+        "core_frames": 33,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 17,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Attack": {
+        "core_frames": 27,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 14,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      },
+      "Hit": {
+        "core_frames": 23,
+        "max_nonadjacent_triangle_crossings_core": {
+          "Head · broad maxilla": 0,
+          "Body · continuous shoulder hip and feet": 0,
+          "Mouth · tongue": 0
+        },
+        "appendage_peak_frame": 9,
+        "appendage_self_crossings": {
+          "Ear · pinna.L": 0,
+          "Ear · pinna.R": 0,
+          "Bloom · Leaf.01": 0,
+          "Bloom · Leaf.02": 0,
+          "Bloom · Leaf.03": 0,
+          "Bloom · Leaf.04": 0,
+          "Bloom · Leaf.05": 0,
+          "Bloom · Leaf.06": 0,
+          "Bloom · Petal.01": 0,
+          "Bloom · Petal.02": 0,
+          "Bloom · Petal.03": 0,
+          "Bloom · Petal.04": 0,
+          "Bloom · Petal.05": 0,
+          "Bloom · Petal.06": 0
+        }
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  "passed": true
+}

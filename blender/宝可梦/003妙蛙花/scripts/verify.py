@@ -29,7 +29,7 @@ def setup_source():
 jobs=list(S['animation_witness'])
 srcRig=setup_source();src=collect();samples={};tracks={}
 for n in jobs:
- a=bpy.data.actions[n];end=int(a.frame_range[1]);frames=sorted(set([1,round(end*.25),round(end*.5),round(end*.75),end,S['animation_witness'][n]['frame']]));tracks[n]=frames;srcRig.animation_data.action=a
+ a=bpy.data.actions[n];end=int(a.frame_range[1]);frames=list(range(1,end+1));tracks[n]=frames;srcRig.animation_data.action=a
  for frame in frames:
   bpy.context.scene.frame_set(frame);bpy.context.view_layer.update();samples[(n,frame)]=collect()
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(P));sc=bpy.context.scene;r=next(o for o in sc.objects if o.type=='ARMATURE')

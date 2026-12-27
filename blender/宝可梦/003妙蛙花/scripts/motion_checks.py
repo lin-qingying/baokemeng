@@ -15,7 +15,7 @@ neutral_floors={k:float(p[v,2].min()) for k,v in foot.items()};assert all(abs(v)
 metrics={}
 def obbox(n):
  x=pts(bpy.data.objects[n]);return {'size_xyz_m':np.ptp(x,axis=0).tolist(),'center_xyz_m':((x.max(axis=0)+x.min(axis=0))*.5).tolist()}
-for n in ['Head · broad maxilla','Jaw · lower mandible','Eye · iris and sclera.L','Eye · iris and sclera.R','Ear · pinna.L','Bloom · tapered barrel trunk','Bloom · golden staminal cup','Body · continuous shoulder hip and feet']:
+for n in ['Head · broad maxilla','Mouth · tongue','Eye · iris and sclera.L','Eye · iris and sclera.R','Ear · pinna.L','Bloom · tapered barrel trunk','Bloom · golden staminal cup','Body · continuous shoulder hip and feet']:
  metrics[n]=obbox(n)
 states={}
 for act in ['Idle','Walk','Run','Jump','Attack','Hit']:

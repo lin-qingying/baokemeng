@@ -23,27 +23,26 @@ for name,(end,peak) in jobs.items():
   elif name=='Walk':
    hips=.019*(1-cos(2*phase));hx=.028*wave;head=(2.1*sin(2*phase),0,2*wave);stem=(2.3*wave,1.2*sin(2*phase),0);leafD=4*wave;earD=2*wave;step=.145;lift=.082
   elif name=='Run':
-   hips=.030*(1-cos(2*phase));hy=.033*sin(2*phase);head=(4.3*sin(2*phase),0,2*wave);stem=(6.8*wave,2.0*sin(2*phase),0);leafD=6*wave;earD=4*wave;step=.196;lift=.13
+   hips=.026*(1-cos(2*phase));hy=.030*sin(2*phase);head=(4.3*sin(2*phase),0,2*wave);stem=(6.8*wave,2.0*sin(2*phase),0);leafD=6*wave;earD=4*wave;step=.183;lift=.116
   elif name=='Jump':
    z=.39*max(0,sin((t-.18)/.64*pi)) if .18<=t<=.82 else 0.;hips=-.102*(math.exp(-((t-.16)/.11)**2)+math.exp(-((t-.83)/.09)**2));head=(-8*wt,0,0);jaw=4*wt;stem=(8*wave,0,0);leafD=-12*wave;earD=8*wt
   elif name=='Attack':
    wind=-math.exp(-((t-.26)/.13)**2)*.05;thrust=math.exp(-((t-.52)/.14)**2);hy=wind-.159*thrust;hips=.043*thrust;head=(-7*thrust+3*wave,0,-4*wave);jaw=13*thrust;stem=(14*thrust-9*wave,1.8*wave,0);leafD=14*thrust-5*wave;earD=-6*thrust
   elif name=='Hit':
-   hit=math.exp(-((t-.35)/.14)**2);hy=.115*hit;hips=-.048*hit;head=(7*hit,3*hit,9*hit);jaw=6*hit;stem=(-10*hit,-5*hit,0);earD=10*hit;leafD=-10*hit;blink=.96*hit
+   hit=math.exp(-((t-.35)/.14)**2);hy=.115*hit;hips=-.048*hit;head=(5.3*hit,1.6*hit,4.5*hit);jaw=3.6*hit;stem=(-10*hit,-5*hit,0);earD=10*hit;leafD=-10*hit;blink=.96*hit
   mov('Root',(0,0,z),f);mov('Hips',(hx,hy,hips),f);wm('Head',head,f);wm('Jaw',(jaw,0,0),f)
   # The upper flower has inertia but must remain separated from the lower leaf crown.
   # Dampen the major pitch/roll, retaining a clearly visible non-zero stem flex.
   safeStem=(max(-3.2,min(3.2,stem[0]*.32)),max(-2.6,min(2.6,stem[1]*.62)),stem[2]);wm('Bloom.Stem',safeStem,f)
   for j in range(6):
    for part in ['Petal','Leaf']:
-    n=part+'.%02d'%(j+1);rot(n+'.Tip',(leafD*(.36 if part=='Petal' else .45)*(.80+.20*cos(j)),0,0),f)
+    n=part+'.%02d'%(j+1);rot(n+'.Tip',(leafD*(.36 if part=='Petal' else .19)*(.90+.10*cos(j)),0,0),f)
     # The head lifts/rolls under the three forward leaves; let the base collar
     # open a small amount. Independently pitch the upper petals away from the
     # responding lower leaves, preserving the natural two separate plant tiers.
     demand=.90*max(0,-head[0])+.72*abs(head[1])+.44*abs(head[2])+.65*abs(earD)+.22*abs(leafD)
     if part=='Leaf':
-     liftAngle=min(6.,demand*(.24 if name=='Attack' else .58))*(.55 if j==0 else 1.)
-     if j not in (0,1,5):liftAngle=0.
+     liftAngle=min(3.5,demand*.33)
     else:
      liftAngle=min(12.,.72*demand+.14*abs(leafD))
     az=-pi/2+(j+.49 if part=='Petal' else j)*tau/6;axis=V((sin(az),-cos(az),0));pb=rig.pose.bones[n]
@@ -54,7 +53,7 @@ for name,(end,peak) in jobs.items():
     offset=(0 if s=='L' else pi)+(0 if ff=='Fore' else pi)
     if name=='Run':offset=(0 if ff=='Fore' else pi)+(.19 if s=='R' else 0)
     stride=sin(phase+offset);up=max(0,cos(phase+offset))**2
-    dis=(0,-step*stride,lift*up)
+    dis=(0,-step*stride,(.094 if name=='Run' and ff=='Hind' else lift)*up)
     if name=='Jump':dis=(0,(.09 if ff=='Fore' else -.11)*wt,.112*wt)
     if name=='Attack' and ff=='Fore':dis=(0,-.065*math.exp(-((t-.5)/.13)**2),.032*math.exp(-((t-.48)/.1)**2))
     mov('IK.'+ff+'.'+s,dis,f)
@@ -88,7 +87,7 @@ if '--quick' not in sys.argv:
 def ext(v):return [v.min(axis=0).tolist(),v.max(axis=0).tolist()]
 def witnesses():
  # representative mesh support functions handle glTF vertex seam splitting and index reordering.
- obs=['Body · continuous shoulder hip and feet','Head · broad maxilla','Jaw · lower mandible','Eye · iris and sclera.L','Bloom · Petal.01','Bloom · Leaf.05','Bloom · golden staminal cup','Claw.Fore.L.1']
+ obs=['Body · continuous shoulder hip and feet','Head · broad maxilla','Mouth · tongue','Eye · iris and sclera.L','Bloom · Petal.01','Bloom · Leaf.05','Bloom · golden staminal cup','Claw.Fore.L.1']
  v={}
  for n in obs:v[n]=ext(coordinates([bpy.data.objects[n]]))
  return v
@@ -117,7 +116,7 @@ for o in objects:
 assert not nonmanifold and not invalid and weightmax<=4, (nonmanifold,invalid[:2],weightmax)
 assert abs(neutral[0][2])<1e-5 and abs(neutral[1][2]-2)<1e-5,neutral
 assert 'Root' in deform and set(deform)-used=={'Root'},set(deform)-used
-summary={'height_official_m':2,'neutral_extent':neutral,'rig_transform':{'translation':list(rig.location),'rotation':list(rig.rotation_euler),'scale':list(rig.scale)},'mesh_count':len(objects),'base_vertices':verts,'base_triangles':tri,'base_quads':qd,'base_ngons':ngon,'closed_after_modifiers':not nonmanifold,'source_bone_count':len(arm.bones),'deform_count':len(deform),'root_motion_only_bone':'Root','controls_IK':4,'helpers_pole':4,'mechanism_targets':4,'rest_IK_knee_error_m':iks,'IK_FK_effector_displacement_m':test,'blink_remaining_height_fraction':blinks,'weights_errors':invalid,'max_influences':weightmax,'shape_keys':0,'modifier_counts':{m:sum(1 for o in objects for k in o.modifiers if k.type==m) for m in ['SUBSURF','SOLIDIFY','NODES','ARMATURE']},'runtime_material_names':sorted(set(m.name for o in objects for m in o.data.materials)),'deform_hierarchy':{n:arm.bones[n].parent.name if arm.bones[n].parent else None for n in deform},'rest_witness':restWitness,'animation_witness':source}
+summary={'implicit_body_surface_net':SURFACE_NET_FIXES,'height_official_m':2,'neutral_extent':neutral,'rig_transform':{'translation':list(rig.location),'rotation':list(rig.rotation_euler),'scale':list(rig.scale)},'mesh_count':len(objects),'base_vertices':verts,'base_triangles':tri,'base_quads':qd,'base_ngons':ngon,'closed_after_modifiers':not nonmanifold,'source_bone_count':len(arm.bones),'deform_count':len(deform),'root_motion_only_bone':'Root','controls_IK':4,'helpers_pole':4,'mechanism_targets':4,'rest_IK_knee_error_m':iks,'IK_FK_effector_displacement_m':test,'blink_remaining_height_fraction':blinks,'weights_errors':invalid,'max_influences':weightmax,'shape_keys':0,'modifier_counts':{m:sum(1 for o in objects for k in o.modifiers if k.type==m) for m in ['SUBSURF','SOLIDIFY','NODES','ARMATURE']},'runtime_material_names':sorted(set(m.name for o in objects for m in o.data.materials)),'deform_hierarchy':{n:arm.bones[n].parent.name if arm.bones[n].parent else None for n in deform},'rest_witness':restWitness,'animation_witness':source}
 (D/'reports'/'source.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2))
 # The .blend on disk remains untouched. For the GLB, apply geometric modifiers BEFORE skin;
 # bake the actual evaluated IK armature matrices to deform-only FK tracks, then strip control bones.
