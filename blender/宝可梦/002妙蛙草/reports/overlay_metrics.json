@@ -1,0 +1,10 @@
+{
+  "registration": "uniform height; bbox centre X + bottom anchor; no warp",
+  "metric": "binary silhouette intersection / union at 279 × 199; not a calibrated acceptance threshold",
+  "pairs": {
+    "近正面": 0.6256155526056609,
+    "侧面参照": 0.7004671158695382,
+    "背面参照": 0.6135267708679747,
+    "斜前参照": 0.8157703070494883
+  }
+}

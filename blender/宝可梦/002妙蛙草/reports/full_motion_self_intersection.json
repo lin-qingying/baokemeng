@@ -1,0 +1,42 @@
+{
+  "method": "evaluated closed mesh nonadjacent triangle BVH self-overlap at every integer frame; cross-object contacts and inter-frame continuous motion not tested",
+  "objects": [
+    "Body.Continuous",
+    "Head.Cranium",
+    "Leaf.Lateral.L",
+    "Leaf.Lateral.R",
+    "Leaf.Axial.Fore",
+    "Leaf.Axial.Hind",
+    "Bud.Overlap"
+  ],
+  "clips": {
+    "Neutral": {
+      "frames": 1,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Idle": {
+      "frames": 49,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Walk": {
+      "frames": 33,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Run": {
+      "frames": 25,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Jump": {
+      "frames": 33,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Attack": {
+      "frames": 25,
+      "nonadjacent_triangle_hits": {}
+    },
+    "Hit": {
+      "frames": 21,
+      "nonadjacent_triangle_hits": {}
+    }
+  }
+}

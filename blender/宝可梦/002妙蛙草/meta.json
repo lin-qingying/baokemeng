@@ -1,0 +1,54 @@
+{
+  "national_dex": 2,
+  "name_zh": "妙蛙草",
+  "name_en": "Ivysaur",
+  "form": "standard",
+  "asset_scope": "standalone Blender + GLB; not integrated with game",
+  "template": "01_四足兽形 (structure/rig conventions only)",
+  "source": "model.blend",
+  "runtime": "exports/ivysaur.glb",
+  "height_m_official": 1,
+  "weight_kg_official": 13,
+  "metric_scale": 1,
+  "source_forward": "-Y",
+  "source_up": "+Z",
+  "gltf_forward": "+Z",
+  "gltf_up": "+Y",
+  "height_reimport_m": 1.0000000551993935,
+  "floor_reimport_m": -1.1480403827590635e-07,
+  "foot_contact_origin_xy_m": [
+    -1.4901161193847656e-08,
+    8.940696716308594e-08
+  ],
+  "root_scale": [
+    1,
+    1,
+    1
+  ],
+  "rig": "Creature.Rig",
+  "source_objects": 34,
+  "cage_vertices": 7974,
+  "cage_faces": 7422,
+  "cage_quads": 7368,
+  "runtime_triangles": 60528,
+  "runtime_image_count": 5,
+  "runtime_material_count": 12,
+  "source_bones": 45,
+  "runtime_joints": 33,
+  "animations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "reimport_check": true,
+  "tested_source_frames_including_rest": 187,
+  "non_adjacent_structural_triangle_self_collision_at_sampled_frames": false,
+  "art_status": "multi-source visual pass with disclosed gaps: no published same-game calibrated front/side/back camera set; not a claim of precise official geometry or full art signoff",
+  "sha256": {
+    "model.blend": "315a416df3425d6bf5c947a5c9b6abc068671e7f30a9db5cd65730fc7902563a",
+    "exports/ivysaur.glb": "aa3b9271b653960d9d53c299da8cbd551454a52a54f04753f31b31275fd9d843"
+  }
+}
