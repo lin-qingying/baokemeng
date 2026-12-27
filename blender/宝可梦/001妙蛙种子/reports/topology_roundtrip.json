@@ -1,0 +1,13 @@
+{
+  "source_logical_vertices": 25250,
+  "glb_raw_vertices": 29335,
+  "glb_logical_matched_vertices": 25250,
+  "max_match_m": 8.361928394151619e-07,
+  "source_triangles": 50496,
+  "glb_triangles": 50496,
+  "triangles_missing": 0,
+  "triangles_extra": 0,
+  "orientation_missing": 0,
+  "orientation_extra": 0,
+  "pass": true
+}

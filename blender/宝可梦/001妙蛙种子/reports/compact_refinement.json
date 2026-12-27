@@ -1,0 +1,19 @@
+{
+  "body_cage_before": [
+    6035,
+    6665
+  ],
+  "body_cage_after": [
+    6034,
+    6665
+  ],
+  "removed_valence2_sliver": 2685,
+  "sagittal_scale_baked": 0.975,
+  "width_scale_baked": 1.025,
+  "ik_neutral_knee_displacement_m": {
+    "Fore.L": 1.660994947672483e-07,
+    "Fore.R": 1.660994947672483e-07,
+    "Hind.L": 6.505513177199087e-07,
+    "Hind.R": 6.253163593517925e-07
+  }
+}

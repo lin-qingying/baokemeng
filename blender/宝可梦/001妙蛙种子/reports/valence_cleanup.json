@@ -1,0 +1,12 @@
+{
+  "base_before": [
+    6034,
+    6665
+  ],
+  "base_after": [
+    5970,
+    6656
+  ],
+  "valence_two_vertices_removed": 64,
+  "cage_nonmanifold_edges": 0
+}

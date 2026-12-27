@@ -1,0 +1,10 @@
+{
+  "method": "two watertight voxel reconstruction passes, adaptive decimation, non-destructive smoothing of quad-paired edited cage",
+  "vertices": 6035,
+  "faces": 6665,
+  "quads": 5401,
+  "nonmanifold_edges": 0,
+  "pruned_small_local_weights": 205,
+  "spatial_weight_support_removed": 960,
+  "max_subdivision_neighborhood_palette": 4
+}

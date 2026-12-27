@@ -1,0 +1,681 @@
+{
+ "kind": "source",
+ "closed_mesh_count": 16,
+ "excluded_eye_morph_patches": [
+  "Eye.L | independent eyelid",
+  "Eye.R | independent eyelid"
+ ],
+ "topology": {
+  "Body | watertight head neck and limbs": {
+   "raw_vertices": 25398,
+   "logical_vertices": 25398,
+   "triangles": 50792,
+   "non_two_face_edges": 1
+  },
+  "Claw.Fore.L.1": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Fore.L.2": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Fore.L.3": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.L.1": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.L.2": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.L.3": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Fore.R.1": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Fore.R.2": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Fore.R.3": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.R.1": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.R.2": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Claw.Hind.R.3": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Seed | overlapping closed bud": {
+   "raw_vertices": 3698,
+   "logical_vertices": 3698,
+   "triangles": 7392,
+   "non_two_face_edges": 0
+  },
+  "Tooth.L": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  },
+  "Tooth.R": {
+   "raw_vertices": 178,
+   "logical_vertices": 178,
+   "triangles": 352,
+   "non_two_face_edges": 0
+  }
+ },
+ "frames": {
+  "Rest:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:17": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:18": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:19": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:20": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:21": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:22": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:23": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:24": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:25": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:26": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:27": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:28": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:29": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:30": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:31": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:32": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Idle:33": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:17": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:18": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:19": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:20": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:21": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:22": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:23": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:24": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Walk:25": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Run:17": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:17": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:18": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:19": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:20": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:21": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:22": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:23": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:24": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Jump:25": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:17": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:18": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:19": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:20": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:21": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:22": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:23": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:24": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Attack:25": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:1": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:2": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:3": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:4": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:5": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:6": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:7": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:8": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:9": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:10": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:11": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:12": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:13": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:14": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:15": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:16": {
+   "candidates": 0,
+   "hits": []
+  },
+  "Hit:17": {
+   "candidates": 0,
+   "hits": []
+  }
+ },
+ "maximum_uv_split_pose_gap_m": 0.0
+}

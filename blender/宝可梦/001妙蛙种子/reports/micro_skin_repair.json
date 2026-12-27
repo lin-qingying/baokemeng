@@ -1,0 +1,25 @@
+{
+  "fields": [
+    {
+      "cluster": [
+        3344,
+        3345
+      ],
+      "centre_m": [
+        0.08643676340579987,
+        -0.08742251992225647,
+        0.0948362797498703
+      ],
+      "target_weights": {
+        "Neck": 0.4795994830071849,
+        "Lower.Fore.L": 0.3245489943705349,
+        "Chest": 0.19585152262228017
+      },
+      "plateau_vertices": 12,
+      "affected_vertices": 32
+    }
+  ],
+  "localized_vertices": 32,
+  "limited_support_weights": 0,
+  "protected_plateau_vertices": 12
+}

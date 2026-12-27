@@ -10,7 +10,7 @@ def landmarks(o,include=None):
    if ws<.50:continue
   vs.append((e.matrix_world@v.co)[:])
  e.to_mesh_clear();va=np.array(vs);return {'min':va.min(0).tolist(),'max':va.max(0).tolist(),'size_xyz_m':np.ptp(va,axis=0).tolist()}
-parts=[o for o in s.objects if o.type=='MESH' and o.parent==r];H=next(o for o in parts if o.name.startswith('Head |'));B=next(o for o in parts if o.name.startswith('Body |'));S=next(o for o in parts if o.name.startswith('Seed |'));E=next(o for o in parts if o.name.startswith('Eye.L'))
+parts=[o for o in s.objects if o.type=='MESH' and o.parent==r];B=next(o for o in parts if o.name.startswith('Body |'));H=B;S=next(o for o in parts if o.name.startswith('Seed |'));E=next(o for o in parts if o.name.startswith('Eye.L'))
 out={'evaluated_body_with_all_limbs':landmarks(B),'core_skin_at_least_half_trunk_weight':landmarks(B,['Hips','Spine','Chest','Neck']),'skull_at_least_half_head_or_jaw_weight':landmarks(H,['Head','Jaw']),'left_ear_at_least_half_ear_weight':landmarks(H,['Ear.Base.L','Ear.Tip.L']),'seed':landmarks(S),'left_eye_card_including_transparent_margin':landmarks(E),'fore_limb_L_weighted':landmarks(B,['Upper.Fore.L','Lower.Fore.L','End.Fore.L']),'hind_limb_L_weighted':landmarks(B,['Upper.Hind.L','Lower.Hind.L','End.Hind.L']),'reopened_rig_ID':r.name,'identity':r.matrix_world.is_identity}
 # Independent blink sliders, independent of the six action clips.
 def eyepts(side):

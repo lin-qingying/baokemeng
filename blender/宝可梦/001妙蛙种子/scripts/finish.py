@@ -21,24 +21,26 @@ def author(name,duration):
   if name=='Idle':
    headR=(1.8*wave,0,1.45*wave);hipZ=.004*(1-cs);baseR=(2.2*wave,0,0);crownR=(2.8*wave,0,0);ear=2.5*wave;blink=max(0,1-abs(t-.6875)/.075)
   elif name in ('Walk','Run'):
-   run=name=='Run';rootZ=(.014 if run else .007)*sin(2*t*tau)**2;hipsR=(2.6*wave if run else 0,2.6*wave if not run else 1.4*wave,1.8*wave)
-   headR=((-5 if run else -2.2)*sin(2*t*tau),0,2*wave);baseR=((6 if run else 3)*sin(t*tau),0,-1.4*wave);crownR=((8 if run else 4)*sin(t*tau-.25),0,0);ear=(6 if run else 3)*sin(2*t*tau)
+   run=name=='Run';rootZ=(.011 if run else .005)*sin(2*t*tau)**2;hipsR=(1.0*wave if run else 0,1.8*wave if not run else .7*wave,1.0*wave)
+   headR=((-2.6 if run else -1.9)*sin(2*t*tau),0,2*wave);baseR=((6 if run else 3)*sin(t*tau),0,-1.4*wave);crownR=((8 if run else 4)*sin(t*tau-.25),0,0);ear=(6 if run else 3)*sin(2*t*tau)
   elif name=='Jump':
    crouch=max(0,sin(t*pi/.30)) if t<.30 else max(0,sin((t-.76)*pi/.24)) if t>.76 else 0.;air=max(0,sin((t-.24)*pi/.57)) if .24<t<.81 else 0
-   rootZ=.119*air;hipZ=-.038*crouch;hipsR=(-9*air+3*crouch,0,0);headR=(-6*crouch+6*air,0,0);baseR=(8*air,0,0);crownR=(-9*air,0,0);ear=-12*air;jaw=3*air
+   rootZ=.102*air;hipZ=-.020*crouch;hipsR=(-5*air+2*crouch,0,0);headR=(-3.5*crouch+4*air,0,0);baseR=(8*air,0,0);crownR=(-9*air,0,0);ear=-12*air;jaw=3*air
   elif name=='Attack':
-   pred=sin(min(1,t/.33)*pi) if t<.33 else 0;hipY=.025*pred-.071*pa;hipZ=-.022*pred-.013*pa;hipsR=(-6*pred+8*pa,0,0);headR=(-9*pred+11*pa,0,-2*pa);baseR=(-8*pa,0,0);crownR=(-10*pa,0,0);ear=-9*pa;jaw=10*pa
+   pred=sin(min(1,t/.33)*pi) if t<.33 else 0;hipY=.014*pred-.037*pa;hipZ=-.010*pred+.003*pa;hipsR=(-3*pred+2.5*pa,0,0);headR=(-5*pred+6*pa,0,-1.7*pa);baseR=(-8*pa,0,0);crownR=(-10*pa,0,0);ear=-7*pa;jaw=7*pa
   else:
-   hit=pg*(.70+.30*cos(3*t*pi));hipY=.047*hit;hipZ=-.031*hit;hipsR=(-7*hit,4*hit,0);headR=(11*hit,-7*hit,10*hit);baseR=(-9*hit,0,-7*hit);crownR=(-10*hit,0,0);ear=-13*hit;blink=hit;jaw=4*hit
+   hit=pg*(.70+.30*cos(3*t*pi));hipY=.047*hit;hipZ=-.031*hit;hipsR=(-5*hit,3*hit,0);headR=(7.5*hit,-4*hit,6*hit);baseR=(-9*hit,0,-7*hit);crownR=(-10*hit,0,0);ear=-13*hit;blink=hit;jaw=4*hit
   locw(rig,'Root',(0,0,rootZ));locw(rig,'Hips',(0,hipY,hipZ));rotw(rig,'Hips',hipsR);rotw(rig,'Head',headR);rotw(rig,'Jaw',(jaw,0,0));rotw(rig,'Seed.Base',baseR);rotw(rig,'Seed.Crown',crownR)
   for s,side in [(1,'L'),(-1,'R')]:rotw(rig,'Ear.Base.'+side,(ear*.4,s*ear,0));rotw(rig,'Ear.Tip.'+side,(ear*.3,s*ear*.48,0))
   for key in arms:
    fore=key.startswith('Fore');left=key.endswith('L');yy=zz=0.;r=0.
    if name in ('Walk','Run'):
     run=name=='Run';phase=t*tau+((0 if left==fore else pi) if not run else (0 if fore else pi)+(.32 if left else -.32))
-    yy=(.068 if run else .045)*sin(phase);zz=(.045 if run else .032)*max(0,cos(phase))**2;r=(-10 if run else -6)*max(0,cos(phase))
-   elif name=='Jump':zz=(.032 if fore else .044)*air;yy=(-.034 if fore else .021)*air;r=-11*air
-   elif name=='Attack' and fore:yy=-.08*pa;zz=.027*sin(pi*t)**2;r=-8*pa
+    yy=(.046 if run else .039)*sin(phase);zz=(.032 if run else .028)*max(0,cos(phase))**2;r=(-7 if run else -5)*max(0,cos(phase))
+   elif name=='Jump':zz=(.022 if fore else .028)*air;yy=(-.026 if fore else .017)*air;r=-7*air
+   elif name=='Attack' and fore:
+    travel=max(0.,min(1.,(t-.12)/.22))*(1-max(0.,min(1.,(t-.74)/.24)));yy=-.042*travel
+    zz=.012*(sin(pi*max(0.,min(1.,(t-.12)/.22)))+sin(pi*max(0.,min(1.,(t-.74)/.24))));r=-2.5*pa
    elif name=='Hit':yy=.019*hit*(1 if left else .5);zz=.011*hit if not fore else 0
    locw(rig,'IK.'+key,(0,yy,zz));rotw(rig,'IK.'+key,(r,0,0))
   key_pose(rig,fr)
@@ -70,7 +72,7 @@ for key in arms:
  reset_pose();rig['ik_fk']=1.;rig.update_tag();bpy.context.view_layer.update()
 info['ik_fk_actual']=ikres;info['neutral_weight_bearing_sole_centers_m']={k:list(v) for k,v in sole_centres().items()};print('PADS',centre,sole_centres(),info['source_bounds_m']);assert (sum(sole_centres().values(),V((0,0,0)))/4).length<1e-5
 # Store in-file reference inspection aids. Packed 2D image empties are hidden and never exported.
-for i,n in enumerate(['dex_art.png','home_render.png','band1.png','band2.png','band3.png']):
+for i,n in enumerate(['dex_art.png','home_render.png','pro-front.png','pro-side.png','pro-rear.png','pro-quarter.png']):
  im=bpy.data.images.load(str(D/'references'/n),check_existing=True);im.pack();e=bpy.data.objects.new('Reference | '+n,None);refs.objects.link(e);e.empty_display_type='IMAGE';e.data=im;e.empty_display_size=.9;e.location=(1.4+i*1.1,.8,.5);e.rotation_euler.x=pi/2;e.hide_render=True
 refs.hide_viewport=True;refs.hide_render=True
 # Source-only practical animator widgets. Nothing here is selected for runtime export.
@@ -110,7 +112,7 @@ for src in parts:
  if dest.data.shape_keys: dest.data.shape_keys.animation_data_clear()
  # Apply Subsurf in rest pose but keep runtime armature/shape keys. No scene/reference junk copied.
  for mod in list(dest.modifiers):
-  if mod.type=='SUBSURF':
+  if mod.type in ('SUBSURF','NODES','TRIANGULATE'):
    bpy.context.view_layer.objects.active=dest;bpy.ops.object.modifier_apply(modifier=mod.name)
   elif mod.type=='ARMATURE':mod.object=rr
  runmeshes.append(dest)

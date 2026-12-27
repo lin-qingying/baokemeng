@@ -1,0 +1,192 @@
+{
+  "art_refinement": {
+    "source_vertices_moved": 2605,
+    "maximum_sculpt_displacement_m": 0.03511484150603626,
+    "notes": "head cheeks, smile, ear tip, fore paws, seed base; new hand-drawn eye shape and projection"
+  },
+  "axis_field": {
+    "original_error": "neck influence leaked into rear thigh; discontinuous multiple influences under chest/foreleg",
+    "replacement": "two adjacent axial supports and gradual foot/leg fields + local continuous patches"
+  },
+  "first_local_field": {
+    "fields": [
+      {
+        "centre_m": [
+          -0.1985010802745819,
+          -0.19796721637248993,
+          0.23015186190605164
+        ],
+        "seed_vertices": [
+          470,
+          474,
+          482,
+          486,
+          657,
+          804,
+          805,
+          806,
+          807,
+          811,
+          812,
+          970
+        ],
+        "target_weights": {
+          "Upper.Fore.R": 0.6206355218734458,
+          "Head": 0.3039245809540635,
+          "Neck": 0.07543989717249068
+        }
+      },
+      {
+        "centre_m": [
+          0.08448287099599838,
+          -0.08974377810955048,
+          0.09517882764339447
+        ],
+        "seed_vertices": [
+          3389,
+          3390
+        ],
+        "target_weights": {
+          "Neck": 0.4795994740815801,
+          "Lower.Fore.L": 0.324549002417338,
+          "Chest": 0.1958515235010819
+        }
+      }
+    ],
+    "affected_vertices": 198,
+    "limited_support_weights": 31
+  },
+  "second_local_field": {
+    "fields": [
+      {
+        "centre_m": [
+          -0.17589439451694489,
+          0.029194556176662445,
+          0.1827029287815094
+        ],
+        "seed_vertices": [
+          2355,
+          2357
+        ],
+        "target_weights": {
+          "Spine": 0.5936005997341786,
+          "Chest": 0.3886332784415941,
+          "Upper.Hind.R": 0.017766121824227366
+        }
+      },
+      {
+        "centre_m": [
+          0.09644340723752975,
+          -0.1289643943309784,
+          0.11717411875724792
+        ],
+        "seed_vertices": [
+          3343,
+          3539,
+          3540,
+          3542,
+          3543,
+          3555
+        ],
+        "target_weights": {
+          "Lower.Fore.L": 0.5715587554237456,
+          "Neck": 0.362357786429294,
+          "Chest": 0.06608345814696036
+        }
+      }
+    ],
+    "affected_vertices": 67,
+    "limited_support_weights": 25
+  },
+  "compact": {
+    "body_cage_before": [
+      6035,
+      6665
+    ],
+    "body_cage_after": [
+      6034,
+      6665
+    ],
+    "removed_valence2_sliver": 2685,
+    "sagittal_scale_baked": 0.975,
+    "width_scale_baked": 1.025,
+    "ik_neutral_knee_displacement_m": {
+      "Fore.L": 1.660994947672483e-07,
+      "Fore.R": 1.660994947672483e-07,
+      "Hind.L": 6.505513177199087e-07,
+      "Hind.R": 6.253163593517925e-07
+    }
+  },
+  "valence_cleanup": {
+    "base_before": [
+      6034,
+      6665
+    ],
+    "base_after": [
+      5970,
+      6656
+    ],
+    "valence_two_vertices_removed": 64,
+    "cage_nonmanifold_edges": 0
+  },
+  "micro_cage": {
+    "seed_vertices": [
+      1522,
+      1523,
+      1526,
+      1527,
+      1591,
+      3344,
+      3345
+    ],
+    "affected_vertices": 21,
+    "maximum_geometry_edit_m": 0.0018000037692846133,
+    "preserved_existing_skin_weights": true
+  },
+  "micro_skin": {
+    "fields": [
+      {
+        "cluster": [
+          3344,
+          3345
+        ],
+        "centre_m": [
+          0.08643676340579987,
+          -0.08742251992225647,
+          0.0948362797498703
+        ],
+        "target_weights": {
+          "Neck": 0.4795994830071849,
+          "Lower.Fore.L": 0.3245489943705349,
+          "Chest": 0.19585152262228017
+        },
+        "plateau_vertices": 12,
+        "affected_vertices": 32
+      }
+    ],
+    "localized_vertices": 32,
+    "limited_support_weights": 0,
+    "protected_plateau_vertices": 12
+  },
+  "rejected_trials": [
+    "broad two-ring hard weight plateau introduced new crossings and was discarded",
+    "compact patch broad skin field moved crossings to neighbours and was discarded",
+    "dynamic Blender diagonal vs fixed GLB had 8 true crossing candidates; solved a single all-frame topology instead"
+  ],
+  "fixed_topology": {
+    "expected_triangles": 50496,
+    "actual_triangles": 50496,
+    "exact_invariant_triangle_sets": true,
+    "alternate_faces": [
+      7655,
+      10637,
+      14181,
+      24926
+    ],
+    "modifier_order": [
+      "SUBSURF",
+      "NODES",
+      "ARMATURE"
+    ]
+  }
+}

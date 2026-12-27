@@ -20,27 +20,31 @@ im=Image.new('RGB',(2048,1024),skin);d=ImageDraw.Draw(im)
 def hz(t,z):return ((.5+t/360)*2048,(1-z/.7)*1024)
 def path(p,color):d.polygon([hz(*a) for a in smooth(p)],fill=color)
 # one large leaning, irregular quadrilateral; two asymmetric satellites.
-path([(-16,.468),(-12,.483),(9,.526),(16,.524),(20,.509),(16,.497),(-5,.448),(-12,.447)],spot)
-path([(4,.437),(11,.452),(12,.440),(11,.428),(7,.429)],spot)
-path([(-23,.441),(-19,.449),(-17,.440),(-19,.435)],spot)
+path([(-15.5,.479),(-13,.497),(-1.5,.532),(8.5,.542),(16,.531),(18.5,.515),(13,.491),(1.5,.451),(-5,.451),(-14,.466)],spot)
+path([(3,.438),(12,.452),(14,.439),(11,.422),(8,.421),(5,.428)],spot)
+path([(-17,.450),(-13,.458),(-11,.448),(-12,.438),(-16,.440)],spot)
 for s in [-1,1]:
- path([(s*4.3,.324),(s*4.8,.317),(s*6.8,.321),(s*7.7,.326),(s*6.6,.327)],(49,101,88))
- path([(s*19,.406),(s*22,.430),(s*29,.452),(s*29,.449),(s*23,.424),(s*20,.405)],crease)
+ path([(s*4.6,.332),(s*4.9,.322),(s*5.8,.321),(s*7.6,.330),(s*8.3,.334),(s*6.7,.334)],(49,101,88))
+ path([(s*18.5,.418),(s*21.8,.439),(s*29,.470),(s*29.4,.462),(s*23.6,.435),(s*20.1,.417)],crease)
 im.save(D/'face_marks.png')
 # Eye shape artwork in square tangent coordinates q=(inner→outer), t=(bottom→top).
 S=768;im=Image.new('RGBA',(S,S));d=ImageDraw.Draw(im)
 def cv(ps):return [(int(x*S),int((1-y)*S)) for x,y in ps]
-outer=[(.058,.126),(.10,.255),(.255,.525),(.49,.805),(.70,.895),(.851,.845),(.935,.665),(.965,.39),(.941,.19),(.864,.14),(.60,.112),(.25,.102)]
-d.polygon(cv(smooth(outer)),fill=(60,57,64,255))
-inner=[(.092,.148),(.135,.251),(.289,.522),(.514,.787),(.709,.861),(.835,.813),(.911,.643),(.940,.397),(.923,.213),(.853,.167),(.60,.138),(.255,.124)]
-d.polygon(cv(smooth(inner)),fill=(249,244,232,255))
-iris=[(.375,.137),(.349,.256),(.370,.46),(.443,.658),(.537,.792),(.701,.858),(.834,.81),(.907,.64),(.939,.40),(.922,.214),(.853,.167),(.61,.14)]
-d.polygon(cv(smooth(iris)),fill=(161,42,50,255))
-# warm reflected red confined to iris interior, no black pupil in HOME design.
-d.polygon(cv(smooth([(.404,.171),(.413,.288),(.46,.34),(.52,.329),(.50,.226),(.53,.164)])),fill=(188,50,51,255))
+# Red iris is a rounded, nearly vertical segment with a dark boundary as in the HOME
+# image. The inner white wedge is short and softly curved, not a long triangular spear.
+outer=[(.155,.150),(.193,.301),(.308,.560),(.490,.802),(.666,.891),(.802,.850),(.900,.700),(.951,.500),(.961,.279),(.937,.167),(.799,.123),(.520,.112),(.314,.121)]
+d.polygon(cv(smooth(outer)),fill=(40,61,61,255))
+inner=[(.197,.167),(.229,.295),(.333,.544),(.509,.773),(.665,.849),(.791,.814),(.873,.679),(.921,.492),(.928,.285),(.908,.191),(.786,.151),(.520,.143),(.329,.151)]
+d.polygon(cv(smooth(inner)),fill=(249,247,239,255))
+rim=[(.437,.147),(.400,.299),(.418,.510),(.481,.692),(.557,.812),(.668,.850),(.791,.814),(.873,.679),(.923,.492),(.928,.285),(.908,.191),(.786,.151),(.520,.143)]
+d.polygon(cv(smooth(rim)),fill=(83,30,34,255))
+iris=[(.458,.157),(.429,.303),(.445,.510),(.502,.681),(.573,.793),(.669,.83),(.782,.796),(.858,.667),(.900,.490),(.907,.290),(.891,.203),(.778,.163),(.521,.154)]
+d.polygon(cv(smooth(iris)),fill=(187,32,42,255))
+# Small tapered upper contour extension and thin true outline, no invented black central dot.
+d.polygon(cv(smooth([(.55,.843),(.652,.907),(.769,.887),(.835,.850),(.750,.874),(.653,.882)])),fill=(42,65,62,255))
 pts=[]
 for i in range(64):
- a=i*2*pi/64;v=.46+.15*sin(a);u=.676+.054*cos(a)+.23*(v-.46);pts.append((u,v))
+ a=i*2*pi/64;v=.455+.145*sin(a);u=.694+.053*cos(a)+.06*(v-.455);pts.append((u,v))
 d.polygon(cv(pts),fill=(255,253,241,255))
 im.resize((384,384),Image.Resampling.LANCZOS).save(D/'eye.png')
 im=Image.new('RGB',(1024,1024),skin);d=ImageDraw.Draw(im)
@@ -52,20 +56,22 @@ def blob(isle,center,rx,ry,angle=0):
  cx,cy=center
  p=[(-.94,.25),(-.68,.75),(-.25,.96),(.62,.78),(.93,.38),(.85,-.26),(.50,-.66),(-.26,-.96),(-.69,-.75)]
  p=[(cx+x*rx+y*angle,cy+y*ry) for x,y in p]; d.polygon(coords(smooth(p),isle),fill=spot)
+ if isle=='hull':
+  for shift in (-360,360):d.polygon(coords(smooth([(x+shift,y) for x,y in p]),isle),fill=spot)
 for s in (-1,1):
  blob('hull',(s*115,.391),15,.042,s*5);blob('hull',(s*139,.362),4.0,.010)
-blob('hull',(169,.24),15,.04,-3);blob('hull',(151,.19),4,.01)
+blob('hull',(176,.251),18,.049,-6);blob('hull',(157,.187),5.5,.013)
 for q in range(4):
  s=1 if q%2==0 else -1
  if q<2:
-  blob(q,(s*44,.113),19,.031,s*7);blob(q,(s*73,.074),10,.015,s*3)
+  blob(q,(s*42,.149),20,.050,s*9);blob(q,(s*74,.072),10,.018,s*3)
  else:
-  blob(q,(s*76,.105),23,.027,s*8)
+  blob(q,(s*76,.114),25,.036,s*8)
 im.save(D/'body_marks.png')
 # Continuous leaf recess tone over the seed's own unwrapped coordinates. No stepped face colours.
 import numpy as np
 ny,nx=512,1024; y,x=np.mgrid[0:ny,0:nx]
-f=1-y/(ny-1);t=x/(nx-1)*2*pi;phase=4*(t+.15+.70*f)
+f=1-y/(ny-1);t=x/(nx-1)*2*pi;phase=4*(t+.12+.69*f+.035*np.sin(2*t+f))
 l=(1+np.cos(phase))/2; shade=1.-.16*(1-l)**7+.05*l+.06*f
 arr=np.clip(shade[:,:,None]*np.array([49,127,19])[None,None,:],0,255).astype('uint8')
 Image.fromarray(arr).save(D/'seed_folds.png')
@@ -75,7 +81,7 @@ Image.fromarray(arr).save(D/'seed_folds.png')
 yy,xx=np.mgrid[0:160,0:768];vv=1-yy/159;side=np.abs(2*xx/767-1)
 def ease(a,b,x):
  q=np.clip((x-a)/(b-a),0,1);return q*q*(3-2*q)
-corner=ease(.62,.93,side);upper=.18*ease(.82,1.,vv);floor=.08*(1-ease(.05,.3,vv))
+corner=ease(.49,.92,side);upper=.32*ease(.75,1.,vv);floor=.11*(1-ease(.03,.30,vv))
 shade=1-(1-corner)*(1-upper)*(1-floor)
-base=np.array([234,135,132]);deep=np.array([119,48,59]);im=(base*(1-shade[:,:,None])+deep*shade[:,:,None]).clip(0,255).astype(np.uint8)
+base=np.array([230,127,125]);deep=np.array([93,30,39]);im=(base*(1-shade[:,:,None])+deep*shade[:,:,None]).clip(0,255).astype(np.uint8)
 Image.fromarray(im).save(D/'oral_cavity.png')

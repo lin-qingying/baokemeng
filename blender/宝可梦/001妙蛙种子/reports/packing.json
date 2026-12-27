@@ -1,12 +1,11 @@
 {
-  "band1.png": true,
-  "band2.png": true,
-  "band3.png": true,
-  "body_marks.png": true,
+  "Body skin atlas": true,
   "dex_art.png": true,
-  "eye.png": true,
-  "face_marks.png": true,
+  "eye.png.001": true,
   "home_render.png": true,
-  "oral_cavity.png": true,
+  "pro-front.png": true,
+  "pro-quarter.png": true,
+  "pro-rear.png": true,
+  "pro-side.png": true,
   "seed_folds.png": true
 }

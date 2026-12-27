@@ -1,0 +1,14 @@
+{
+  "seed_vertices": [
+    1522,
+    1523,
+    1526,
+    1527,
+    1591,
+    3344,
+    3345
+  ],
+  "affected_vertices": 21,
+  "maximum_geometry_edit_m": 0.0018000037692846133,
+  "preserved_existing_skin_weights": true
+}

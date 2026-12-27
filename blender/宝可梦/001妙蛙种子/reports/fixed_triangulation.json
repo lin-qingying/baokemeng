@@ -1,0 +1,346 @@
+{
+  "satisfiable": true,
+  "evaluated_quad_count": 25248,
+  "tested_frames": 143,
+  "forbidden_combinations": 12,
+  "affected_faces": 18,
+  "fixed_diagonal": "q0-q2",
+  "alternate_diagonal": "q1-q3",
+  "alternate_faces": [
+    7655,
+    10637,
+    14181,
+    24926
+  ],
+  "constraint_details": [
+    {
+      "faces": [
+        14477,
+        14478
+      ],
+      "choices": [
+        1,
+        0
+      ],
+      "first_frame": "Rest:1",
+      "type": "interior_crossing",
+      "extent_m": 3.676187617743243e-05,
+      "occurrences": 100
+    },
+    {
+      "faces": [
+        14477,
+        14479
+      ],
+      "choices": [
+        1,
+        0
+      ],
+      "first_frame": "Rest:1",
+      "type": "interior_crossing",
+      "extent_m": 4.785107279384193e-05,
+      "occurrences": 100
+    },
+    {
+      "faces": [
+        475,
+        1516
+      ],
+      "choices": [
+        1,
+        1
+      ],
+      "first_frame": "Walk:5",
+      "type": "interior_crossing",
+      "extent_m": 1.4981010779638315e-05,
+      "occurrences": 6
+    },
+    {
+      "faces": [
+        475,
+        10174
+      ],
+      "choices": [
+        1,
+        0
+      ],
+      "first_frame": "Walk:6",
+      "type": "interior_crossing",
+      "extent_m": 0.00018589711487390637,
+      "occurrences": 4
+    },
+    {
+      "faces": [
+        8461,
+        8713
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "first_frame": "Walk:7",
+      "type": "interior_crossing",
+      "extent_m": 4.768150918321723e-05,
+      "occurrences": 4
+    },
+    {
+      "faces": [
+        8713,
+        10598
+      ],
+      "choices": [
+        1,
+        0
+      ],
+      "first_frame": "Walk:7",
+      "type": "interior_crossing",
+      "extent_m": 0.00010453173834600038,
+      "occurrences": 6
+    },
+    {
+      "faces": [
+        14266,
+        24926
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "first_frame": "Walk:14",
+      "type": "interior_crossing",
+      "extent_m": 0.002262767499110724,
+      "occurrences": 1
+    },
+    {
+      "faces": [
+        14181,
+        14266
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "first_frame": "Walk:14",
+      "type": "interior_crossing",
+      "extent_m": 0.00035812143901756133,
+      "occurrences": 1
+    },
+    {
+      "faces": [
+        3873,
+        5611
+      ],
+      "choices": [
+        1,
+        1
+      ],
+      "first_frame": "Walk:16",
+      "type": "interior_crossing",
+      "extent_m": 0.0005417140312209898,
+      "occurrences": 9
+    },
+    {
+      "faces": [
+        5611,
+        15917
+      ],
+      "choices": [
+        1,
+        0
+      ],
+      "first_frame": "Walk:18",
+      "type": "interior_crossing",
+      "extent_m": 0.00021704268401973037,
+      "occurrences": 4
+    },
+    {
+      "faces": [
+        10637,
+        12449
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "first_frame": "Run:3",
+      "type": "interior_crossing",
+      "extent_m": 3.873154743957996e-05,
+      "occurrences": 3
+    },
+    {
+      "faces": [
+        7655,
+        12449
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "first_frame": "Run:3",
+      "type": "interior_crossing",
+      "extent_m": 4.474409689678854e-05,
+      "occurrences": 3
+    }
+  ],
+  "scan_potential_pairs": {
+    "Rest:1": 2,
+    "Idle:1": 2,
+    "Idle:2": 2,
+    "Idle:3": 2,
+    "Idle:4": 0,
+    "Idle:5": 0,
+    "Idle:6": 0,
+    "Idle:7": 0,
+    "Idle:8": 0,
+    "Idle:9": 0,
+    "Idle:10": 0,
+    "Idle:11": 0,
+    "Idle:12": 0,
+    "Idle:13": 0,
+    "Idle:14": 0,
+    "Idle:15": 2,
+    "Idle:16": 2,
+    "Idle:17": 2,
+    "Idle:18": 2,
+    "Idle:19": 2,
+    "Idle:20": 2,
+    "Idle:21": 2,
+    "Idle:22": 2,
+    "Idle:23": 2,
+    "Idle:24": 2,
+    "Idle:25": 2,
+    "Idle:26": 2,
+    "Idle:27": 2,
+    "Idle:28": 2,
+    "Idle:29": 2,
+    "Idle:30": 2,
+    "Idle:31": 2,
+    "Idle:32": 2,
+    "Idle:33": 2,
+    "Walk:1": 2,
+    "Walk:2": 2,
+    "Walk:3": 2,
+    "Walk:4": 2,
+    "Walk:5": 3,
+    "Walk:6": 4,
+    "Walk:7": 6,
+    "Walk:8": 5,
+    "Walk:9": 2,
+    "Walk:10": 2,
+    "Walk:11": 2,
+    "Walk:12": 2,
+    "Walk:13": 2,
+    "Walk:14": 4,
+    "Walk:15": 2,
+    "Walk:16": 3,
+    "Walk:17": 3,
+    "Walk:18": 2,
+    "Walk:19": 2,
+    "Walk:20": 1,
+    "Walk:21": 0,
+    "Walk:22": 0,
+    "Walk:23": 0,
+    "Walk:24": 0,
+    "Walk:25": 2,
+    "Run:1": 2,
+    "Run:2": 2,
+    "Run:3": 6,
+    "Run:4": 6,
+    "Run:5": 6,
+    "Run:6": 4,
+    "Run:7": 3,
+    "Run:8": 2,
+    "Run:9": 2,
+    "Run:10": 2,
+    "Run:11": 2,
+    "Run:12": 0,
+    "Run:13": 0,
+    "Run:14": 2,
+    "Run:15": 2,
+    "Run:16": 0,
+    "Run:17": 2,
+    "Jump:1": 2,
+    "Jump:2": 2,
+    "Jump:3": 2,
+    "Jump:4": 2,
+    "Jump:5": 2,
+    "Jump:6": 2,
+    "Jump:7": 2,
+    "Jump:8": 2,
+    "Jump:9": 2,
+    "Jump:10": 0,
+    "Jump:11": 0,
+    "Jump:12": 0,
+    "Jump:13": 0,
+    "Jump:14": 0,
+    "Jump:15": 0,
+    "Jump:16": 0,
+    "Jump:17": 2,
+    "Jump:18": 0,
+    "Jump:19": 2,
+    "Jump:20": 2,
+    "Jump:21": 2,
+    "Jump:22": 2,
+    "Jump:23": 2,
+    "Jump:24": 2,
+    "Jump:25": 2,
+    "Attack:1": 2,
+    "Attack:2": 2,
+    "Attack:3": 2,
+    "Attack:4": 2,
+    "Attack:5": 0,
+    "Attack:6": 2,
+    "Attack:7": 2,
+    "Attack:8": 2,
+    "Attack:9": 4,
+    "Attack:10": 1,
+    "Attack:11": 0,
+    "Attack:12": 0,
+    "Attack:13": 0,
+    "Attack:14": 0,
+    "Attack:15": 0,
+    "Attack:16": 0,
+    "Attack:17": 0,
+    "Attack:18": 0,
+    "Attack:19": 0,
+    "Attack:20": 0,
+    "Attack:21": 2,
+    "Attack:22": 2,
+    "Attack:23": 2,
+    "Attack:24": 2,
+    "Attack:25": 2,
+    "Hit:1": 2,
+    "Hit:2": 2,
+    "Hit:3": 2,
+    "Hit:4": 2,
+    "Hit:5": 2,
+    "Hit:6": 2,
+    "Hit:7": 2,
+    "Hit:8": 2,
+    "Hit:9": 2,
+    "Hit:10": 2,
+    "Hit:11": 2,
+    "Hit:12": 2,
+    "Hit:13": 2,
+    "Hit:14": 2,
+    "Hit:15": 2,
+    "Hit:16": 2,
+    "Hit:17": 2
+  },
+  "source_modifier_check": {
+    "expected_triangles": 50496,
+    "actual_triangles": 50496,
+    "exact_invariant_triangle_sets": true,
+    "alternate_faces": [
+      7655,
+      10637,
+      14181,
+      24926
+    ],
+    "modifier_order": [
+      "SUBSURF",
+      "NODES",
+      "ARMATURE"
+    ]
+  }
+}

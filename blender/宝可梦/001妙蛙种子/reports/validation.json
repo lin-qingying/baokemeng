@@ -1,8 +1,8 @@
 {
-  "glb_bytes": 1623216,
-  "mesh_count": 19,
-  "exported_triangles": 31792,
-  "exported_vertices": 22095,
+  "glb_bytes": 3107668,
+  "mesh_count": 18,
+  "exported_triangles": 63552,
+  "exported_vertices": 39260,
   "glb_skin_joints": 27,
   "runtime_bones": {
     "Root": null,
@@ -34,20 +34,15 @@
     "End.Hind.R": "Lower.Hind.R"
   },
   "gltf_materials": [
-    "Skin | patterned back and legs",
+    "Skin | retopology baked author colors",
     "Claw and tooth | warm ivory",
     "Eyes | vermilion",
     "Lid | closed eye crease",
-    "Skin | face marks",
-    "Mouth | recessed tongue and corners",
-    "Skin | seafoam",
     "Seed | green"
   ],
   "embedded_images": [
-    "body_marks",
+    "body_skin_atlas",
     "eye",
-    "face_marks",
-    "oral_cavity",
     "seed_folds"
   ],
   "runtime_mesh_morphs": {
@@ -60,872 +55,872 @@
   },
   "nodes_by_type": {
     "ARMATURE": 1,
-    "MESH": 19,
+    "MESH": 18,
     "EMPTY": 2
   },
   "animation_vertex_comparison": {
     "Idle": {
       "1": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.9116782270350914e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.2230044341651794e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 3.6257401347938867e-07,
-        "rms_m": 1.746893478333305e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.1889877050161886e-07,
+        "rms_m": 1.0287153267556184e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 3.6256091107134125e-07,
-        "rms_m": 1.5139165055904096e-07,
-        "worst_mesh": "Seed | overlapping closed bud",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.728269462044409e-07,
+        "rms_m": 1.326007698325704e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 3.335331371090433e-07,
-        "rms_m": 1.5939215996351186e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.728269462044409e-07,
+        "rms_m": 1.5658038984826768e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 3.998401041371835e-07,
-        "rms_m": 1.6456634454522123e-07,
-        "worst_mesh": "Seed | overlapping closed bud",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.8442757954726403e-07,
+        "rms_m": 1.2573766787780218e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 3.339489467180101e-07,
-        "rms_m": 1.6227902550829487e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 5.337445259101514e-07,
+        "rms_m": 1.3362640509577518e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 3.891145468060131e-07,
-        "rms_m": 1.8602543537465944e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 6.894907755849999e-07,
+        "rms_m": 1.0927268098948343e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 3.339489467180101e-07,
-        "rms_m": 1.5486172549324437e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 9.964855962607544e-07,
+        "rms_m": 1.5050871390030076e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 3.436971383052878e-07,
-        "rms_m": 1.687242923658011e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.4857138239676715e-06,
+        "rms_m": 1.2551149314110876e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 3.281640204022551e-07,
-        "rms_m": 1.5723465899283476e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8957299516841886e-06,
+        "rms_m": 1.4123645648795606e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 2.995096224367444e-07,
-        "rms_m": 1.501580126967245e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.877368958957959e-06,
+        "rms_m": 1.1965495340543273e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 3.335331371090433e-07,
-        "rms_m": 1.5775413768032095e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.9131605313305045e-06,
+        "rms_m": 1.1709237767567149e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 3.640887769051915e-07,
-        "rms_m": 1.691620895219802e-07,
-        "worst_mesh": "Seed | overlapping closed bud",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.951085096152383e-06,
+        "rms_m": 1.6107780512647244e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 4.485224849304359e-07,
-        "rms_m": 1.643202083133541e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.957447693712311e-06,
+        "rms_m": 1.469709953885748e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 4.4790323272536625e-07,
-        "rms_m": 1.6320809586611013e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.974221049749758e-06,
+        "rms_m": 1.3782919901504046e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 4.6701532596671314e-07,
-        "rms_m": 1.7930353349025068e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.9522226466506254e-06,
+        "rms_m": 1.3449218627836975e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 4.512985753990506e-07,
-        "rms_m": 1.6297851964689504e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0072920960956253e-06,
+        "rms_m": 1.472507688197538e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "18": {
-        "max_m": 4.6701532596671314e-07,
-        "rms_m": 1.7617270951508553e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0048016722284956e-06,
+        "rms_m": 1.371735759861225e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "19": {
-        "max_m": 4.4790323272536625e-07,
-        "rms_m": 1.6155646741504717e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.057439814961981e-06,
+        "rms_m": 1.5053280868961188e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "20": {
-        "max_m": 4.554615031793219e-07,
-        "rms_m": 1.6120249944842665e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0537670479825465e-06,
+        "rms_m": 1.5792390115654798e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "21": {
-        "max_m": 3.585773242775758e-07,
-        "rms_m": 1.5665234053397413e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0834465885855025e-06,
+        "rms_m": 1.5332143860680302e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "22": {
-        "max_m": 3.6286698446019727e-07,
-        "rms_m": 1.839627165178281e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0643351490434725e-06,
+        "rms_m": 1.1972686072370698e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "23": {
-        "max_m": 3.3527612686157227e-07,
-        "rms_m": 1.584917806183068e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.070189111691434e-06,
+        "rms_m": 1.1627977673488531e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "24": {
-        "max_m": 3.8807442592769803e-07,
-        "rms_m": 1.727939037314366e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0855770799244056e-06,
+        "rms_m": 1.4399259293158847e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "25": {
-        "max_m": 3.579381768759049e-07,
-        "rms_m": 1.6876532383010105e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.681521894170146e-06,
+        "rms_m": 1.2330552769897705e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "26": {
-        "max_m": 3.9085378489289724e-07,
-        "rms_m": 1.6251331271776538e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.166676270258904e-06,
+        "rms_m": 1.5648597973715482e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "27": {
-        "max_m": 3.644697414983966e-07,
-        "rms_m": 1.7663827127e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 8.275177378891385e-07,
+        "rms_m": 1.0600062246182438e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "28": {
-        "max_m": 3.637836982761655e-07,
-        "rms_m": 1.6919814907196581e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 6.450671321545087e-07,
+        "rms_m": 1.2988534622690013e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "29": {
-        "max_m": 3.2098083124765253e-07,
-        "rms_m": 1.5345215985844506e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.292982964670955e-07,
+        "rms_m": 1.1858063145909718e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "30": {
-        "max_m": 3.040165665879613e-07,
-        "rms_m": 1.3955226765545376e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.728269462044409e-07,
+        "rms_m": 1.5362715204956016e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "31": {
-        "max_m": 3.6865318975287664e-07,
-        "rms_m": 1.4873939249404336e-07,
-        "worst_mesh": "Seed | overlapping closed bud",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.7704649002989754e-07,
+        "rms_m": 1.4439471799125243e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "32": {
-        "max_m": 3.335331371090433e-07,
-        "rms_m": 1.6242303645448574e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.223614157832344e-07,
+        "rms_m": 9.722081039084491e-08,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "33": {
-        "max_m": 3.3881715921779687e-07,
-        "rms_m": 1.927791128010514e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.235927200805654e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     },
     "Walk": {
       "1": {
-        "max_m": 6.41442625237687e-07,
-        "rms_m": 1.9308461401708716e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.4225099625473376e-06,
+        "rms_m": 1.2399250906530363e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 6.664418492619006e-07,
-        "rms_m": 1.247199657284183e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.0105745736364042e-06,
+        "rms_m": 8.530982149302458e-08,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 7.259729386532854e-07,
-        "rms_m": 1.1196188362459735e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.4295419482077705e-06,
+        "rms_m": 1.6023317262845733e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 7.599592208862305e-07,
-        "rms_m": 1.1191615113980577e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.6658370845543686e-06,
+        "rms_m": 1.3716507978451765e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 7.904026801952568e-07,
-        "rms_m": 1.4120846050448984e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.606989139370853e-06,
+        "rms_m": 1.2103125060903106e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 7.563348276562465e-07,
-        "rms_m": 1.0423524942017106e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.7364866329880897e-06,
+        "rms_m": 1.2974230236132671e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 8.283557804134034e-07,
-        "rms_m": 1.1932943134065918e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.982800535595743e-06,
+        "rms_m": 1.2398412015594238e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 7.56224778797332e-07,
-        "rms_m": 1.0376510747023092e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.918955826520687e-06,
+        "rms_m": 1.6431018823812819e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 4.3528547166715725e-07,
-        "rms_m": 1.0725534290862626e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.486267132757348e-06,
+        "rms_m": 1.2599573056794802e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 4.153824022523622e-07,
-        "rms_m": 1.0761298593556073e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.8138742891314905e-06,
+        "rms_m": 1.31461591929791e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 3.295145063475502e-07,
-        "rms_m": 1.119916282316659e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.9932531358790584e-06,
+        "rms_m": 1.6028670720130313e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 4.489708942401194e-07,
-        "rms_m": 1.471284274413088e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.9823549994034693e-06,
+        "rms_m": 1.122627112693593e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 6.483717811534007e-07,
-        "rms_m": 1.9794988518252962e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.665564463517512e-06,
+        "rms_m": 1.1979552925908454e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 7.37917844162439e-07,
-        "rms_m": 1.4155256761516285e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.995401129941456e-06,
+        "rms_m": 1.1631452671913548e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 7.543965807599307e-07,
-        "rms_m": 1.0408905541705429e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.898754130204907e-06,
+        "rms_m": 1.671339864074224e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 7.329360869334778e-07,
-        "rms_m": 1.3481006370420354e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.513199544613599e-06,
+        "rms_m": 1.2233215809032495e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 7.758984565953142e-07,
-        "rms_m": 1.1720284807379003e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.1942142868501833e-06,
+        "rms_m": 1.1767983393611585e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "18": {
-        "max_m": 7.292059649444127e-07,
-        "rms_m": 1.5973260354743563e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.507071369313053e-06,
+        "rms_m": 1.6738750083850965e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "19": {
-        "max_m": 8.155578825608245e-07,
-        "rms_m": 1.1504644712677705e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.713725845955196e-06,
+        "rms_m": 1.2377659235596272e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "20": {
-        "max_m": 7.590456334582996e-07,
-        "rms_m": 1.3797240961934203e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.5904706692235777e-06,
+        "rms_m": 1.1865875745867165e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "21": {
-        "max_m": 4.51114033239719e-07,
-        "rms_m": 9.659496462801941e-08,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.6665453535533743e-06,
+        "rms_m": 1.176251288935987e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "22": {
-        "max_m": 4.476552817322954e-07,
-        "rms_m": 1.4866443479801335e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.138864369451767e-06,
+        "rms_m": 1.245384582524879e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "23": {
-        "max_m": 3.223614157832344e-07,
-        "rms_m": 1.0269418679081219e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.16097600464127e-06,
+        "rms_m": 1.649974269708987e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "24": {
-        "max_m": 4.848605499319092e-07,
-        "rms_m": 1.3157273834900342e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.7091140256961808e-06,
+        "rms_m": 1.064356632601197e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "25": {
-        "max_m": 6.41442625237687e-07,
-        "rms_m": 1.909281345239952e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.4225099625473376e-06,
+        "rms_m": 1.2532161837207548e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     },
     "Run": {
       "1": {
-        "max_m": 9.54408960751607e-07,
-        "rms_m": 2.010070898738846e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.3771846119634574e-06,
+        "rms_m": 1.2482188188446423e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 9.58153009378293e-07,
-        "rms_m": 1.9406308857095234e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.830091372947209e-06,
+        "rms_m": 1.5842325977951725e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 1.049057914315199e-06,
-        "rms_m": 1.471135884057252e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.76273362437496e-06,
+        "rms_m": 1.119427720095261e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 1.0137993058378925e-06,
-        "rms_m": 1.3661120996123704e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.296343377063749e-06,
+        "rms_m": 1.2312217596087013e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 8.381571774407348e-07,
-        "rms_m": 1.3422982450352596e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.0106551750795916e-06,
+        "rms_m": 9.359899098022429e-08,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 7.791469442963717e-07,
-        "rms_m": 1.2976244819471107e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.9606411519343965e-06,
+        "rms_m": 1.149116667230163e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 5.710762138733116e-07,
-        "rms_m": 1.5048534922742722e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.964200914197136e-06,
+        "rms_m": 1.0899699722428213e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 4.1804662487265887e-07,
-        "rms_m": 1.0440828573589355e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.717150659416802e-06,
+        "rms_m": 1.2052362839934298e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.8650139041298451e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.341355634096544e-06,
+        "rms_m": 1.3059187124478304e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 7.636390932930226e-07,
-        "rms_m": 1.5254114338605944e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.183282387908548e-06,
+        "rms_m": 1.1158832818493611e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 8.870963483786909e-07,
-        "rms_m": 1.3388782921547311e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.7739083634514827e-06,
+        "rms_m": 1.1554089848726805e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 8.359687626580126e-07,
-        "rms_m": 1.2817863700538796e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.315073627163656e-06,
+        "rms_m": 1.269563463698958e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 8.893462677406205e-07,
-        "rms_m": 1.3655965333863256e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.9884416764834896e-06,
+        "rms_m": 1.1739921208444482e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 9.189997740577383e-07,
-        "rms_m": 1.2582311063168192e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.9815126910980325e-06,
+        "rms_m": 1.090787557824176e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 9.271408885069832e-07,
-        "rms_m": 1.4754765592887834e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.768775513890432e-06,
+        "rms_m": 1.1398918473605453e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 7.146054485929199e-07,
-        "rms_m": 1.4709392710706187e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.547995791246649e-06,
+        "rms_m": 1.1970404108301073e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 9.528080795462301e-07,
-        "rms_m": 1.9889030366227133e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.3771846119634574e-06,
+        "rms_m": 1.1865912316280867e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     },
     "Jump": {
       "1": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.9116782270350914e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.2230044341651794e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 3.7610675462929066e-07,
-        "rms_m": 1.5411168632425615e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.729369500935718e-06,
+        "rms_m": 1.618770518064588e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 7.166997875174275e-07,
-        "rms_m": 1.3250153484087696e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.4531492474343395e-06,
+        "rms_m": 1.1136713127342158e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 8.039035037654685e-07,
-        "rms_m": 1.4702433074512513e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.965837095165625e-06,
+        "rms_m": 1.4854771334072883e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 8.591782716393936e-07,
-        "rms_m": 1.450718719672213e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.107453150936635e-06,
+        "rms_m": 1.4399380123275693e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 8.200801744351338e-07,
-        "rms_m": 1.8432632200517872e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.6438138977246126e-06,
+        "rms_m": 1.3398025732415447e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 5.256356985228194e-07,
-        "rms_m": 1.4571900756809842e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.334018518013181e-06,
+        "rms_m": 1.6737386223494762e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 2.7516759359969e-07,
-        "rms_m": 1.39214930411709e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8940894506158656e-06,
+        "rms_m": 1.402639323921904e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 5.210747531236848e-07,
-        "rms_m": 1.3383730662456375e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.280562284795451e-06,
+        "rms_m": 1.1864778941449819e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 4.466621419396688e-07,
-        "rms_m": 1.1257833450203445e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.729560037550982e-06,
+        "rms_m": 1.0269764945373794e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 4.726863380710711e-07,
-        "rms_m": 1.4692559545386068e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.047210611839546e-06,
+        "rms_m": 1.1204368145402755e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 5.952105652795581e-07,
-        "rms_m": 1.885681350428891e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.2409682262368733e-06,
+        "rms_m": 1.1185575425893826e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 6.250055548662203e-07,
-        "rms_m": 1.893720074849275e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.325098532513948e-06,
+        "rms_m": 1.1982835145603945e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 5.114512759973877e-07,
-        "rms_m": 1.6765402303931496e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.294203679615748e-06,
+        "rms_m": 1.1148186162505754e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 4.982427981303772e-07,
-        "rms_m": 1.5149694697248307e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.1940339795255568e-06,
+        "rms_m": 1.4779258575905956e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 4.988134492123208e-07,
-        "rms_m": 1.362938055917679e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.012919250977575e-06,
+        "rms_m": 1.0950634480787944e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 4.962332695868099e-07,
-        "rms_m": 1.2387340433158775e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.7816727197205182e-06,
+        "rms_m": 1.0542050477120037e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "18": {
-        "max_m": 4.630911973890761e-07,
-        "rms_m": 1.414796445184303e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.3876552859292133e-06,
+        "rms_m": 9.808671073811842e-08,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "19": {
-        "max_m": 4.392842356537585e-07,
-        "rms_m": 1.2053340642669134e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0927511741319904e-06,
+        "rms_m": 1.7736774917527673e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "20": {
-        "max_m": 4.4808908228333166e-07,
-        "rms_m": 1.5461760642014056e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0224586023687152e-06,
+        "rms_m": 1.6692308507972312e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "21": {
-        "max_m": 7.218224595817446e-07,
-        "rms_m": 1.3101624863581304e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.630046421676525e-06,
+        "rms_m": 1.1674514255744099e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "22": {
-        "max_m": 8.327336331603874e-07,
-        "rms_m": 1.544973605876351e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.8004973248462193e-06,
+        "rms_m": 1.0419851721758418e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "23": {
-        "max_m": 7.866627811381477e-07,
-        "rms_m": 1.288202318972694e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.777289975914755e-06,
+        "rms_m": 1.4130983934664557e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "24": {
-        "max_m": 5.229225052971742e-07,
-        "rms_m": 1.8077352459933203e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.310833224328235e-06,
+        "rms_m": 1.1786365984467417e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "25": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.8777055591854894e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.2002182912827793e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     },
     "Attack": {
       "1": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.9116782270350914e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.2230044341651794e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 3.5270454645797145e-07,
-        "rms_m": 1.4521229652675193e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.306297349401575e-06,
+        "rms_m": 1.046452604940824e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 4.462424953999289e-07,
-        "rms_m": 1.31459728950668e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.947952796399477e-06,
+        "rms_m": 1.753303755569345e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 5.625681751553202e-07,
-        "rms_m": 1.828050375263203e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8609754306453397e-06,
+        "rms_m": 1.2119257025899797e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 5.296859626469086e-07,
-        "rms_m": 1.4119683746121003e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.849515683716163e-06,
+        "rms_m": 1.185181080877767e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 5.387650503507757e-07,
-        "rms_m": 1.430124908101434e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.237656417491962e-06,
+        "rms_m": 1.3790715507567472e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 3.2175813657886465e-07,
-        "rms_m": 1.3034135742007287e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.549906184867723e-06,
+        "rms_m": 9.634533944238873e-08,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 3.2818516615407134e-07,
-        "rms_m": 1.3159833391546887e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.8453123377403244e-06,
+        "rms_m": 1.1964753411983498e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 5.167422045815329e-07,
-        "rms_m": 1.150035509816073e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.8995491447858512e-06,
+        "rms_m": 1.2353174112267447e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 6.963104510759877e-07,
-        "rms_m": 1.4023027190532068e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.9257737423904473e-06,
+        "rms_m": 1.449549634847106e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 8.56946314797824e-07,
-        "rms_m": 1.3670365414054478e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.5855661078821868e-06,
+        "rms_m": 1.1538686518620663e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 1.3831015621690312e-06,
-        "rms_m": 1.9044642037251072e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.4063422188191907e-06,
+        "rms_m": 1.2448590552124345e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 1.6195203897950705e-06,
-        "rms_m": 1.8747362295808763e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.9112429729138967e-06,
+        "rms_m": 1.2556796177503413e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 1.8457000123817124e-06,
-        "rms_m": 2.3879294416121607e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.2291884508595103e-06,
+        "rms_m": 1.5076953993043545e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 2.014138772210572e-06,
-        "rms_m": 2.3603561679017262e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.3034084481187165e-06,
+        "rms_m": 1.4230792923158255e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 1.7933471099240705e-06,
-        "rms_m": 2.2319419726006424e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.1200463581626536e-06,
+        "rms_m": 1.6472407697758026e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 1.4136483059701277e-06,
-        "rms_m": 1.8102455541000216e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.632608357089339e-06,
+        "rms_m": 1.6936687256834444e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "18": {
-        "max_m": 1.0715634743974078e-06,
-        "rms_m": 1.8197722223153413e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.9896572212019237e-06,
+        "rms_m": 1.504643472937743e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "19": {
-        "max_m": 5.266248308544164e-07,
-        "rms_m": 1.7115440899724405e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.783537411232828e-06,
+        "rms_m": 1.1210676018849067e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "20": {
-        "max_m": 4.124823362872121e-07,
-        "rms_m": 1.629105383495063e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.3039647203404456e-06,
+        "rms_m": 1.521215383955085e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "21": {
-        "max_m": 2.908590488459595e-07,
-        "rms_m": 9.943651254876244e-08,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 8.531484354534768e-07,
+        "rms_m": 1.0789095720725135e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "22": {
-        "max_m": 2.8361179715830076e-07,
-        "rms_m": 1.1034838580962012e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 6.426530489989091e-07,
+        "rms_m": 1.7926600743562898e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "23": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.7829528901967037e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 8.550981647204026e-07,
+        "rms_m": 1.267439639266324e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "24": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.809534808686922e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.2409448042235454e-07,
+        "rms_m": 1.236349380341491e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "25": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.911678227097242e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.224151223621554e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     },
     "Hit": {
       "1": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.9116782270350914e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.563692760304548e-07,
+        "rms_m": 1.2230044341651794e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "2": {
-        "max_m": 3.0692413588440104e-07,
-        "rms_m": 1.3829071910671476e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 4.169372118667525e-07,
+        "rms_m": 1.256777955469005e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "3": {
-        "max_m": 2.6679424536268925e-07,
-        "rms_m": 1.0814571040547792e-07,
-        "worst_mesh": "Seed | overlapping closed bud",
-        "compared_runtime_vertices": 22095
+        "max_m": 7.814234663783282e-07,
+        "rms_m": 1.7737856463319791e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "4": {
-        "max_m": 3.3618550787650747e-07,
-        "rms_m": 1.329819913986155e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8435332549415762e-06,
+        "rms_m": 1.5078879276375862e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "5": {
-        "max_m": 4.622363292128284e-07,
-        "rms_m": 1.1423928466935236e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8984804910360253e-06,
+        "rms_m": 1.0204624898117139e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "6": {
-        "max_m": 4.409239409142174e-07,
-        "rms_m": 1.1908695483147845e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.9319284092489397e-06,
+        "rms_m": 1.5490381309542954e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "7": {
-        "max_m": 4.702874605300167e-07,
-        "rms_m": 1.0547870716275489e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.7998357861870318e-06,
+        "rms_m": 1.0894110897465226e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "8": {
-        "max_m": 5.39022607881634e-07,
-        "rms_m": 1.427910029733823e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8309034430785687e-06,
+        "rms_m": 1.2847642625880181e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "9": {
-        "max_m": 5.773118232355046e-07,
-        "rms_m": 1.2594221094286504e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.955348125193268e-06,
+        "rms_m": 1.0854320770960098e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "10": {
-        "max_m": 5.960930025139533e-07,
-        "rms_m": 1.2940144267169186e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.2186723072081804e-06,
+        "rms_m": 1.2479599724241786e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "11": {
-        "max_m": 7.028863819869002e-07,
-        "rms_m": 1.1547995286589073e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.3430179680872243e-06,
+        "rms_m": 1.0828179049677553e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "12": {
-        "max_m": 5.947878207734902e-07,
-        "rms_m": 1.1528016317144779e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.0183235847071046e-06,
+        "rms_m": 1.409372951365022e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "13": {
-        "max_m": 4.936677555633651e-07,
-        "rms_m": 1.2981333837022427e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8072227021548315e-06,
+        "rms_m": 1.2677824727441718e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "14": {
-        "max_m": 3.4691234418460226e-07,
-        "rms_m": 1.3057325403663074e-07,
-        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-        "compared_runtime_vertices": 22095
+        "max_m": 1.8991820525116054e-06,
+        "rms_m": 1.4335955487572704e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "15": {
-        "max_m": 3.637836982761655e-07,
-        "rms_m": 2.0980802659049373e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 6.660669100710948e-07,
+        "rms_m": 1.9557173779572792e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       },
       "16": {
-        "max_m": 2.4027400513659813e-07,
-        "rms_m": 1.1124344208054955e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 3.401253252377501e-07,
+        "rms_m": 1.7715630534759746e-07,
+        "worst_mesh": "Eye.R | independent eyelid",
+        "compared_runtime_vertices": 39260
       },
       "17": {
-        "max_m": 3.686343745812337e-07,
-        "rms_m": 1.9117642845287965e-07,
-        "worst_mesh": "Head | cheeks, lips and grown ears",
-        "compared_runtime_vertices": 22095
+        "max_m": 2.5680196813482326e-07,
+        "rms_m": 1.2056522613913995e-07,
+        "worst_mesh": "Body | watertight head neck and limbs",
+        "compared_runtime_vertices": 39260
       }
     }
   },
@@ -964,7 +959,7 @@
     ]
   ],
   "glb_node_counts": {
-    "skinned_meshes": 19,
+    "skinned_meshes": 18,
     "joints": 27,
     "skeleton_container": 1
   },
@@ -979,43 +974,43 @@
   ],
   "reimport_bbox_m": [
     [
-      -0.3087943196296692,
-      -0.4357748031616211,
-      -1.6312226591708168e-07
+      -0.32017385959625244,
+      -0.4066427946090698,
+      9.461483330142073e-08
     ],
     [
-      0.3087943196296692,
-      0.4826928973197937,
-      0.7000001668930054
+      0.31266161799430847,
+      0.4860565960407257,
+      0.699999988079071
     ]
   ],
   "dimensions_xyz_m": [
-    0.6175886392593384,
-    0.9184677004814148,
-    0.7000003457069397
+    0.6328355073928833,
+    0.8926993608474731,
+    0.6999998688697815
   ],
   "gltf_axis_landmarks": {
     "left_eye_mean": [
-      0.19708622992038727,
-      0.3871499001979828,
-      0.3465193212032318
+      0.2004011869430542,
+      0.37400269508361816,
+      0.3148234188556671
     ],
     "seed_mean": [
-      0.00293359556235373,
-      0.5209673047065735,
-      -0.2629072368144989
+      -0.000389026798075065,
+      0.507189929485321,
+      -0.24470190703868866
     ],
-    "fore_claw_min_Y": 0.002711968030780554,
-    "seed_max_Y": 0.7000001668930054
+    "fore_claw_min_Y": 0.000755661225412041,
+    "seed_max_Y": 0.7000001072883606
   },
   "neutral_vertex_comparison": {
-    "max_m": 3.099443688370229e-07,
-    "rms_m": 1.7551370278776496e-07,
-    "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
-    "compared_runtime_vertices": 22095
+    "max_m": 8.361928394151619e-07,
+    "rms_m": 2.3905717979867685e-07,
+    "worst_mesh": "Body | watertight head neck and limbs",
+    "compared_runtime_vertices": 39260
   },
-  "max_skin_geometry_delta_m": 2.014138772210572e-06,
-  "reimport_weight_max_error": 1.1734664440155029e-07,
+  "max_skin_geometry_delta_m": 4.76273362437496e-06,
+  "reimport_weight_max_error": 1.3690441846847534e-07,
   "reimport_influences_max": 4,
   "pass": true
 }
