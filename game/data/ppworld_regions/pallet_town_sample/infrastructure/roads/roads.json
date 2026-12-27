@@ -1,0 +1,1952 @@
+{
+ "format_version": 2,
+ "roads": [
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_0",
+    "c_1_1",
+    "c_1_2"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_plaza",
+     "name": "广场主路路灯",
+     "offset": 3.2,
+     "s_range": [
+      78.85,
+      96.85
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 12.0,
+     "type": "lamp"
+    },
+    {
+     "id": "fence_north_lane",
+     "name": "北口林道木栅栏",
+     "offset": 3.0,
+     "s_range": [
+      12.69,
+      30.78
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 2.2,
+     "type": "fence"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "road_main",
+   "length_m": 147.226,
+   "name": "真新镇南北主路（北口林道 → 镇中心广场 → 海边栈桥）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "north_endpoint",
+     "kind": "endpoint",
+     "position": [
+      0.0,
+      5.082,
+      -86.4
+     ],
+     "position_geo": [
+      86.0,
+      31.001547
+     ],
+     "position_local": [
+      0.0,
+      -86.4
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "town_gate",
+     "kind": "village_gate",
+     "position": [
+      0.5,
+      4.474,
+      -84.0
+     ],
+     "position_geo": [
+      86.0000104,
+      31.001504
+     ],
+     "position_local": [
+      0.5,
+      -84.0
+     ],
+     "s": 2.452
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "plaza_north",
+     "kind": "junction",
+     "position": [
+      0.0,
+      4.714,
+      -10.0
+     ],
+     "position_geo": [
+      86.0,
+      31.000179
+     ],
+     "position_local": [
+      0.0,
+      -10.0
+     ],
+     "s": 76.851
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "town_center",
+     "kind": "village_center",
+     "position": [
+      0.0,
+      4.617,
+      0.0
+     ],
+     "position_geo": [
+      86.0,
+      31.0
+     ],
+     "position_local": [
+      0.0,
+      0.0
+     ],
+     "s": 86.851
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "plaza_south",
+     "kind": "junction",
+     "position": [
+      0.0,
+      4.509,
+      12.0
+     ],
+     "position_geo": [
+      86.0,
+      30.9997851
+     ],
+     "position_local": [
+      0.0,
+      12.0
+     ],
+     "s": 98.851
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "waterfront_junction",
+     "kind": "junction",
+     "position": [
+      -4.0,
+      1.92,
+      58.0
+     ],
+     "position_geo": [
+      85.9999164,
+      30.9989615
+     ],
+     "position_local": [
+      -4.0,
+      58.0
+     ],
+     "s": 145.226
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "pier_base",
+     "kind": "endpoint",
+     "position": [
+      -4.0,
+      0.396,
+      60.0
+     ],
+     "position_geo": [
+      85.9999164,
+      30.9989257
+     ],
+     "position_local": [
+      -4.0,
+      60.0
+     ],
+     "s": 147.226
+    }
+   ],
+   "points_geo": [
+    [
+     86.0,
+     31.001547
+    ],
+    [
+     86.0000104,
+     31.001504
+    ],
+    [
+     85.9999749,
+     31.0012175
+    ],
+    [
+     86.0000209,
+     31.0009311
+    ],
+    [
+     85.9999833,
+     31.0006446
+    ],
+    [
+     86.0000084,
+     31.0003939
+    ],
+    [
+     86.0,
+     31.000179
+    ],
+    [
+     86.0,
+     31.0
+    ],
+    [
+     86.0,
+     30.9997851
+    ],
+    [
+     86.0000167,
+     30.9995703
+    ],
+    [
+     85.9999875,
+     30.9993554
+    ],
+    [
+     85.999954,
+     30.9991406
+    ],
+    [
+     85.9999164,
+     30.9989615
+    ],
+    [
+     85.9999164,
+     30.9989257
+    ]
+   ],
+   "points_local": [
+    [
+     0.0,
+     -86.4
+    ],
+    [
+     0.5,
+     -84.0
+    ],
+    [
+     -1.2,
+     -68.0
+    ],
+    [
+     1.0,
+     -52.0
+    ],
+    [
+     -0.8,
+     -36.0
+    ],
+    [
+     0.4,
+     -22.0
+    ],
+    [
+     0.0,
+     -10.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     12.0
+    ],
+    [
+     0.8,
+     24.0
+    ],
+    [
+     -0.6,
+     36.0
+    ],
+    [
+     -2.2,
+     48.0
+    ],
+    [
+     -4.0,
+     58.0
+    ],
+    [
+     -4.0,
+     60.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [
+    {
+     "id": "plaza_stone",
+     "s0": 76.851,
+     "s1": 98.851,
+     "surface": "stone_paved"
+    }
+   ],
+   "tunnel": null,
+   "width": 4.2
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_shop",
+   "length_m": 6.033,
+   "name": "广场西北杂货铺小路",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_shop"
+     ],
+     "id": "shop_junction",
+     "kind": "junction",
+     "position": [
+      -8.0,
+      4.68,
+      -8.0
+     ],
+     "position_geo": [
+      85.9998329,
+      31.0001432
+     ],
+     "position_local": [
+      -8.0,
+      -8.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_shop"
+     ],
+     "id": "shop_end",
+     "kind": "endpoint",
+     "position": [
+      -14.0,
+      4.63,
+      -8.6
+     ],
+     "position_geo": [
+      85.9997076,
+      31.000154
+     ],
+     "position_local": [
+      -14.0,
+      -8.6
+     ],
+     "s": 6.033
+    }
+   ],
+   "points_geo": [
+    [
+     85.9998329,
+     31.0001432
+    ],
+    [
+     85.9997702,
+     31.0001468
+    ],
+    [
+     85.9997076,
+     31.000154
+    ]
+   ],
+   "points_local": [
+    [
+     -8.0,
+     -8.0
+    ],
+    [
+     -11.0,
+     -8.2
+    ],
+    [
+     -14.0,
+     -8.6
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_community",
+   "length_m": 6.267,
+   "name": "广场东北镇公所小路",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_community"
+     ],
+     "id": "community_junction",
+     "kind": "junction",
+     "position": [
+      8.0,
+      4.749,
+      -8.0
+     ],
+     "position_geo": [
+      86.0001671,
+      31.0001432
+     ],
+     "position_local": [
+      8.0,
+      -8.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_community"
+     ],
+     "id": "community_end",
+     "kind": "endpoint",
+     "position": [
+      14.0,
+      4.926,
+      -9.8
+     ],
+     "position_geo": [
+      86.0002924,
+      31.0001755
+     ],
+     "position_local": [
+      14.0,
+      -9.8
+     ],
+     "s": 6.267
+    }
+   ],
+   "points_geo": [
+    [
+     86.0001671,
+     31.0001432
+    ],
+    [
+     86.0002298,
+     31.0001576
+    ],
+    [
+     86.0002924,
+     31.0001755
+    ]
+   ],
+   "points_local": [
+    [
+     8.0,
+     -8.0
+    ],
+    [
+     11.0,
+     -8.8
+    ],
+    [
+     14.0,
+     -9.8
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_0_1",
+    "c_1_1"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_west",
+     "name": "西街路灯",
+     "offset": 2.7,
+     "s_range": [
+      1.95,
+      55.94
+     ],
+     "sides": [
+      "left"
+     ],
+     "spacing": 14.0,
+     "type": "lamp"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "road_west",
+   "length_m": 58.427,
+   "name": "西街主巷",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_west"
+     ],
+     "id": "west_plaza",
+     "kind": "endpoint",
+     "position": [
+      -12.0,
+      4.715,
+      0.0
+     ],
+     "position_geo": [
+      85.9997493,
+      31.0
+     ],
+     "position_local": [
+      -12.0,
+      0.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_west"
+     ],
+     "id": "west_junction",
+     "kind": "junction",
+     "position": [
+      -24.0,
+      4.897,
+      -4.0
+     ],
+     "position_geo": [
+      85.9994987,
+      31.0000716
+     ],
+     "position_local": [
+      -24.0,
+      -4.0
+     ],
+     "s": 12.649
+    },
+    {
+     "connected_roads": [
+      "road_west"
+     ],
+     "id": "west_end",
+     "kind": "endpoint",
+     "position": [
+      -64.0,
+      8.425,
+      -26.0
+     ],
+     "position_geo": [
+      85.9986631,
+      31.0004655
+     ],
+     "position_local": [
+      -64.0,
+      -26.0
+     ],
+     "s": 58.427
+    }
+   ],
+   "points_geo": [
+    [
+     85.9997493,
+     31.0
+    ],
+    [
+     85.9994987,
+     31.0000716
+    ],
+    [
+     85.9992062,
+     31.000179
+    ],
+    [
+     85.9989138,
+     31.0003223
+    ],
+    [
+     85.9986631,
+     31.0004655
+    ]
+   ],
+   "points_local": [
+    [
+     -12.0,
+     0.0
+    ],
+    [
+     -24.0,
+     -4.0
+    ],
+    [
+     -38.0,
+     -10.0
+    ],
+    [
+     -52.0,
+     -18.0
+    ],
+    [
+     -64.0,
+     -26.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 3.2
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_1",
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_west_south",
+   "length_m": 51.708,
+   "name": "西街南巷（通往静水塘与西南民居）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_west_south"
+     ],
+     "id": "west_south_junction",
+     "kind": "junction",
+     "position": [
+      -24.0,
+      4.897,
+      -4.0
+     ],
+     "position_geo": [
+      85.9994987,
+      31.0000716
+     ],
+     "position_local": [
+      -24.0,
+      -4.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_west_south"
+     ],
+     "id": "west_south_end",
+     "kind": "endpoint",
+     "position": [
+      -22.0,
+      4.24,
+      44.0
+     ],
+     "position_geo": [
+      85.9995405,
+      30.9992122
+     ],
+     "position_local": [
+      -22.0,
+      44.0
+     ],
+     "s": 51.708
+    }
+   ],
+   "points_geo": [
+    [
+     85.9994987,
+     31.0000716
+    ],
+    [
+     85.9993733,
+     30.999821
+    ],
+    [
+     85.9993316,
+     30.9996061
+    ],
+    [
+     85.9994151,
+     30.9993912
+    ],
+    [
+     85.9995405,
+     30.9992122
+    ]
+   ],
+   "points_local": [
+    [
+     -24.0,
+     -4.0
+    ],
+    [
+     -30.0,
+     10.0
+    ],
+    [
+     -32.0,
+     22.0
+    ],
+    [
+     -28.0,
+     34.0
+    ],
+    [
+     -22.0,
+     44.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.8
+  },
+  {
+   "bridge": {
+    "deck_above_water": 1.0,
+    "material": "wood",
+    "note": "桥梁：桥面由运行时按水面上方 deck_above_water 抬升并生成护栏",
+    "rail_height": 0.85,
+    "s0": 20.5,
+    "s1": 25.406,
+    "surface": "wood_bridge",
+    "water_level_at_cross": 3.569
+   },
+   "chunks": [
+    "c_1_1",
+    "c_2_1",
+    "c_2_2"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_east",
+     "name": "东街路灯",
+     "offset": 2.7,
+     "s_range": [
+      2.0,
+      32.22
+     ],
+     "sides": [
+      "right"
+     ],
+     "spacing": 14.0,
+     "type": "lamp"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "road_east",
+   "length_m": 87.121,
+   "name": "东街主巷（东溪木桥 → 东南农舍）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "east_plaza",
+     "kind": "endpoint",
+     "position": [
+      12.0,
+      4.792,
+      0.0
+     ],
+     "position_geo": [
+      86.0002507,
+      31.0
+     ],
+     "position_local": [
+      12.0,
+      0.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "bridge_west",
+     "kind": "bridge_start",
+     "position": [
+      30.0,
+      4.036,
+      0.0
+     ],
+     "position_geo": [
+      86.0006267,
+      31.0
+     ],
+     "position_local": [
+      30.0,
+      0.0
+     ],
+     "s": 18.0
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "bridge_east",
+     "kind": "bridge_end",
+     "position": [
+      37.84,
+      3.841,
+      0.64
+     ],
+     "position_geo": [
+      86.0007904,
+      30.9999885
+     ],
+     "position_local": [
+      37.84,
+      0.64
+     ],
+     "s": 25.893
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "east_center",
+     "kind": "junction",
+     "position": [
+      56.0,
+      7.116,
+      8.0
+     ],
+     "position_geo": [
+      86.0011698,
+      30.9998568
+     ],
+     "position_local": [
+      56.0,
+      8.0
+     ],
+     "s": 45.827
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "east_south_junction",
+     "kind": "junction",
+     "position": [
+      60.0,
+      5.961,
+      32.0
+     ],
+     "position_geo": [
+      86.0012533,
+      30.999427
+     ],
+     "position_local": [
+      60.0,
+      32.0
+     ],
+     "s": 71.409
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "barn_end",
+     "kind": "endpoint",
+     "position": [
+      52.0,
+      5.142,
+      45.2
+     ],
+     "position_geo": [
+      86.0010862,
+      30.9991907
+     ],
+     "position_local": [
+      52.0,
+      45.2
+     ],
+     "s": 87.121
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "road_east_bridge_start",
+     "kind": "bridge_start",
+     "position": [
+      32.5,
+      3.287,
+      0.0
+     ],
+     "position_geo": [
+      86.0006789,
+      31.0
+     ],
+     "position_local": [
+      32.5,
+      0.0
+     ],
+     "s": 20.5
+    },
+    {
+     "connected_roads": [
+      "road_east"
+     ],
+     "id": "road_east_bridge_end",
+     "kind": "bridge_end",
+     "position": [
+      37.36,
+      3.783,
+      0.56
+     ],
+     "position_geo": [
+      86.0007804,
+      30.99999
+     ],
+     "position_local": [
+      37.36,
+      0.56
+     ],
+     "s": 25.406
+    }
+   ],
+   "points_geo": [
+    [
+     86.0002507,
+     31.0
+    ],
+    [
+     86.0005013,
+     31.0
+    ],
+    [
+     86.0007102,
+     31.0
+    ],
+    [
+     86.0009609,
+     30.9999642
+    ],
+    [
+     86.0011698,
+     30.9998568
+    ],
+    [
+     86.0012951,
+     30.9996419
+    ],
+    [
+     86.0012533,
+     30.999427
+    ],
+    [
+     86.0011698,
+     30.9993196
+    ],
+    [
+     86.0010862,
+     30.9992211
+    ],
+    [
+     86.0010862,
+     30.9991907
+    ]
+   ],
+   "points_local": [
+    [
+     12.0,
+     0.0
+    ],
+    [
+     24.0,
+     0.0
+    ],
+    [
+     34.0,
+     0.0
+    ],
+    [
+     46.0,
+     2.0
+    ],
+    [
+     56.0,
+     8.0
+    ],
+    [
+     62.0,
+     20.0
+    ],
+    [
+     60.0,
+     32.0
+    ],
+    [
+     56.0,
+     38.0
+    ],
+    [
+     52.0,
+     43.5
+    ],
+    [
+     52.0,
+     45.2
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [
+    {
+     "id": "bridge",
+     "s0": 20.5,
+     "s1": 25.406,
+     "surface": "wood_bridge"
+    }
+   ],
+   "tunnel": null,
+   "width": 3.2
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_2_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_east_north",
+   "length_m": 11.311,
+   "name": "东街北巷",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_east_north"
+     ],
+     "id": "east_north_junction",
+     "kind": "junction",
+     "position": [
+      40.0,
+      4.101,
+      1.0
+     ],
+     "position_geo": [
+      86.0008355,
+      30.9999821
+     ],
+     "position_local": [
+      40.0,
+      1.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_east_north"
+     ],
+     "id": "east_north_end",
+     "kind": "endpoint",
+     "position": [
+      44.0,
+      4.471,
+      -9.5
+     ],
+     "position_geo": [
+      86.0009191,
+      31.0001701
+     ],
+     "position_local": [
+      44.0,
+      -9.5
+     ],
+     "s": 11.311
+    }
+   ],
+   "points_geo": [
+    [
+     86.0008355,
+     30.9999821
+    ],
+    [
+     86.0008773,
+     31.0001074
+    ],
+    [
+     86.0009191,
+     31.0001701
+    ]
+   ],
+   "points_local": [
+    [
+     40.0,
+     1.0
+    ],
+    [
+     42.0,
+     -6.0
+    ],
+    [
+     44.0,
+     -9.5
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_boathouse",
+   "length_m": 13.466,
+   "name": "船屋小路",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_boathouse"
+     ],
+     "id": "boathouse_junction",
+     "kind": "junction",
+     "position": [
+      -4.0,
+      2.39,
+      54.0
+     ],
+     "position_geo": [
+      85.9999164,
+      30.9990331
+     ],
+     "position_local": [
+      -4.0,
+      54.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_boathouse"
+     ],
+     "id": "boathouse_end",
+     "kind": "endpoint",
+     "position": [
+      -17.0,
+      1.914,
+      53.5
+     ],
+     "position_geo": [
+      85.9996449,
+      30.9990421
+     ],
+     "position_local": [
+      -17.0,
+      53.5
+     ],
+     "s": 13.466
+    }
+   ],
+   "points_geo": [
+    [
+     85.9999164,
+     30.9990331
+    ],
+    [
+     85.9997493,
+     30.9990689
+    ],
+    [
+     85.9996449,
+     30.9990421
+    ]
+   ],
+   "points_local": [
+    [
+     -4.0,
+     54.0
+    ],
+    [
+     -12.0,
+     52.0
+    ],
+    [
+     -17.0,
+     53.5
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.4
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_bait",
+   "length_m": 13.261,
+   "name": "海边茶棚小路",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_bait"
+     ],
+     "id": "bait_junction",
+     "kind": "junction",
+     "position": [
+      -2.0,
+      4.079,
+      48.0
+     ],
+     "position_geo": [
+      85.9999582,
+      30.9991406
+     ],
+     "position_local": [
+      -2.0,
+      48.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_bait"
+     ],
+     "id": "bait_end",
+     "kind": "endpoint",
+     "position": [
+      10.0,
+      3.769,
+      53.5
+     ],
+     "position_geo": [
+      86.0002089,
+      30.9990421
+     ],
+     "position_local": [
+      10.0,
+      53.5
+     ],
+     "s": 13.261
+    }
+   ],
+   "points_geo": [
+    [
+     85.9999582,
+     30.9991406
+    ],
+    [
+     86.0001253,
+     30.9990868
+    ],
+    [
+     86.0002089,
+     30.9990421
+    ]
+   ],
+   "points_local": [
+    [
+     -2.0,
+     48.0
+    ],
+    [
+     6.0,
+     51.0
+    ],
+    [
+     10.0,
+     53.5
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 2.2
+  },
+  {
+   "bridge": {
+    "deck_above_water": 0.9,
+    "material": "wood",
+    "note": "桥梁：桥面由运行时按水面上方 deck_above_water 抬升并生成护栏",
+    "rail_height": 0.85,
+    "s0": 0.0,
+    "s1": 24.133,
+    "surface": "wood_bridge",
+    "water_level_at_cross": 0.0
+   },
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_pier",
+     "name": "栈桥路灯",
+     "offset": 1.7,
+     "s_range": [
+      2.0,
+      22.26
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 8.0,
+     "type": "lamp"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "road_pier",
+   "length_m": 24.133,
+   "name": "海边木栈桥",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "pier_start",
+     "kind": "endpoint",
+     "position": [
+      -4.0,
+      0.396,
+      60.0
+     ],
+     "position_geo": [
+      85.9999164,
+      30.9989257
+     ],
+     "position_local": [
+      -4.0,
+      60.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "pier_end",
+     "kind": "endpoint",
+     "position": [
+      -6.0,
+      -6.0,
+      84.0
+     ],
+     "position_geo": [
+      85.9998747,
+      30.998496
+     ],
+     "position_local": [
+      -6.0,
+      84.0
+     ],
+     "s": 24.133
+    },
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "road_pier_bridge_start",
+     "kind": "bridge_start",
+     "position": [
+      -4.0,
+      0.396,
+      60.0
+     ],
+     "position_geo": [
+      85.9999164,
+      30.9989257
+     ],
+     "position_local": [
+      -4.0,
+      60.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "road_pier_bridge_end",
+     "kind": "bridge_end",
+     "position": [
+      -6.0,
+      -6.0,
+      84.0
+     ],
+     "position_geo": [
+      85.9998747,
+      30.998496
+     ],
+     "position_local": [
+      -6.0,
+      84.0
+     ],
+     "s": 24.133
+    }
+   ],
+   "points_geo": [
+    [
+     85.9999164,
+     30.9989257
+    ],
+    [
+     85.9999164,
+     30.9987825
+    ],
+    [
+     85.9998956,
+     30.9986034
+    ],
+    [
+     85.9998747,
+     30.998496
+    ]
+   ],
+   "points_local": [
+    [
+     -4.0,
+     60.0
+    ],
+    [
+     -4.0,
+     68.0
+    ],
+    [
+     -5.0,
+     78.0
+    ],
+    [
+     -6.0,
+     84.0
+    ]
+   ],
+   "surface": "wood_bridge",
+   "surface_segments": [
+    {
+     "id": "bridge",
+     "s0": 0.0,
+     "s1": 24.133,
+     "surface": "wood_bridge"
+    }
+   ],
+   "tunnel": null,
+   "width": 2.8
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_0_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_west1",
+   "length_m": 8.928,
+   "name": "西街一号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.999248,
+     31.0003617
+    ],
+    [
+     85.9992271,
+     31.0002775
+    ],
+    [
+     85.9992062,
+     31.0002059
+    ]
+   ],
+   "points_local": [
+    [
+     -36.0,
+     -20.2
+    ],
+    [
+     -37.0,
+     -15.5
+    ],
+    [
+     -38.0,
+     -11.5
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_0_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_west2",
+   "length_m": 12.246,
+   "name": "西街二号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9989514,
+     31.0005371
+    ],
+    [
+     85.9989806,
+     31.0004476
+    ],
+    [
+     85.9989451,
+     31.000385
+    ],
+    [
+     85.9988825,
+     31.0003671
+    ]
+   ],
+   "points_local": [
+    [
+     -50.2,
+     -30.0
+    ],
+    [
+     -48.8,
+     -25.0
+    ],
+    [
+     -50.5,
+     -21.5
+    ],
+    [
+     -53.5,
+     -20.5
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_west3",
+   "length_m": 13.157,
+   "name": "南巷三号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9995822,
+     30.9997225
+    ],
+    [
+     85.9995405,
+     30.9996598
+    ],
+    [
+     85.999436,
+     30.999615
+    ],
+    [
+     85.9993629,
+     30.999624
+    ]
+   ],
+   "points_local": [
+    [
+     -20.0,
+     15.5
+    ],
+    [
+     -22.0,
+     19.0
+    ],
+    [
+     -27.0,
+     21.5
+    ],
+    [
+     -30.5,
+     21.0
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_0_1",
+    "c_1_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_west4",
+   "length_m": 7.228,
+   "name": "塘边四号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9991958,
+     30.9998568
+    ],
+    [
+     85.9992793,
+     30.9998389
+    ],
+    [
+     85.999342,
+     30.9998245
+    ]
+   ],
+   "points_local": [
+    [
+     -38.5,
+     8.0
+    ],
+    [
+     -34.5,
+     9.0
+    ],
+    [
+     -31.5,
+     9.8
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_west5",
+   "length_m": 4.568,
+   "name": "西南五号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.999624,
+     30.9992516
+    ],
+    [
+     85.9995822,
+     30.9992301
+    ],
+    [
+     85.9995405,
+     30.9992122
+    ]
+   ],
+   "points_local": [
+    [
+     -18.0,
+     41.8
+    ],
+    [
+     -20.0,
+     43.0
+    ],
+    [
+     -22.0,
+     44.0
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_2_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_east1",
+   "length_m": 0.7,
+   "name": "东街一号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     86.0009191,
+     31.0001701
+    ],
+    [
+     86.0009191,
+     31.0001826
+    ]
+   ],
+   "points_local": [
+    [
+     44.0,
+     -9.5
+    ],
+    [
+     44.0,
+     -10.2
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_2_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_east2",
+   "length_m": 14.276,
+   "name": "溪东二号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     86.001222,
+     31.0001074
+    ],
+    [
+     86.0011906,
+     31.0000179
+    ],
+    [
+     86.0011698,
+     30.9998568
+    ]
+   ],
+   "points_local": [
+    [
+     58.5,
+     -6.0
+    ],
+    [
+     57.0,
+     -1.0
+    ],
+    [
+     56.0,
+     8.0
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_2_1"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_east3",
+   "length_m": 13.372,
+   "name": "东街三号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     86.0010026,
+     30.9995398
+    ],
+    [
+     86.001128,
+     30.9994987
+    ],
+    [
+     86.0012533,
+     30.999436
+    ]
+   ],
+   "points_local": [
+    [
+     48.0,
+     25.7
+    ],
+    [
+     54.0,
+     28.0
+    ],
+    [
+     60.0,
+     31.5
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_2_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_east4",
+   "length_m": 6.03,
+   "name": "东南四号门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     86.0013473,
+     30.9993554
+    ],
+    [
+     86.0012951,
+     30.9993912
+    ],
+    [
+     86.0012533,
+     30.999427
+    ]
+   ],
+   "points_local": [
+    [
+     64.5,
+     36.0
+    ],
+    [
+     62.0,
+     34.0
+    ],
+    [
+     60.0,
+     32.0
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_boathouse",
+   "length_m": 5.0,
+   "name": "船屋门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9995405,
+     30.9990421
+    ],
+    [
+     85.9996449,
+     30.9990421
+    ]
+   ],
+   "points_local": [
+    [
+     -22.0,
+     53.5
+    ],
+    [
+     -17.0,
+     53.5
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_1_2"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "path_bait",
+   "length_m": 4.011,
+   "name": "茶棚门前石径",
+   "nodes": [],
+   "points_geo": [
+    [
+     86.0002089,
+     30.9990421
+    ],
+    [
+     86.0002924,
+     30.9990367
+    ]
+   ],
+   "points_local": [
+    [
+     10.0,
+     53.5
+    ],
+    [
+     14.0,
+     53.8
+    ]
+   ],
+   "surface": "stone_paved",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.6
+  }
+ ]
+}

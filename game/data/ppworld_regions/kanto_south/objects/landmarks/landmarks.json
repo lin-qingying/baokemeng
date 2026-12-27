@@ -1,0 +1,1200 @@
+{
+ "format_version": 2,
+ "id_rule": "稳定唯一 ID；路牌 lm_sign_*，栅栏 lm_fence_*",
+ "landmarks": [
+  {
+   "aabb": [
+    -8.1,
+    4.0,
+    17.25,
+    -6.9,
+    6.0,
+    17.75
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_player_house",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "主角家路牌",
+   "nav_block": {
+    "center": [
+     -7.5,
+     17.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -7.5,
+    4.0,
+    17.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "这是你的家。",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    0.9,
+    4.0,
+    17.25,
+    2.1,
+    6.0,
+    17.75
+   ],
+   "chunks": [
+    "c_1_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_rival_house",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "劲敌家路牌",
+   "nav_block": {
+    "center": [
+     1.5,
+     17.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    1.5,
+    4.0,
+    17.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "邻居家。",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -3.1,
+    4.0,
+    21.25,
+    -1.9,
+    6.0,
+    21.75
+   ],
+   "chunks": [
+    "c_0_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_town",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "真新镇路牌",
+   "nav_block": {
+    "center": [
+     -2.5,
+     21.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -2.5,
+    4.0,
+    21.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "真新镇 —— 一切开始的地方。",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -7.1,
+    4.0,
+    24.25,
+    -5.9,
+    6.0,
+    24.75
+   ],
+   "chunks": [
+    "c_0_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_trainer_tips",
+   "important": false,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "训练家提示牌",
+   "nav_block": {
+    "center": [
+     -6.5,
+     24.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -6.5,
+    4.0,
+    24.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "训练家提示：草丛里会遇到野生宝可梦。",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    3.9,
+    4.0,
+    26.25,
+    5.1,
+    6.0,
+    26.75
+   ],
+   "chunks": [
+    "c_1_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_lab",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "大木研究所路牌",
+   "nav_block": {
+    "center": [
+     4.5,
+     26.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    4.5,
+    4.0,
+    26.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "大木宝可梦研究所：研究宝可梦的地方。",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -3.1,
+    4.0,
+    1.25,
+    -1.9,
+    6.0,
+    1.75
+   ],
+   "chunks": [
+    "c_0_2"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_route1",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "1号道路路牌",
+   "nav_block": {
+    "center": [
+     -2.5,
+     1.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -2.5,
+    4.0,
+    1.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "1号道路  北：常磐市  南：真新镇",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -3.1,
+    4.0,
+    -27.75,
+    -1.9,
+    6.0,
+    -27.25
+   ],
+   "chunks": [
+    "c_0_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.95,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     1.9,
+     0.28
+    ]
+   },
+   "id": "lm_sign_viridian_boundary",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "常磐市方向路牌",
+   "nav_block": {
+    "center": [
+     -2.5,
+     -27.5
+    ],
+    "half": [
+     0.4,
+     0.4
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -2.5,
+    4.0,
+    -27.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "text": "北：常磐市（后续区域尚未开放）",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -2.0,
+    4.0,
+    -29.62,
+    0.0,
+    5.0,
+    -29.38
+   ],
+   "chunks": [
+    "c_0_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r0_10_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -1.0,
+     -29.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -1.0,
+    4.0,
+    -29.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    0.0,
+    4.0,
+    -29.62,
+    2.0,
+    5.0,
+    -29.38
+   ],
+   "chunks": [
+    "c_1_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r0_10_1",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     1.0,
+     -29.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    1.0,
+    4.0,
+    -29.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -10.0,
+    4.0,
+    6.38,
+    -8.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_2_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -9.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -9.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -8.0,
+    4.0,
+    6.38,
+    -6.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_2_1",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -7.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -7.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -6.0,
+    4.0,
+    6.38,
+    -4.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_2_2",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -5.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -5.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -4.0,
+    4.0,
+    6.38,
+    -2.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_2_3",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -3.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -3.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.0,
+    4.0,
+    6.38,
+    0.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_0_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_2_4",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -1.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -1.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    2.0,
+    4.0,
+    6.38,
+    4.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_1_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_14_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     3.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    3.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    4.0,
+    4.0,
+    6.38,
+    6.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_1_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_14_1",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     5.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    5.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    6.0,
+    4.0,
+    6.38,
+    8.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_1_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_14_2",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     7.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    7.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    8.0,
+    4.0,
+    6.38,
+    10.0,
+    5.0,
+    6.62
+   ],
+   "chunks": [
+    "c_1_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r36_14_3",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     9.0,
+     6.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    9.0,
+    4.0,
+    6.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -7.0,
+    4.0,
+    21.38,
+    -5.0,
+    5.0,
+    21.62
+   ],
+   "chunks": [
+    "c_0_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r51_5_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -6.0,
+     21.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -6.0,
+    4.0,
+    21.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -5.0,
+    4.0,
+    21.38,
+    -3.0,
+    5.0,
+    21.62
+   ],
+   "chunks": [
+    "c_0_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r51_5_1",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     -4.0,
+     21.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -4.0,
+    4.0,
+    21.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    1.0,
+    4.0,
+    26.38,
+    2.5,
+    5.0,
+    26.62
+   ],
+   "chunks": [
+    "c_1_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.5,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r56_13_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     1.75,
+     26.5
+    ],
+    "half": [
+     0.75,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    1.75,
+    4.0,
+    26.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    2.5,
+    4.0,
+    26.38,
+    4.0,
+    5.0,
+    26.62
+   ],
+   "chunks": [
+    "c_1_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.5,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r56_13_1",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     3.25,
+     26.5
+    ],
+    "half": [
+     0.75,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    3.25,
+    4.0,
+    26.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    5.0,
+    4.0,
+    26.38,
+    7.0,
+    5.0,
+    26.62
+   ],
+   "chunks": [
+    "c_1_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.0,
+     1.0,
+     0.16
+    ]
+   },
+   "id": "lm_fence_r56_17_0",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "kind": "fence_run",
+   "name": "木栅栏",
+   "nav_block": {
+    "center": [
+     6.0,
+     26.5
+    ],
+    "half": [
+     1.0,
+     0.2
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    6.0,
+    4.0,
+    26.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "type": "fence"
+  }
+ ]
+}

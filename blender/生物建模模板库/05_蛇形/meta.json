@@ -1,0 +1,52 @@
+{
+  "number": "05",
+  "cn": "蛇形",
+  "en": "SERPENTINE",
+  "slug": "serpent",
+  "creature_cn": "翠环蛇",
+  "creature_en": "EMERALD COIL",
+  "blurb": "蛇形/无足基础模板 · 15 节脊柱链 FK + 头部 IK + 尾端 IK",
+  "raw_preview": "renders/raw_preview.png",
+  "raw_rig": "renders/raw_rig.png",
+  "deform_bones": [
+    "Root",
+    "Body.01",
+    "Body.02",
+    "Body.03",
+    "Body.04",
+    "Body.05",
+    "Body.06",
+    "Body.07",
+    "Body.08",
+    "Body.09",
+    "Body.10",
+    "Body.11",
+    "Body.12",
+    "Body.13",
+    "Body.14",
+    "Head",
+    "Jaw"
+  ],
+  "control_bones": [
+    "IK.Head",
+    "Target.Head",
+    "IK.Tail",
+    "Target.Tail"
+  ],
+  "joints": 21,
+  "parts": 75,
+  "cage_verts": 6049,
+  "cage_faces": 6203,
+  "ik_chains": [
+    "IK.Head",
+    "IK.Tail"
+  ],
+  "size_m": [
+    1.043,
+    1.368,
+    1.462
+  ],
+  "dais_radius": 1.1,
+  "blend": "serpent.blend",
+  "glb": "serpent_deform.glb"
+}

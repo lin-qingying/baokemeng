@@ -1,0 +1,186 @@
+{
+ "assets": [
+  {
+   "collision": {
+    "height": 3.4,
+    "radius": 0.34,
+    "shape": "capsule"
+   },
+   "count": 58,
+   "id": 0,
+   "kind": "tree",
+   "name": "tree_island_a",
+   "path": "res://assets/models_gl/tree_island_a.glb",
+   "shadow": true,
+   "tint": [
+    0.44,
+    0.86,
+    0.42
+   ]
+  },
+  {
+   "collision": {
+    "height": 3.4,
+    "radius": 0.34,
+    "shape": "capsule"
+   },
+   "count": 54,
+   "id": 1,
+   "kind": "tree",
+   "name": "tree_island_b",
+   "path": "res://assets/models_gl/tree_island_b.glb",
+   "shadow": true,
+   "tint": [
+    0.42,
+    0.84,
+    0.44
+   ]
+  },
+  {
+   "collision": {
+    "height": 3.2,
+    "radius": 0.32,
+    "shape": "capsule"
+   },
+   "count": 42,
+   "id": 2,
+   "kind": "tree",
+   "name": "tree_fir",
+   "path": "res://assets/models_gl/tree_fir.glb",
+   "shadow": true,
+   "tint": [
+    0.38,
+    0.72,
+    0.44
+   ]
+  },
+  {
+   "collision": {
+    "height": 3.4,
+    "radius": 0.34,
+    "shape": "capsule"
+   },
+   "count": 53,
+   "id": 3,
+   "kind": "tree",
+   "name": "tree_jacaranda",
+   "path": "res://assets/models_gl/tree_jacaranda.glb",
+   "shadow": true,
+   "tint": [
+    0.48,
+    0.82,
+    0.44
+   ]
+  },
+  {
+   "collision": {
+    "shape": "none"
+   },
+   "count": 178,
+   "id": 4,
+   "kind": "small",
+   "name": "fern",
+   "path": "res://assets/models_gl/fern.glb",
+   "shadow": true,
+   "tint": [
+    0.46,
+    0.82,
+    0.42
+   ]
+  },
+  {
+   "collision": {
+    "shape": "none"
+   },
+   "count": 0,
+   "id": 5,
+   "kind": "small",
+   "name": "shrub_a",
+   "path": "res://assets/models_gl/shrub_a.glb",
+   "shadow": true,
+   "tint": [
+    0.48,
+    0.84,
+    0.44
+   ]
+  },
+  {
+   "collision": {
+    "shape": "none"
+   },
+   "count": 0,
+   "id": 6,
+   "kind": "small",
+   "name": "grass_clump_a",
+   "path": "res://assets/models_gl/grass_clump_a.glb",
+   "shadow": false,
+   "tint": [
+    0.52,
+    0.86,
+    0.42
+   ]
+  },
+  {
+   "collision": {
+    "shape": "none"
+   },
+   "count": 33,
+   "id": 7,
+   "kind": "small",
+   "name": "flower_clump",
+   "path": "res://assets/models_gl/flower_clump.glb",
+   "shadow": false,
+   "tint": [
+    1.0,
+    0.95,
+    0.82
+   ]
+  },
+  {
+   "collision": {
+    "shape": "box",
+    "size": [
+     1.0,
+     0.8,
+     1.0
+    ]
+   },
+   "count": 0,
+   "id": 8,
+   "kind": "rock",
+   "name": "boulder",
+   "path": "res://assets/models_gl/boulder.glb",
+   "shadow": true,
+   "tint": [
+    0.86,
+    0.86,
+    0.84
+   ]
+  },
+  {
+   "collision": {
+    "shape": "box",
+    "size": [
+     1.0,
+     0.7,
+     1.0
+    ]
+   },
+   "count": 0,
+   "id": 9,
+   "kind": "rock",
+   "name": "rock_moss",
+   "path": "res://assets/models_gl/rock_moss.glb",
+   "shadow": true,
+   "tint": [
+    0.78,
+    0.86,
+    0.76
+   ]
+  }
+ ],
+ "collision_note": "tree=capsule(radius,height) rock=box(size) 运行时生成简化碰撞并排除导航",
+ "format_version": 2,
+ "record_bytes": 24,
+ "record_format": "asset_id:u16 variant:u16 x:f32 y:f32 z:f32 yaw:f32 scale:f32 reserved:f32"
+}

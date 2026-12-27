@@ -1,0 +1,348 @@
+{
+ "assets": [
+  {
+   "asset_id": "oak",
+   "collision": {
+    "height": 5.6,
+    "radius": 0.56,
+    "shape": "capsule"
+   },
+   "count": 395,
+   "id": 0,
+   "kind": "tree",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod1.glb",
+     "switch_m": 45.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod2.glb",
+     "switch_m": 120.0
+    }
+   ],
+   "name": "tree_island_a",
+   "path": "res://assets/models_gl/tree_island_a.glb",
+   "shadow": true,
+   "tint": [
+    0.4,
+    0.98,
+    0.56
+   ]
+  },
+  {
+   "asset_id": "oak",
+   "collision": {
+    "height": 5.6,
+    "radius": 0.56,
+    "shape": "capsule"
+   },
+   "count": 377,
+   "id": 1,
+   "kind": "tree",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod1.glb",
+     "switch_m": 45.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod2.glb",
+     "switch_m": 120.0
+    }
+   ],
+   "name": "tree_island_b",
+   "path": "res://assets/models_gl/tree_island_b.glb",
+   "shadow": true,
+   "tint": [
+    0.4,
+    0.96,
+    0.56
+   ]
+  },
+  {
+   "asset_id": "fir",
+   "collision": {
+    "height": 6.0,
+    "radius": 0.5,
+    "shape": "capsule"
+   },
+   "count": 86,
+   "id": 2,
+   "kind": "tree",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod1.glb",
+     "switch_m": 45.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod2.glb",
+     "switch_m": 120.0
+    }
+   ],
+   "name": "tree_fir",
+   "path": "res://assets/models_gl/tree_fir.glb",
+   "shadow": true,
+   "tint": [
+    0.44,
+    0.92,
+    0.58
+   ]
+  },
+  {
+   "asset_id": "blossom",
+   "collision": {
+    "height": 2.5,
+    "radius": 0.4,
+    "shape": "capsule"
+   },
+   "count": 215,
+   "id": 3,
+   "kind": "tree",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod1.glb",
+     "switch_m": 45.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod2.glb",
+     "switch_m": 120.0
+    }
+   ],
+   "name": "tree_jacaranda",
+   "path": "res://assets/models_gl/tree_jacaranda.glb",
+   "shadow": true,
+   "tint": [
+    0.45,
+    0.95,
+    0.6
+   ]
+  },
+  {
+   "collision": {
+    "shape": "none"
+   },
+   "count": 421,
+   "id": 4,
+   "kind": "small",
+   "name": "fern",
+   "path": "res://assets/models_gl/fern.glb",
+   "shadow": true,
+   "tint": [
+    0.46,
+    0.95,
+    0.54
+   ]
+  },
+  {
+   "asset_id": "shrub",
+   "collision": {
+    "shape": "none"
+   },
+   "count": 523,
+   "id": 5,
+   "kind": "small",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod1.glb",
+     "switch_m": 28.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod2.glb",
+     "switch_m": 75.0
+    }
+   ],
+   "name": "shrub_a",
+   "path": "res://assets/models_gl/shrub_a.glb",
+   "shadow": true,
+   "tint": [
+    0.48,
+    0.95,
+    0.56
+   ]
+  },
+  {
+   "asset_id": "grass_clump",
+   "collision": {
+    "shape": "none"
+   },
+   "count": 4955,
+   "id": 6,
+   "kind": "small",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod1.glb",
+     "switch_m": 28.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod2.glb",
+     "switch_m": 75.0
+    }
+   ],
+   "name": "grass_clump_a",
+   "path": "res://assets/models_gl/grass_clump_a.glb",
+   "shadow": false,
+   "tint": [
+    0.5,
+    0.94,
+    0.54
+   ]
+  },
+  {
+   "asset_id": "flower_patch",
+   "collision": {
+    "shape": "none"
+   },
+   "count": 1851,
+   "id": 7,
+   "kind": "small",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod1.glb",
+     "switch_m": 28.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod2.glb",
+     "switch_m": 75.0
+    }
+   ],
+   "name": "flower_clump",
+   "path": "res://assets/models_gl/flower_clump.glb",
+   "shadow": false,
+   "tint": [
+    1.0,
+    0.96,
+    0.82
+   ]
+  },
+  {
+   "asset_id": "rock_small",
+   "collision": {
+    "shape": "box",
+    "size": [
+     0.84,
+     0.55,
+     0.84
+    ]
+   },
+   "count": 384,
+   "id": 8,
+   "kind": "rock",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod1.glb",
+     "switch_m": 40.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod2.glb",
+     "switch_m": 110.0
+    }
+   ],
+   "name": "boulder",
+   "path": "res://assets/models_gl/boulder.glb",
+   "shadow": true,
+   "tint": [
+    0.92,
+    0.92,
+    0.9
+   ]
+  },
+  {
+   "asset_id": "rock_flat",
+   "collision": {
+    "shape": "box",
+    "size": [
+     1.44,
+     0.46,
+     1.44
+    ]
+   },
+   "count": 320,
+   "id": 9,
+   "kind": "rock",
+   "library_lods": [
+    {
+     "level": 0,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod0.glb",
+     "switch_m": 0.0
+    },
+    {
+     "level": 1,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod1.glb",
+     "switch_m": 40.0
+    },
+    {
+     "level": 2,
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod2.glb",
+     "switch_m": 110.0
+    }
+   ],
+   "name": "rock_moss",
+   "path": "res://assets/models_gl/rock_moss.glb",
+   "shadow": true,
+   "tint": [
+    0.86,
+    0.94,
+    0.84
+   ]
+  }
+ ],
+ "collision_note": "tree=capsule(radius,height) rock=box(size) 运行时生成简化碰撞并排除导航",
+ "format_version": 2,
+ "record_bytes": 24,
+ "record_format": "asset_id:u16 variant:u16 x:f32 y:f32 z:f32 yaw:f32 scale:f32 reserved:f32"
+}

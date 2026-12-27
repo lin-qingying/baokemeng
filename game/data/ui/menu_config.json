@@ -1,0 +1,56 @@
+{
+  "entries": [
+	{
+	  "id": "bestiary",
+	  "icon": "menu/menu_bestiary",
+	  "hud_icon": "hud/menu_bestiary",
+	  "color": "sky",
+	  "alert": true,
+	  "title_key": "UI_ENTRY_BESTIARY",
+	  "desc_key": "UI_ENTRY_BESTIARY_DESC"
+	},
+	{
+	  "id": "inventory",
+	  "icon": "menu/menu_inventory",
+	  "hud_icon": "hud/menu_inventory",
+	  "color": "primary",
+	  "alert": true,
+	  "title_key": "UI_ENTRY_INVENTORY",
+	  "desc_key": "UI_ENTRY_INVENTORY_DESC"
+	},
+	{
+	  "id": "party",
+	  "icon": "menu/menu_party",
+	  "hud_icon": "hud/menu_party",
+	  "color": "accent_dark",
+	  "title_key": "UI_ENTRY_PARTY",
+	  "desc_key": "UI_ENTRY_PARTY_DESC"
+	},
+	{
+	  "id": "quest_log",
+	  "icon": "menu/menu_quest",
+	  "hud_icon": "hud/menu_quest",
+	  "color": "danger",
+	  "alert": true,
+	  "title_key": "UI_ENTRY_QUESTS",
+	  "desc_key": "UI_ENTRY_QUESTS_DESC"
+	},
+	{
+	  "id": "world_map",
+	  "icon": "menu/menu_map",
+	  "hud_icon": "hud/menu_map",
+	  "color": "primary_dark",
+	  "title_key": "UI_ENTRY_MAP",
+	  "desc_key": "UI_ENTRY_MAP_DESC",
+	  "alert": true
+	},
+	{
+	  "id": "system_menu",
+	  "icon": "menu/menu_system",
+	  "hud_icon": "hud/menu_system",
+	  "color": "ink",
+	  "title_key": "UI_ENTRY_SYSTEM",
+	  "desc_key": "UI_ENTRY_SYSTEM_DESC"
+	}
+  ]
+}

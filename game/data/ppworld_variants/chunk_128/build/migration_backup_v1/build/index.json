@@ -1,0 +1,448 @@
+{
+ "chunks": [
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 0,
+   "cz": 0,
+   "files": {
+    "height": "terrain/height/c_0_0.hgt",
+    "navigation": "build/navigation/c_0_0.nav",
+    "vegetation": "objects/vegetation/c_0_0.veg",
+    "weights": "terrain/material_weights/c_0_0.wgt"
+   },
+   "hashes": {
+    "height": "22ac393617b1bea837efd16afc59ddb7d93d92a569d48ea395b924c6e3576b6b",
+    "navigation": "a6cd4ff025e6c0263faaaaf9d2ddaf81c83a01bf7f734cb03d811fa7e6301df5",
+    "vegetation": "d45b8313b93a918b9e8c7c3b661d440161a6eaf0961e7fd98c84e827b0671b38",
+    "weights": "fb288db46831ade37c10287b03cd264efc2111cbc972097ac519028008bf8485"
+   },
+   "height_max": 5.4354,
+   "height_min": 2.2548,
+   "id": "c_0_0",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 16494,
+   "objects": {
+    "rivers": [],
+    "roads": []
+   },
+   "origin": [
+    -192.0,
+    -192.0
+   ],
+   "size": 128,
+   "vegetation_count": 123
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 1,
+   "cz": 0,
+   "files": {
+    "height": "terrain/height/c_1_0.hgt",
+    "navigation": "build/navigation/c_1_0.nav",
+    "vegetation": "objects/vegetation/c_1_0.veg",
+    "weights": "terrain/material_weights/c_1_0.wgt"
+   },
+   "hashes": {
+    "height": "23cdab95f87bc7aadc504a019f08cd86afe6d11db32d1731fad10550e4af3c3f",
+    "navigation": "c3efaff28dc59f5fb7e2dc8fe6d8b6aa6d4f30482ee76b77c562d14abc71d1b3",
+    "vegetation": "ec298be39452da1873e9cfa297e4d97e5bd726ae4e97cb2d886a905d1d61459a",
+    "weights": "9689c0a5df51a551a4b49a63d8882ac457b03b058794c478597b72921c559ac4"
+   },
+   "height_max": 4.9432,
+   "height_min": 0.954,
+   "id": "c_1_0",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 16641,
+   "objects": {
+    "rivers": [],
+    "roads": []
+   },
+   "origin": [
+    -64.0,
+    -192.0
+   ],
+   "size": 128,
+   "vegetation_count": 260
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 2,
+   "cz": 0,
+   "files": {
+    "height": "terrain/height/c_2_0.hgt",
+    "navigation": "build/navigation/c_2_0.nav",
+    "vegetation": "objects/vegetation/c_2_0.veg",
+    "weights": "terrain/material_weights/c_2_0.wgt"
+   },
+   "hashes": {
+    "height": "84d63a1b649a67fcb7645cc62268fe92838617bbbd6a3036ea893ceb10590b7c",
+    "navigation": "fb1bd99fdef30d882b5ca193077bfc185af7b5c4bd0f498143656e549e13f958",
+    "vegetation": "fbe8b877698e3c998050a95cd9ff2027f78f5f02c29d89bbd8622d60379dd830",
+    "weights": "b9226344ed195593928c5b20c784c0cee243c27d8ce74b6f51599e66c34713f4"
+   },
+   "height_max": 5.7694,
+   "height_min": 0.954,
+   "id": "c_2_0",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 16641,
+   "objects": {
+    "rivers": [],
+    "roads": []
+   },
+   "origin": [
+    64.0,
+    -192.0
+   ],
+   "size": 128,
+   "vegetation_count": 387
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 0,
+   "cz": 1,
+   "files": {
+    "height": "terrain/height/c_0_1.hgt",
+    "navigation": "build/navigation/c_0_1.nav",
+    "vegetation": "objects/vegetation/c_0_1.veg",
+    "weights": "terrain/material_weights/c_0_1.wgt"
+   },
+   "hashes": {
+    "height": "59715dff7b73791fac58d59b3aad5aa68820a96717953431bab4c0b40befe40a",
+    "navigation": "de1dc11c457448cfc48e14a58f29750172c53b30e5583afdb0da3e6ea308c7eb",
+    "vegetation": "0d643127ef1c6e2d04f3ec102ff475e0b77f111cc0cb52021accf696c24aefcf",
+    "weights": "081b716b5033e67c139148436e49d413ce695a891722ceb77f667e9ff580fee2"
+   },
+   "height_max": 9.0104,
+   "height_min": 0.4354,
+   "id": "c_0_1",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 14833,
+   "objects": {
+    "rivers": [
+     "river_proto"
+    ],
+    "roads": [
+     "route_proto"
+    ]
+   },
+   "origin": [
+    -192.0,
+    -64.0
+   ],
+   "size": 128,
+   "vegetation_count": 99
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 1,
+   "cz": 1,
+   "files": {
+    "height": "terrain/height/c_1_1.hgt",
+    "navigation": "build/navigation/c_1_1.nav",
+    "vegetation": "objects/vegetation/c_1_1.veg",
+    "weights": "terrain/material_weights/c_1_1.wgt"
+   },
+   "hashes": {
+    "height": "0e2630c74b3841c41043bf07be479ae74e00c2ee6f92b934c5ecadf768e817b1",
+    "navigation": "dd841f7737d0a2f8b56739c4e64ff465f839afae97d0935a2e176849a1c2c2cc",
+    "vegetation": "ee95326b4f8fbcff8bd530c1c3410100ae312e590ecb1ee26ca8d6d9462bae19",
+    "weights": "907b3695180501d848ab54924b667108c6a4cb0851f01eb60ac52f16904a14f4"
+   },
+   "height_max": 14.2488,
+   "height_min": 1.0639,
+   "id": "c_1_1",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 14972,
+   "objects": {
+    "rivers": [
+     "river_proto"
+    ],
+    "roads": [
+     "route_proto"
+    ]
+   },
+   "origin": [
+    -64.0,
+    -64.0
+   ],
+   "size": 128,
+   "vegetation_count": 148
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 2,
+   "cz": 1,
+   "files": {
+    "height": "terrain/height/c_2_1.hgt",
+    "navigation": "build/navigation/c_2_1.nav",
+    "vegetation": "objects/vegetation/c_2_1.veg",
+    "weights": "terrain/material_weights/c_2_1.wgt"
+   },
+   "hashes": {
+    "height": "ff5eeeb3069e34bc6a5570fa69d91a8cc2c6b699374ce7ee990fbd43997c85aa",
+    "navigation": "527fb52eeb0c92495c7b081704929508e569b61834a536264eef492077177ede",
+    "vegetation": "ee9b8d931bc147d217f8cb6d058a0ff44199a3ed9187c29d0c8db9e64636202c",
+    "weights": "586ee04d0c170971cebeaf7f7121c263f96814d3b315e1ee685c39c51716636e"
+   },
+   "height_max": 25.9241,
+   "height_min": 0.8276,
+   "id": "c_2_1",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 16442,
+   "objects": {
+    "rivers": [],
+    "roads": []
+   },
+   "origin": [
+    64.0,
+    -64.0
+   ],
+   "size": 128,
+   "vegetation_count": 199
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 0,
+   "cz": 2,
+   "files": {
+    "height": "terrain/height/c_0_2.hgt",
+    "navigation": "build/navigation/c_0_2.nav",
+    "vegetation": "objects/vegetation/c_0_2.veg",
+    "weights": "terrain/material_weights/c_0_2.wgt"
+   },
+   "hashes": {
+    "height": "9ab12bebcd906d8fe29b03ed778dd9c9496af157292c28c85d18ab5126aef16a",
+    "navigation": "7777e0026a66fe00b657c72e08f48de97e136b5cf67ce4fe81e5cc363d22386e",
+    "vegetation": "084e77b62d63416662ac3cb3a0f15a594f85d3f94b0a7f9e8b479f00dd7882b4",
+    "weights": "2ff1425f8dde03b735add67e60a745ae592943d207e2765f5a137c198da1898b"
+   },
+   "height_max": 8.961,
+   "height_min": 1.1583,
+   "id": "c_0_2",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 16297,
+   "objects": {
+    "rivers": [],
+    "roads": []
+   },
+   "origin": [
+    -192.0,
+    64.0
+   ],
+   "size": 128,
+   "vegetation_count": 124
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 1,
+   "cz": 2,
+   "files": {
+    "height": "terrain/height/c_1_2.hgt",
+    "navigation": "build/navigation/c_1_2.nav",
+    "vegetation": "objects/vegetation/c_1_2.veg",
+    "weights": "terrain/material_weights/c_1_2.wgt"
+   },
+   "hashes": {
+    "height": "adc5528322bd86e27f7b533483683fe73aef251d69339dad37871325fca92367",
+    "navigation": "712b23680749fb44a9ba8d586257aacaca80d1a1d163bc533c2bc47015e1f0c6",
+    "vegetation": "7f00bc73f9e51237216e348df5e3be9bd2f2e09092f7f84942dd7f7b932e2724",
+    "weights": "03ddb06bf1a1397c0487e3082d002d3eeecccac26bed401e65ec68921e029dc6"
+   },
+   "height_max": 16.1516,
+   "height_min": 0.6541,
+   "id": "c_1_2",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 15507,
+   "objects": {
+    "rivers": [
+     "river_proto"
+    ],
+    "roads": [
+     "route_proto"
+    ]
+   },
+   "origin": [
+    -64.0,
+    64.0
+   ],
+   "size": 128,
+   "vegetation_count": 138
+  },
+  {
+   "collision": {
+    "buildings": "box",
+    "terrain": "heightmap",
+    "water": "query"
+   },
+   "cx": 2,
+   "cz": 2,
+   "files": {
+    "height": "terrain/height/c_2_2.hgt",
+    "navigation": "build/navigation/c_2_2.nav",
+    "vegetation": "objects/vegetation/c_2_2.veg",
+    "weights": "terrain/material_weights/c_2_2.wgt"
+   },
+   "hashes": {
+    "height": "3cfb00bb41fb18a022b4cf79a03284a66d2407a8f3e05202722a105babbe55a4",
+    "navigation": "60bcfe2e7cec16fc2ee2a74a8a4d13f17ddc0d76c1cb75495a339b4cdf5f842c",
+    "vegetation": "c6d496ff6a8ac23415116fc46a1f6b6d9fbb6c19b17eb6a4195857dd7ce15091",
+    "weights": "38900f166102be55c40bf6bcf58acbf2f12ad87ad5157bbeec944b276452ae9c"
+   },
+   "height_max": 46.9698,
+   "height_min": 0.9397,
+   "id": "c_2_2",
+   "lods": [
+    1,
+    2,
+    4
+   ],
+   "nav_walkable": 11662,
+   "objects": {
+    "rivers": [
+     "river_proto"
+    ],
+    "roads": [
+     "route_proto"
+    ]
+   },
+   "origin": [
+    64.0,
+    64.0
+   ],
+   "size": 128,
+   "vegetation_count": 66
+  }
+ ],
+ "counts": {
+  "buildings": 6,
+  "chunks": 9,
+  "vegetation_by_asset": {
+   "boulder": 44,
+   "fern": 59,
+   "flower_clump": 304,
+   "grass_clump_a": 454,
+   "rock_moss": 43,
+   "shrub_a": 46,
+   "tree_fir": 255,
+   "tree_island_a": 246,
+   "tree_island_b": 93,
+   "tree_jacaranda": 0
+  },
+  "vegetation_total": 1544
+ },
+ "fallback_coarse": {
+  "grid": 97,
+  "hash": "022290f2b1b22292686d2043e147a03403618fd2ea6fba151ed8b21d9914c251",
+  "path": "build/terrain/fallback_coarse.hgt",
+  "stride": 4
+ },
+ "format_version": 1,
+ "generator": {
+  "tool": "tools/ppworld_build.py",
+  "version": "1.0"
+ },
+ "vectors": {
+  "buildings": {
+   "hash": "efa4b11ddd41c83e875b5aee0b39843bc131542b8b7b0a3c423b575bbb46e1ae",
+   "path": "settlements/buildings.json"
+  },
+  "rivers": {
+   "hash": "05a6f2bebce505082f2263a1fd1fb9d7cf33f6c144a17fd4c71122add8c8d77e",
+   "path": "geography/rivers/rivers.json"
+  },
+  "roads": {
+   "hash": "700ec6ecb704423bda7b38cea19a0885f22cf4fc256cdde09f44b42e258b62f4",
+   "path": "infrastructure/roads/roads.json"
+  },
+  "vegetation": {
+   "path": "objects/vegetation/vegetation.json"
+  }
+ },
+ "world": {
+  "chunk_cells": 128,
+  "chunk_size": 128,
+  "chunks_x": 3,
+  "chunks_z": 3,
+  "grid": 129,
+  "height_encoding": {
+   "bits": 16,
+   "offset": -8.0,
+   "scale": 0.0010986495765621424,
+   "source_max": 46.9702,
+   "source_min": 0.4358
+  },
+  "sample_spacing": 1.0,
+  "world_max": [
+   192.0,
+   192.0
+  ],
+  "world_min": [
+   -192.0,
+   -192.0
+  ]
+ }
+}

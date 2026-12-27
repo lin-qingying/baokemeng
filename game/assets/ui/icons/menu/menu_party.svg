@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 右侧小伙伴 -->
+<path d="M43 26.5C44.5 20.5 49.5 19 51.2 22.6C52.6 25.8 51.6 30.4 48.8 32.6Z" fill="#FFFFFF"/>
+<path d="M52 29C55.5 29.5 57 33 55.6 36C54 39 50.5 38.4 48.6 36.2" fill="#FFFFFF"/>
+<circle cx="44.5" cy="37.5" r="10.5" fill="#FFFFFF"/>
+<circle cx="41.4" cy="36.6" r="1.9" fill="#000000" fill-opacity="0.62"/>
+<circle cx="48.2" cy="36.6" r="1.9" fill="#000000" fill-opacity="0.62"/>
+<path d="M42.4 42C44 43.6 46.4 43.6 47.9 42" fill="none" stroke="#000000" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round"/>
+<!-- 左侧大伙伴：耳朵 -->
+<path d="M13.8 27C6.6 21 5.6 10.6 10.4 8.6C15.8 7.8 21.6 16 23 25Z" fill="#FFFFFF"/>
+<path d="M32 25.6C33.6 15 40 8.2 45 9.4C48.8 11.6 46 21.6 39.4 28Z" fill="#FFFFFF"/>
+<path d="M13.8 21.4C10.8 17.2 10.8 12.4 12.4 11.4C14.6 12.6 16.8 17.2 17.3 21.6Z" fill="#000000" fill-opacity="0.28"/>
+<path d="M38.6 22C40.4 17 43 13.4 44.6 13.2C45.4 15.4 43.4 20.4 40.8 23.6Z" fill="#000000" fill-opacity="0.28"/>
+<!-- 大伙伴头 -->
+<circle cx="25.6" cy="35.4" r="14" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2.4"/>
+<circle cx="20.8" cy="34.6" r="2.1" fill="#000000" fill-opacity="0.62"/>
+<circle cx="30.6" cy="34.6" r="2.1" fill="#000000" fill-opacity="0.62"/>
+<path d="M23.8 40.4C25.4 42.2 27.6 42.2 29.2 40.4" fill="none" stroke="#000000" stroke-opacity="0.45" stroke-width="1.9" stroke-linecap="round"/>
+<circle cx="15.6" cy="39.6" r="1.7" fill="#000000" fill-opacity="0.2"/>
+<circle cx="35.4" cy="39.6" r="1.7" fill="#000000" fill-opacity="0.2"/>
+<!-- 点缀 -->
+<circle cx="56" cy="47.5" r="2.1" fill="#FFFFFF"/>
+<circle cx="8.4" cy="46.5" r="1.7" fill="#FFFFFF" opacity="0.9"/></svg>

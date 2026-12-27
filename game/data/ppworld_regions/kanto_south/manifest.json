@@ -1,0 +1,72 @@
+{
+ "build_index": "build/index.json",
+ "coordinate_system": "coordinate_system.json",
+ "format": "PPWorld",
+ "format_version": 2,
+ "layers": {
+  "build": {
+   "path": "build/"
+  },
+  "build_navigation": {
+   "chunks": 10,
+   "path": "build/navigation/"
+  },
+  "geography_lakes": {
+   "path": "geography/lakes/lakes.json"
+  },
+  "geography_rivers": {
+   "path": "geography/rivers/rivers.json"
+  },
+  "geography_surface_masks": {
+   "chunks": 10,
+   "path": "geography/surface_masks/"
+  },
+  "infrastructure_roads": {
+   "path": "infrastructure/roads/roads.json"
+  },
+  "objects_landmarks": {
+   "path": "objects/landmarks/landmarks.json"
+  },
+  "objects_vegetation": {
+   "path": "objects/vegetation/vegetation.json"
+  },
+  "settlements": {
+   "path": "settlements/buildings.json"
+  },
+  "terrain_height": {
+   "chunks": 10,
+   "path": "terrain/height/"
+  },
+  "terrain_material_weights": {
+   "chunks": 10,
+   "path": "terrain/material_weights/"
+  },
+  "terrain_special_geometry": {
+   "path": "terrain/special_geometry/special_geometry.json"
+  },
+  "terrain_surface_type": {
+   "chunks": 10,
+   "path": "terrain/surface_type/"
+  }
+ },
+ "name": "宝可梦星球 PPWorld 区域数据（真新镇与1号道路）",
+ "notes": [
+  "传统 RPG 图块地图（1 格 = 1m），真新镇 24x20 + 1 号道路 24x40，合并为 24x60 统一世界。",
+  "导航/地表/掩码采用按格索引模式（nav_mode=cell, cell_layers=true）。"
+ ],
+ "region": {
+  "design": {
+   "region": "design/region.json",
+   "tilemap": "design/tilemap.json"
+  },
+  "id": "kanto_south",
+  "name": "真新镇与1号道路",
+  "spawn": {
+   "x": -5.5,
+   "yaw_deg": 0.0,
+   "z": 18.5
+  },
+  "title": "宝可梦星球 · 真新镇 — 1号道路（关都地区）",
+  "zones": 9
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "format_version": 2,
+ "roads": [
+  {
+   "bridge": null,
+   "chunks": [
+    "c_3_1",
+    "c_3_2",
+    "c_3_3",
+    "c_3_5",
+    "c_3_6",
+    "c_3_7",
+    "c_4_0",
+    "c_4_1",
+    "c_4_3",
+    "c_4_4",
+    "c_4_5",
+    "c_4_7"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_south",
+     "name": "南口路灯",
+     "offset": 3.0,
+     "s_range": [
+      5.93,
+      45.98
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 18.0,
+     "type": "lamp"
+    },
+    {
+     "id": "lamps_north",
+     "name": "北口路灯",
+     "offset": 3.0,
+     "s_range": [
+      456.36,
+      496.17
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 18.0,
+     "type": "lamp"
+    },
+    {
+     "at_s": [
+      11.85
+     ],
+     "id": "sign_south",
+     "name": "南口路牌",
+     "offset": 3.2,
+     "sides": [
+      "right"
+     ],
+     "type": "signpost"
+    },
+    {
+     "at_s": [
+      490.17
+     ],
+     "id": "sign_north",
+     "name": "北口路牌",
+     "offset": 3.2,
+     "sides": [
+      "left"
+     ],
+     "type": "signpost"
+    },
+    {
+     "id": "fence_south_lane",
+     "name": "南口乡道木栅栏",
+     "offset": 2.7,
+     "s_range": [
+      28.15,
+      51.93
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 2.2,
+     "type": "fence"
+    },
+    {
+     "id": "fence_north_lane",
+     "name": "北口乡道木栅栏",
+     "offset": 2.7,
+     "s_range": [
+      450.44,
+      474.17
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 2.2,
+     "type": "fence"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "route1_road",
+   "length_m": 502.173,
+   "name": "1号道路南北主路（真新镇南口 → 休息小屋 → 常磐市南口）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "south_endpoint",
+     "kind": "endpoint",
+     "position": [
+      0.0,
+      7.572,
+      250.0
+     ],
+     "position_geo": [
+      86.0,
+      30.9955238
+     ],
+     "position_local": [
+      0.0,
+      250.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "pallet_gate",
+     "kind": "village_gate",
+     "position": [
+      0.986,
+      6.8,
+      232.247
+     ],
+     "position_geo": [
+      86.0000206,
+      30.9958416
+     ],
+     "position_local": [
+      0.986,
+      232.247
+     ],
+     "s": 17.781
+    },
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "rest_junction",
+     "kind": "junction",
+     "position": [
+      -5.0,
+      7.645,
+      145.0
+     ],
+     "position_geo": [
+      85.9998956,
+      30.9974038
+     ],
+     "position_local": [
+      -5.0,
+      145.0
+     ],
+     "s": 105.413
+    },
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "route_mid",
+     "kind": "midpoint",
+     "position": [
+      4.0,
+      7.566,
+      0.0
+     ],
+     "position_geo": [
+      86.0000836,
+      31.0
+     ],
+     "position_local": [
+      4.0,
+      0.0
+     ],
+     "s": 251.09
+    },
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "viridian_gate",
+     "kind": "village_gate",
+     "position": [
+      0.0,
+      6.8,
+      -232.0
+     ],
+     "position_geo": [
+      86.0,
+      31.0041539
+     ],
+     "position_local": [
+      0.0,
+      -232.0
+     ],
+     "s": 484.173
+    },
+    {
+     "connected_roads": [
+      "route1_road"
+     ],
+     "id": "north_endpoint",
+     "kind": "endpoint",
+     "position": [
+      0.0,
+      8.142,
+      -250.0
+     ],
+     "position_geo": [
+      86.0,
+      31.0044762
+     ],
+     "position_local": [
+      0.0,
+      -250.0
+     ],
+     "s": 502.173
+    }
+   ],
+   "points_geo": [
+    [
+     86.0,
+     30.9955238
+    ],
+    [
+     86.0000418,
+     30.9961683
+    ],
+    [
+     85.9999582,
+     30.9968129
+    ],
+    [
+     85.9998956,
+     30.9974038
+    ],
+    [
+     85.9999373,
+     30.9980663
+    ],
+    [
+     86.0000418,
+     30.9987108
+    ],
+    [
+     86.0001253,
+     30.9993554
+    ],
+    [
+     86.0000836,
+     31.0
+    ],
+    [
+     85.9999791,
+     31.0006446
+    ],
+    [
+     85.9998747,
+     31.001325
+    ],
+    [
+     85.9998956,
+     31.0020054
+    ],
+    [
+     85.9999791,
+     31.0026857
+    ],
+    [
+     86.0000418,
+     31.0033303
+    ],
+    [
+     86.0,
+     31.0039033
+    ],
+    [
+     86.0,
+     31.0044762
+    ]
+   ],
+   "points_local": [
+    [
+     0.0,
+     250.0
+    ],
+    [
+     2.0,
+     214.0
+    ],
+    [
+     -2.0,
+     178.0
+    ],
+    [
+     -5.0,
+     145.0
+    ],
+    [
+     -3.0,
+     108.0
+    ],
+    [
+     2.0,
+     72.0
+    ],
+    [
+     6.0,
+     36.0
+    ],
+    [
+     4.0,
+     0.0
+    ],
+    [
+     -1.0,
+     -36.0
+    ],
+    [
+     -6.0,
+     -74.0
+    ],
+    [
+     -5.0,
+     -112.0
+    ],
+    [
+     -1.0,
+     -150.0
+    ],
+    [
+     2.0,
+     -186.0
+    ],
+    [
+     0.0,
+     -218.0
+    ],
+    [
+     0.0,
+     -250.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 3.4
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_3_6"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "route1_rest_path",
+   "length_m": 15.23,
+   "name": "休息小屋门前土路",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9998956,
+     30.9974038
+    ],
+    [
+     85.9997911,
+     30.997368
+    ],
+    [
+     85.9996867,
+     30.9973322
+    ],
+    [
+     85.9995989,
+     30.9973053
+    ]
+   ],
+   "points_local": [
+    [
+     -5.0,
+     145.0
+    ],
+    [
+     -10.0,
+     147.0
+    ],
+    [
+     -15.0,
+     149.0
+    ],
+    [
+     -19.2,
+     150.5
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.8
+  }
+ ]
+}

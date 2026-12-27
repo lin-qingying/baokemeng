@@ -1,0 +1,188 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "detail": "roundtrip=0.0000010986 deg, projection err=0.000000 m",
+      "name": "coordinate_roundtrip",
+      "ok": true
+    },
+    {
+      "detail": "loaded=64 / 64",
+      "name": "all_chunks_loaded",
+      "ok": true
+    },
+    {
+      "detail": "max boundary diff=0.000000000 m",
+      "name": "chunk_boundary_heights",
+      "ok": true
+    },
+    {
+      "detail": "road fragments in 10 chunks (min 2)",
+      "name": "road_cross_chunk",
+      "ok": true
+    },
+    {
+      "detail": "river fragments in 8 chunks (min 2)",
+      "name": "river_cross_chunk",
+      "ok": true
+    },
+    {
+      "detail": "bridge (stone/wood bridge surface) chunks=3 (min 1)",
+      "name": "road_bridge_fragment",
+      "ok": true
+    },
+    {
+      "detail": "buildings=3",
+      "name": "buildings_persist",
+      "ok": true
+    },
+    {
+      "detail": "instances=4646 max fit err=0.00000 m",
+      "name": "vegetation_fit",
+      "ok": true
+    },
+    {
+      "detail": "switches 0 -> 3, meshes=[0, 1, 2], aabb_ok=true",
+      "name": "lod_switch",
+      "ok": true
+    },
+    {
+      "detail": "tested=true target_fade=0.35",
+      "name": "tree_occlusion_fade",
+      "ok": true
+    },
+    {
+      "detail": "blocked_ray=true clear_ray=false",
+      "name": "building_occlusion_ray",
+      "ok": true
+    },
+    {
+      "detail": "chunk c_7_7 fallback=true activations=1",
+      "name": "missing_tile_fallback",
+      "ok": true
+    },
+    {
+      "detail": "queued=3 loaded=1 wait=0.10s",
+      "name": "async_streaming_load",
+      "ok": true
+    },
+    {
+      "detail": "loaded after clear=0",
+      "name": "chunk_unload",
+      "ok": true
+    },
+    {
+      "detail": "follow/overview presets load visible chunks: [\"follow=2\", \"overview=2\"]",
+      "name": "camera_configs_visibility",
+      "ok": true
+    },
+    {
+      "detail": "rays=6/6 max |hit-heightfield|=0.0000 m",
+      "name": "collision_terrain_consistency",
+      "ok": true
+    },
+    {
+      "detail": "buildings ray-hit above terrain=true (3)",
+      "name": "collision_building_hit",
+      "ok": true
+    },
+    {
+      "detail": "waypoints=271 end_dist=0.30 m bridge_dist=1.53 m",
+      "name": "navigation_path_cross_chunk",
+      "ok": true
+    },
+    {
+      "detail": "waypoints=154 end_dist=0.30 m bridge_dist=0.61 m",
+      "name": "navigation_path_spawn_to_pier_end",
+      "ok": true
+    },
+    {
+      "detail": "[\"W(-8,30)->0.00\", \"W(0,22)->0.00\", \"W(-26,0)->0.00\", \"W(0,-236)->0.00\", \"W(6,176)->0.00\", \"X(154,-70)->10.00\", \"X(0,200)->13.93\", \"X(-26,-12)->5.00\"]",
+      "name": "navigation_walkable_consistency",
+      "ok": true
+    },
+    {
+      "detail": "loaded=1/1 types=[\"wood_arch\"]; wood_arch hit y=10.57 (center 8.92)",
+      "name": "special_geometry_nodes_collision",
+      "ok": true
+    },
+    {
+      "detail": "tiles=true road_main_default=s1/m1, road_main_bridge=s6/m1, road_main_plaza_stone=s4/m1, road_lab_path_default=s1/m1, road_pier_default=s6/m1, pond_pallet=s9/m2, brook_pallet=s9/m2, sea=s9/m2 wet=true (-254,-136) surf=7 factor=0.55 speed_ok=true",
+      "name": "surface_type_and_masks",
+      "ok": true
+    },
+    {
+      "detail": "lake_meshes=2/1 sea_meshes=16/1 stone_road_chunks=3/3 wood_road_chunks=2 bridge_chunks=2/2 tunnel_chunks=0 nodes=11/11 bridge_deck=true",
+      "name": "water_and_road_surfaces_render",
+      "ok": true
+    },
+    {
+      "detail": "loaded=68/68 nearest=lm_crate_lab_01 changed=true persisted_after_reload=true lamp_toggle=true",
+      "name": "landmarks_interaction_and_state",
+      "ok": true
+    },
+    {
+      "detail": "tree=true(hit_y-h=1.65) nav_block=true rock=true(hit_y-h=0.24) shapes=4712",
+      "name": "vegetation_simplified_collision",
+      "ok": true
+    },
+    {
+      "detail": "errors_ok=true near_lod0=true d=122.3 coarse_thresh=2 fine_thresh=0",
+      "name": "lod_sse_selection",
+      "ok": true
+    },
+    {
+      "detail": "observers=2 loaded=2 village_chunk=true forest_chunk=true wait=2",
+      "name": "multi_observer_visibility",
+      "ok": true
+    },
+    {
+      "detail": "important_never_fade=true normal_fades=true lock=true important_policy_switch=true tree_policy=true",
+      "name": "occlusion_policy_and_visibility_lock",
+      "ok": true
+    },
+    {
+      "detail": "current=v2(up_to_date) v1_needs_migration=true legacy=needs_migration",
+      "name": "version_and_migration_status",
+      "ok": true
+    }
+  ],
+  "format_version": 1,
+  "stats": {
+    "bridge_chunks": 11,
+    "chunks_loaded": 0,
+    "chunks_loaded_total": 326,
+    "chunks_queued": 0,
+    "chunks_unloaded": 327,
+    "collision_bodies": 326,
+    "fallback_activations": 1,
+    "fallback_loaded": 0,
+    "landmark_nodes": 447,
+    "landmarks_loaded": 0,
+    "last_build_ms": 13.952,
+    "loaded_ids": [],
+    "lod_counts": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "lod_mode": "sse",
+    "lod_sse_px": 1.6,
+    "lod_switches": 3,
+    "max_build_ms": 342.283,
+    "multi_mesh_nodes": 0,
+    "nav_polygons": 1022225,
+    "nav_regions": 287,
+    "observers_active": 1,
+    "quality_preset": "high",
+    "special_geometry_loaded": 0,
+    "special_geometry_nodes": 5,
+    "tree_instances": 0,
+    "tunnel_chunks": 0,
+    "veg_collision_shapes": 5897,
+    "veg_small_density": 1.0,
+    "water_fragments": 90,
+    "water_fragments_loaded": 0,
+    "worker_tasks_started": 13
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "asset": "fir",
+  "name_cn": "针叶树",
+  "name_en": "Fir Spruce",
+  "category": "01_树木",
+  "kind": "tree",
+  "size_class": "tall",
+  "version": "1.1",
+  "skin": "bright_natural_stylized_v1",
+  "skin_status": "done",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "fir.blend",
+  "dimensions_m": [
+    8.13,
+    8.31,
+    13.18
+  ],
+  "height_m": 12.81,
+  "canopy_radius_m": 2.2,
+  "canopy_center_m": [
+    0.0,
+    0.0,
+    5.66
+  ],
+  "trunk_radius_m": 0.5,
+  "base_season": "summer",
+  "lods": [
+    {
+      "level": 0,
+      "glb": "fir_lod0.glb",
+      "tris": 3834,
+      "breakdown": {
+        "wood": 2266,
+        "foliage": 1568
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "fir_lod1.glb",
+      "tris": 1421,
+      "breakdown": {
+        "wood": 1171,
+        "foliage": 250
+      },
+      "suggested_switch_m": 45
+    },
+    {
+      "level": 2,
+      "glb": "fir_lod2.glb",
+      "tris": 771,
+      "breakdown": {
+        "wood": 693,
+        "foliage": 78
+      },
+      "suggested_switch_m": 120
+    }
+  ],
+  "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "radius_m": 0.5,
+    "height_m": 11.6,
+    "offset_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "capsule_note": "引擎可把 COL_Trunk 转为半径 radius_m、总高 height_m 的胶囊体；树冠不参与行走碰撞"
+  },
+  "attachments": [
+    {
+      "name": "ATT_Chop",
+      "role": "chop",
+      "position_m": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "extras": {
+        "role": "chop",
+        "interact_radius_m": 1.6,
+        "stump_height_m": 0.35,
+        "fall_dir": "<bpy id property array [3]>",
+        "tool": "axe"
+      }
+    },
+    {
+      "name": "ATT_Shake",
+      "role": "shake",
+      "position_m": [
+        0.0,
+        0.0,
+        5.659
+      ],
+      "extras": {
+        "role": "shake",
+        "radius_m": 2.196,
+        "fruit_drop_m": 0.0
+      }
+    },
+    {
+      "name": "ATT_CanopyCenter",
+      "role": "occlusion",
+      "position_m": [
+        0.0,
+        0.0,
+        5.659
+      ],
+      "extras": {
+        "role": "occlusion",
+        "radius_m": 2.196
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Fir_Bark",
+      "role": "trunk_branches",
+      "textures": {
+        "albedo": "textures/bark_albedo.png",
+        "normal": "textures/bark_normal.png",
+        "roughness": "textures/bark_rough.png"
+      },
+      "pbr": {
+        "roughness_from_texture": true,
+        "metallic": 0.0,
+        "tile_m": 1.4
+      }
+    },
+    {
+      "name": "M_Fir_Leaf",
+      "role": "foliage",
+      "textures": {
+        "albedo": "textures/leaf_fir_albedo.png"
+      },
+      "pbr": {
+        "alpha_mode": "MASK",
+        "alpha_cutoff": 0.5,
+        "double_sided": true,
+        "roughness": 0.58,
+        "metallic": 0.0
+      }
+    }
+  ],
+  "textures": {
+    "albedo": "textures/leaf_fir_albedo.png",
+    "bark_albedo": "textures/bark_albedo.png",
+    "bark_normal": "textures/bark_normal.png",
+    "bark_rough": "textures/bark_rough.png"
+  },
+  "seasons": {
+    "spring": {
+      "label_cn": "春 · 新梢",
+      "material_in_blend": "M_Fir_Leaf_Spring",
+      "atlas": "textures/leaf_fir_albedo.png",
+      "hue_shift": 0.52,
+      "saturation": 0.95,
+      "value": 1.14,
+      "mix_color": null,
+      "mix_factor": 0.0,
+      "fruit_visible": true
+    },
+    "summer": {
+      "label_cn": "夏 · 深绿",
+      "material_in_blend": "M_Fir_Leaf_Summer",
+      "atlas": "textures/leaf_fir_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 1.0,
+      "value": 1.0,
+      "mix_color": null,
+      "mix_factor": 0.0,
+      "fruit_visible": true
+    },
+    "autumn": {
+      "label_cn": "秋 · 微黄",
+      "material_in_blend": "M_Fir_Leaf_Autumn",
+      "atlas": "textures/leaf_fir_albedo.png",
+      "hue_shift": 0.485,
+      "saturation": 0.96,
+      "value": 0.96,
+      "mix_color": [
+        0.52,
+        0.4,
+        0.16
+      ],
+      "mix_factor": 0.14,
+      "fruit_visible": true
+    },
+    "winter": {
+      "label_cn": "冬 · 挂雪",
+      "material_in_blend": "M_Fir_Leaf_Winter",
+      "atlas": "textures/leaf_fir_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 0.52,
+      "value": 0.95,
+      "mix_color": [
+        0.88,
+        0.92,
+        0.97
+      ],
+      "mix_factor": 0.26,
+      "fruit_visible": true
+    }
+  },
+  "wind": {
+    "vertex_color": "Col",
+    "gltf_attribute": "COLOR_0",
+    "channels": {
+      "r": "wind_weight 0..1",
+      "g": "foliage_mask 0/1",
+      "b": "phase 0..1",
+      "a": "1.0"
+    },
+    "suggested": "offset = sway_dir * (R^2) * amp * sin(TIME * speed + B * TAU); 树干仅做极轻微摆动"
+  },
+  "interaction": {
+    "chop": {
+      "anchor": "ATT_Chop",
+      "stump_height_m": 0.35,
+      "interact_radius_m": 1.6,
+      "tool": "axe",
+      "fall_dir": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "shake": {
+      "anchor": "ATT_Shake",
+      "radius_m": 2.2,
+      "drops": [
+        "leaf"
+      ]
+    },
+    "harvest": {
+      "enabled": false
+    }
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "seasons": "seasons.png",
+    "raw_seasons": {
+      "spring": "renders/raw_season_spring.png",
+      "summer": "renders/raw_season_summer.png",
+      "autumn": "renders/raw_season_autumn.png",
+      "winter": "renders/raw_season_winter.png"
+    },
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_trees.py -- --only=fir"
+}

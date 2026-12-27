@@ -1,0 +1,74 @@
+{
+ "format_version": 2,
+ "generator": "tools/ppworld_migrate.py",
+ "timestamp": "2026-12-26 23:18:39",
+ "chunk_size": 128,
+ "dry_run": false,
+ "before": {
+  "data_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_variants\\chunk_128",
+  "required_version": 2,
+  "exists": true,
+  "format": "PPWorld",
+  "version": 1,
+  "status": "needs_migration",
+  "action": "migrate_rebuild",
+  "missing": [
+   "terrain/special_geometry/special_geometry.json",
+   "geography/lakes/lakes.json",
+   "objects/landmarks/landmarks.json",
+   "terrain/surface_type/c_0_0.srf",
+   "geography/surface_masks/c_0_0.msk"
+  ]
+ },
+ "backup_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_variants\\chunk_128\\build\\migration_backup_v1",
+ "builder": {
+  "cmd": [
+   "C:\\Users\\lin17\\AppData\\Local\\Programs\\OfficeAce\\tools\\python\\python.exe",
+   "D:\\code\\精灵宝可梦\\game\\tools\\ppworld_build.py",
+   "--chunk-size=128"
+  ],
+  "returncode": 0,
+  "stdout_tail": [
+   "[ppworld] 地标 36 个（路牌 4 / 路灯 10 / 围栏 20 / 箱子 2）",
+   "[ppworld] Special Geometry 3 个：sg_stone_arch_village(stone_arch), sg_cave_mountain(cave_entrance), sg_waterfall_mountain(waterfall)",
+   "[ppworld] 建筑 6 栋",
+   "[ppworld] 生成植被实例 ...",
+   "[ppworld] 水域格 13629 / 湿地格 3591 / 桥面格 106",
+   "[ppworld] 导航源：可行走采样 126666 / 148225 (85.5%)",
+   "[ppworld] 写出文件：变更 64，跳过 1（内容未变）",
+   "[ppworld] 植被总数 1449：{'tree_island_a': 232, 'tree_island_b': 87, 'tree_fir': 250, 'tree_jacaranda': 0, 'fern': 58, 'shrub_a': 46, 'grass_clump_a': 414, 'flower_clump': 281, 'boulder': 40, 'rock_moss': 41}"
+  ],
+  "stderr_tail": []
+ },
+ "verify": {
+  "cmd": [
+   "C:\\Users\\lin17\\AppData\\Local\\Programs\\OfficeAce\\tools\\python\\python.exe",
+   "D:\\code\\精灵宝可梦\\game\\tools\\ppworld_verify.py",
+   "--chunk-size=128"
+  ],
+  "returncode": 0,
+  "stdout_tail": [
+   "[PASS] layers_complete: manifest 图层=13，缺失文件=0",
+   "[PASS] fallback_coarse: 低精度回退高度场 grid=97, 18846 bytes",
+   "",
+   "校验结果：全部通过（28 项）"
+  ]
+ },
+ "after": {
+  "data_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_variants\\chunk_128",
+  "required_version": 2,
+  "exists": true,
+  "format": "PPWorld",
+  "version": 2,
+  "status": "up_to_date",
+  "action": "none",
+  "missing": []
+ },
+ "actions": [
+  "backup: v1 manifest/index -> D:\\code\\精灵宝可梦\\game\\data\\ppworld_variants\\chunk_128\\build\\migration_backup_v1",
+  "migrate: 调用构建器从 v1 迁移重建到 v2",
+  "build: 完成",
+  "verify: 全部通过"
+ ],
+ "ok": true
+}

@@ -1,0 +1,166 @@
+{
+  "asset": "grass_clump",
+  "name_cn": "草丛",
+  "name_en": "Grass Clump",
+  "category": "02_花草灌木",
+  "kind": "plant",
+  "version": "1.0",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "grass_clump.blend",
+  "dimensions_m": [
+    0.6,
+    0.67,
+    0.69
+  ],
+  "height_m": 0.66,
+  "base_season": "summer",
+  "leaf_material": "M_Grass_Leaf",
+  "summary_line": "草丛 · 高 0.66 m · LOD0/1/2 = 28 / 8 / 4 面 · 无碰撞（可穿行）",
+  "lods": [
+    {
+      "level": 0,
+      "glb": "grass_clump_lod0.glb",
+      "tris": 28,
+      "breakdown": {
+        "foliage": 28
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "grass_clump_lod1.glb",
+      "tris": 8,
+      "breakdown": {
+        "foliage": 8
+      },
+      "suggested_switch_m": 28
+    },
+    {
+      "level": 2,
+      "glb": "grass_clump_lod2.glb",
+      "tris": 4,
+      "breakdown": {
+        "foliage": 4
+      },
+      "suggested_switch_m": 75
+    }
+  ],
+  "collision": null,
+  "attachments": [
+    {
+      "name": "ATT_Rustle",
+      "role": "rustle",
+      "position_m": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "extras": {
+        "role": "rustle",
+        "radius_m": 0.45
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Grass_Leaf",
+      "role": "foliage",
+      "textures": {
+        "albedo": "textures/leaf_grass_albedo.png"
+      },
+      "pbr": {
+        "alpha_mode": "MASK",
+        "alpha_cutoff": 0.5,
+        "double_sided": true,
+        "roughness": 0.58,
+        "metallic": 0.0
+      }
+    }
+  ],
+  "textures": {
+    "albedo": "textures/leaf_grass_albedo.png"
+  },
+  "seasons": {
+    "spring": {
+      "label_cn": "春 · 新绿",
+      "material_in_blend": "M_Grassclump_Leaf_Spring",
+      "atlas": "textures/leaf_grass_albedo.png",
+      "hue_shift": 0.525,
+      "saturation": 0.94,
+      "value": 1.14,
+      "mix_color": null,
+      "mix_factor": 0.0
+    },
+    "summer": {
+      "label_cn": "夏 · 青绿",
+      "material_in_blend": "M_Grassclump_Leaf_Summer",
+      "atlas": "textures/leaf_grass_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 1.0,
+      "value": 1.0,
+      "mix_color": null,
+      "mix_factor": 0.0
+    },
+    "autumn": {
+      "label_cn": "秋 · 枯黄",
+      "material_in_blend": "M_Grassclump_Leaf_Autumn",
+      "atlas": "textures/leaf_grass_albedo.png",
+      "hue_shift": 0.47,
+      "saturation": 0.86,
+      "value": 1.02,
+      "mix_color": [
+        0.82,
+        0.66,
+        0.24
+      ],
+      "mix_factor": 0.42
+    },
+    "winter": {
+      "label_cn": "冬 · 霜枯",
+      "material_in_blend": "M_Grassclump_Leaf_Winter",
+      "atlas": "textures/leaf_grass_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 0.34,
+      "value": 0.86,
+      "mix_color": [
+        0.8,
+        0.82,
+        0.8
+      ],
+      "mix_factor": 0.24
+    }
+  },
+  "wind": {
+    "vertex_color": "Col",
+    "gltf_attribute": "COLOR_0",
+    "channels": {
+      "r": "wind_weight 0..1",
+      "g": "foliage_mask 0/1",
+      "b": "phase 0..1",
+      "a": "1.0"
+    },
+    "suggested": "草叶/叶片按 R^2 摆动，顶部权重最大；B 错开相位"
+  },
+  "interaction": {
+    "rustle": true
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "seasons": "seasons.png",
+    "raw_seasons": {
+      "spring": "renders/raw_season_spring.png",
+      "summer": "renders/raw_season_summer.png",
+      "autumn": "renders/raw_season_autumn.png",
+      "winter": "renders/raw_season_winter.png"
+    },
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_plants.py -- --only=grass_clump"
+}

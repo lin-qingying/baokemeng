@@ -1,0 +1,184 @@
+{
+ "format_version": 2,
+ "note": "Special Geometry：按 AABB 关联 Chunk；碰撞为独立 BoxShape，nav_blocks 用于离线导航排除",
+ "objects": [
+  {
+   "aabb": [
+    -1.894,
+    6.55,
+    231.464,
+    3.867,
+    11.3,
+    233.029
+   ],
+   "chunks": [
+    "c_3_7",
+    "c_4_7"
+   ],
+   "collision": [
+    {
+     "center": [
+      -1.46,
+      8.45,
+      232.111
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -3.18
+    },
+    {
+     "center": [
+      3.432,
+      8.45,
+      232.383
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -3.18
+    }
+   ],
+   "id": "sg_route1_arch_south",
+   "important": false,
+   "interactive": false,
+   "name": "1号道路南口木牌坊",
+   "nav_blocks": [
+    {
+     "center": [
+      -1.46,
+      232.111
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -3.18
+    },
+    {
+     "center": [
+      3.433,
+      232.382
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -3.18
+    }
+   ],
+   "params": {
+    "beam_height": 0.45,
+    "depth": 0.55,
+    "opening_half": 2.2,
+    "post_height": 3.3,
+    "post_width": 0.5,
+    "roof_height": 0.55,
+    "sign_height": 0.7,
+    "sign_width": 2.4
+   },
+   "position": [
+    0.986,
+    6.8,
+    232.247
+   ],
+   "rotation_deg": -3.18,
+   "type": "wood_arch"
+  },
+  {
+   "aabb": [
+    -2.85,
+    6.55,
+    -232.625,
+    2.85,
+    11.3,
+    -231.375
+   ],
+   "chunks": [
+    "c_3_0",
+    "c_4_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      -2.45,
+      8.45,
+      -232.0
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -0.0
+    },
+    {
+     "center": [
+      2.45,
+      8.45,
+      -232.0
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -0.0
+    }
+   ],
+   "id": "sg_route1_arch_north",
+   "important": false,
+   "interactive": false,
+   "name": "常磐市南口木牌坊",
+   "nav_blocks": [
+    {
+     "center": [
+      -2.45,
+      -232.0
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -0.0
+    },
+    {
+     "center": [
+      2.45,
+      -232.0
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -0.0
+    }
+   ],
+   "params": {
+    "beam_height": 0.45,
+    "depth": 0.55,
+    "opening_half": 2.2,
+    "post_height": 3.3,
+    "post_width": 0.5,
+    "roof_height": 0.55,
+    "sign_height": 0.7,
+    "sign_width": 2.4
+   },
+   "position": [
+    0.0,
+    6.8,
+    -232.0
+   ],
+   "rotation_deg": -0.0,
+   "type": "wood_arch"
+  }
+ ]
+}

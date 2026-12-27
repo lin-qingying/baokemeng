@@ -1,0 +1,1045 @@
+{
+  "format": "PPWorldRegionLayout",
+  "version": 1,
+  "note": "关都 1 号道路正式区域布局设计源：南北向乡道连接真新镇与常磐市，沿路草丛、林坡、休息小屋与小池塘。坐标单位米，+X 东，+Z 南，+Y 上，范围 -256..256。",
+  "terrain": {
+    "base_height": 7.5,
+    "low_freq": {
+      "sin_amp": 0.6,
+      "sin_fx": 0.016,
+      "sin_fz": 0.014,
+      "sin_px": 0.2,
+      "sin_pz": -0.4,
+      "fbm_amp": 1.0,
+      "fbm_freq": 0.03,
+      "fbm_seed": 41,
+      "fbm_octaves": 4,
+      "fbm_amp2": 0.35,
+      "fbm2_freq": 0.08,
+      "fbm2_seed": 67
+    },
+    "hills": [
+      {
+        "id": "west_ridge_n",
+        "center": [
+          -170.0,
+          115.0
+        ],
+        "radius": 78.0,
+        "height": 12.0
+      },
+      {
+        "id": "west_ridge_s",
+        "center": [
+          -172.0,
+          -118.0
+        ],
+        "radius": 82.0,
+        "height": 13.0
+      },
+      {
+        "id": "east_ridge_n",
+        "center": [
+          170.0,
+          105.0
+        ],
+        "radius": 76.0,
+        "height": 11.0
+      },
+      {
+        "id": "east_ridge_s",
+        "center": [
+          168.0,
+          -128.0
+        ],
+        "radius": 80.0,
+        "height": 14.0
+      },
+      {
+        "id": "north_hill_w",
+        "center": [
+          -105.0,
+          -232.0
+        ],
+        "radius": 55.0,
+        "height": 8.0
+      },
+      {
+        "id": "north_hill_e",
+        "center": [
+          105.0,
+          -232.0
+        ],
+        "radius": 55.0,
+        "height": 9.0
+      },
+      {
+        "id": "south_hill_w",
+        "center": [
+          -105.0,
+          232.0
+        ],
+        "radius": 55.0,
+        "height": 8.0
+      },
+      {
+        "id": "south_hill_e",
+        "center": [
+          105.0,
+          232.0
+        ],
+        "radius": 55.0,
+        "height": 9.0
+      },
+      {
+        "id": "mid_knoll_e",
+        "center": [
+          82.0,
+          -92.0
+        ],
+        "radius": 36.0,
+        "height": 4.0
+      },
+      {
+        "id": "mid_knoll_w",
+        "center": [
+          -84.0,
+          24.0
+        ],
+        "radius": 34.0,
+        "height": 3.6
+      },
+      {
+        "id": "pond_basin",
+        "center": [
+          125.0,
+          20.0
+        ],
+        "radius": 24.0,
+        "height": -1.2
+      }
+    ],
+    "plateaus": [
+      {
+        "id": "south_gate_plateau",
+        "center": [
+          0.0,
+          225.0
+        ],
+        "rx": 28.0,
+        "rz": 22.0,
+        "inner": 0.7,
+        "outer": 1.0,
+        "height": 6.8
+      },
+      {
+        "id": "north_gate_plateau",
+        "center": [
+          0.0,
+          -225.0
+        ],
+        "rx": 28.0,
+        "rz": 22.0,
+        "inner": 0.7,
+        "outer": 1.0,
+        "height": 6.8
+      },
+      {
+        "id": "rest_house_plateau",
+        "center": [
+          -22.0,
+          150.0
+        ],
+        "rx": 20.0,
+        "rz": 18.0,
+        "inner": 0.72,
+        "outer": 1.0,
+        "height": 7.6
+      }
+    ],
+    "coast": {
+      "enabled": false
+    },
+    "rivers": [],
+    "lakes": [
+      {
+        "id": "pond_route1",
+        "name": "1号道路池塘",
+        "center": [
+          125.0,
+          20.0
+        ],
+        "rx": 15.0,
+        "rz": 10.0,
+        "depth": 2.0,
+        "seed": 131,
+        "phase": 0.9,
+        "points": 16,
+        "bank_rise": 0.1,
+        "bank_slope": 0.28,
+        "bank_blend": 5.0
+      }
+    ],
+    "tunnel": null,
+    "weights": {
+      "rock_slope": [
+        0.18,
+        0.36
+      ],
+      "rock_height": [
+        10.5,
+        13.5
+      ],
+      "wetland_river_band": 2.6,
+      "wetland_lake_band": 4.0,
+      "wetland_coast_band": 3.5
+    }
+  },
+  "navigation": {
+    "max_slope": 0.95
+  },
+  "plazas": [],
+  "roads": [
+    {
+      "id": "route1_road",
+      "name": "1号道路南北主路（真新镇南口 → 休息小屋 → 常磐市南口）",
+      "width": 3.4,
+      "surface": "dirt",
+      "flatten": true,
+      "flatten_extra": 2.5,
+      "flatten_falloff": 5.0,
+      "points": [
+        [
+          0.0,
+          250.0
+        ],
+        [
+          2.0,
+          214.0
+        ],
+        [
+          -2.0,
+          178.0
+        ],
+        [
+          -5.0,
+          145.0
+        ],
+        [
+          -3.0,
+          108.0
+        ],
+        [
+          2.0,
+          72.0
+        ],
+        [
+          6.0,
+          36.0
+        ],
+        [
+          4.0,
+          0.0
+        ],
+        [
+          -1.0,
+          -36.0
+        ],
+        [
+          -6.0,
+          -74.0
+        ],
+        [
+          -5.0,
+          -112.0
+        ],
+        [
+          -1.0,
+          -150.0
+        ],
+        [
+          2.0,
+          -186.0
+        ],
+        [
+          0.0,
+          -218.0
+        ],
+        [
+          0.0,
+          -250.0
+        ]
+      ],
+      "surface_segments": [],
+      "nodes": [
+        {
+          "id": "south_endpoint",
+          "kind": "endpoint",
+          "at_point": [
+            0.0,
+            250.0
+          ]
+        },
+        {
+          "id": "pallet_gate",
+          "kind": "village_gate",
+          "at_point": [
+            0.0,
+            232.0
+          ]
+        },
+        {
+          "id": "rest_junction",
+          "kind": "junction",
+          "at_point": [
+            -5.0,
+            145.0
+          ]
+        },
+        {
+          "id": "route_mid",
+          "kind": "midpoint",
+          "at_point": [
+            4.0,
+            0.0
+          ]
+        },
+        {
+          "id": "viridian_gate",
+          "kind": "village_gate",
+          "at_point": [
+            0.0,
+            -232.0
+          ]
+        },
+        {
+          "id": "north_endpoint",
+          "kind": "endpoint",
+          "at_point": [
+            0.0,
+            -250.0
+          ]
+        }
+      ],
+      "decoration_rules": [
+        {
+          "id": "lamps_south",
+          "type": "lamp",
+          "name": "南口路灯",
+          "spacing": 18.0,
+          "offset": 3.0,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              244.0
+            ],
+            [
+              0.0,
+              204.0
+            ]
+          ]
+        },
+        {
+          "id": "lamps_north",
+          "type": "lamp",
+          "name": "北口路灯",
+          "spacing": 18.0,
+          "offset": 3.0,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              -204.0
+            ],
+            [
+              0.0,
+              -244.0
+            ]
+          ]
+        },
+        {
+          "id": "sign_south",
+          "type": "signpost",
+          "name": "南口路牌",
+          "at_s_points": [
+            [
+              0.0,
+              238.0
+            ]
+          ],
+          "offset": 3.2,
+          "sides": [
+            "right"
+          ]
+        },
+        {
+          "id": "sign_north",
+          "type": "signpost",
+          "name": "北口路牌",
+          "at_s_points": [
+            [
+              0.0,
+              -238.0
+            ]
+          ],
+          "offset": 3.2,
+          "sides": [
+            "left"
+          ]
+        },
+        {
+          "id": "fence_south_lane",
+          "type": "fence",
+          "name": "南口乡道木栅栏",
+          "spacing": 2.2,
+          "offset": 2.7,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              222.0
+            ],
+            [
+              0.0,
+              198.0
+            ]
+          ]
+        },
+        {
+          "id": "fence_north_lane",
+          "type": "fence",
+          "name": "北口乡道木栅栏",
+          "spacing": 2.2,
+          "offset": 2.7,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              -198.0
+            ],
+            [
+              0.0,
+              -222.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route1_rest_path",
+      "name": "休息小屋门前土路",
+      "width": 1.8,
+      "surface": "dirt",
+      "flatten": true,
+      "flatten_extra": 1.5,
+      "flatten_falloff": 3.0,
+      "points": [
+        [
+          -5.0,
+          145.0
+        ],
+        [
+          -10.0,
+          147.0
+        ],
+        [
+          -15.0,
+          149.0
+        ],
+        [
+          -19.2,
+          150.5
+        ]
+      ],
+      "surface_segments": [],
+      "nodes": [],
+      "decoration_rules": []
+    }
+  ],
+  "buildings": [
+    {
+      "id": "route1_rest_house",
+      "name": "1号道路休息小屋",
+      "style": 0,
+      "position": [
+        -22.0,
+        150.0
+      ],
+      "rotation_deg": 90.0,
+      "size": [
+        4.24,
+        4.24
+      ],
+      "door_offset": 2,
+      "asset_id": "house_small"
+    }
+  ],
+  "fence_runs": [
+    {
+      "id": "rest_yard_west",
+      "name": "休息小屋西侧木栅栏",
+      "from": [
+        -29.5,
+        141.0
+      ],
+      "to": [
+        -29.5,
+        159.0
+      ]
+    }
+  ],
+  "flower_beds": [
+    {
+      "id": "flowerbed_rest_n",
+      "name": "休息小屋花坛（北）",
+      "position": [
+        -26.2,
+        156.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_rest_s",
+      "name": "休息小屋花坛（南）",
+      "position": [
+        -18.4,
+        156.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_south_w",
+      "name": "南口花坛（西）",
+      "position": [
+        -8.0,
+        236.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_south_e",
+      "name": "南口花坛（东）",
+      "position": [
+        8.0,
+        236.0
+      ],
+      "rotation_deg": 0.0
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "lm_sign_route1_south",
+      "type": "signpost",
+      "name": "1号道路南口路牌",
+      "position": [
+        4.2,
+        226.0
+      ],
+      "rotation_deg": 180.0,
+      "important": true,
+      "text": "1号道路\n南：真新镇  北：常磐市"
+    },
+    {
+      "id": "lm_sign_route1_mid",
+      "type": "signpost",
+      "name": "1号道路路牌",
+      "position": [
+        3.8,
+        4.0
+      ],
+      "rotation_deg": 180.0,
+      "important": true,
+      "text": "1号道路\n草丛中栖息着野生宝可梦"
+    },
+    {
+      "id": "lm_sign_viridian_south",
+      "type": "signpost",
+      "name": "常磐市南口路牌",
+      "position": [
+        -4.0,
+        -226.0
+      ],
+      "rotation_deg": 0.0,
+      "important": true,
+      "text": "常磐市\n北：常磐市  南：真新镇"
+    },
+    {
+      "id": "lm_sign_rest_house",
+      "type": "signpost",
+      "name": "休息小屋路牌",
+      "position": [
+        -16.8,
+        144.8
+      ],
+      "rotation_deg": -90.0,
+      "important": true,
+      "text": "1号道路休息小屋\n旅途歇脚处"
+    },
+    {
+      "id": "lm_crate_rest_01",
+      "type": "crate",
+      "name": "休息小屋木箱",
+      "position": [
+        -26.5,
+        145.0
+      ],
+      "rotation_deg": 20.0
+    },
+    {
+      "id": "lm_lamp_rest",
+      "type": "lamp",
+      "name": "休息小屋门口路灯",
+      "position": [
+        -16.8,
+        154.0
+      ],
+      "rotation_deg": 0.0
+    }
+  ],
+  "special_geometry": [
+    {
+      "id": "sg_route1_arch_south",
+      "type": "wood_arch",
+      "name": "1号道路南口木牌坊",
+      "anchor_road": "route1_road",
+      "anchor_point": [
+        0.0,
+        232.0
+      ],
+      "params": {
+        "opening_half": 2.2,
+        "post_width": 0.5,
+        "post_height": 3.3,
+        "beam_height": 0.45,
+        "depth": 0.55,
+        "roof_height": 0.55,
+        "sign_width": 2.4,
+        "sign_height": 0.7
+      }
+    },
+    {
+      "id": "sg_route1_arch_north",
+      "type": "wood_arch",
+      "name": "常磐市南口木牌坊",
+      "anchor_road": "route1_road",
+      "anchor_point": [
+        0.0,
+        -232.0
+      ],
+      "params": {
+        "opening_half": 2.2,
+        "post_width": 0.5,
+        "post_height": 3.3,
+        "beam_height": 0.45,
+        "depth": 0.55,
+        "roof_height": 0.55,
+        "sign_width": 2.4,
+        "sign_height": 0.7
+      }
+    }
+  ],
+  "keepout_areas": [
+    {
+      "id": "grass_south",
+      "center": [
+        -60.0,
+        115.0
+      ],
+      "rx": 36.0,
+      "rz": 58.0
+    },
+    {
+      "id": "grass_east",
+      "center": [
+        62.0,
+        0.0
+      ],
+      "rx": 38.0,
+      "rz": 62.0
+    },
+    {
+      "id": "grass_north",
+      "center": [
+        -55.0,
+        -130.0
+      ],
+      "rx": 36.0,
+      "rz": 54.0
+    }
+  ],
+  "vegetation": {
+    "rules": [
+      {
+        "id": "trees_route",
+        "area": {
+          "type": "all"
+        },
+        "step": 8.5,
+        "density": 0.34,
+        "seed": 701,
+        "assets": [
+          {
+            "id": 0,
+            "weight": 0.38,
+            "scale": [
+              0.6,
+              0.95
+            ]
+          },
+          {
+            "id": 1,
+            "weight": 0.34,
+            "scale": [
+              0.58,
+              0.92
+            ]
+          },
+          {
+            "id": 3,
+            "weight": 0.2,
+            "scale": [
+              0.58,
+              0.9
+            ]
+          },
+          {
+            "id": 2,
+            "weight": 0.08,
+            "scale": [
+              0.55,
+              0.85
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 22.0,
+          "max_slope": 0.78
+        },
+        "avoid": {
+          "road": 6.0,
+          "river": 5.0,
+          "lake": 5.0,
+          "coast": 16.0,
+          "building": 4.5,
+          "landmark": 2.2,
+          "sg": 5.0,
+          "keepouts": [
+            "grass_south",
+            "grass_east",
+            "grass_north"
+          ]
+        }
+      },
+      {
+        "id": "shrubs_ferns",
+        "area": {
+          "type": "all"
+        },
+        "step": 6.0,
+        "density": 0.16,
+        "seed": 711,
+        "assets": [
+          {
+            "id": 4,
+            "weight": 0.45,
+            "scale": [
+              0.4,
+              0.68
+            ]
+          },
+          {
+            "id": 5,
+            "weight": 0.55,
+            "scale": [
+              0.42,
+              0.72
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 16.0,
+          "max_slope": 0.72
+        },
+        "avoid": {
+          "road": 3.2,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 3.0,
+          "landmark": 1.5,
+          "sg": 4.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "grass_meadow",
+        "area": {
+          "type": "all"
+        },
+        "step": 4.6,
+        "density": 0.28,
+        "seed": 721,
+        "assets": [
+          {
+            "id": 6,
+            "weight": 0.78,
+            "scale": [
+              0.28,
+              0.44
+            ]
+          },
+          {
+            "id": 7,
+            "weight": 0.22,
+            "scale": [
+              0.32,
+              0.48
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 14.0,
+          "max_slope": 0.55
+        },
+        "avoid": {
+          "road": 2.8,
+          "river": 2.4,
+          "lake": 2.6,
+          "coast": 16.0,
+          "building": 2.0,
+          "landmark": 1.2,
+          "sg": 3.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "flowers_meadow",
+        "area": {
+          "type": "all"
+        },
+        "step": 5.2,
+        "density": 0.16,
+        "seed": 731,
+        "assets": [
+          {
+            "id": 7,
+            "weight": 1.0,
+            "scale": [
+              0.35,
+              0.55
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 12.0,
+          "max_slope": 0.4
+        },
+        "avoid": {
+          "road": 3.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 2.6,
+          "landmark": 1.4,
+          "sg": 3.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "tall_grass_south",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            -90.0,
+            60.0,
+            -30.0,
+            170.0
+          ]
+        },
+        "step": 2.0,
+        "density": 0.72,
+        "seed": 741,
+        "assets": [
+          {
+            "id": 6,
+            "weight": 0.88,
+            "scale": [
+              0.85,
+              1.25
+            ]
+          },
+          {
+            "id": 7,
+            "weight": 0.12,
+            "scale": [
+              0.6,
+              0.9
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 12.0,
+          "max_slope": 0.5
+        },
+        "avoid": {
+          "road": 4.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 3.0,
+          "landmark": 1.4,
+          "sg": 3.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "tall_grass_east",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            30.0,
+            -60.0,
+            95.0,
+            60.0
+          ]
+        },
+        "step": 2.0,
+        "density": 0.72,
+        "seed": 742,
+        "assets": [
+          {
+            "id": 6,
+            "weight": 0.88,
+            "scale": [
+              0.85,
+              1.25
+            ]
+          },
+          {
+            "id": 7,
+            "weight": 0.12,
+            "scale": [
+              0.6,
+              0.9
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 12.0,
+          "max_slope": 0.5
+        },
+        "avoid": {
+          "road": 4.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 3.0,
+          "landmark": 1.4,
+          "sg": 3.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "tall_grass_north",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            -85.0,
+            -180.0,
+            -25.0,
+            -80.0
+          ]
+        },
+        "step": 2.1,
+        "density": 0.68,
+        "seed": 743,
+        "assets": [
+          {
+            "id": 6,
+            "weight": 0.88,
+            "scale": [
+              0.85,
+              1.25
+            ]
+          },
+          {
+            "id": 7,
+            "weight": 0.12,
+            "scale": [
+              0.6,
+              0.9
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 12.0,
+          "max_slope": 0.5
+        },
+        "avoid": {
+          "road": 4.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 3.0,
+          "landmark": 1.4,
+          "sg": 3.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "rocks_hills",
+        "area": {
+          "type": "all"
+        },
+        "step": 8.0,
+        "density": 0.26,
+        "seed": 751,
+        "assets": [
+          {
+            "id": 8,
+            "weight": 0.55,
+            "scale": [
+              0.5,
+              0.95
+            ]
+          },
+          {
+            "id": 9,
+            "weight": 0.45,
+            "scale": [
+              0.48,
+              0.9
+            ]
+          }
+        ],
+        "constraints": {
+          "min_height": 9.8,
+          "max_slope": 0.8
+        },
+        "avoid": {
+          "road": 4.0,
+          "river": 4.0,
+          "lake": 4.0,
+          "coast": 16.0,
+          "building": 4.0,
+          "landmark": 1.8,
+          "sg": 4.5,
+          "keepouts": []
+        }
+      }
+    ]
+  }
+}

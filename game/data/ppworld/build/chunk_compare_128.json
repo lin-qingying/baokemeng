@@ -1,0 +1,58 @@
+{
+  "camera": {
+    "distance_m": 34.0,
+    "pitch_deg": 50.0,
+    "preset": "follow",
+    "yaw_deg": 0.0
+  },
+  "chunks": {
+    "bridge_chunks": 0,
+    "chunks_loaded": 1,
+    "chunks_loaded_total": 1,
+    "chunks_queued": 0,
+    "chunks_unloaded": 0,
+    "collision_bodies": 1,
+    "fallback_activations": 0,
+    "fallback_loaded": 0,
+    "last_build_ms": 865.522,
+    "loaded_ids": [
+      "c_0_1"
+    ],
+    "lod_counts": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "lod_switches": 0,
+    "max_build_ms": 865.522,
+    "multi_mesh_nodes": 16,
+    "nav_polygons": 14290,
+    "nav_regions": 1,
+    "tree_instances": 25,
+    "worker_tasks_started": 1
+  },
+  "draw_calls_avg": 951.0,
+  "duration_s": 4.004,
+  "engine": "4.8-stable (official)",
+  "format_version": 1,
+  "fps_1pct_low": 45.75,
+  "fps_avg": 54.7,
+  "frame_ms_avg": 18.281,
+  "frame_ms_p99": 21.86,
+  "frames": 219,
+  "objects_avg": 1289.0,
+  "player": [
+    -104.0,
+    3.1,
+    -56.0
+  ],
+  "primitives_avg": 8500933.0,
+  "ram_static_mb": 158.3,
+  "renderer": "Forward+",
+  "scene": "pp_prototype",
+  "viewport": [
+    1965,
+    1080
+  ],
+  "vram_mb": 632.2
+}

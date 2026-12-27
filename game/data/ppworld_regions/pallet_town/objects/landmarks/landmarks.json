@@ -1,0 +1,3863 @@
+{
+ "format_version": 2,
+ "id_rule": "稳定唯一 ID；道路装饰物 lm_<road_id>_<rule_id>_<序号>，静态地标 lm_<名称>",
+ "landmarks": [
+  {
+   "aabb": [
+    2.75,
+    4.55,
+    15.7,
+    4.05,
+    6.8,
+    16.3
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.1,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     2.2,
+     0.28
+    ]
+   },
+   "id": "lm_sign_pallet_town",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "真新镇路牌",
+   "nav_block": {
+    "center": [
+     3.4,
+     16.0
+    ],
+    "half": [
+     0.24,
+     0.24
+    ],
+    "yaw_deg": 180.0
+   },
+   "position": [
+    3.4,
+    4.6,
+    16.0
+   ],
+   "rotation_deg": 180.0,
+   "solid": true,
+   "source": {
+    "important": true,
+    "kind": "static",
+    "text": "真新镇\n南：海边与木栈桥\n北：1号道路"
+   },
+   "text": "真新镇\n南：海边与木栈桥\n北：1号道路",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -26.15,
+    4.55,
+    2.9,
+    -24.85,
+    6.8,
+    3.5
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.1,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     2.2,
+     0.28
+    ]
+   },
+   "id": "lm_sign_oak_lab",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "大木研究所路牌",
+   "nav_block": {
+    "center": [
+     -25.5,
+     3.2
+    ],
+    "half": [
+     0.24,
+     0.24
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -25.5,
+    4.6,
+    3.2
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "important": true,
+    "kind": "static",
+    "text": "大木研究所\n宝可梦研究重地"
+   },
+   "text": "大木研究所\n宝可梦研究重地",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    9.3,
+    1.579,
+    148.35,
+    9.9,
+    3.829,
+    149.65
+   ],
+   "chunks": [
+    "c_4_6"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.1,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     2.2,
+     0.28
+    ]
+   },
+   "id": "lm_sign_pier",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "海边栈桥路牌",
+   "nav_block": {
+    "center": [
+     9.6,
+     149.0
+    ],
+    "half": [
+     0.24,
+     0.24
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    9.6,
+    1.629,
+    149.0
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "important": true,
+    "kind": "static",
+    "text": "海边木栈桥\n小心海浪"
+   },
+   "text": "海边木栈桥\n小心海浪",
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    -20.551,
+    4.55,
+    -1.551,
+    -19.449,
+    5.45,
+    -0.449
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   },
+   "id": "lm_crate_lab_01",
+   "important": false,
+   "initial_state": {
+    "opened": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "研究所木箱",
+   "nav_block": {
+    "center": [
+     -20.0,
+     -1.0
+    ],
+    "half": [
+     0.42,
+     0.42
+    ],
+    "yaw_deg": 15.0
+   },
+   "position": [
+    -20.0,
+    4.6,
+    -1.0
+   ],
+   "rotation_deg": 15.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "crate"
+  },
+  {
+   "aabb": [
+    9.023,
+    0.977,
+    150.923,
+    10.177,
+    1.877,
+    152.077
+   ],
+   "chunks": [
+    "c_4_6"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   },
+   "id": "lm_crate_pier_01",
+   "important": false,
+   "initial_state": {
+    "opened": false
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "栈桥木箱",
+   "nav_block": {
+    "center": [
+     9.6,
+     151.5
+    ],
+    "half": [
+     0.42,
+     0.42
+    ],
+    "yaw_deg": -20.0
+   },
+   "position": [
+    9.6,
+    1.027,
+    151.5
+   ],
+   "rotation_deg": -20.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "crate"
+  },
+  {
+   "aabb": [
+    -18.2,
+    4.55,
+    5.8,
+    -17.4,
+    7.5,
+    6.6
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_lamp_lab",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "研究所门口路灯",
+   "nav_block": {
+    "center": [
+     -17.8,
+     6.2
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -17.8,
+    4.6,
+    6.2
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    9.0,
+    2.226,
+    146.1,
+    9.8,
+    5.176,
+    146.9
+   ],
+   "chunks": [
+    "c_4_6"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_lamp_pier",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "kind": "static",
+   "name": "栈桥入口路灯",
+   "nav_block": {
+    "center": [
+     9.4,
+     146.5
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    9.4,
+    2.276,
+    146.5
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -12.95,
+    4.55,
+    9.4,
+    -11.05,
+    5.22,
+    10.6
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_plaza_nw",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "广场花坛（西北）",
+   "nav_block": {
+    "center": [
+     -12.0,
+     10.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -12.0,
+    4.6,
+    10.0
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    11.05,
+    4.55,
+    9.4,
+    12.95,
+    5.22,
+    10.6
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_plaza_ne",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "广场花坛（东北）",
+   "nav_block": {
+    "center": [
+     12.0,
+     10.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    12.0,
+    4.6,
+    10.0
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    -12.95,
+    4.55,
+    41.4,
+    -11.05,
+    5.22,
+    42.6
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_plaza_sw",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "广场花坛（西南）",
+   "nav_block": {
+    "center": [
+     -12.0,
+     42.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    -12.0,
+    4.6,
+    42.0
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    11.05,
+    4.55,
+    41.4,
+    12.95,
+    5.22,
+    42.6
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_plaza_se",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "广场花坛（东南）",
+   "nav_block": {
+    "center": [
+     12.0,
+     42.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 0.0
+   },
+   "position": [
+    12.0,
+    4.6,
+    42.0
+   ],
+   "rotation_deg": 0.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    -32.6,
+    4.55,
+    1.05,
+    -31.4,
+    5.22,
+    2.95
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_lab_w",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所花坛（西）",
+   "nav_block": {
+    "center": [
+     -32.0,
+     2.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 90.0
+   },
+   "position": [
+    -32.0,
+    4.6,
+    2.0
+   ],
+   "rotation_deg": 90.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    -21.6,
+    4.55,
+    1.05,
+    -20.4,
+    5.22,
+    2.95
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.225,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     1.8,
+     0.45,
+     1.1
+    ]
+   },
+   "id": "lm_flowerbed_lab_e",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所花坛（东）",
+   "nav_block": {
+    "center": [
+     -21.0,
+     2.0
+    ],
+    "half": [
+     0.95,
+     0.6
+    ],
+    "yaw_deg": 90.0
+   },
+   "position": [
+    -21.0,
+    4.6,
+    2.0
+   ],
+   "rotation_deg": 90.0,
+   "solid": true,
+   "source": {
+    "kind": "static"
+   },
+   "type": "flower_bed"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.577,
+    -8.517,
+    -34.82,
+    5.627,
+    -6.317
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_000",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 1",
+   "nav_block": {
+    "center": [
+     -35.0,
+     -7.417
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.627,
+    -7.417
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.563,
+    -6.35,
+    -34.82,
+    5.613,
+    -4.15
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_001",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 2",
+   "nav_block": {
+    "center": [
+     -35.0,
+     -5.25
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.613,
+    -5.25
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.554,
+    -4.183,
+    -34.82,
+    5.604,
+    -1.983
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_002",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 3",
+   "nav_block": {
+    "center": [
+     -35.0,
+     -3.083
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.604,
+    -3.083
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.55,
+    -2.017,
+    -34.82,
+    5.6,
+    0.183
+   ],
+   "chunks": [
+    "c_3_3",
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_003",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 4",
+   "nav_block": {
+    "center": [
+     -35.0,
+     -0.917
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.6,
+    -0.917
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.55,
+    0.15,
+    -34.82,
+    5.6,
+    2.35
+   ],
+   "chunks": [
+    "c_3_3",
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_004",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 5",
+   "nav_block": {
+    "center": [
+     -35.0,
+     1.25
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.6,
+    1.25
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.18,
+    4.55,
+    2.317,
+    -34.82,
+    5.6,
+    4.517
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_west_005",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子西侧木栅栏 6",
+   "nav_block": {
+    "center": [
+     -35.0,
+     3.417
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -35.0,
+    4.6,
+    3.417
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_west"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    -8.517,
+    -16.82,
+    5.6,
+    -6.317
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_000",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 1",
+   "nav_block": {
+    "center": [
+     -17.0,
+     -7.417
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    -7.417
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    -6.35,
+    -16.82,
+    5.6,
+    -4.15
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_001",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 2",
+   "nav_block": {
+    "center": [
+     -17.0,
+     -5.25
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    -5.25
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    -4.183,
+    -16.82,
+    5.6,
+    -1.983
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_002",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 3",
+   "nav_block": {
+    "center": [
+     -17.0,
+     -3.083
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    -3.083
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    -2.017,
+    -16.82,
+    5.6,
+    0.183
+   ],
+   "chunks": [
+    "c_3_3",
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_003",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 4",
+   "nav_block": {
+    "center": [
+     -17.0,
+     -0.917
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    -0.917
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    0.15,
+    -16.82,
+    5.6,
+    2.35
+   ],
+   "chunks": [
+    "c_3_3",
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_004",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 5",
+   "nav_block": {
+    "center": [
+     -17.0,
+     1.25
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    1.25
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -17.18,
+    4.55,
+    2.317,
+    -16.82,
+    5.6,
+    4.517
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_east_005",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院子东侧木栅栏 6",
+   "nav_block": {
+    "center": [
+     -17.0,
+     3.417
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    -17.0,
+    4.6,
+    3.417
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_east"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -35.05,
+    4.55,
+    4.32,
+    -32.85,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_w_000",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门西侧木栅栏 1",
+   "nav_block": {
+    "center": [
+     -33.95,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -33.95,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_w"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -32.95,
+    4.55,
+    4.32,
+    -30.75,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_w_001",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门西侧木栅栏 2",
+   "nav_block": {
+    "center": [
+     -31.85,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -31.85,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_w"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -30.85,
+    4.55,
+    4.32,
+    -28.65,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_w_002",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门西侧木栅栏 3",
+   "nav_block": {
+    "center": [
+     -29.75,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -29.75,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_w"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -24.488,
+    4.55,
+    4.32,
+    -22.287,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_e_000",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门东侧木栅栏 1",
+   "nav_block": {
+    "center": [
+     -23.387,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -23.387,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_e"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -22.663,
+    4.55,
+    4.32,
+    -20.462,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_e_001",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门东侧木栅栏 2",
+   "nav_block": {
+    "center": [
+     -21.562,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -21.562,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_e"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -20.838,
+    4.55,
+    4.32,
+    -18.637,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_e_002",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门东侧木栅栏 3",
+   "nav_block": {
+    "center": [
+     -19.738,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -19.738,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_e"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -19.013,
+    4.55,
+    4.32,
+    -16.812,
+    5.6,
+    4.68
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_fence_lab_yard_south_e_003",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "研究所院门东侧木栅栏 4",
+   "nav_block": {
+    "center": [
+     -17.913,
+     4.5
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -0.0
+   },
+   "position": [
+    -17.913,
+    4.6,
+    4.5
+   ],
+   "rotation_deg": -0.0,
+   "solid": true,
+   "source": {
+    "kind": "fence_run",
+    "run_id": "lab_yard_south_e"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    2.7,
+    4.55,
+    -6.433,
+    3.5,
+    7.5,
+    -5.633
+   ],
+   "chunks": [
+    "c_4_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_000",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 1",
+   "nav_block": {
+    "center": [
+     3.1,
+     -6.033
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    3.1,
+    4.6,
+    -6.033
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 244.44,
+    "side": "left"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -3.5,
+    4.55,
+    -6.433,
+    -2.7,
+    7.5,
+    -5.633
+   ],
+   "chunks": [
+    "c_3_3"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_001",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 2",
+   "nav_block": {
+    "center": [
+     -3.1,
+     -6.033
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 90.0
+   },
+   "position": [
+    -3.1,
+    4.6,
+    -6.033
+   ],
+   "rotation_deg": 90.0,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 244.44,
+    "side": "right"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    2.7,
+    4.55,
+    7.338,
+    3.5,
+    7.5,
+    8.138
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_002",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 3",
+   "nav_block": {
+    "center": [
+     3.1,
+     7.738
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": -90.0
+   },
+   "position": [
+    3.1,
+    4.6,
+    7.738
+   ],
+   "rotation_deg": -90.0,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 258.44,
+    "side": "left"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -3.5,
+    4.55,
+    7.338,
+    -2.7,
+    7.5,
+    8.138
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_003",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 4",
+   "nav_block": {
+    "center": [
+     -3.1,
+     7.738
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 90.0
+   },
+   "position": [
+    -3.1,
+    4.6,
+    7.738
+   ],
+   "rotation_deg": 90.0,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 258.44,
+    "side": "right"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    2.692,
+    4.55,
+    21.533,
+    3.507,
+    7.5,
+    22.348
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_004",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 5",
+   "nav_block": {
+    "center": [
+     3.099,
+     21.94
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": -88.9
+   },
+   "position": [
+    3.099,
+    4.6,
+    21.94
+   ],
+   "rotation_deg": -88.9,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 272.44,
+    "side": "left"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -3.507,
+    4.55,
+    21.652,
+    -2.692,
+    7.5,
+    22.467
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_005",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 6",
+   "nav_block": {
+    "center": [
+     -3.099,
+     22.06
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 91.1
+   },
+   "position": [
+    -3.099,
+    4.6,
+    22.06
+   ],
+   "rotation_deg": 91.1,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 272.44,
+    "side": "right"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    3.211,
+    4.55,
+    35.202,
+    4.041,
+    7.5,
+    36.032
+   ],
+   "chunks": [
+    "c_4_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_006",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 7",
+   "nav_block": {
+    "center": [
+     3.626,
+     35.617
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": -87.797
+   },
+   "position": [
+    3.626,
+    4.6,
+    35.617
+   ],
+   "rotation_deg": -87.797,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 286.44,
+    "side": "left"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -2.984,
+    4.55,
+    35.44,
+    -2.154,
+    7.5,
+    36.27
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.4,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.24,
+     2.8,
+     0.24
+    ]
+   },
+   "id": "lm_road_main_lamps_plaza_007",
+   "important": false,
+   "initial_state": {
+    "lit": true
+   },
+   "interactive": true,
+   "name": "广场石板路路灯 8",
+   "nav_block": {
+    "center": [
+     -2.569,
+     35.855
+    ],
+    "half": [
+     0.22,
+     0.22
+    ],
+    "yaw_deg": 92.203
+   },
+   "position": [
+    -2.569,
+    4.6,
+    35.855
+   ],
+   "rotation_deg": 92.203,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.1,
+    "road_id": "road_main",
+    "rule_id": "lamps_plaza",
+    "s": 286.44,
+    "side": "right"
+   },
+   "type": "lamp"
+  },
+  {
+   "aabb": [
+    -3.3,
+    4.55,
+    5.12,
+    -2.7,
+    6.8,
+    6.42
+   ],
+   "chunks": [
+    "c_3_4"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.1,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     2.2,
+     0.28
+    ]
+   },
+   "id": "lm_road_main_sign_town_000",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "name": "真新镇入口路牌 1",
+   "nav_block": {
+    "center": [
+     -3.0,
+     5.77
+    ],
+    "half": [
+     0.24,
+     0.24
+    ],
+    "yaw_deg": 90.0
+   },
+   "position": [
+    -3.0,
+    4.6,
+    5.77
+   ],
+   "rotation_deg": 90.0,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.0,
+    "road_id": "road_main",
+    "rule_id": "sign_town",
+    "s": 256.24,
+    "side": "right"
+   },
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    3.446,
+    7.206,
+    -236.987,
+    4.099,
+    9.456,
+    -235.663
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     1.1,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     0.32,
+     2.2,
+     0.28
+    ]
+   },
+   "id": "lm_road_main_sign_north_000",
+   "important": true,
+   "initial_state": {
+    "read": false
+   },
+   "interactive": true,
+   "name": "1号道路路牌 1",
+   "nav_block": {
+    "center": [
+     3.773,
+     -236.325
+    ],
+    "half": [
+     0.24,
+     0.24
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    3.773,
+    7.256,
+    -236.325
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 3.2,
+    "road_id": "road_main",
+    "rule_id": "sign_north",
+    "s": 13.82,
+    "side": "left"
+   },
+   "type": "signpost"
+  },
+  {
+   "aabb": [
+    3.611,
+    6.903,
+    -225.084,
+    4.062,
+    7.953,
+    -222.871
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_000",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 1",
+   "nav_block": {
+    "center": [
+     3.837,
+     -223.977
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    3.837,
+    6.953,
+    -223.977
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 26.16,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.884,
+    6.904,
+    -224.855,
+    -1.433,
+    7.954,
+    -222.642
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_001",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 2",
+   "nav_block": {
+    "center": [
+     -1.659,
+     -223.749
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    -1.659,
+    6.954,
+    -223.749
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 26.16,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.693,
+    6.859,
+    -223.111,
+    4.144,
+    7.909,
+    -220.898
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_002",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 3",
+   "nav_block": {
+    "center": [
+     3.919,
+     -222.005
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    3.919,
+    6.909,
+    -222.005
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 28.36,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.802,
+    6.859,
+    -222.882,
+    -1.351,
+    7.909,
+    -220.669
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_003",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 4",
+   "nav_block": {
+    "center": [
+     -1.576,
+     -221.776
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    -1.576,
+    6.909,
+    -221.776
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 28.36,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.796,
+    6.845,
+    -220.646,
+    4.247,
+    7.895,
+    -218.433
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_004",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 5",
+   "nav_block": {
+    "center": [
+     4.022,
+     -219.539
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    4.022,
+    6.895,
+    -219.539
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 30.56,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.699,
+    6.846,
+    -220.417,
+    -1.248,
+    7.896,
+    -218.204
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_005",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 6",
+   "nav_block": {
+    "center": [
+     -1.474,
+     -219.31
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    -1.474,
+    6.896,
+    -219.31
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 30.56,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.878,
+    6.806,
+    -218.673,
+    4.329,
+    7.856,
+    -216.46
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_006",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 7",
+   "nav_block": {
+    "center": [
+     4.104,
+     -217.567
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    4.104,
+    6.856,
+    -217.567
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 32.76,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.617,
+    6.805,
+    -218.444,
+    -1.166,
+    7.855,
+    -216.231
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_007",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 8",
+   "nav_block": {
+    "center": [
+     -1.391,
+     -217.338
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    -1.391,
+    6.855,
+    -217.338
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 32.76,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.981,
+    6.737,
+    -216.207,
+    4.432,
+    7.787,
+    -213.994
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_008",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 9",
+   "nav_block": {
+    "center": [
+     4.207,
+     -215.101
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    4.207,
+    6.787,
+    -215.101
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 34.96,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.514,
+    6.736,
+    -215.978,
+    -1.063,
+    7.786,
+    -213.765
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_009",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 10",
+   "nav_block": {
+    "center": [
+     -1.289,
+     -214.872
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -87.614
+   },
+   "position": [
+    -1.289,
+    6.786,
+    -214.872
+   ],
+   "rotation_deg": -87.614,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 34.96,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.919,
+    6.701,
+    -213.933,
+    4.431,
+    7.751,
+    -211.713
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_010",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 11",
+   "nav_block": {
+    "center": [
+     4.175,
+     -212.823
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    4.175,
+    6.751,
+    -212.823
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 37.16,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.568,
+    6.7,
+    -214.314,
+    -1.056,
+    7.75,
+    -212.094
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_011",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 12",
+   "nav_block": {
+    "center": [
+     -1.312,
+     -213.204
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -1.312,
+    6.75,
+    -213.204
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 37.16,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.748,
+    6.691,
+    -211.467,
+    4.259,
+    7.741,
+    -209.248
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_012",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 13",
+   "nav_block": {
+    "center": [
+     4.004,
+     -210.357
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    4.004,
+    6.741,
+    -210.357
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 39.36,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.739,
+    6.69,
+    -211.848,
+    -1.227,
+    7.74,
+    -209.629
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_013",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 14",
+   "nav_block": {
+    "center": [
+     -1.483,
+     -210.738
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -1.483,
+    6.74,
+    -210.738
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 39.36,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.611,
+    6.675,
+    -209.495,
+    4.122,
+    7.725,
+    -207.275
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_014",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 15",
+   "nav_block": {
+    "center": [
+     3.867,
+     -208.385
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.867,
+    6.725,
+    -208.385
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 41.56,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -1.876,
+    6.675,
+    -209.876,
+    -1.364,
+    7.725,
+    -207.656
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_015",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 16",
+   "nav_block": {
+    "center": [
+     -1.62,
+     -208.766
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -1.62,
+    6.725,
+    -208.766
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 41.56,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.44,
+    6.647,
+    -207.029,
+    3.951,
+    7.697,
+    -204.809
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_016",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 17",
+   "nav_block": {
+    "center": [
+     3.695,
+     -205.919
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.695,
+    6.697,
+    -205.919
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 43.76,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.047,
+    6.647,
+    -207.41,
+    -1.536,
+    7.697,
+    -205.19
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_017",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 18",
+   "nav_block": {
+    "center": [
+     -1.791,
+     -206.3
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -1.791,
+    6.697,
+    -206.3
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 43.76,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.303,
+    6.63,
+    -205.056,
+    3.814,
+    7.68,
+    -202.837
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_018",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 19",
+   "nav_block": {
+    "center": [
+     3.558,
+     -203.946
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.558,
+    6.68,
+    -203.946
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 45.96,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.184,
+    6.628,
+    -205.437,
+    -1.673,
+    7.678,
+    -203.218
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_019",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 20",
+   "nav_block": {
+    "center": [
+     -1.928,
+     -204.327
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -1.928,
+    6.678,
+    -204.327
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 45.96,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    3.131,
+    6.557,
+    -202.591,
+    3.643,
+    7.607,
+    -200.371
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_020",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 21",
+   "nav_block": {
+    "center": [
+     3.387,
+     -201.481
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.387,
+    6.607,
+    -201.481
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 48.16,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.355,
+    6.557,
+    -202.972,
+    -1.844,
+    7.607,
+    -200.752
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_021",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 22",
+   "nav_block": {
+    "center": [
+     -2.1,
+     -201.862
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -2.1,
+    6.607,
+    -201.862
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 48.16,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    2.994,
+    6.488,
+    -200.618,
+    3.506,
+    7.538,
+    -198.398
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_022",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 23",
+   "nav_block": {
+    "center": [
+     3.25,
+     -199.508
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.25,
+    6.538,
+    -199.508
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 50.36,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.492,
+    6.488,
+    -200.999,
+    -1.981,
+    7.538,
+    -198.779
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_023",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 24",
+   "nav_block": {
+    "center": [
+     -2.237,
+     -199.889
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -2.237,
+    6.538,
+    -199.889
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 50.36,
+    "side": "right"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    2.857,
+    6.415,
+    -198.645,
+    3.369,
+    7.465,
+    -196.426
+   ],
+   "chunks": [
+    "c_4_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_024",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 25",
+   "nav_block": {
+    "center": [
+     3.113,
+     -197.536
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    3.113,
+    6.465,
+    -197.536
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 52.56,
+    "side": "left"
+   },
+   "type": "fence"
+  },
+  {
+   "aabb": [
+    -2.629,
+    6.414,
+    -199.026,
+    -2.118,
+    7.464,
+    -196.807
+   ],
+   "chunks": [
+    "c_3_0"
+   ],
+   "collision": {
+    "offset": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "shape": "box",
+    "size": [
+     2.2,
+     1.0,
+     0.14
+    ]
+   },
+   "id": "lm_road_main_fence_north_lane_025",
+   "important": false,
+   "initial_state": {},
+   "interactive": false,
+   "name": "北口乡道木栅栏 26",
+   "nav_block": {
+    "center": [
+     -2.374,
+     -197.917
+    ],
+    "half": [
+     1.1,
+     0.12
+    ],
+    "yaw_deg": -93.972
+   },
+   "position": [
+    -2.374,
+    6.464,
+    -197.917
+   ],
+   "rotation_deg": -93.972,
+   "solid": true,
+   "source": {
+    "kind": "road_rule",
+    "offset": 2.75,
+    "road_id": "road_main",
+    "rule_id": "fence_north_lane",
+    "s": 52.56,
+    "side": "right"
+   },
+   "type": "fence"
+  }
+ ]
+}

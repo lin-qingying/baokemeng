@@ -1,0 +1,221 @@
+{
+  "asset": "lamp",
+  "name_cn": "街灯",
+  "name_en": "Street Lamp",
+  "category": "08_街道设施",
+  "kind": "street_furniture",
+  "landmark_type": "lamp",
+  "version": "1.0",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "skin": "bright_natural_stylized_v1",
+  "skin_status": "done",
+  "blend": "lamp.blend",
+  "footprint_m": [
+    0.75,
+    0.36
+  ],
+  "height_m": 2.72,
+  "dimensions_m": [
+    0.75,
+    0.36,
+    2.72
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "glb": "lamp_lod0.glb",
+      "tris": 368,
+      "breakdown": {
+        "structure": 356,
+        "lantern": 12
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "lamp_lod1.glb",
+      "tris": 304,
+      "breakdown": {
+        "structure": 292,
+        "lantern": 12
+      },
+      "suggested_switch_m": 35
+    },
+    {
+      "level": 2,
+      "glb": "lamp_lod2.glb",
+      "tris": 176,
+      "breakdown": {
+        "structure": 164,
+        "lantern": 12
+      },
+      "suggested_switch_m": 90
+    }
+  ],
+  "collision": {
+    "node": "COL_Lamp",
+    "shape": "box",
+    "size_m": [
+      0.24,
+      2.8,
+      0.24
+    ],
+    "offset_m": [
+      0.0,
+      0.0,
+      1.4
+    ]
+  },
+  "attachments": [
+    {
+      "name": "ATT_Lamp_Light",
+      "role": "lamp_light",
+      "position_m": [
+        0.38,
+        0.0,
+        2.35
+      ],
+      "extras": {
+        "role": "lamp_light"
+      }
+    },
+    {
+      "name": "ATT_Lamp_Interact",
+      "role": "lamp_switch",
+      "position_m": [
+        0.0,
+        -0.42,
+        1.2
+      ],
+      "extras": {
+        "role": "lamp_switch",
+        "interact_radius_m": 1.8
+      }
+    }
+  ],
+  "state_nodes": {
+    "interactive_node": "Lantern",
+    "state": "lit"
+  },
+  "materials": [
+    {
+      "key": "wood",
+      "name": "M_Wood",
+      "type": "textured"
+    },
+    {
+      "key": "wood_dark",
+      "name": "M_WoodDark",
+      "type": "textured"
+    },
+    {
+      "key": "stone",
+      "name": "M_Stone",
+      "type": "textured"
+    },
+    {
+      "key": "stone_dark",
+      "name": "M_StoneDark",
+      "type": "textured"
+    },
+    {
+      "key": "lamp",
+      "name": "M_LampGlow",
+      "type": "pbr"
+    },
+    {
+      "key": "brass",
+      "name": "M_Brass",
+      "type": "pbr"
+    },
+    {
+      "key": "trim_white",
+      "name": "M_TrimWhite",
+      "type": "pbr"
+    },
+    {
+      "key": "iron",
+      "name": "M_IronDark",
+      "type": "pbr"
+    },
+    {
+      "key": "soil",
+      "name": "M_Soil",
+      "type": "pbr"
+    },
+    {
+      "key": "leaf",
+      "name": "M_LeafGreen",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_red",
+      "name": "M_FlowerRed",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_yel",
+      "name": "M_FlowerYellow",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_white",
+      "name": "M_FlowerWhite",
+      "type": "pbr"
+    },
+    {
+      "key": "accent_red",
+      "name": "M_AccentRed",
+      "type": "pbr"
+    },
+    {
+      "key": "accent_teal",
+      "name": "M_AccentTeal",
+      "type": "pbr"
+    },
+    {
+      "key": "glass_glow",
+      "name": "M_GlassGlow",
+      "type": "pbr"
+    }
+  ],
+  "textures": {
+    "wood": {
+      "albedo": "../_共享/textures/wood_albedo.png",
+      "normal": "../_共享/textures/wood_normal.png",
+      "roughness": "../_共享/textures/wood_rough.png"
+    },
+    "wood_dark": {
+      "albedo": "../_共享/textures/wood_dark_albedo.png",
+      "normal": "../_共享/textures/wood_dark_normal.png",
+      "roughness": "../_共享/textures/wood_dark_rough.png"
+    },
+    "stone": {
+      "albedo": "../_共享/textures/stone_albedo.png",
+      "normal": "../_共享/textures/stone_normal.png",
+      "roughness": "../_共享/textures/stone_rough.png"
+    },
+    "stone_dark": {
+      "albedo": "../_共享/textures/stone_dark_albedo.png",
+      "normal": "../_共享/textures/stone_dark_normal.png",
+      "roughness": "../_共享/textures/stone_dark_rough.png"
+    }
+  },
+  "features": [
+    "石座 + 深青铁灯柱（黄铜收口）+ 悬臂 + 黄铜灯帽 + 笼架",
+    "发光灯罩为独立节点 `Lantern`（亮/灭由运行时切换材质：M_LampGlow / M_IronDark）",
+    "碰撞盒 0.24×2.8×0.24；挂点 ATT_Lamp_Light / ATT_Lamp_Interact"
+  ],
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_street.py -- --only=lamp"
+}

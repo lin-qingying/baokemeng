@@ -1,0 +1,55 @@
+{
+ "buildings": [
+  {
+   "door_offset": 1.0,
+   "id": "house_player",
+   "name": "主角家",
+   "position": [
+    -4.5,
+    4.0,
+    16.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 0.0,
+   "size": [
+    5.0,
+    4.0
+   ],
+   "style": 0
+  },
+  {
+   "door_offset": 1.0,
+   "id": "house_rival",
+   "name": "劲敌家",
+   "position": [
+    4.5,
+    4.0,
+    16.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 0.0,
+   "size": [
+    5.0,
+    4.0
+   ],
+   "style": 0
+  },
+  {
+   "door_offset": 3.0,
+   "id": "lab_oak",
+   "name": "大木宝可梦研究所",
+   "position": [
+    4.5,
+    4.0,
+    22.0
+   ],
+   "resource_id": "building_style_1",
+   "rotation_deg": 0.0,
+   "size": [
+    7.0,
+    4.0
+   ],
+   "style": 1
+  }
+ ]
+}

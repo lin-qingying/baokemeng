@@ -1,0 +1,479 @@
+{
+ "format_version": 2,
+ "roads": [
+  {
+   "bridge": {
+    "deck_above_water": 1.15,
+    "material": "stone",
+    "note": "石桥：桥面由运行时按水面上方 deck_above_water 抬升并生成石护栏",
+    "rail_height": 0.95,
+    "s0": 306.467,
+    "s1": 330.33,
+    "surface": "stone_bridge",
+    "water_level_at_cross": 9.613
+   },
+   "chunks": [
+    "c_0_2",
+    "c_1_2",
+    "c_2_2",
+    "c_2_3",
+    "c_3_3",
+    "c_3_4",
+    "c_4_4"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_village",
+     "name": "村庄石板路路灯",
+     "offset": 2.5,
+     "s_range": [
+      80.91,
+      120.01
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 14.0,
+     "type": "lamp"
+    },
+    {
+     "at_s": [
+      303.87,
+      332.93
+     ],
+     "id": "lamps_bridge",
+     "name": "石桥路灯",
+     "offset": 2.45,
+     "sides": [
+      "left",
+      "right"
+     ],
+     "type": "lamp"
+    },
+    {
+     "id": "fence_bridge_west",
+     "name": "石桥引道围栏",
+     "offset": 2.35,
+     "s_range": [
+      280.47,
+      301.47
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 2.2,
+     "type": "fence"
+    },
+    {
+     "at_s": [
+      6.0
+     ],
+     "id": "sign_start",
+     "name": "道路起点路牌",
+     "offset": 2.6,
+     "sides": [
+      "right"
+     ],
+     "type": "signpost"
+    },
+    {
+     "at_s": [
+      73.91
+     ],
+     "id": "sign_village",
+     "name": "村庄入口路牌",
+     "offset": 2.6,
+     "sides": [
+      "left"
+     ],
+     "type": "signpost"
+    },
+    {
+     "at_s": [
+      302.27
+     ],
+     "id": "sign_bridge",
+     "name": "石桥路牌",
+     "offset": 2.6,
+     "sides": [
+      "left"
+     ],
+     "type": "signpost"
+    },
+    {
+     "at_s": [
+      332.83
+     ],
+     "id": "sign_tunnel",
+     "name": "隧道口路牌",
+     "offset": 2.6,
+     "sides": [
+      "left"
+     ],
+     "type": "signpost"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "route_proto",
+   "length_m": 361.1,
+   "name": "原型道路（西入口 → 村庄石板路 → 石桥 → 隧道 → 山脚）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "route_start",
+     "kind": "endpoint",
+     "position": [
+      -200.0,
+      -7.0,
+      -30.0
+     ],
+     "position_geo": [
+      85.9958223,
+      31.0005371
+     ],
+     "position_local": [
+      -200.0,
+      -30.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "village_gate",
+     "kind": "village_gate",
+     "position": [
+      -127.02,
+      3.099,
+      -54.082
+     ],
+     "position_geo": [
+      85.9973467,
+      31.0009683
+     ],
+     "position_local": [
+      -127.02,
+      -54.082
+     ],
+     "s": 76.913
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "village_center",
+     "kind": "village_center",
+     "position": [
+      -104.0,
+      3.1,
+      -56.0
+     ],
+     "position_geo": [
+      85.9978276,
+      31.0010027
+     ],
+     "position_local": [
+      -104.0,
+      -56.0
+     ],
+     "s": 100.013
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "village_east",
+     "kind": "village_east",
+     "position": [
+      -81.846,
+      2.964,
+      -46.769
+     ],
+     "position_geo": [
+      85.9982904,
+      31.0008374
+     ],
+     "position_local": [
+      -81.846,
+      -46.769
+     ],
+     "s": 124.013
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "bridge_start",
+     "kind": "bridge_start",
+     "position": [
+      54.0,
+      9.179,
+      73.2
+     ],
+     "position_geo": [
+      86.001128,
+      30.9986894
+     ],
+     "position_local": [
+      54.0,
+      73.2
+     ],
+     "s": 306.467
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "bridge_end",
+     "kind": "bridge_end",
+     "position": [
+      66.308,
+      10.615,
+      93.538
+     ],
+     "position_geo": [
+      86.0013851,
+      30.9983252
+     ],
+     "position_local": [
+      66.308,
+      93.538
+     ],
+     "s": 330.33
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "tunnel_start",
+     "kind": "tunnel_start",
+     "position": [
+      69.0,
+      13.719,
+      100.0
+     ],
+     "position_geo": [
+      86.0014413,
+      30.9982095
+     ],
+     "position_local": [
+      69.0,
+      100.0
+     ],
+     "s": 337.33
+    },
+    {
+     "connected_roads": [
+      "route_proto"
+     ],
+     "id": "route_end",
+     "kind": "tunnel_end",
+     "position": [
+      78,
+      21.203,
+      122
+     ],
+     "position_geo": [
+      86.0016293,
+      30.9978156
+     ],
+     "position_local": [
+      78,
+      122
+     ],
+     "s": 361.1
+    }
+   ],
+   "points_geo": [
+    [
+     85.9958223,
+     31.0005371
+    ],
+    [
+     85.9963236,
+     31.0006625
+    ],
+    [
+     85.9968249,
+     31.0008236
+    ],
+    [
+     85.9973263,
+     31.0009669
+    ],
+    [
+     85.9978276,
+     31.0010027
+    ],
+    [
+     85.9983289,
+     31.0008236
+    ],
+    [
+     85.9987885,
+     31.0006088
+    ],
+    [
+     85.999248,
+     31.0002865
+    ],
+    [
+     85.9997076,
+     30.9999284
+    ],
+    [
+     86.0001671,
+     30.9995703
+    ],
+    [
+     86.0005849,
+     30.9992122
+    ],
+    [
+     86.0009609,
+     30.9988899
+    ],
+    [
+     86.0011698,
+     30.9986392
+    ],
+    [
+     86.0013369,
+     30.9984244
+    ],
+    [
+     86.0014413,
+     30.9982095
+    ],
+    [
+     86.0015457,
+     30.9979946
+    ],
+    [
+     86.0016293,
+     30.9978156
+    ]
+   ],
+   "points_local": [
+    [
+     -200.0,
+     -30.0
+    ],
+    [
+     -176.0,
+     -37.0
+    ],
+    [
+     -152.0,
+     -46.0
+    ],
+    [
+     -128.0,
+     -54.0
+    ],
+    [
+     -104.0,
+     -56.0
+    ],
+    [
+     -80.0,
+     -46.0
+    ],
+    [
+     -58.0,
+     -34.0
+    ],
+    [
+     -36.0,
+     -16.0
+    ],
+    [
+     -14.0,
+     4.0
+    ],
+    [
+     8.0,
+     24.0
+    ],
+    [
+     28.0,
+     44.0
+    ],
+    [
+     46.0,
+     62.0
+    ],
+    [
+     56.0,
+     76.0
+    ],
+    [
+     64.0,
+     88.0
+    ],
+    [
+     69.0,
+     100.0
+    ],
+    [
+     74.0,
+     112.0
+    ],
+    [
+     78.0,
+     122.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [
+    {
+     "s0": 76.913,
+     "s1": 124.013,
+     "surface": "stone_paved"
+    },
+    {
+     "s0": 337.33,
+     "s1": 361.1,
+     "surface": "tunnel"
+    },
+    {
+     "s0": 306.467,
+     "s1": 330.33,
+     "surface": "stone_bridge"
+    }
+   ],
+   "tunnel": {
+    "floor_heights": [
+     13.719,
+     17.812,
+     21.203
+    ],
+    "floor_profile_local": [
+     [
+      69.0,
+      100.0
+     ],
+     [
+      74.0,
+      112.0
+     ],
+     [
+      78.0,
+      122.0
+     ]
+    ],
+    "half_width": 2.6,
+    "height": 3.2,
+    "note": "隧道段地形已离线刻蚀为通道；运行时生成石壁/拱顶/洞口网格",
+    "s0": 337.33,
+    "s1": 361.1
+   },
+   "width": 3.2
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "format_version": 2,
+ "generator": "tools/ppworld_verify.py",
+ "region_id": "route_1",
+ "region_name": "1号道路",
+ "all_passed": true,
+ "checks": [
+  {
+   "name": "version",
+   "ok": true,
+   "detail": "PPWorld region=route_1 format_version=2"
+  },
+  {
+   "name": "coordinate_roundtrip",
+   "ok": true,
+   "detail": "origin roundtrip err=0.000e+00 deg"
+  },
+  {
+   "name": "projection_consistency",
+   "ok": true,
+   "detail": "blueprint<->equirect meters diff=0.000000 m"
+  },
+  {
+   "name": "region_metadata_and_design",
+   "ok": true,
+   "detail": "id=route_1 spawn={'x': 0.7, 'yaw_deg': 0.0, 'z': 240.0} zones=9 style=True design_files=True bounds=[-256.0, -256.0, 256.0, 256.0]"
+  },
+  {
+   "name": "surface_mask_tile_hashes",
+   "ok": true,
+   "detail": "64 块 PPST/PPGM 结构/哈希/统计一致"
+  },
+  {
+   "name": "height_quantization",
+   "ok": true,
+   "detail": "max quantization error=0.000549 m (1 LSB=0.001099 m)"
+  },
+  {
+   "name": "weight_normalization",
+   "ok": true,
+   "detail": "max |sum(weights)-255|=1.0"
+  },
+  {
+   "name": "chunk_boundary_heights",
+   "ok": true,
+   "detail": "相邻块共享边界最大高度差=0.000000000 m（逐位一致）"
+  },
+  {
+   "name": "chunk_boundary_normals",
+   "ok": true,
+   "detail": "跨块中心差分法线边界最大夹角=0.000001°"
+  },
+  {
+   "name": "road_route1_road_cross_chunk",
+   "ok": true,
+   "detail": "跨 12 块 ['c_3_1', 'c_3_2', 'c_3_3', 'c_3_5', 'c_3_6', 'c_3_7', 'c_4_0', 'c_4_1', 'c_4_3', 'c_4_4', 'c_4_5', 'c_4_7']，最大采样间距=0.500 m，总长=502.2 m"
+  },
+  {
+   "name": "road_route1_rest_path_cross_chunk",
+   "ok": true,
+   "detail": "跨 1 块 ['c_3_6']，最大采样间距=0.496 m，总长=15.2 m"
+  },
+  {
+   "name": "rivers_none",
+   "ok": true,
+   "detail": "区域设计未包含河流（合法空图层）"
+  },
+  {
+   "name": "road_bridge_span",
+   "ok": true,
+   "detail": "区域设计未包含桥梁（合法空数据）"
+  },
+  {
+   "name": "buildings",
+   "ok": true,
+   "detail": "1 栋建筑，地形贴合最大误差=0.0003 m"
+  },
+  {
+   "name": "vegetation",
+   "ok": true,
+   "detail": "9527 个实例，地形贴合最大误差=0.0000 m"
+  },
+  {
+   "name": "nav_tile_hash",
+   "ok": true,
+   "detail": "64 块 PPNV 导航源结构/哈希一致"
+  },
+  {
+   "name": "nav_boundary_consistency",
+   "ok": true,
+   "detail": "导航高度边界最大差=0.000000000 m"
+  },
+  {
+   "name": "nav_connectivity_spawn_to_north_gate",
+   "ok": true,
+   "detail": "BFS spawn_to_north_gate 可达=True，路径 480 格"
+  },
+  {
+   "name": "nav_connectivity_spawn_to_rest_house",
+   "ok": true,
+   "detail": "BFS spawn_to_rest_house 可达=True，路径 119 格"
+  },
+  {
+   "name": "nav_obstacles",
+   "ok": true,
+   "detail": "不可走校验: pond_route1=True, bld_route1_rest_house=True"
+  },
+  {
+   "name": "surface_mask_grid_valid",
+   "ok": true,
+   "detail": "surface values<=9, mask bits valid, 跨块边界 surface差=0 mask差=0"
+  },
+  {
+   "name": "surface_type_classification",
+   "ok": true,
+   "detail": "route1_road_default=s1/m1, route1_rest_path_default=s1/m1, pond_route1=s9/m2；类型齐全=True 湿地格=399"
+  },
+  {
+   "name": "lakes_and_ocean",
+   "ok": true,
+   "detail": "pond_route1 level=9.24 area=469 chunks=2；无海洋设计"
+  },
+  {
+   "name": "road_extensions",
+   "ok": true,
+   "detail": "route1_road:节点6(偏离0.00m/贴合0.0005m)规则6; route1_rest_path:节点0(偏离0.00m/贴合0.0000m)规则0；无隧道；节点类型齐全=True；道路走廊横断面最大高差=0.008m"
+  },
+  {
+   "name": "special_geometry",
+   "ok": true,
+   "detail": "wood_arch@(1,232), wood_arch@(0,-232)；Chunk 关联一致=True；导航障碍生效=True"
+  },
+  {
+   "name": "landmarks_and_decoration_rules",
+   "ok": true,
+   "detail": "地标77 类型=['crate', 'fence', 'flower_bed', 'lamp', 'signpost'] 贴合0.0005m 导航阻挡=True 规则放置=True Chunk引用=True 状态=True 重要对象=True"
+  },
+  {
+   "name": "vegetation_collision_and_nav_exclusion",
+   "ok": true,
+   "detail": "碰撞规格=True；水域内植被=0；树木/岩石导航排除 1777 个=True"
+  },
+  {
+   "name": "nav_water_wetland_bridge",
+   "ok": true,
+   "detail": "湖泊pond_route1不可走=True 湿地可走格=399"
+  },
+  {
+   "name": "layers_complete",
+   "ok": true,
+   "detail": "manifest 图层=13，缺失文件=0"
+  },
+  {
+   "name": "fallback_coarse",
+   "ok": true,
+   "detail": "低精度回退高度场 grid=129, 33310 bytes"
+  }
+ ],
+ "summary": {
+  "chunks": 64,
+  "roads": 2,
+  "rivers": 0,
+  "source_height_min": 6.7908,
+  "source_height_max": 21.5644,
+  "max_quantization_error_m": 0.000549,
+  "max_boundary_height_diff_m": 0.0,
+  "max_boundary_normal_angle_deg": 0.0001,
+  "buildings": 1,
+  "vegetation_total": 9527,
+  "max_vegetation_fit_error_m": 0.0,
+  "nav_walkable_cells": 260786,
+  "landmarks": 77,
+  "special_geometry": 2,
+  "lakes": 1,
+  "water_cells": 466,
+  "wetland_cells": 399,
+  "max_surface_boundary_diff": 0,
+  "max_mask_boundary_diff": 0,
+  "road_corridor_max_cross_slope_m": 0.0079
+ }
+}

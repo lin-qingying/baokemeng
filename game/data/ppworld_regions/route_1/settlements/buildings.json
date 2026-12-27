@@ -1,0 +1,22 @@
+{
+ "buildings": [
+  {
+   "asset_id": "house_small",
+   "door_offset": 2.0,
+   "id": "route1_rest_house",
+   "name": "1号道路休息小屋",
+   "position": [
+    -22.0,
+    7.6,
+    150.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 90.0,
+   "size": [
+    4.24,
+    4.24
+   ],
+   "style": 0
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+  "asset": "pokemon_center",
+  "name_cn": "宝可梦中心",
+  "name_en": "Pokémon Center",
+  "category": "05_公共建筑",
+  "kind": "public_building",
+  "version": "3.1",
+  "skin": "bright_natural_stylized_v1",
+  "skin_status": "done",
+  "reference": "Pokemon FireRed/LeafGreen Kanto official town map",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "pokemon_center.blend",
+  "footprint_m": [
+    12.0,
+    7.0
+  ],
+  "floors": 1,
+  "eaves_height_m": 4.35,
+  "dimensions_m": [
+    15.2,
+    11.86,
+    7.67
+  ],
+  "roof": {
+    "type": "hip",
+    "tile": "roof_red_grid",
+    "rise_m": 3.2,
+    "overhang_m": 0.95,
+    "ridge_height_m": 7.55,
+    "features": [
+      "frlg_pc_red_grid_roof",
+      "pc_pokeball_emblem",
+      "pc_lettering",
+      "blue_sliding_doors"
+    ]
+  },
+  "lods": [
+    {
+      "level": 0,
+      "glb": "pokemon_center_lod0.glb",
+      "tris": 3685,
+      "breakdown": {
+        "structure": 3421,
+        "door_l": 132,
+        "door_r": 132
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "pokemon_center_lod1.glb",
+      "tris": 2701,
+      "breakdown": {
+        "structure": 2437,
+        "door_l": 132,
+        "door_r": 132
+      },
+      "suggested_switch_m": 70
+    },
+    {
+      "level": 2,
+      "glb": "pokemon_center_lod2.glb",
+      "tris": 380,
+      "breakdown": {
+        "structure": 380
+      },
+      "suggested_switch_m": 160
+    }
+  ],
+  "collision": {
+    "node": "COL_PokemonCenter",
+    "shape": "box",
+    "size_m": [
+      12.24,
+      7.24,
+      4.35
+    ],
+    "offset_m": [
+      0.0,
+      0.0,
+      2.175
+    ],
+    "note": "外墙轮廓盒到檐口；大屋顶 / 台阶 / 花坛 / 前广场不参与行走碰撞，入口由 ATT_Entry 衔接"
+  },
+  "entrance": {
+    "type": "sliding_glass",
+    "auto": true,
+    "opening_m": [
+      2.6,
+      2.66
+    ],
+    "leaves": [
+      {
+        "node": "SM_Door_L",
+        "origin_anchor": "ATT_Door_Slide_L",
+        "origin_m": [
+          -0.605,
+          -3.5,
+          0.45
+        ],
+        "size_m": [
+          1.19,
+          2.48
+        ],
+        "slide_axis": "X",
+        "slide_direction": -1.0,
+        "slide_distance_m": 1.1
+      },
+      {
+        "node": "SM_Door_R",
+        "origin_anchor": "ATT_Door_Slide_R",
+        "origin_m": [
+          0.605,
+          -3.5,
+          0.45
+        ],
+        "size_m": [
+          1.19,
+          2.48
+        ],
+        "slide_axis": "X",
+        "slide_direction": 1.0,
+        "slide_distance_m": 1.1
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "name": "ATT_Entry",
+      "role": "entry",
+      "position_m": [
+        0.0,
+        -5.25,
+        0.0
+      ],
+      "extras": {
+        "role": "entry",
+        "interact_radius_m": 2.6,
+        "facing": "<bpy id property array [3]>"
+      }
+    },
+    {
+      "name": "ATT_Door_Slide_L",
+      "role": "door_slide",
+      "position_m": [
+        -0.605,
+        -3.5,
+        0.45
+      ],
+      "extras": {
+        "role": "door_slide",
+        "slide_axis": "X",
+        "slide_direction": -1.0,
+        "slide_distance_m": 1.1,
+        "auto": true
+      }
+    },
+    {
+      "name": "ATT_Door_Slide_R",
+      "role": "door_slide",
+      "position_m": [
+        0.605,
+        -3.5,
+        0.45
+      ],
+      "extras": {
+        "role": "door_slide",
+        "slide_axis": "X",
+        "slide_direction": 1.0,
+        "slide_distance_m": 1.1,
+        "auto": true
+      }
+    },
+    {
+      "name": "ATT_Door_Interact",
+      "role": "door_interact",
+      "position_m": [
+        0.0,
+        -4.3,
+        1.65
+      ],
+      "extras": {
+        "role": "door_interact",
+        "interact_radius_m": 2.4
+      }
+    },
+    {
+      "name": "ATT_Sign_Read",
+      "role": "sign",
+      "position_m": [
+        0.0,
+        -4.4,
+        2.9
+      ],
+      "extras": {
+        "role": "sign",
+        "interact_radius_m": 5.0,
+        "sign_kind": "pc_emblem"
+      }
+    },
+    {
+      "name": "ATT_Window_01",
+      "role": "window_interact",
+      "position_m": [
+        -1.95,
+        -3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 1,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_02",
+      "role": "window_interact",
+      "position_m": [
+        -3.5,
+        -3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 2,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_03",
+      "role": "window_interact",
+      "position_m": [
+        1.95,
+        -3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 3,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_04",
+      "role": "window_interact",
+      "position_m": [
+        3.5,
+        -3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 4,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_05",
+      "role": "window_interact",
+      "position_m": [
+        3.2,
+        3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 5,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_06",
+      "role": "window_interact",
+      "position_m": [
+        0.0,
+        3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 6,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_07",
+      "role": "window_interact",
+      "position_m": [
+        -3.2,
+        3.97,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 7,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_08",
+      "role": "window_interact",
+      "position_m": [
+        6.47,
+        -1.6,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 8,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_09",
+      "role": "window_interact",
+      "position_m": [
+        6.47,
+        1.6,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 9,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_10",
+      "role": "window_interact",
+      "position_m": [
+        -6.47,
+        1.6,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 10,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    },
+    {
+      "name": "ATT_Window_11",
+      "role": "window_interact",
+      "position_m": [
+        -6.47,
+        -1.6,
+        2.825
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 11,
+        "open_type": "casement",
+        "interact_radius_m": 1.5
+      }
+    }
+  ],
+  "materials": [
+    {
+      "key": "plaster",
+      "name": "M_Plaster",
+      "type": "textured"
+    },
+    {
+      "key": "plaster_white",
+      "name": "M_PlasterWhite",
+      "type": "textured"
+    },
+    {
+      "key": "stone",
+      "name": "M_Stone",
+      "type": "textured"
+    },
+    {
+      "key": "stone_dark",
+      "name": "M_StoneDark",
+      "type": "textured"
+    },
+    {
+      "key": "wood",
+      "name": "M_Wood",
+      "type": "textured"
+    },
+    {
+      "key": "wood_dark",
+      "name": "M_WoodDark",
+      "type": "textured"
+    },
+    {
+      "key": "brick",
+      "name": "M_Brick",
+      "type": "textured"
+    },
+    {
+      "key": "roof_teal",
+      "name": "M_RoofTeal",
+      "type": "textured"
+    },
+    {
+      "key": "roof_slate",
+      "name": "M_RoofSlate",
+      "type": "textured"
+    },
+    {
+      "key": "roof_red",
+      "name": "M_RoofRed",
+      "type": "textured"
+    },
+    {
+      "key": "roof_red_grid",
+      "name": "M_RoofRedGrid",
+      "type": "textured"
+    },
+    {
+      "key": "roof_blue_grid",
+      "name": "M_RoofBlueGrid",
+      "type": "textured"
+    },
+    {
+      "key": "roof_gold_ribbed",
+      "name": "M_RoofGoldRibbed",
+      "type": "textured"
+    },
+    {
+      "key": "siding_white",
+      "name": "M_SidingWhite",
+      "type": "textured"
+    },
+    {
+      "key": "brick_yellow",
+      "name": "M_BrickYellow",
+      "type": "textured"
+    },
+    {
+      "key": "paving",
+      "name": "M_Paving",
+      "type": "textured"
+    },
+    {
+      "key": "door",
+      "name": "M_DoorPaint",
+      "type": "pbr"
+    },
+    {
+      "key": "door_wood",
+      "name": "M_DoorWood",
+      "type": "pbr"
+    },
+    {
+      "key": "glass",
+      "name": "M_Glass",
+      "type": "pbr"
+    },
+    {
+      "key": "brass",
+      "name": "M_Brass",
+      "type": "pbr"
+    },
+    {
+      "key": "trim",
+      "name": "M_Trim",
+      "type": "pbr"
+    },
+    {
+      "key": "trim_white",
+      "name": "M_TrimWhite",
+      "type": "pbr"
+    },
+    {
+      "key": "accent_red",
+      "name": "M_AccentRed",
+      "type": "pbr"
+    },
+    {
+      "key": "accent_teal",
+      "name": "M_AccentTeal",
+      "type": "pbr"
+    },
+    {
+      "key": "iron",
+      "name": "M_IronDark",
+      "type": "pbr"
+    },
+    {
+      "key": "lamp",
+      "name": "M_LampGlow",
+      "type": "pbr"
+    },
+    {
+      "key": "soil",
+      "name": "M_Soil",
+      "type": "pbr"
+    },
+    {
+      "key": "leaf",
+      "name": "M_LeafGreen",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_red",
+      "name": "M_FlowerRed",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_yel",
+      "name": "M_FlowerYellow",
+      "type": "pbr"
+    },
+    {
+      "key": "flower_white",
+      "name": "M_FlowerWhite",
+      "type": "pbr"
+    },
+    {
+      "key": "dome_red",
+      "name": "M_DomeRed",
+      "type": "pbr"
+    },
+    {
+      "key": "door_blue",
+      "name": "M_DoorBlue",
+      "type": "pbr"
+    },
+    {
+      "key": "door_green",
+      "name": "M_DoorGreen",
+      "type": "pbr"
+    },
+    {
+      "key": "glass_glow",
+      "name": "M_GlassGlow",
+      "type": "pbr"
+    },
+    {
+      "key": "glass_sky",
+      "name": "M_GlassSky",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_grey",
+      "name": "M_BadgeGrey",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_orange",
+      "name": "M_BadgeOrange",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_pink",
+      "name": "M_BadgePink",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_gold",
+      "name": "M_BadgeGold",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_crimson",
+      "name": "M_BadgeCrimson",
+      "type": "pbr"
+    },
+    {
+      "key": "badge_green",
+      "name": "M_BadgeGreen",
+      "type": "pbr"
+    },
+    {
+      "key": "panel_gold",
+      "name": "M_PanelGold",
+      "type": "pbr"
+    },
+    {
+      "key": "unit_red",
+      "name": "M_UnitRed",
+      "type": "pbr"
+    },
+    {
+      "key": "frame_brown",
+      "name": "M_FrameBrown",
+      "type": "pbr"
+    },
+    {
+      "key": "water",
+      "name": "M_Water",
+      "type": "pbr"
+    },
+    {
+      "key": "lava",
+      "name": "M_Lava",
+      "type": "pbr"
+    },
+    {
+      "key": "neon_violet",
+      "name": "M_NeonViolet",
+      "type": "pbr"
+    }
+  ],
+  "textures": {
+    "plaster": {
+      "albedo": "../_共享/textures/plaster_albedo.png",
+      "normal": "../_共享/textures/plaster_normal.png",
+      "roughness": "../_共享/textures/plaster_rough.png"
+    },
+    "plaster_white": {
+      "albedo": "../_共享/textures/plaster_white_albedo.png",
+      "normal": "../_共享/textures/plaster_white_normal.png",
+      "roughness": "../_共享/textures/plaster_white_rough.png"
+    },
+    "stone": {
+      "albedo": "../_共享/textures/stone_albedo.png",
+      "normal": "../_共享/textures/stone_normal.png",
+      "roughness": "../_共享/textures/stone_rough.png"
+    },
+    "stone_dark": {
+      "albedo": "../_共享/textures/stone_dark_albedo.png",
+      "normal": "../_共享/textures/stone_dark_normal.png",
+      "roughness": "../_共享/textures/stone_dark_rough.png"
+    },
+    "wood": {
+      "albedo": "../_共享/textures/wood_albedo.png",
+      "normal": "../_共享/textures/wood_normal.png",
+      "roughness": "../_共享/textures/wood_rough.png"
+    },
+    "wood_dark": {
+      "albedo": "../_共享/textures/wood_dark_albedo.png",
+      "normal": "../_共享/textures/wood_dark_normal.png",
+      "roughness": "../_共享/textures/wood_dark_rough.png"
+    },
+    "brick": {
+      "albedo": "../_共享/textures/brick_albedo.png",
+      "normal": "../_共享/textures/brick_normal.png",
+      "roughness": "../_共享/textures/brick_rough.png"
+    },
+    "roof_teal": {
+      "albedo": "../_共享/textures/roof_teal_albedo.png",
+      "normal": "../_共享/textures/roof_teal_normal.png",
+      "roughness": "../_共享/textures/roof_teal_rough.png"
+    },
+    "roof_slate": {
+      "albedo": "../_共享/textures/roof_slate_albedo.png",
+      "normal": "../_共享/textures/roof_slate_normal.png",
+      "roughness": "../_共享/textures/roof_slate_rough.png"
+    },
+    "roof_red": {
+      "albedo": "../_共享/textures/roof_red_albedo.png",
+      "normal": "../_共享/textures/roof_red_normal.png",
+      "roughness": "../_共享/textures/roof_red_rough.png"
+    },
+    "roof_red_grid": {
+      "albedo": "../_共享/textures/roof_red_grid_albedo.png",
+      "normal": "../_共享/textures/roof_red_grid_normal.png",
+      "roughness": "../_共享/textures/roof_red_grid_rough.png"
+    },
+    "roof_blue_grid": {
+      "albedo": "../_共享/textures/roof_blue_grid_albedo.png",
+      "normal": "../_共享/textures/roof_blue_grid_normal.png",
+      "roughness": "../_共享/textures/roof_blue_grid_rough.png"
+    },
+    "roof_gold_ribbed": {
+      "albedo": "../_共享/textures/roof_gold_ribbed_albedo.png",
+      "normal": "../_共享/textures/roof_gold_ribbed_normal.png",
+      "roughness": "../_共享/textures/roof_gold_ribbed_rough.png"
+    },
+    "siding_white": {
+      "albedo": "../_共享/textures/siding_white_albedo.png",
+      "normal": "../_共享/textures/siding_white_normal.png",
+      "roughness": "../_共享/textures/siding_white_rough.png"
+    },
+    "brick_yellow": {
+      "albedo": "../_共享/textures/brick_yellow_albedo.png",
+      "normal": "../_共享/textures/brick_yellow_normal.png",
+      "roughness": "../_共享/textures/brick_yellow_rough.png"
+    },
+    "paving": {
+      "albedo": "../_共享/textures/paving_albedo.png",
+      "normal": "../_共享/textures/paving_normal.png",
+      "roughness": "../_共享/textures/paving_rough.png"
+    }
+  },
+  "features": [
+    "FRLG 官方宝可梦中心外观：红橙色方格瓦四坡大屋顶（脊高 7.55 m，大挑檐 0.95 m）",
+    "浅蓝白横向板材墙 + 白色勒脚/角板/檐口线脚；正面 4 扇白框蓝玻璃窗（左右各 2）、侧面各 2、背面 3",
+    "门口墙面正上方白底红白精灵球大徽记（直径 1.16 m），左侧白底红字 “P.C” 立体字牌",
+    "蓝色玻璃自动感应双开移门（独立节点 SM_Door_L/R，白框 + 黄铜推杆）",
+    "门前灰色铺装前广场 + 两级石台阶 + 两侧花坛（绿植 + 红花/白花/黄花）",
+    "窗玻璃带暖蓝微光（M_GlassGlow），室内可读"
+  ],
+  "interaction": {
+    "door": {
+      "type": "sliding_glass",
+      "auto": true,
+      "slide_axis": "X",
+      "left": {
+        "node": "SM_Door_L",
+        "anchor": "ATT_Door_Slide_L",
+        "slide_direction": -1.0,
+        "slide_distance_m": 1.1
+      },
+      "right": {
+        "node": "SM_Door_R",
+        "anchor": "ATT_Door_Slide_R",
+        "slide_direction": 1.0,
+        "slide_distance_m": 1.1
+      }
+    },
+    "entry": {
+      "anchor": "ATT_Entry"
+    },
+    "sign": {
+      "anchor": "ATT_Sign_Read",
+      "kind": "pc_emblem"
+    },
+    "windows": [
+      "ATT_Window_01",
+      "ATT_Window_02",
+      "ATT_Window_03",
+      "ATT_Window_04",
+      "ATT_Window_05",
+      "ATT_Window_06",
+      "ATT_Window_07",
+      "ATT_Window_08",
+      "ATT_Window_09",
+      "ATT_Window_10",
+      "ATT_Window_11"
+    ]
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_public_buildings.py -- --only=pokemon_center"
+}

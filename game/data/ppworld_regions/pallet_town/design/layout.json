@@ -1,0 +1,1224 @@
+{
+  "format": "PPWorldRegionLayout",
+  "version": 1,
+  "note": "真新镇区域布局设计源：地形造型、海岸/河湖刻蚀、道路走廊、广场、建筑、地标、特殊几何与植被散布规则。所有坐标单位为米，+X 东，+Z 南，+Y 上，世界范围 -256..256。",
+  "terrain": {
+    "base_height": 4.4,
+    "north_rise": {
+      "per_m": 0.01,
+      "start_z": 0.0
+    },
+    "low_freq": {
+      "sin_amp": 0.55,
+      "sin_fx": 0.017,
+      "sin_fz": 0.015,
+      "sin_px": 0.4,
+      "sin_pz": -0.2,
+      "fbm_amp": 0.9,
+      "fbm_freq": 0.028,
+      "fbm_seed": 31,
+      "fbm_octaves": 4,
+      "fbm_amp2": 0.35,
+      "fbm2_freq": 0.075,
+      "fbm2_seed": 53
+    },
+    "hills": [
+      {
+        "id": "west_hill",
+        "center": [
+          -170.0,
+          45.0
+        ],
+        "radius": 72.0,
+        "height": 9.0
+      },
+      {
+        "id": "east_hill",
+        "center": [
+          182.0,
+          72.0
+        ],
+        "radius": 72.0,
+        "height": 10.0
+      },
+      {
+        "id": "northwest_hill",
+        "center": [
+          -150.0,
+          -220.0
+        ],
+        "radius": 62.0,
+        "height": 9.0
+      },
+      {
+        "id": "northeast_hill",
+        "center": [
+          158.0,
+          -215.0
+        ],
+        "radius": 66.0,
+        "height": 11.0
+      },
+      {
+        "id": "north_west_knoll",
+        "center": [
+          -80.0,
+          -232.0
+        ],
+        "radius": 46.0,
+        "height": 5.5
+      },
+      {
+        "id": "north_east_knoll",
+        "center": [
+          85.0,
+          -230.0
+        ],
+        "radius": 50.0,
+        "height": 6.5
+      },
+      {
+        "id": "pond_basin",
+        "center": [
+          154.0,
+          -70.0
+        ],
+        "radius": 26.0,
+        "height": -1.4
+      }
+    ],
+    "plateaus": [
+      {
+        "id": "town_plateau",
+        "center": [
+          0.0,
+          18.0
+        ],
+        "rx": 54.0,
+        "rz": 50.0,
+        "inner": 0.72,
+        "outer": 1.0,
+        "height": 4.6
+      }
+    ],
+    "coast": {
+      "enabled": true,
+      "base_z": 150.0,
+      "amp1": 10.0,
+      "freq1": 0.03,
+      "phase1": 0.5,
+      "amp2": 4.0,
+      "freq2": 0.07,
+      "phase2": -0.2,
+      "shore_height": 0.15,
+      "inland_height": 2.2,
+      "blend_width": 26.0,
+      "sea_drop": 0.9,
+      "sea_blend": 3.0,
+      "sea_slope": 0.3,
+      "max_depth": 7.0,
+      "beach_width": 14.0
+    },
+    "rivers": [
+      {
+        "id": "brook_pallet",
+        "name": "真新小溪（西侧缓坡 → 北口木桥 → 真新池塘）",
+        "points": [
+          [
+            -250.0,
+            -132.0
+          ],
+          [
+            -214.0,
+            -128.0
+          ],
+          [
+            -176.0,
+            -125.0
+          ],
+          [
+            -136.0,
+            -122.0
+          ],
+          [
+            -96.0,
+            -120.0
+          ],
+          [
+            -56.0,
+            -120.0
+          ],
+          [
+            -22.0,
+            -121.0
+          ],
+          [
+            -5.5,
+            -120.0
+          ],
+          [
+            16.0,
+            -117.0
+          ],
+          [
+            48.0,
+            -110.0
+          ],
+          [
+            82.0,
+            -100.0
+          ],
+          [
+            112.0,
+            -88.0
+          ],
+          [
+            132.0,
+            -76.0
+          ],
+          [
+            138.0,
+            -70.0
+          ]
+        ],
+        "half_width": {
+          "downstream": 2.2,
+          "source_extra": 1.2,
+          "power": 1.4
+        },
+        "water_level": {
+          "base": 4.05,
+          "gain": 1.5,
+          "power": 1.4
+        },
+        "bed_drop": 0.85,
+        "bed_center_extra": 0.35,
+        "bank_rise": 0.18,
+        "bank_slope": 0.12,
+        "bank_blend": [
+          6.0,
+          14.0
+        ]
+      }
+    ],
+    "lakes": [
+      {
+        "id": "pond_pallet",
+        "name": "真新池塘",
+        "center": [
+          154.0,
+          -70.0
+        ],
+        "rx": 16.0,
+        "rz": 11.0,
+        "depth": 2.2,
+        "seed": 97,
+        "phase": 1.3,
+        "points": 16,
+        "bank_rise": 0.1,
+        "bank_slope": 0.3,
+        "bank_blend": 6.0
+      }
+    ],
+    "tunnel": null,
+    "weights": {
+      "rock_slope": [
+        0.18,
+        0.36
+      ],
+      "rock_height": [
+        10.0,
+        13.0
+      ],
+      "wetland_river_band": 2.6,
+      "wetland_lake_band": 4.0,
+      "wetland_coast_band": 3.5
+    }
+  },
+  "navigation": {
+    "max_slope": 0.95
+  },
+  "plazas": [
+    {
+      "id": "plaza_town",
+      "name": "镇中心小广场",
+      "center": [
+        0.0,
+        22.0
+      ],
+      "radius": 14.0,
+      "surface": "stone_paved"
+    }
+  ],
+  "roads": [
+    {
+      "id": "road_main",
+      "name": "真新镇南北主路（1号道路北口 → 镇中心广场 → 海边栈桥）",
+      "width": 3.6,
+      "surface": "dirt",
+      "flatten": true,
+      "flatten_extra": 2.5,
+      "flatten_falloff": 5.0,
+      "points": [
+        [
+          0.0,
+          -250.0
+        ],
+        [
+          1.5,
+          -214.0
+        ],
+        [
+          -1.0,
+          -178.0
+        ],
+        [
+          -3.5,
+          -150.0
+        ],
+        [
+          -5.5,
+          -122.0
+        ],
+        [
+          -5.0,
+          -90.0
+        ],
+        [
+          -2.5,
+          -58.0
+        ],
+        [
+          -0.5,
+          -26.0
+        ],
+        [
+          0.0,
+          -8.0
+        ],
+        [
+          0.0,
+          22.0
+        ],
+        [
+          1.0,
+          48.0
+        ],
+        [
+          4.0,
+          78.0
+        ],
+        [
+          7.0,
+          108.0
+        ],
+        [
+          8.0,
+          132.0
+        ],
+        [
+          6.0,
+          153.0
+        ]
+      ],
+      "surface_segments": [
+        {
+          "id": "plaza_stone",
+          "from_point": [
+            0.0,
+            -10.0
+          ],
+          "to_point": [
+            1.0,
+            48.0
+          ],
+          "surface": "stone_paved"
+        }
+      ],
+      "bridge": {
+        "auto_over_river": true,
+        "surface": "wood_bridge",
+        "material": "wood",
+        "deck_above_water": 1.0,
+        "rail_height": 0.85,
+        "margin": 0.6
+      },
+      "nodes": [
+        {
+          "id": "north_endpoint",
+          "kind": "endpoint",
+          "at_point": [
+            0.0,
+            -250.0
+          ]
+        },
+        {
+          "id": "route1_gate",
+          "kind": "village_gate",
+          "at_point": [
+            0.0,
+            -242.0
+          ]
+        },
+        {
+          "id": "town_north",
+          "kind": "town_north",
+          "at_point": [
+            0.0,
+            -6.0
+          ]
+        },
+        {
+          "id": "town_center",
+          "kind": "village_center",
+          "at_point": [
+            0.0,
+            22.0
+          ]
+        },
+        {
+          "id": "town_south",
+          "kind": "village_south",
+          "at_point": [
+            1.0,
+            48.0
+          ]
+        },
+        {
+          "id": "lab_junction",
+          "kind": "junction",
+          "at_point": [
+            -2.5,
+            18.0
+          ]
+        },
+        {
+          "id": "south_beach",
+          "kind": "coast_endpoint",
+          "at_point": [
+            6.0,
+            153.0
+          ]
+        }
+      ],
+      "decoration_rules": [
+        {
+          "id": "lamps_plaza",
+          "type": "lamp",
+          "name": "广场石板路路灯",
+          "spacing": 14.0,
+          "offset": 3.1,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              -6.0
+            ],
+            [
+              0.0,
+              48.0
+            ]
+          ]
+        },
+        {
+          "id": "sign_town",
+          "type": "signpost",
+          "name": "真新镇入口路牌",
+          "at_s_points": [
+            [
+              0.0,
+              6.0
+            ]
+          ],
+          "offset": 3.0,
+          "sides": [
+            "right"
+          ]
+        },
+        {
+          "id": "sign_north",
+          "type": "signpost",
+          "name": "1号道路路牌",
+          "at_s_points": [
+            [
+              0.0,
+              -236.0
+            ]
+          ],
+          "offset": 3.2,
+          "sides": [
+            "left"
+          ]
+        },
+        {
+          "id": "fence_north_lane",
+          "type": "fence",
+          "name": "北口乡道木栅栏",
+          "spacing": 2.2,
+          "offset": 2.75,
+          "sides": [
+            "left",
+            "right"
+          ],
+          "s_range_points": [
+            [
+              0.0,
+              -224.0
+            ],
+            [
+              0.0,
+              -196.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road_lab_path",
+      "name": "研究所门前土路",
+      "width": 1.8,
+      "surface": "dirt",
+      "flatten": true,
+      "flatten_extra": 1.5,
+      "flatten_falloff": 3.0,
+      "points": [
+        [
+          -26.5,
+          4.5
+        ],
+        [
+          -26.5,
+          8.5
+        ],
+        [
+          -18.0,
+          11.5
+        ],
+        [
+          -8.0,
+          14.5
+        ],
+        [
+          -2.5,
+          18.0
+        ]
+      ],
+      "surface_segments": [],
+      "nodes": [],
+      "decoration_rules": []
+    },
+    {
+      "id": "road_pier",
+      "name": "海边木栈桥",
+      "width": 2.8,
+      "surface": "wood_bridge",
+      "flatten": false,
+      "points": [
+        [
+          6.0,
+          153.0
+        ],
+        [
+          6.0,
+          166.0
+        ],
+        [
+          6.0,
+          178.0
+        ],
+        [
+          6.0,
+          186.0
+        ]
+      ],
+      "surface_segments": [],
+      "bridge": {
+        "whole_road": true,
+        "surface": "wood_bridge",
+        "material": "wood",
+        "deck_above_water": 0.9,
+        "rail_height": 0.85,
+        "water_level_at_cross": 0.0
+      },
+      "nodes": [],
+      "decoration_rules": []
+    }
+  ],
+  "buildings": [
+    {
+      "id": "lab_oak",
+      "name": "大木研究所",
+      "style": 1,
+      "position": [
+        -26.0,
+        -12.0
+      ],
+      "rotation_deg": 0.0,
+      "size": [
+        13.24,
+        7.24
+      ],
+      "door_offset": 4,
+      "asset_id": "oak_lab"
+    },
+    {
+      "id": "house_player",
+      "name": "主角家",
+      "style": 0,
+      "position": [
+        -17.0,
+        32.0
+      ],
+      "rotation_deg": 90.0,
+      "size": [
+        4.24,
+        4.24
+      ],
+      "door_offset": 2,
+      "asset_id": "house_small"
+    },
+    {
+      "id": "house_rival",
+      "name": "劲敌家",
+      "style": 2,
+      "position": [
+        17.0,
+        30.0
+      ],
+      "rotation_deg": -90.0,
+      "size": [
+        4.24,
+        4.24
+      ],
+      "door_offset": 2,
+      "asset_id": "house_two_story"
+    }
+  ],
+  "fence_runs": [
+    {
+      "id": "lab_yard_west",
+      "name": "研究所院子西侧木栅栏",
+      "from": [
+        -35.0,
+        -8.5
+      ],
+      "to": [
+        -35.0,
+        4.5
+      ]
+    },
+    {
+      "id": "lab_yard_east",
+      "name": "研究所院子东侧木栅栏",
+      "from": [
+        -17.0,
+        -8.5
+      ],
+      "to": [
+        -17.0,
+        4.5
+      ]
+    },
+    {
+      "id": "lab_yard_south_w",
+      "name": "研究所院门西侧木栅栏",
+      "from": [
+        -35.0,
+        4.5
+      ],
+      "to": [
+        -28.7,
+        4.5
+      ]
+    },
+    {
+      "id": "lab_yard_south_e",
+      "name": "研究所院门东侧木栅栏",
+      "from": [
+        -24.3,
+        4.5
+      ],
+      "to": [
+        -17.0,
+        4.5
+      ]
+    }
+  ],
+  "flower_beds": [
+    {
+      "id": "flowerbed_plaza_nw",
+      "name": "广场花坛（西北）",
+      "position": [
+        -12.0,
+        10.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_plaza_ne",
+      "name": "广场花坛（东北）",
+      "position": [
+        12.0,
+        10.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_plaza_sw",
+      "name": "广场花坛（西南）",
+      "position": [
+        -12.0,
+        42.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_plaza_se",
+      "name": "广场花坛（东南）",
+      "position": [
+        12.0,
+        42.0
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "flowerbed_lab_w",
+      "name": "研究所花坛（西）",
+      "position": [
+        -32.0,
+        2.0
+      ],
+      "rotation_deg": 90.0
+    },
+    {
+      "id": "flowerbed_lab_e",
+      "name": "研究所花坛（东）",
+      "position": [
+        -21.0,
+        2.0
+      ],
+      "rotation_deg": 90.0
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "lm_sign_pallet_town",
+      "type": "signpost",
+      "name": "真新镇路牌",
+      "position": [
+        3.4,
+        16.0
+      ],
+      "rotation_deg": 180.0,
+      "important": true,
+      "text": "真新镇\n南：海边与木栈桥\n北：1号道路"
+    },
+    {
+      "id": "lm_sign_oak_lab",
+      "type": "signpost",
+      "name": "大木研究所路牌",
+      "position": [
+        -25.5,
+        3.2
+      ],
+      "rotation_deg": 0.0,
+      "important": true,
+      "text": "大木研究所\n宝可梦研究重地"
+    },
+    {
+      "id": "lm_sign_pier",
+      "type": "signpost",
+      "name": "海边栈桥路牌",
+      "position": [
+        9.6,
+        149.0
+      ],
+      "rotation_deg": -90.0,
+      "important": true,
+      "text": "海边木栈桥\n小心海浪"
+    },
+    {
+      "id": "lm_crate_lab_01",
+      "type": "crate",
+      "name": "研究所木箱",
+      "position": [
+        -20.0,
+        -1.0
+      ],
+      "rotation_deg": 15.0
+    },
+    {
+      "id": "lm_crate_pier_01",
+      "type": "crate",
+      "name": "栈桥木箱",
+      "position": [
+        9.6,
+        151.5
+      ],
+      "rotation_deg": -20.0
+    },
+    {
+      "id": "lm_lamp_lab",
+      "type": "lamp",
+      "name": "研究所门口路灯",
+      "position": [
+        -17.8,
+        6.2
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "id": "lm_lamp_pier",
+      "type": "lamp",
+      "name": "栈桥入口路灯",
+      "position": [
+        9.4,
+        146.5
+      ],
+      "rotation_deg": 0.0
+    }
+  ],
+  "special_geometry": [
+    {
+      "id": "sg_wood_arch_north",
+      "type": "wood_arch",
+      "name": "真新镇北口木牌坊",
+      "anchor_road": "road_main",
+      "anchor_point": [
+        0.0,
+        -242.0
+      ],
+      "params": {
+        "opening_half": 2.2,
+        "post_width": 0.5,
+        "post_height": 3.3,
+        "beam_height": 0.45,
+        "depth": 0.55,
+        "roof_height": 0.55,
+        "sign_width": 2.4,
+        "sign_height": 0.7
+      }
+    }
+  ],
+  "keepout_areas": [
+    {
+      "id": "town_core",
+      "center": [
+        0.0,
+        20.0
+      ],
+      "rx": 58.0,
+      "rz": 54.0
+    }
+  ],
+  "vegetation": {
+    "rules": [
+      {
+        "id": "trees_north",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            -250.0,
+            -252.0,
+            250.0,
+            -40.0
+          ]
+        },
+        "step": 8.0,
+        "density": 0.36,
+        "seed": 101,
+        "assets": [
+          {
+            "id": 0,
+            "weight": 0.34,
+            "scale": [
+              0.62,
+              0.95
+            ]
+          },
+          {
+            "id": 1,
+            "weight": 0.32,
+            "scale": [
+              0.6,
+              0.92
+            ]
+          },
+          {
+            "id": 3,
+            "weight": 0.22,
+            "scale": [
+              0.58,
+              0.9
+            ]
+          },
+          {
+            "id": 2,
+            "weight": 0.12,
+            "scale": [
+              0.55,
+              0.85
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 22.0,
+          "max_slope": 0.8
+        },
+        "avoid": {
+          "road": 5.0,
+          "river": 4.5,
+          "lake": 4.0,
+          "coast": 16.0,
+          "building": 4.0,
+          "landmark": 2.2,
+          "sg": 5.0,
+          "keepouts": [
+            "town_core"
+          ]
+        }
+      },
+      {
+        "id": "trees_meadow",
+        "area": {
+          "type": "all"
+        },
+        "step": 12.0,
+        "density": 0.22,
+        "seed": 211,
+        "assets": [
+          {
+            "id": 0,
+            "weight": 0.4,
+            "scale": [
+              0.55,
+              0.88
+            ]
+          },
+          {
+            "id": 1,
+            "weight": 0.35,
+            "scale": [
+              0.55,
+              0.86
+            ]
+          },
+          {
+            "id": 3,
+            "weight": 0.25,
+            "scale": [
+              0.55,
+              0.85
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 18.0,
+          "max_slope": 0.6
+        },
+        "avoid": {
+          "road": 5.0,
+          "river": 5.0,
+          "lake": 4.5,
+          "coast": 16.0,
+          "building": 4.5,
+          "landmark": 2.2,
+          "sg": 5.0,
+          "keepouts": [
+            "town_core"
+          ]
+        }
+      },
+      {
+        "id": "hedges_west",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            -61.0,
+            -20.0,
+            -57.0,
+            40.0
+          ]
+        },
+        "step": 2.2,
+        "density": 0.92,
+        "seed": 301,
+        "assets": [
+          {
+            "id": 5,
+            "weight": 1.0,
+            "scale": [
+              0.7,
+              0.95
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 7.0,
+          "max_slope": 0.5
+        },
+        "avoid": {
+          "road": 2.2,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 2.0,
+          "landmark": 1.5,
+          "sg": 3.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "hedges_east",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            57.0,
+            -20.0,
+            61.0,
+            40.0
+          ]
+        },
+        "step": 2.2,
+        "density": 0.92,
+        "seed": 302,
+        "assets": [
+          {
+            "id": 5,
+            "weight": 1.0,
+            "scale": [
+              0.7,
+              0.95
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 7.0,
+          "max_slope": 0.5
+        },
+        "avoid": {
+          "road": 2.2,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 2.0,
+          "landmark": 1.5,
+          "sg": 3.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "grass_meadow",
+        "area": {
+          "type": "all"
+        },
+        "step": 4.5,
+        "density": 0.32,
+        "seed": 401,
+        "assets": [
+          {
+            "id": 6,
+            "weight": 0.78,
+            "scale": [
+              0.28,
+              0.44
+            ]
+          },
+          {
+            "id": 7,
+            "weight": 0.22,
+            "scale": [
+              0.32,
+              0.48
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 11.0,
+          "max_slope": 0.55
+        },
+        "avoid": {
+          "road": 2.8,
+          "river": 2.4,
+          "lake": 2.6,
+          "coast": 12.5,
+          "building": 2.0,
+          "landmark": 1.2,
+          "sg": 3.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "flowers_town",
+        "area": {
+          "type": "rect",
+          "bounds": [
+            -56.0,
+            -30.0,
+            56.0,
+            66.0
+          ]
+        },
+        "step": 5.0,
+        "density": 0.2,
+        "seed": 451,
+        "assets": [
+          {
+            "id": 7,
+            "weight": 1.0,
+            "scale": [
+              0.35,
+              0.55
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 6.5,
+          "max_slope": 0.35
+        },
+        "avoid": {
+          "road": 3.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 16.0,
+          "building": 2.6,
+          "landmark": 1.4,
+          "sg": 3.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "shrubs_ferns",
+        "area": {
+          "type": "all"
+        },
+        "step": 6.0,
+        "density": 0.16,
+        "seed": 501,
+        "assets": [
+          {
+            "id": 4,
+            "weight": 0.45,
+            "scale": [
+              0.4,
+              0.68
+            ]
+          },
+          {
+            "id": 5,
+            "weight": 0.55,
+            "scale": [
+              0.42,
+              0.72
+            ]
+          }
+        ],
+        "constraints": {
+          "max_height": 16.0,
+          "max_slope": 0.72
+        },
+        "avoid": {
+          "road": 3.2,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 13.0,
+          "building": 3.0,
+          "landmark": 1.5,
+          "sg": 4.0,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "rocks_beach",
+        "area": {
+          "type": "all"
+        },
+        "step": 6.0,
+        "density": 0.35,
+        "seed": 601,
+        "allow_coast": true,
+        "assets": [
+          {
+            "id": 8,
+            "weight": 0.5,
+            "scale": [
+              0.42,
+              0.85
+            ]
+          },
+          {
+            "id": 9,
+            "weight": 0.5,
+            "scale": [
+              0.4,
+              0.8
+            ]
+          }
+        ],
+        "constraints": {
+          "min_height": 0.05,
+          "max_height": 1.85,
+          "max_slope": 0.6,
+          "coast_s_range": [
+            -13.0,
+            -1.2
+          ]
+        },
+        "avoid": {
+          "road": 3.0,
+          "river": 3.0,
+          "lake": 3.0,
+          "coast": 0.0,
+          "building": 4.0,
+          "landmark": 1.8,
+          "sg": 4.5,
+          "keepouts": []
+        }
+      },
+      {
+        "id": "rocks_hills",
+        "area": {
+          "type": "all"
+        },
+        "step": 8.5,
+        "density": 0.24,
+        "seed": 651,
+        "assets": [
+          {
+            "id": 8,
+            "weight": 0.55,
+            "scale": [
+              0.5,
+              0.95
+            ]
+          },
+          {
+            "id": 9,
+            "weight": 0.45,
+            "scale": [
+              0.48,
+              0.9
+            ]
+          }
+        ],
+        "constraints": {
+          "min_height": 7.6,
+          "max_slope": 0.8
+        },
+        "avoid": {
+          "road": 4.0,
+          "river": 4.0,
+          "lake": 4.0,
+          "coast": 16.0,
+          "building": 4.0,
+          "landmark": 1.8,
+          "sg": 4.5,
+          "keepouts": []
+        }
+      }
+    ]
+  }
+}

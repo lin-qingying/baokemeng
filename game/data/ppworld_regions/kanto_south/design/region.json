@@ -1,0 +1,620 @@
+{
+  "format": "PPWorldRegion",
+  "version": 1,
+  "id": "kanto_south",
+  "name": "真新镇与1号道路",
+  "title": "宝可梦星球 · 真新镇 — 1号道路（关都地区）",
+  "default_zone": "真新镇",
+  "world": {
+    "size_m": 120.0,
+    "min": [
+      -12.0,
+      -30.0
+    ],
+    "max": [
+      12.0,
+      30.0
+    ],
+    "chunk_size": 12,
+    "sample_spacing": 1.0,
+    "height_min": -8.0,
+    "height_max": 64.0,
+    "sea_level": 0.0
+  },
+  "spawn": {
+    "x": -5.5,
+    "z": 18.5,
+    "yaw_deg": 0.0
+  },
+  "poi": [
+    {
+      "id": "spawn",
+      "name": "出生点（主角家门前）",
+      "position": [
+        -5.5,
+        18.5
+      ]
+    },
+    {
+      "id": "player_house",
+      "name": "主角家",
+      "position": [
+        -4.5,
+        16.0
+      ]
+    },
+    {
+      "id": "rival_house",
+      "name": "劲敌家",
+      "position": [
+        4.5,
+        16.0
+      ]
+    },
+    {
+      "id": "lab",
+      "name": "大木研究所",
+      "position": [
+        4.5,
+        22.0
+      ]
+    },
+    {
+      "id": "pond",
+      "name": "真新镇池塘",
+      "position": [
+        -3.0,
+        28.5
+      ]
+    },
+    {
+      "id": "route1_south",
+      "name": "1号道路南口",
+      "position": [
+        0.5,
+        8.5
+      ]
+    },
+    {
+      "id": "route1_mid",
+      "name": "1号道路中段",
+      "position": [
+        -1.5,
+        -0.5
+      ]
+    },
+    {
+      "id": "route1_north",
+      "name": "1号道路北口",
+      "position": [
+        -0.5,
+        -27.5
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "route1_north",
+      "name": "1号道路 · 北段",
+      "priority": 30,
+      "type": "rect",
+      "bounds": [
+        -12.0,
+        -30.0,
+        12.0,
+        -20.0
+      ]
+    },
+    {
+      "id": "route1_mid",
+      "name": "1号道路 · 中段",
+      "priority": 25,
+      "type": "rect",
+      "bounds": [
+        -12.0,
+        -20.0,
+        12.0,
+        0.0
+      ]
+    },
+    {
+      "id": "route1_south",
+      "name": "1号道路 · 南段",
+      "priority": 30,
+      "type": "rect",
+      "bounds": [
+        -12.0,
+        0.0,
+        12.0,
+        10.0
+      ]
+    },
+    {
+      "id": "pallet_town",
+      "name": "真新镇",
+      "priority": 10,
+      "type": "rect",
+      "bounds": [
+        -12.0,
+        10.0,
+        12.0,
+        30.0
+      ]
+    },
+    {
+      "id": "pallet_lab",
+      "name": "大木研究所",
+      "priority": 50,
+      "type": "rect",
+      "bounds": [
+        1.0,
+        20.0,
+        8.0,
+        24.0
+      ]
+    },
+    {
+      "id": "pallet_player_house",
+      "name": "主角家",
+      "priority": 40,
+      "type": "circle",
+      "center": [
+        -4.5,
+        16.0
+      ],
+      "radius": 4.0
+    },
+    {
+      "id": "pallet_rival_house",
+      "name": "劲敌家",
+      "priority": 40,
+      "type": "circle",
+      "center": [
+        4.5,
+        16.0
+      ],
+      "radius": 4.0
+    },
+    {
+      "id": "pallet_garden",
+      "name": "真新镇 · 花圃",
+      "priority": 35,
+      "type": "circle",
+      "center": [
+        -5.0,
+        22.0
+      ],
+      "radius": 3.5
+    },
+    {
+      "id": "pallet_pond",
+      "name": "真新镇 · 池塘",
+      "priority": 60,
+      "type": "circle",
+      "center": [
+        -3.0,
+        28.5
+      ],
+      "radius": 3.0
+    }
+  ],
+  "style": {
+    "preset": "bright_natural_stylized_v1",
+    "note": "日系手绘 3D / 吉卜力感：明亮暖阳 + 冷天光、柔和阴影、手绘无缝贴图、雾化远景；仅表现层参数，不改地形数据（preset 名对齐 V1.0；参数待迁移到 game/data/styles/）",
+    "sky": {
+      "type": "procedural",
+      "top_color": [
+        0.3,
+        0.56,
+        0.86
+      ],
+      "horizon_color": [
+        0.86,
+        0.92,
+        0.9
+      ],
+      "ground_horizon_color": [
+        0.78,
+        0.86,
+        0.8
+      ],
+      "ground_bottom_color": [
+        0.32,
+        0.46,
+        0.4
+      ],
+      "sun_angle_max": 20.0
+    },
+    "sun": {
+      "rotation_deg": [
+        -44.0,
+        -38.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.94,
+        0.8
+      ],
+      "energy": 1.7,
+      "shadow_max_distance": 150.0,
+      "shadow_blur": 1.3,
+      "shadow_bias": 0.04
+    },
+    "ambient": {
+      "source": "color",
+      "color": [
+        0.7,
+        0.82,
+        0.96
+      ],
+      "energy": 0.68,
+      "sky_contribution": 1.0
+    },
+    "tonemap": {
+      "exposure": 0.94
+    },
+    "glow": {
+      "enabled": true,
+      "intensity": 0.2,
+      "bloom": 0.025
+    },
+    "ssao": {
+      "enabled": true,
+      "radius": 1.3,
+      "intensity": 1.0
+    },
+    "fog": {
+      "enabled": true,
+      "color": [
+        0.8,
+        0.88,
+        0.9
+      ],
+      "density": 0.0016,
+      "sky_affect": 0.2
+    },
+    "terrain": {
+      "grass_tint": [
+        0.62,
+        0.86,
+        0.5
+      ],
+      "dirt_tint": [
+        0.93,
+        0.8,
+        0.6
+      ],
+      "rock_tint": [
+        0.84,
+        0.85,
+        0.87
+      ],
+      "sand_tint": [
+        0.98,
+        0.91,
+        0.74
+      ],
+      "uv_scale": 0.3
+    },
+    "water": {
+      "river_color": [
+        0.2,
+        0.55,
+        0.62,
+        0.82
+      ],
+      "lake_color": [
+        0.16,
+        0.52,
+        0.62,
+        0.84
+      ],
+      "sea_color": [
+        0.1,
+        0.42,
+        0.64,
+        0.88
+      ]
+    },
+    "material_tints": {
+      "stucco": [
+        0.98,
+        0.95,
+        0.86
+      ],
+      "stucco_warm": [
+        0.99,
+        0.89,
+        0.74
+      ],
+      "stucco_cool": [
+        0.9,
+        0.94,
+        0.95
+      ],
+      "wood": [
+        0.78,
+        0.58,
+        0.4
+      ],
+      "wood_dark": [
+        0.4,
+        0.28,
+        0.2
+      ],
+      "roof_0": [
+        0.93,
+        0.56,
+        0.42
+      ],
+      "roof_1": [
+        0.55,
+        0.7,
+        0.74
+      ],
+      "roof_2": [
+        0.62,
+        0.66,
+        0.76
+      ],
+      "roof_3": [
+        0.88,
+        0.52,
+        0.48
+      ],
+      "ridge": [
+        0.62,
+        0.44,
+        0.36
+      ],
+      "shutter": [
+        0.34,
+        0.56,
+        0.4
+      ]
+    },
+    "vegetation_tints": {
+      "tree_island_a": [
+        0.44,
+        0.86,
+        0.42
+      ],
+      "tree_island_b": [
+        0.42,
+        0.84,
+        0.44
+      ],
+      "tree_fir": [
+        0.38,
+        0.72,
+        0.44
+      ],
+      "tree_jacaranda": [
+        0.48,
+        0.82,
+        0.44
+      ],
+      "fern": [
+        0.46,
+        0.82,
+        0.42
+      ],
+      "shrub_a": [
+        0.48,
+        0.84,
+        0.44
+      ],
+      "grass_clump_a": [
+        0.52,
+        0.86,
+        0.42
+      ],
+      "flower_clump": [
+        1.0,
+        0.95,
+        0.82
+      ],
+      "boulder": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "rock_moss": [
+        0.78,
+        0.86,
+        0.76
+      ]
+    },
+    "far_plane_color": [
+      0.24,
+      0.46,
+      0.44
+    ]
+  },
+  "selftest": {
+    "collision_points": [
+      [
+        -5.5,
+        18.5
+      ],
+      [
+        4.5,
+        24.5
+      ],
+      [
+        -1.5,
+        -0.5
+      ],
+      [
+        -0.5,
+        -27.5
+      ],
+      [
+        3.5,
+        -21.5
+      ],
+      [
+        0.5,
+        11.5
+      ]
+    ],
+    "nav_route": {
+      "id": "pallet_to_route1_north",
+      "from": [
+        -5.5,
+        18.5
+      ],
+      "to": [
+        -0.5,
+        -27.5
+      ],
+      "expect_bridge": false
+    },
+    "extra_nav_routes": [
+      {
+        "id": "pallet_spawn_to_lab",
+        "from": [
+          -5.5,
+          18.5
+        ],
+        "to": [
+          4.5,
+          24.5
+        ],
+        "expect_bridge": false
+      },
+      {
+        "id": "pallet_spawn_to_route1_mid",
+        "from": [
+          -5.5,
+          18.5
+        ],
+        "to": [
+          -1.5,
+          -0.5
+        ],
+        "expect_bridge": false
+      }
+    ],
+    "nav_check_points": [
+      [
+        -5.5,
+        18.5
+      ],
+      [
+        4.5,
+        24.5
+      ],
+      [
+        -0.5,
+        -27.5
+      ],
+      [
+        -1.5,
+        -0.5
+      ],
+      [
+        3.5,
+        -21.5
+      ],
+      [
+        -3.0,
+        28.5
+      ],
+      [
+        -11.5,
+        10.5
+      ],
+      [
+        -4.5,
+        16.0
+      ],
+      [
+        -7.5,
+        -24.5
+      ],
+      [
+        -6.5,
+        6.5
+      ],
+      [
+        -7.5,
+        17.5
+      ]
+    ],
+    "resolved_samples": [
+      {
+        "name": "pallet_grass",
+        "x": -5.5,
+        "z": 18.5,
+        "surface": 0,
+        "water": false
+      },
+      {
+        "name": "route1_path",
+        "x": -1.5,
+        "z": -0.5,
+        "surface": 1,
+        "water": false
+      },
+      {
+        "name": "route1_tall_grass",
+        "x": 3.5,
+        "z": -21.5,
+        "surface": 0,
+        "water": false
+      },
+      {
+        "name": "pallet_pond",
+        "x": -3.0,
+        "z": 28.5,
+        "surface": 9,
+        "water": true,
+        "water_kind": "lake"
+      }
+    ],
+    "sea_point": null,
+    "crate_id": "",
+    "sg_required_types": [
+      "ledge"
+    ],
+    "required_landmark_types": [
+      "signpost",
+      "fence"
+    ],
+    "required_surface_types": [
+      0,
+      1,
+      9
+    ],
+    "required_node_kinds": [],
+    "road_min_chunks": 0,
+    "river_min_chunks": 0,
+    "bridge_min_chunks": 0,
+    "expect_road": false,
+    "expect_river": false,
+    "expect_bridge": false,
+    "min_tree_rock_checked": 0,
+    "observer_points": [
+      [
+        -5.5,
+        18.5
+      ],
+      [
+        -1.5,
+        -0.5
+      ]
+    ],
+    "wet_required": false,
+    "speed_stone": 1.05,
+    "render_expect": {
+      "lake_meshes": 1,
+      "sea_meshes": 0,
+      "stone_road_chunks": 0,
+      "bridge_chunks": 0,
+      "tunnel_chunks": 0,
+      "nodes": 0
+    }
+  }
+}

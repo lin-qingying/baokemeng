@@ -1,0 +1,627 @@
+{
+  "format": "PPWorldRegion",
+  "version": 1,
+  "id": "pallet_town_sample",
+  "name": "真新镇",
+  "title": "宝可梦星球 · 真新镇（关都地区）",
+  "default_zone": "真新镇",
+  "world": {
+    "size_m": 192.0,
+    "min": [
+      -96.0,
+      -96.0
+    ],
+    "max": [
+      96.0,
+      96.0
+    ],
+    "chunk_size": 64,
+    "sample_spacing": 1.0,
+    "height_min": -8.0,
+    "height_max": 64.0,
+    "sea_level": 0.0
+  },
+  "spawn": {
+    "x": 0.0,
+    "z": 10.0,
+    "yaw_deg": 0.0
+  },
+  "poi": [
+    {
+      "id": "spawn",
+      "name": "镇中心广场",
+      "position": [
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "id": "shop",
+      "name": "真新镇杂货铺",
+      "position": [
+        -14.0,
+        -13.0
+      ]
+    },
+    {
+      "id": "community",
+      "name": "镇公所与社区小屋",
+      "position": [
+        14.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "pond",
+      "name": "静水塘",
+      "position": [
+        -42.0,
+        26.0
+      ]
+    },
+    {
+      "id": "east_bridge",
+      "name": "东溪木桥",
+      "position": [
+        34.0,
+        0.0
+      ]
+    },
+    {
+      "id": "barn",
+      "name": "谷仓与农具棚",
+      "position": [
+        52.0,
+        40.0
+      ]
+    },
+    {
+      "id": "boathouse",
+      "name": "船屋与渔具棚",
+      "position": [
+        -22.0,
+        50.0
+      ]
+    },
+    {
+      "id": "pier_end",
+      "name": "海边栈桥尽头",
+      "position": [
+        -6.0,
+        84.0
+      ]
+    },
+    {
+      "id": "north_gate",
+      "name": "北口木牌坊",
+      "position": [
+        0.0,
+        -84.0
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "pallet_town",
+      "name": "真新镇",
+      "priority": 5,
+      "type": "rect",
+      "bounds": [
+        -96.0,
+        -96.0,
+        96.0,
+        96.0
+      ]
+    },
+    {
+      "id": "north_lane",
+      "name": "真新镇 · 北口林道",
+      "priority": 30,
+      "type": "rect",
+      "bounds": [
+        -30.0,
+        -96.0,
+        30.0,
+        -62.0
+      ]
+    },
+    {
+      "id": "town_square",
+      "name": "镇中心广场",
+      "priority": 50,
+      "type": "circle",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "radius": 16.0
+    },
+    {
+      "id": "west_residential",
+      "name": "西侧住宅区",
+      "priority": 25,
+      "type": "rect",
+      "bounds": [
+        -70.0,
+        -44.0,
+        -12.0,
+        48.0
+      ]
+    },
+    {
+      "id": "east_residential",
+      "name": "东侧住宅区",
+      "priority": 25,
+      "type": "rect",
+      "bounds": [
+        12.0,
+        -30.0,
+        78.0,
+        52.0
+      ]
+    },
+    {
+      "id": "east_bridge",
+      "name": "东溪与木桥",
+      "priority": 55,
+      "type": "circle",
+      "center": [
+        34.0,
+        0.0
+      ],
+      "radius": 12.0
+    },
+    {
+      "id": "west_pond",
+      "name": "静水塘",
+      "priority": 60,
+      "type": "circle",
+      "center": [
+        -42.0,
+        26.0
+      ],
+      "radius": 12.0
+    },
+    {
+      "id": "waterfront",
+      "name": "海边栈桥与船屋",
+      "priority": 45,
+      "type": "rect",
+      "bounds": [
+        -32.0,
+        44.0,
+        24.0,
+        96.0
+      ]
+    },
+    {
+      "id": "barn_orchard",
+      "name": "谷仓与果园",
+      "priority": 50,
+      "type": "circle",
+      "center": [
+        52.0,
+        34.0
+      ],
+      "radius": 16.0
+    }
+  ],
+  "style": {
+    "preset": "bright_natural_stylized_v1",
+    "note": "日系手绘 3D / 吉卜力感：明亮暖阳 + 冷天光、柔和阴影、手绘无缝贴图、雾化远景；仅表现层参数，不改地形数据（preset 名对齐 V1.0；参数待迁移到 game/data/styles/）",
+    "sky": {
+      "type": "procedural",
+      "top_color": [
+        0.3,
+        0.56,
+        0.86
+      ],
+      "horizon_color": [
+        0.86,
+        0.92,
+        0.9
+      ],
+      "ground_horizon_color": [
+        0.78,
+        0.86,
+        0.8
+      ],
+      "ground_bottom_color": [
+        0.32,
+        0.46,
+        0.4
+      ],
+      "sun_angle_max": 20.0
+    },
+    "sun": {
+      "rotation_deg": [
+        -44.0,
+        -38.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.94,
+        0.8
+      ],
+      "energy": 1.7,
+      "shadow_max_distance": 150.0,
+      "shadow_blur": 1.3,
+      "shadow_bias": 0.04
+    },
+    "ambient": {
+      "source": "color",
+      "color": [
+        0.7,
+        0.82,
+        0.96
+      ],
+      "energy": 0.68,
+      "sky_contribution": 1.0
+    },
+    "tonemap": {
+      "exposure": 0.94
+    },
+    "glow": {
+      "enabled": true,
+      "intensity": 0.2,
+      "bloom": 0.025
+    },
+    "ssao": {
+      "enabled": true,
+      "radius": 1.3,
+      "intensity": 1.0
+    },
+    "fog": {
+      "enabled": true,
+      "color": [
+        0.8,
+        0.88,
+        0.9
+      ],
+      "density": 0.0016,
+      "sky_affect": 0.2
+    },
+    "terrain": {
+      "grass_tint": [
+        0.62,
+        0.86,
+        0.5
+      ],
+      "dirt_tint": [
+        0.93,
+        0.8,
+        0.6
+      ],
+      "rock_tint": [
+        0.84,
+        0.85,
+        0.87
+      ],
+      "sand_tint": [
+        0.98,
+        0.91,
+        0.74
+      ],
+      "uv_scale": 0.3
+    },
+    "water": {
+      "river_color": [
+        0.2,
+        0.55,
+        0.62,
+        0.82
+      ],
+      "lake_color": [
+        0.16,
+        0.52,
+        0.62,
+        0.84
+      ],
+      "sea_color": [
+        0.1,
+        0.42,
+        0.64,
+        0.88
+      ]
+    },
+    "material_tints": {
+      "stucco": [
+        0.98,
+        0.95,
+        0.86
+      ],
+      "stucco_warm": [
+        0.99,
+        0.89,
+        0.74
+      ],
+      "stucco_cool": [
+        0.9,
+        0.94,
+        0.95
+      ],
+      "wood": [
+        0.78,
+        0.58,
+        0.4
+      ],
+      "wood_dark": [
+        0.4,
+        0.28,
+        0.2
+      ],
+      "roof_0": [
+        0.93,
+        0.56,
+        0.42
+      ],
+      "roof_1": [
+        0.55,
+        0.7,
+        0.74
+      ],
+      "roof_2": [
+        0.62,
+        0.66,
+        0.76
+      ],
+      "roof_3": [
+        0.88,
+        0.52,
+        0.48
+      ],
+      "ridge": [
+        0.62,
+        0.44,
+        0.36
+      ],
+      "shutter": [
+        0.34,
+        0.56,
+        0.4
+      ]
+    },
+    "vegetation_tints": {
+      "tree_island_a": [
+        0.44,
+        0.86,
+        0.42
+      ],
+      "tree_island_b": [
+        0.42,
+        0.84,
+        0.44
+      ],
+      "tree_fir": [
+        0.38,
+        0.72,
+        0.44
+      ],
+      "tree_jacaranda": [
+        0.48,
+        0.82,
+        0.44
+      ],
+      "fern": [
+        0.46,
+        0.82,
+        0.42
+      ],
+      "shrub_a": [
+        0.48,
+        0.84,
+        0.44
+      ],
+      "grass_clump_a": [
+        0.52,
+        0.86,
+        0.42
+      ],
+      "flower_clump": [
+        1.0,
+        0.95,
+        0.82
+      ],
+      "boulder": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "rock_moss": [
+        0.78,
+        0.86,
+        0.76
+      ]
+    },
+    "far_plane_color": [
+      0.24,
+      0.46,
+      0.44
+    ]
+  },
+  "selftest": {
+    "collision_points": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -14.0,
+        -7.5
+      ],
+      [
+        14.0,
+        -8.5
+      ],
+      [
+        -36.0,
+        -19.0
+      ],
+      [
+        -30.0,
+        26.0
+      ],
+      [
+        44.0,
+        -8.0
+      ],
+      [
+        50.0,
+        10.0
+      ],
+      [
+        0.0,
+        40.0
+      ],
+      [
+        -10.0,
+        50.0
+      ]
+    ],
+    "nav_route": {
+      "id": "spawn_to_barn_across_east_bridge",
+      "from": [
+        0.0,
+        10.0
+      ],
+      "to": [
+        52.0,
+        45.2
+      ],
+      "expect_bridge": true,
+      "bridge_road": "road_east"
+    },
+    "extra_nav_routes": [
+      {
+        "id": "spawn_to_pier_end",
+        "from": [
+          0.0,
+          10.0
+        ],
+        "to": [
+          -6.0,
+          84.0
+        ],
+        "expect_bridge": true,
+        "bridge_road": "road_pier"
+      },
+      {
+        "id": "spawn_to_north_gate",
+        "from": [
+          0.0,
+          10.0
+        ],
+        "to": [
+          0.0,
+          -86.0
+        ],
+        "expect_bridge": false
+      },
+      {
+        "id": "spawn_to_west_pond",
+        "from": [
+          0.0,
+          10.0
+        ],
+        "to": [
+          -30.0,
+          26.0
+        ],
+        "expect_bridge": false
+      }
+    ],
+    "nav_check_points": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        34.0,
+        0.0
+      ],
+      [
+        -5.0,
+        78.0
+      ],
+      [
+        -30.0,
+        26.0
+      ],
+      [
+        52.0,
+        45.2
+      ],
+      [
+        0.0,
+        -86.0
+      ],
+      [
+        -42.0,
+        26.0
+      ],
+      [
+        -14.0,
+        -13.0
+      ],
+      [
+        0.0,
+        80.0
+      ]
+    ],
+    "sea_point": [
+      0.0,
+      80.0
+    ],
+    "crate_id": "lm_crate_shop_01",
+    "sg_required_types": [
+      "wood_arch"
+    ],
+    "required_landmark_types": [
+      "signpost",
+      "lamp",
+      "fence",
+      "crate",
+      "flower_bed"
+    ],
+    "required_surface_types": [
+      0,
+      1,
+      4,
+      6,
+      9
+    ],
+    "required_node_kinds": [
+      "endpoint",
+      "village_gate",
+      "village_center",
+      "bridge_start",
+      "bridge_end",
+      "junction"
+    ],
+    "road_min_chunks": 2,
+    "river_min_chunks": 2,
+    "bridge_min_chunks": 1,
+    "min_tree_rock_checked": 50,
+    "observer_points": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        -6.0,
+        82.0
+      ]
+    ],
+    "wet_required": true,
+    "speed_stone": 1.05
+  }
+}

@@ -1,0 +1,589 @@
+{
+ "format_version": 2,
+ "note": "传统 RPG 图块地图土坎",
+ "objects": [
+  {
+   "aabb": [
+    -10.0,
+    4.0,
+    -24.95,
+    -4.0,
+    4.42,
+    -24.05
+   ],
+   "chunks": [
+    "c_0_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      -7.0,
+      4.21,
+      -24.5
+     ],
+     "shape": "box",
+     "size": [
+      6.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r5_2",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -7.0,
+      -24.5
+     ],
+     "half": [
+      3.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 6.0
+   },
+   "position": [
+    -7.0,
+    4.0,
+    -24.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -2.0,
+    4.0,
+    -24.95,
+    4.0,
+    4.42,
+    -24.05
+   ],
+   "chunks": [
+    "c_0_0",
+    "c_1_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      1.0,
+      4.21,
+      -24.5
+     ],
+     "shape": "box",
+     "size": [
+      6.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r5_10",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      1.0,
+      -24.5
+     ],
+     "half": [
+      3.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 6.0
+   },
+   "position": [
+    1.0,
+    4.0,
+    -24.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -10.0,
+    4.0,
+    -19.95,
+    -4.0,
+    4.42,
+    -19.05
+   ],
+   "chunks": [
+    "c_0_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      -7.0,
+      4.21,
+      -19.5
+     ],
+     "shape": "box",
+     "size": [
+      6.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r10_2",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -7.0,
+      -19.5
+     ],
+     "half": [
+      3.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 6.0
+   },
+   "position": [
+    -7.0,
+    4.0,
+    -19.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -8.0,
+    4.0,
+    -14.95,
+    -2.0,
+    4.42,
+    -14.05
+   ],
+   "chunks": [
+    "c_0_1"
+   ],
+   "collision": [
+    {
+     "center": [
+      -5.0,
+      4.21,
+      -14.5
+     ],
+     "shape": "box",
+     "size": [
+      6.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r15_4",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -5.0,
+      -14.5
+     ],
+     "half": [
+      3.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 6.0
+   },
+   "position": [
+    -5.0,
+    4.0,
+    -14.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -10.0,
+    4.0,
+    -9.95,
+    -8.0,
+    4.42,
+    -9.05
+   ],
+   "chunks": [
+    "c_0_1"
+   ],
+   "collision": [
+    {
+     "center": [
+      -9.0,
+      4.21,
+      -9.5
+     ],
+     "shape": "box",
+     "size": [
+      2.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r20_2",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -9.0,
+      -9.5
+     ],
+     "half": [
+      1.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 2.0
+   },
+   "position": [
+    -9.0,
+    4.0,
+    -9.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -7.0,
+    4.0,
+    -9.95,
+    -3.0,
+    4.42,
+    -9.05
+   ],
+   "chunks": [
+    "c_0_1"
+   ],
+   "collision": [
+    {
+     "center": [
+      -5.0,
+      4.21,
+      -9.5
+     ],
+     "shape": "box",
+     "size": [
+      4.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r20_5",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -5.0,
+      -9.5
+     ],
+     "half": [
+      2.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 4.0
+   },
+   "position": [
+    -5.0,
+    4.0,
+    -9.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -1.0,
+    4.0,
+    -9.95,
+    10.0,
+    4.42,
+    -9.05
+   ],
+   "chunks": [
+    "c_0_1",
+    "c_1_1"
+   ],
+   "collision": [
+    {
+     "center": [
+      4.5,
+      4.21,
+      -9.5
+     ],
+     "shape": "box",
+     "size": [
+      11.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r20_11",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      4.5,
+      -9.5
+     ],
+     "half": [
+      5.5,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 11.0
+   },
+   "position": [
+    4.5,
+    4.0,
+    -9.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    6.0,
+    4.0,
+    -3.95,
+    10.0,
+    4.42,
+    -3.05
+   ],
+   "chunks": [
+    "c_1_2"
+   ],
+   "collision": [
+    {
+     "center": [
+      8.0,
+      4.21,
+      -3.5
+     ],
+     "shape": "box",
+     "size": [
+      4.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r26_18",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      8.0,
+      -3.5
+     ],
+     "half": [
+      2.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 4.0
+   },
+   "position": [
+    8.0,
+    4.0,
+    -3.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -10.0,
+    4.0,
+    1.05,
+    -6.0,
+    4.42,
+    1.95
+   ],
+   "chunks": [
+    "c_0_2"
+   ],
+   "collision": [
+    {
+     "center": [
+      -8.0,
+      4.21,
+      1.5
+     ],
+     "shape": "box",
+     "size": [
+      4.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r31_2",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      -8.0,
+      1.5
+     ],
+     "half": [
+      2.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 4.0
+   },
+   "position": [
+    -8.0,
+    4.0,
+    1.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  },
+  {
+   "aabb": [
+    -2.0,
+    4.0,
+    1.05,
+    10.0,
+    4.42,
+    1.95
+   ],
+   "chunks": [
+    "c_0_2",
+    "c_1_2"
+   ],
+   "collision": [
+    {
+     "center": [
+      4.0,
+      4.21,
+      1.5
+     ],
+     "shape": "box",
+     "size": [
+      12.0,
+      0.42,
+      0.9
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "id": "sg_ledge_r31_10",
+   "important": false,
+   "interactive": false,
+   "name": "土坎",
+   "nav_blocks": [
+    {
+     "center": [
+      4.0,
+      1.5
+     ],
+     "half": [
+      6.0,
+      0.45
+     ],
+     "yaw_deg": 0.0
+    }
+   ],
+   "params": {
+    "depth": 0.9,
+    "height": 0.42,
+    "length": 12.0
+   },
+   "position": [
+    4.0,
+    4.0,
+    1.5
+   ],
+   "rotation_deg": 0.0,
+   "type": "ledge"
+  }
+ ]
+}

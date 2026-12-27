@@ -1,0 +1,186 @@
+{
+ "format_version": 2,
+ "generator": "tools/ppworld_verify.py",
+ "region_id": "pallet_town",
+ "region_name": "真新镇",
+ "all_passed": true,
+ "checks": [
+  {
+   "name": "version",
+   "ok": true,
+   "detail": "PPWorld region=pallet_town format_version=2"
+  },
+  {
+   "name": "coordinate_roundtrip",
+   "ok": true,
+   "detail": "origin roundtrip err=0.000e+00 deg"
+  },
+  {
+   "name": "projection_consistency",
+   "ok": true,
+   "detail": "blueprint<->equirect meters diff=0.000000 m"
+  },
+  {
+   "name": "region_metadata_and_design",
+   "ok": true,
+   "detail": "id=pallet_town spawn={'x': -8.0, 'yaw_deg': 0.0, 'z': 30.0} zones=10 style=True design_files=True bounds=[-256.0, -256.0, 256.0, 256.0]"
+  },
+  {
+   "name": "surface_mask_tile_hashes",
+   "ok": true,
+   "detail": "64 块 PPST/PPGM 结构/哈希/统计一致"
+  },
+  {
+   "name": "height_quantization",
+   "ok": true,
+   "detail": "max quantization error=0.000549 m (1 LSB=0.001099 m)"
+  },
+  {
+   "name": "weight_normalization",
+   "ok": true,
+   "detail": "max |sum(weights)-255|=1.0"
+  },
+  {
+   "name": "chunk_boundary_heights",
+   "ok": true,
+   "detail": "相邻块共享边界最大高度差=0.000000000 m（逐位一致）"
+  },
+  {
+   "name": "chunk_boundary_normals",
+   "ok": true,
+   "detail": "跨块中心差分法线边界最大夹角=0.000001°"
+  },
+  {
+   "name": "road_road_main_cross_chunk",
+   "ok": true,
+   "detail": "跨 9 块 ['c_3_0', 'c_3_1', 'c_3_2', 'c_3_3', 'c_4_0', 'c_4_3', 'c_4_4', 'c_4_5', 'c_4_6']，最大采样间距=0.494 m，总长=403.9 m"
+  },
+  {
+   "name": "road_road_lab_path_cross_chunk",
+   "ok": true,
+   "detail": "跨 1 块 ['c_3_4']，最大采样间距=0.500 m，总长=30.0 m"
+  },
+  {
+   "name": "road_road_pier_cross_chunk",
+   "ok": true,
+   "detail": "跨 1 块 ['c_4_6']，最大采样间距=0.500 m，总长=33.0 m"
+  },
+  {
+   "name": "river_brook_pallet_cross_chunk",
+   "ok": true,
+   "detail": "跨 8 块 ['c_0_1', 'c_0_2', 'c_1_2', 'c_2_2', 'c_3_2', 'c_4_2', 'c_5_2', 'c_6_2']，最大采样间距=0.500 m，总长=399.1 m"
+  },
+  {
+   "name": "road_bridge_span",
+   "ok": true,
+   "detail": "road_main 127.3..133.2 m wood_bridge 桥面高于水面 1.00 m；road_pier 0.0..33.0 m wood_bridge 桥面高于水面 0.90 m"
+  },
+  {
+   "name": "buildings",
+   "ok": true,
+   "detail": "3 栋建筑，地形贴合最大误差=0.0004 m"
+  },
+  {
+   "name": "vegetation",
+   "ok": true,
+   "detail": "4646 个实例，地形贴合最大误差=0.0000 m"
+  },
+  {
+   "name": "nav_tile_hash",
+   "ok": true,
+   "detail": "64 块 PPNV 导航源结构/哈希一致"
+  },
+  {
+   "name": "nav_boundary_consistency",
+   "ok": true,
+   "detail": "导航高度边界最大差=0.000000000 m"
+  },
+  {
+   "name": "nav_connectivity_spawn_to_north_exit",
+   "ok": true,
+   "detail": "BFS spawn_to_north_exit 可达=True，路径 275 格，经过桥=True（桥格可走=True，桥路=road_main）"
+  },
+  {
+   "name": "nav_connectivity_spawn_to_pier_end",
+   "ok": true,
+   "detail": "BFS spawn_to_pier_end 可达=True，路径 165 格，经过桥=True（桥格可走=True，桥路=road_pier）"
+  },
+  {
+   "name": "nav_obstacles",
+   "ok": true,
+   "detail": "不可走校验: sea=True, pond_pallet=True, brook_pallet=True, bld_lab_oak=True, bld_house_player=True, bld_house_rival=True"
+  },
+  {
+   "name": "surface_mask_grid_valid",
+   "ok": true,
+   "detail": "surface values<=9, mask bits valid, 跨块边界 surface差=0 mask差=0"
+  },
+  {
+   "name": "surface_type_classification",
+   "ok": true,
+   "detail": "road_main_default=s1/m1, road_main_bridge=s6/m1, road_main_plaza_stone=s4/m1, road_lab_path_default=s1/m1, road_pier_default=s6/m1, pond_pallet=s9/m2, brook_pallet=s9/m2, sea=s9/m2；类型齐全=True 湿地格=4388"
+  },
+  {
+   "name": "lakes_and_ocean",
+   "ok": true,
+   "detail": "pond_pallet level=3.83 area=531 chunks=2；海洋 chunks=16 海平面=0.0 海底低于海平面=True"
+  },
+  {
+   "name": "road_extensions",
+   "ok": true,
+   "detail": "road_main:节点9(偏离0.00m/贴合0.0004m)规则4; road_lab_path:节点0(偏离0.00m/贴合0.0000m)规则0; road_pier:节点2(偏离0.00m/贴合0.0002m)规则0；无隧道；节点类型齐全=True；道路走廊横断面最大高差=0.035m"
+  },
+  {
+   "name": "special_geometry",
+   "ok": true,
+   "detail": "wood_arch@(0,-242)；Chunk 关联一致=True；导航障碍生效=True"
+  },
+  {
+   "name": "landmarks_and_decoration_rules",
+   "ok": true,
+   "detail": "地标68 类型=['crate', 'fence', 'flower_bed', 'lamp', 'signpost'] 贴合0.0005m 导航阻挡=True 规则放置=True Chunk引用=True 状态=True 重要对象=True"
+  },
+  {
+   "name": "vegetation_collision_and_nav_exclusion",
+   "ok": true,
+   "detail": "碰撞规格=True；水域内植被=0；树木/岩石导航排除 1176 个=True"
+  },
+  {
+   "name": "nav_water_wetland_bridge",
+   "ok": true,
+   "detail": "湖泊pond_pallet不可走=True 海洋不可走=True 湿地可走格=3963 road_main桥面可走=True road_pier桥面可走=True"
+  },
+  {
+   "name": "layers_complete",
+   "ok": true,
+   "detail": "manifest 图层=13，缺失文件=0"
+  },
+  {
+   "name": "fallback_coarse",
+   "ok": true,
+   "detail": "低精度回退高度场 grid=129, 33310 bytes"
+  }
+ ],
+ "summary": {
+  "chunks": 64,
+  "roads": 3,
+  "rivers": 1,
+  "source_height_min": -7.0,
+  "source_height_max": 18.3405,
+  "max_quantization_error_m": 0.000549,
+  "max_boundary_height_diff_m": 0.0,
+  "max_boundary_normal_angle_deg": 0.0001,
+  "buildings": 3,
+  "vegetation_total": 4646,
+  "max_vegetation_fit_error_m": 0.0,
+  "nav_walkable_cells": 204541,
+  "landmarks": 68,
+  "special_geometry": 1,
+  "lakes": 1,
+  "water_cells": 56805,
+  "wetland_cells": 4388,
+  "max_surface_boundary_diff": 0,
+  "max_mask_boundary_diff": 0,
+  "road_corridor_max_cross_slope_m": 0.0352
+ }
+}

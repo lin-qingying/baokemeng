@@ -1,0 +1,185 @@
+{
+  "all_passed": true,
+  "checks": {
+    "chunks_reloaded": true,
+    "loaded_bounded": true,
+    "lod_switching_exercised": true,
+    "no_fallback_needed": true,
+    "queue_drained": true,
+    "rapid_teleport_bounded": true,
+    "unload_exercised": true
+  },
+  "chunks_loaded_total": 53,
+  "chunks_unloaded": 43,
+  "draw_calls_max": 1159,
+  "duration_s": 14.22,
+  "engine": "4.8-stable (official)",
+  "fallback_activations": 0,
+  "format_version": 1,
+  "fps_avg": 15.6,
+  "fps_min": 10.0,
+  "loaded_at_end": 14,
+  "lod_switches": 135,
+  "max_build_ms": 409.35,
+  "max_loaded_observed": 14,
+  "primitives_max": 59484251,
+  "queued_at_end": 0,
+  "ram_static_mb": 230.5,
+  "rapid_peak_loaded": 14,
+  "rapid_peak_queued": 1,
+  "rapid_teleports": 12,
+  "route_steps": [
+    {
+      "cycle": 0,
+      "fps": 18.0,
+      "loaded": 4,
+      "lod": {
+        "0": 2,
+        "1": 2,
+        "2": 0
+      },
+      "pos": [
+        -104.0,
+        -56.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 0,
+      "fps": 18.0,
+      "loaded": 7,
+      "lod": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "pos": [
+        95.0,
+        -95.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 0,
+      "fps": 10.0,
+      "loaded": 9,
+      "lod": {
+        "0": 2,
+        "1": 2,
+        "2": 5
+      },
+      "pos": [
+        66.0,
+        92.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 0,
+      "fps": 15.0,
+      "loaded": 10,
+      "lod": {
+        "0": 3,
+        "1": 3,
+        "2": 4
+      },
+      "pos": [
+        112.0,
+        104.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 0,
+      "fps": 16.0,
+      "loaded": 13,
+      "lod": {
+        "0": 4,
+        "1": 6,
+        "2": 3
+      },
+      "pos": [
+        -60.0,
+        40.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 1,
+      "fps": 19.0,
+      "loaded": 14,
+      "lod": {
+        "0": 2,
+        "1": 9,
+        "2": 3
+      },
+      "pos": [
+        -104.0,
+        -56.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 1,
+      "fps": 16.0,
+      "loaded": 13,
+      "lod": {
+        "0": 2,
+        "1": 6,
+        "2": 5
+      },
+      "pos": [
+        95.0,
+        -95.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 1,
+      "fps": 11.0,
+      "loaded": 12,
+      "lod": {
+        "0": 2,
+        "1": 5,
+        "2": 5
+      },
+      "pos": [
+        66.0,
+        92.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 1,
+      "fps": 16.0,
+      "loaded": 13,
+      "lod": {
+        "0": 3,
+        "1": 5,
+        "2": 5
+      },
+      "pos": [
+        112.0,
+        104.0
+      ],
+      "queued": 0
+    },
+    {
+      "cycle": 1,
+      "fps": 17.0,
+      "loaded": 13,
+      "lod": {
+        "0": 4,
+        "1": 6,
+        "2": 3
+      },
+      "pos": [
+        -60.0,
+        40.0
+      ],
+      "queued": 0
+    }
+  ],
+  "scene": "pp_prototype",
+  "vram_mb": 698.7
+}

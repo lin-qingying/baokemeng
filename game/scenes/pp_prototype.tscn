@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bxdhncx06dvhn"]
+
+[ext_resource type="Script" path="res://scripts/pp_prototype.gd" id="1"]
+
+[node name="PPPrototype" type="Node3D" unique_id=1072720486]
+script = ExtResource("1")

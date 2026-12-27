@@ -1,0 +1,87 @@
+{
+ "build_index": "build/index.json",
+ "coordinate_system": "coordinate_system.json",
+ "format": "PPWorld",
+ "format_version": 2,
+ "layers": {
+  "build": {
+   "format": "index + fallback coarse height + validation report",
+   "path": "build/"
+  },
+  "build_navigation": {
+   "chunks": 64,
+   "format": "PPNV binary walkable grid + nav heights (bridge-aware, obstacle-excluded)",
+   "path": "build/navigation/"
+  },
+  "geography_lakes": {
+   "format": "lake polygons + water levels + south ocean/sea level",
+   "path": "geography/lakes/lakes.json"
+  },
+  "geography_rivers": {
+   "format": "vector polyline + width/level profiles",
+   "path": "geography/rivers/rivers.json"
+  },
+  "geography_surface_masks": {
+   "chunks": 64,
+   "format": "PPGM u8 bitmask (bit0 land, bit1 water, bit2 wetland)",
+   "path": "geography/surface_masks/"
+  },
+  "infrastructure_roads": {
+   "format": "vector polyline + surface segments + bridge/tunnel + nodes + decoration rules",
+   "path": "infrastructure/roads/roads.json"
+  },
+  "objects_landmarks": {
+   "format": "landmarks (signpost/lamp/fence/crate/flower_bed) with stable unique IDs + interactive states",
+   "path": "objects/landmarks/landmarks.json"
+  },
+  "objects_vegetation": {
+   "format": "binary instance transforms + asset table + simplified collision specs",
+   "path": "objects/vegetation/vegetation.json"
+  },
+  "settlements": {
+   "format": "building instance records",
+   "path": "settlements/buildings.json"
+  },
+  "terrain_height": {
+   "chunks": 64,
+   "format": "PPHT binary 16-bit quantized height tiles",
+   "path": "terrain/height/"
+  },
+  "terrain_material_weights": {
+   "chunks": 64,
+   "format": "PPWT RGBA8 weights (grass,dirt,rock,sand)",
+   "path": "terrain/material_weights/"
+  },
+  "terrain_special_geometry": {
+   "format": "special geometry objects (wood_arch/stone_arch/cave_entrance/waterfall) with AABB/chunks/collision/nav_blocks",
+   "path": "terrain/special_geometry/special_geometry.json"
+  },
+  "terrain_surface_type": {
+   "chunks": 64,
+   "format": "PPST u8 surface type tiles (natural,dirt,rock,sand,stone_paved,stone_bridge,wood_bridge,mud,tunnel,water)",
+   "path": "terrain/surface_type/"
+  }
+ },
+ "name": "宝可梦星球 PPWorld 区域数据（1号道路）",
+ "notes": [
+  "区域设计源位于 design/region.json 与 design/layout.json；构建器读取设计生成全部 V2 图层。",
+  "地形高度/地表/掩码/矢量/放置属于数据层；材质/模型/光照/画质属于表现层（style 仅影响运行时表现）。",
+  "道路与河流为完整连续矢量源，运行时按 Chunk 裁切渲染片段；桥梁桥面由运行时按桥面高度抬升。",
+  "行政/地区边界不参与 Chunk 或源数据切分。"
+ ],
+ "region": {
+  "design": {
+   "layout": "design/layout.json",
+   "region": "design/region.json"
+  },
+  "id": "route_1",
+  "name": "1号道路",
+  "spawn": {
+   "x": 0.7,
+   "yaw_deg": 0.0,
+   "z": 240.0
+  },
+  "title": "宝可梦星球 · 1号道路（关都地区 · 真新镇—常磐市）",
+  "zones": 9
+ }
+}

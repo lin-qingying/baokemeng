@@ -1,0 +1,167 @@
+{
+  "asset": "flower_patch",
+  "name_cn": "花丛",
+  "name_en": "Flower Patch",
+  "category": "02_花草灌木",
+  "kind": "plant",
+  "version": "1.0",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "flower_patch.blend",
+  "dimensions_m": [
+    0.71,
+    0.64,
+    0.66
+  ],
+  "height_m": 0.63,
+  "base_season": "summer",
+  "leaf_material": "M_FlowerPatch_Leaf",
+  "summary_line": "花丛 · 高 0.63 m · LOD0/1/2 = 36 / 10 / 4 面 · 无碰撞（可穿行）",
+  "lods": [
+    {
+      "level": 0,
+      "glb": "flower_patch_lod0.glb",
+      "tris": 36,
+      "breakdown": {
+        "foliage": 36
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "flower_patch_lod1.glb",
+      "tris": 10,
+      "breakdown": {
+        "foliage": 10
+      },
+      "suggested_switch_m": 28
+    },
+    {
+      "level": 2,
+      "glb": "flower_patch_lod2.glb",
+      "tris": 4,
+      "breakdown": {
+        "foliage": 4
+      },
+      "suggested_switch_m": 75
+    }
+  ],
+  "collision": null,
+  "attachments": [
+    {
+      "name": "ATT_Pick",
+      "role": "pick",
+      "position_m": [
+        0.0,
+        0.0,
+        0.28
+      ],
+      "extras": {
+        "role": "pick",
+        "interact_radius_m": 1.2,
+        "respawn_s": 600
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_FlowerPatch_Leaf",
+      "role": "foliage",
+      "textures": {
+        "albedo": "textures/leaf_flower_albedo.png"
+      },
+      "pbr": {
+        "alpha_mode": "MASK",
+        "alpha_cutoff": 0.5,
+        "double_sided": true,
+        "roughness": 0.58,
+        "metallic": 0.0
+      }
+    }
+  ],
+  "textures": {
+    "albedo": "textures/leaf_flower_albedo.png"
+  },
+  "seasons": {
+    "spring": {
+      "label_cn": "春 · 初花",
+      "material_in_blend": "M_Flowerpatch_Leaf_Spring",
+      "atlas": "textures/leaf_flower_albedo.png",
+      "hue_shift": 0.515,
+      "saturation": 0.98,
+      "value": 1.1,
+      "mix_color": null,
+      "mix_factor": 0.0
+    },
+    "summer": {
+      "label_cn": "夏 · 盛花",
+      "material_in_blend": "M_Flowerpatch_Leaf_Summer",
+      "atlas": "textures/leaf_flower_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 1.0,
+      "value": 1.0,
+      "mix_color": null,
+      "mix_factor": 0.0
+    },
+    "autumn": {
+      "label_cn": "秋 · 花谢",
+      "material_in_blend": "M_Flowerpatch_Leaf_Autumn",
+      "atlas": "textures/leaf_flower_albedo.png",
+      "hue_shift": 0.47,
+      "saturation": 0.86,
+      "value": 0.98,
+      "mix_color": [
+        0.8,
+        0.62,
+        0.26
+      ],
+      "mix_factor": 0.3
+    },
+    "winter": {
+      "label_cn": "冬 · 霜枯",
+      "material_in_blend": "M_Flowerpatch_Leaf_Winter",
+      "atlas": "textures/leaf_flower_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 0.32,
+      "value": 0.84,
+      "mix_color": [
+        0.78,
+        0.8,
+        0.8
+      ],
+      "mix_factor": 0.22
+    }
+  },
+  "wind": {
+    "vertex_color": "Col",
+    "gltf_attribute": "COLOR_0",
+    "channels": {
+      "r": "wind_weight 0..1",
+      "g": "foliage_mask 0/1",
+      "b": "phase 0..1",
+      "a": "1.0"
+    },
+    "suggested": "草叶/叶片按 R^2 摆动，顶部权重最大；B 错开相位"
+  },
+  "interaction": {
+    "pick": true
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "seasons": "seasons.png",
+    "raw_seasons": {
+      "spring": "renders/raw_season_spring.png",
+      "summer": "renders/raw_season_summer.png",
+      "autumn": "renders/raw_season_autumn.png",
+      "winter": "renders/raw_season_winter.png"
+    },
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_plants.py -- --only=flower_patch"
+}

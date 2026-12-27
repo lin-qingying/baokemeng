@@ -1,0 +1,360 @@
+{
+  "format": "PPWorldRegion",
+  "version": 1,
+  "id": "pallet_town",
+  "name": "真新镇",
+  "title": "宝可梦星球 · 真新镇（关都地区 · 1号道路南口）",
+  "default_zone": "真新镇 · 郊野",
+  "world": {
+    "size_m": 512.0,
+    "min": [
+      -256.0,
+      -256.0
+    ],
+    "max": [
+      256.0,
+      256.0
+    ],
+    "chunk_size": 64,
+    "sample_spacing": 1.0,
+    "height_min": -8.0,
+    "height_max": 64.0,
+    "sea_level": 0.0
+  },
+  "spawn": {
+    "x": -8.0,
+    "z": 30.0,
+    "yaw_deg": 0.0
+  },
+  "poi": [
+    {
+      "id": "spawn",
+      "name": "出生点（主角家门前广场）",
+      "position": [
+        -8.0,
+        30.0
+      ]
+    },
+    {
+      "id": "plaza",
+      "name": "镇中心小广场",
+      "position": [
+        0.0,
+        22.0
+      ]
+    },
+    {
+      "id": "oak_lab",
+      "name": "大木研究所",
+      "position": [
+        -26.0,
+        -12.0
+      ]
+    },
+    {
+      "id": "player_house",
+      "name": "主角家",
+      "position": [
+        -17.0,
+        32.0
+      ]
+    },
+    {
+      "id": "rival_house",
+      "name": "劲敌家",
+      "position": [
+        17.0,
+        30.0
+      ]
+    },
+    {
+      "id": "pond",
+      "name": "真新池塘",
+      "position": [
+        154.0,
+        -70.0
+      ]
+    },
+    {
+      "id": "pier",
+      "name": "海边木栈桥",
+      "position": [
+        6.0,
+        166.0
+      ]
+    },
+    {
+      "id": "north_exit",
+      "name": "1号道路北口",
+      "position": [
+        0.0,
+        -242.0
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "pier",
+      "name": "真新镇 · 木栈桥",
+      "priority": 90,
+      "type": "circle",
+      "center": [
+        6.0,
+        168.0
+      ],
+      "radius": 20.0,
+      "require": {
+        "surface": 6
+      }
+    },
+    {
+      "id": "ocean",
+      "name": "真新镇 · 南侧海面",
+      "priority": 80,
+      "type": "circle",
+      "center": [
+        0.0,
+        185.0
+      ],
+      "radius": 115.0,
+      "require": {
+        "water": true
+      }
+    },
+    {
+      "id": "coast",
+      "name": "真新镇 · 海边沙滩",
+      "priority": 70,
+      "type": "circle",
+      "center": [
+        0.0,
+        138.0
+      ],
+      "radius": 150.0,
+      "require": {
+        "water": false,
+        "height_max": 2.8
+      }
+    },
+    {
+      "id": "pond",
+      "name": "真新镇 · 真新池塘",
+      "priority": 65,
+      "type": "circle",
+      "center": [
+        154.0,
+        -70.0
+      ],
+      "radius": 27.0
+    },
+    {
+      "id": "route1_gate",
+      "name": "1号道路 · 真新镇北口",
+      "priority": 60,
+      "type": "circle",
+      "center": [
+        0.0,
+        -236.0
+      ],
+      "radius": 26.0
+    },
+    {
+      "id": "lab",
+      "name": "大木研究所",
+      "priority": 55,
+      "type": "circle",
+      "center": [
+        -26.0,
+        -4.0
+      ],
+      "radius": 20.0
+    },
+    {
+      "id": "town_center",
+      "name": "真新镇 · 镇中心",
+      "priority": 50,
+      "type": "circle",
+      "center": [
+        0.0,
+        22.0
+      ],
+      "radius": 54.0
+    },
+    {
+      "id": "east_meadow",
+      "name": "真新镇 · 东侧草地",
+      "priority": 20,
+      "type": "circle",
+      "center": [
+        120.0,
+        40.0
+      ],
+      "radius": 100.0
+    },
+    {
+      "id": "west_meadow",
+      "name": "真新镇 · 西侧草地",
+      "priority": 20,
+      "type": "circle",
+      "center": [
+        -120.0,
+        40.0
+      ],
+      "radius": 100.0
+    },
+    {
+      "id": "north_woods",
+      "name": "真新镇 · 北侧林坡",
+      "priority": 15,
+      "type": "circle",
+      "center": [
+        0.0,
+        -150.0
+      ],
+      "radius": 120.0
+    }
+  ],
+  "style": {
+    "preset": "bright_natural_stylized_v1",
+    "note": "V1.0 明亮自然风格化 3D：表现参数见 game/data/styles/bright_natural_stylized_v1.json（改预设不改地图数据）"
+  },
+  "selftest": {
+    "collision_points": [
+      [
+        -8.0,
+        30.0
+      ],
+      [
+        0.0,
+        22.0
+      ],
+      [
+        -26.0,
+        -4.0
+      ],
+      [
+        -3.5,
+        -150.0
+      ],
+      [
+        5.4,
+        90.0
+      ],
+      [
+        0.6,
+        -236.0
+      ]
+    ],
+    "nav_route": {
+      "id": "spawn_to_north_exit",
+      "from": [
+        -8.0,
+        30.0
+      ],
+      "to": [
+        0.0,
+        -236.0
+      ],
+      "expect_bridge": true,
+      "bridge_road": "road_main"
+    },
+    "extra_nav_routes": [
+      {
+        "id": "spawn_to_pier_end",
+        "from": [
+          -8.0,
+          30.0
+        ],
+        "to": [
+          6.0,
+          180.0
+        ],
+        "expect_bridge": true,
+        "bridge_road": "road_pier"
+      }
+    ],
+    "nav_check_points": [
+      [
+        -8.0,
+        30.0
+      ],
+      [
+        0.0,
+        22.0
+      ],
+      [
+        -26.0,
+        0.0
+      ],
+      [
+        0.0,
+        -236.0
+      ],
+      [
+        6.0,
+        176.0
+      ],
+      [
+        154.0,
+        -70.0
+      ],
+      [
+        0.0,
+        200.0
+      ],
+      [
+        -26.0,
+        -12.0
+      ]
+    ],
+    "sea_point": [
+      0.0,
+      200.0
+    ],
+    "crate_id": "lm_crate_lab_01",
+    "sg_required_types": [
+      "wood_arch"
+    ],
+    "required_landmark_types": [
+      "signpost",
+      "lamp",
+      "fence",
+      "crate",
+      "flower_bed"
+    ],
+    "required_surface_types": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "required_node_kinds": [
+      "endpoint",
+      "village_gate",
+      "village_center",
+      "bridge_start",
+      "bridge_end",
+      "junction"
+    ],
+    "road_min_chunks": 2,
+    "river_min_chunks": 2,
+    "bridge_min_chunks": 1,
+    "min_tree_rock_checked": 50,
+    "observer_points": [
+      [
+        -8.0,
+        30.0
+      ],
+      [
+        6.0,
+        176.0
+      ]
+    ],
+    "wet_required": true,
+    "speed_stone": 1.05
+  }
+}

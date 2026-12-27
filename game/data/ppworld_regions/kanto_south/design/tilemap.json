@@ -1,0 +1,468 @@
+{
+ "format": "PPWorldTilemap",
+ "version": 1,
+ "note": "传统 RPG 图块布局（FireRed/LeafGreen 关都）：1 格 = 1m；南侧真新镇 24x20，北侧 1 号道路 24x40，合并为 24x60。",
+ "tile_size_m": 1.0,
+ "width": 24,
+ "height": 60,
+ "world_min": [
+  -12.0,
+  -30.0
+ ],
+ "world_max": [
+  12.0,
+  30.0
+ ],
+ "chunk_size": 12,
+ "ground_y": 4.0,
+ "spawn_tile": [
+  6,
+  48
+ ],
+ "rows": [
+  "TTTTTTTTTT====TTTTTTTTTT",
+  "TTTTTTTTTT::::TTTTTTTTTT",
+  "TTgggggggS::::gggggfgfTT",
+  "TTgggggggg::::::::::::TT",
+  "TTggggggTT::::::::::::TT",
+  "TTLLLLLLTTLLLLLLgg::::TT",
+  "TTgfgggfTT,,,,,,,,,,,,TT",
+  "TTfgggfgTT,,,,,,,,,,,,TT",
+  "TTgfgggfTT,,,,,,,,,,,,TT",
+  "TTfgggfgTT,,,,,,,,,,,,TT",
+  "TTLLLLLLTT,,,,,,,,,,,,TT",
+  "TTgfggggTTggg:::::::::TT",
+  "TTfgggggggggg:::::::::TT",
+  "TTgfggggggggg:::,,,,,,TT",
+  "TTgggggggggggggg,,,,,,TT",
+  "TTTTLLLLLLTTTTTT,,,,,,TT",
+  "TTTTggggggTTTTTT,,,,,,TT",
+  "TTggggggggggg:::,,,,,,TT",
+  "TTggg:::::::::::gggfgfTT",
+  "TTggg:::::::::::ggfgfgTT",
+  "TTLLgLLLLggLLLLLLLLLLLTT",
+  "TTggg:::::::::::::::::TT",
+  "TTggg:::::::::::::::::TT",
+  "TTgggggggggggggggg::::TT",
+  "TTgggggggggg,,,,,,::::TT",
+  "TTTTTTTTTTTT,,,,,,::::TT",
+  "TTTTTTTTTTTT,,,,,,LLLLTT",
+  "TTgfgfgggggg,,,,,,::::TT",
+  "TTfgfggggggg,,,,,,::::TT",
+  "TT::::::::::::::::::::TT",
+  "TT::::::::::::::::::::TT",
+  "TTLLLLgggSLLLLLLLLLLLLTT",
+  "TTgg,,,,,,,::::gg,,,,,TT",
+  "TTgg,,,,,,,::::gg,,,,,TT",
+  "TT,,,,,,,gf::::,,,,,fgTT",
+  "TT,,,,,,,fgg,,g,,,,,gfTT",
+  "TT==========,,========TT",
+  "TTgggggggggT,,TgggggggTT",
+  "TTTTTTTTTTTT,,TTTTTTTTTT",
+  "TTTTTTTTTTTT,,TTTTTTTTTT",
+  "TTTTTTTTTTTTggTTTTTTTTTT",
+  "TTTTTTTTTTTTggTTTTTTTTTT",
+  "TTggggggggggggggggggggTT",
+  "TTggggggggggggggggggggTT",
+  "TTgggBBBBBggggBBBBBgggTT",
+  "TTgggBBBBBggggBBBBBgggTT",
+  "TTgggBBBBBggggBBBBBgggTT",
+  "TTggSBBBBBgggSBBBBBgggTT",
+  "TTggggggggggggggggggggTT",
+  "TTggggggggggggggggggggTT",
+  "TTgggggggggggBBBBBBBggTT",
+  "TTggg====SgggBBBBBBBggTT",
+  "TTgggffffggggBBBBBBBggTT",
+  "TTgggffffggggBBBBBBBggTT",
+  "TTgggSggggggggggggggggTT",
+  "TTggggggggggggggggggggTT",
+  "TTggggggggggg===S==gggTT",
+  "TTggggg~~~~gggggggggggTT",
+  "TTggggg~~~~gggggggggggTT",
+  "TTTTTTT~~~~TTTTTTTTTTTTT"
+ ],
+ "buildings": [
+  {
+   "id": "house_player",
+   "name": "主角家",
+   "style": 0,
+   "col": 5,
+   "row": 44,
+   "w": 5,
+   "d": 4,
+   "door_col": 6,
+   "door_offset": 1.0
+  },
+  {
+   "id": "house_rival",
+   "name": "劲敌家",
+   "style": 0,
+   "col": 14,
+   "row": 44,
+   "w": 5,
+   "d": 4,
+   "door_col": 15,
+   "door_offset": 1.0
+  },
+  {
+   "id": "lab_oak",
+   "name": "大木宝可梦研究所",
+   "style": 1,
+   "col": 13,
+   "row": 50,
+   "w": 7,
+   "d": 4,
+   "door_col": 16,
+   "door_offset": 3.0
+  }
+ ],
+ "signs": [
+  {
+   "id": "lm_sign_player_house",
+   "col": 4,
+   "row": 47,
+   "name": "主角家路牌",
+   "text": "这是你的家。",
+   "important": true
+  },
+  {
+   "id": "lm_sign_rival_house",
+   "col": 13,
+   "row": 47,
+   "name": "劲敌家路牌",
+   "text": "邻居家。",
+   "important": true
+  },
+  {
+   "id": "lm_sign_town",
+   "col": 9,
+   "row": 51,
+   "name": "真新镇路牌",
+   "text": "真新镇 —— 一切开始的地方。",
+   "important": true
+  },
+  {
+   "id": "lm_sign_trainer_tips",
+   "col": 5,
+   "row": 54,
+   "name": "训练家提示牌",
+   "text": "训练家提示：草丛里会遇到野生宝可梦。",
+   "important": false
+  },
+  {
+   "id": "lm_sign_lab",
+   "col": 16,
+   "row": 56,
+   "name": "大木研究所路牌",
+   "text": "大木宝可梦研究所：研究宝可梦的地方。",
+   "important": true
+  },
+  {
+   "id": "lm_sign_route1",
+   "col": 9,
+   "row": 31,
+   "name": "1号道路路牌",
+   "text": "1号道路  北：常磐市  南：真新镇",
+   "important": true
+  },
+  {
+   "id": "lm_sign_viridian_boundary",
+   "col": 9,
+   "row": 2,
+   "name": "常磐市方向路牌",
+   "text": "北：常磐市（后续区域尚未开放）",
+   "important": true
+  }
+ ],
+ "zones": [
+  {
+   "id": "route1_north",
+   "name": "1号道路 · 北段",
+   "priority": 30,
+   "type": "rect",
+   "bounds": [
+    -12.0,
+    -30.0,
+    12.0,
+    -20.0
+   ]
+  },
+  {
+   "id": "route1_mid",
+   "name": "1号道路 · 中段",
+   "priority": 25,
+   "type": "rect",
+   "bounds": [
+    -12.0,
+    -20.0,
+    12.0,
+    0.0
+   ]
+  },
+  {
+   "id": "route1_south",
+   "name": "1号道路 · 南段",
+   "priority": 30,
+   "type": "rect",
+   "bounds": [
+    -12.0,
+    0.0,
+    12.0,
+    10.0
+   ]
+  },
+  {
+   "id": "pallet_town",
+   "name": "真新镇",
+   "priority": 10,
+   "type": "rect",
+   "bounds": [
+    -12.0,
+    10.0,
+    12.0,
+    30.0
+   ]
+  },
+  {
+   "id": "pallet_lab",
+   "name": "大木研究所",
+   "priority": 50,
+   "type": "rect",
+   "bounds": [
+    1.0,
+    20.0,
+    8.0,
+    24.0
+   ]
+  },
+  {
+   "id": "pallet_player_house",
+   "name": "主角家",
+   "priority": 40,
+   "type": "circle",
+   "center": [
+    -4.5,
+    16.0
+   ],
+   "radius": 4.0
+  },
+  {
+   "id": "pallet_rival_house",
+   "name": "劲敌家",
+   "priority": 40,
+   "type": "circle",
+   "center": [
+    4.5,
+    16.0
+   ],
+   "radius": 4.0
+  },
+  {
+   "id": "pallet_garden",
+   "name": "真新镇 · 花圃",
+   "priority": 35,
+   "type": "circle",
+   "center": [
+    -5.0,
+    22.0
+   ],
+   "radius": 3.5
+  },
+  {
+   "id": "pallet_pond",
+   "name": "真新镇 · 池塘",
+   "priority": 60,
+   "type": "circle",
+   "center": [
+    -3.0,
+    28.5
+   ],
+   "radius": 3.0
+  }
+ ],
+ "selftest": {
+  "collision_points": [
+   [
+    -5.5,
+    18.5
+   ],
+   [
+    4.5,
+    24.5
+   ],
+   [
+    -1.5,
+    -0.5
+   ],
+   [
+    -0.5,
+    -27.5
+   ],
+   [
+    3.5,
+    -21.5
+   ],
+   [
+    0.5,
+    11.5
+   ]
+  ],
+  "nav_route": {
+   "id": "pallet_to_route1_north",
+   "from": [
+    -5.5,
+    18.5
+   ],
+   "to": [
+    -0.5,
+    -27.5
+   ],
+   "expect_bridge": false
+  },
+  "extra_nav_routes": [
+   {
+    "id": "pallet_spawn_to_lab",
+    "from": [
+     -5.5,
+     18.5
+    ],
+    "to": [
+     4.5,
+     24.5
+    ],
+    "expect_bridge": false
+   },
+   {
+    "id": "pallet_spawn_to_route1_mid",
+    "from": [
+     -5.5,
+     18.5
+    ],
+    "to": [
+     -1.5,
+     -0.5
+    ],
+    "expect_bridge": false
+   }
+  ],
+  "nav_check_points": [
+   [
+    -5.5,
+    18.5
+   ],
+   [
+    4.5,
+    24.5
+   ],
+   [
+    -0.5,
+    -27.5
+   ],
+   [
+    -1.5,
+    -0.5
+   ],
+   [
+    3.5,
+    -21.5
+   ],
+   [
+    -3.0,
+    28.5
+   ],
+   [
+    -11.5,
+    10.5
+   ],
+   [
+    -4.5,
+    16.0
+   ],
+   [
+    -7.5,
+    -24.5
+   ],
+   [
+    -6.5,
+    6.5
+   ],
+   [
+    -7.5,
+    17.5
+   ]
+  ],
+  "resolved_samples": [
+   {
+    "name": "pallet_grass",
+    "x": -5.5,
+    "z": 18.5,
+    "surface": 0,
+    "water": false
+   },
+   {
+    "name": "route1_path",
+    "x": -1.5,
+    "z": -0.5,
+    "surface": 1,
+    "water": false
+   },
+   {
+    "name": "route1_tall_grass",
+    "x": 3.5,
+    "z": -21.5,
+    "surface": 0,
+    "water": false
+   },
+   {
+    "name": "pallet_pond",
+    "x": -3.0,
+    "z": 28.5,
+    "surface": 9,
+    "water": true,
+    "water_kind": "lake"
+   }
+  ],
+  "sea_point": null,
+  "crate_id": "",
+  "sg_required_types": [
+   "ledge"
+  ],
+  "required_landmark_types": [
+   "signpost",
+   "fence"
+  ],
+  "required_surface_types": [
+   0,
+   1,
+   9
+  ],
+  "required_node_kinds": [],
+  "road_min_chunks": 0,
+  "river_min_chunks": 0,
+  "bridge_min_chunks": 0,
+  "expect_road": false,
+  "expect_river": false,
+  "expect_bridge": false,
+  "min_tree_rock_checked": 0,
+  "observer_points": [
+   [
+    -5.5,
+    18.5
+   ],
+   [
+    -1.5,
+    -0.5
+   ]
+  ],
+  "wet_required": false,
+  "speed_stone": 1.05,
+  "render_expect": {
+   "lake_meshes": 1,
+   "sea_meshes": 0,
+   "stone_road_chunks": 0,
+   "bridge_chunks": 0,
+   "tunnel_chunks": 0,
+   "nodes": 0
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "format_version": 2,
+ "geographic": {
+  "elevation_unit": "m",
+  "lat_range": [
+   -90.0,
+   90.0
+  ],
+  "lon_range": [
+   -180.0,
+   180.0
+  ]
+ },
+ "global_projection": {
+  "blueprint_canvas_px": [
+   7200,
+   3600
+  ],
+  "blueprint_formula": "x=(lon+180)*20; y=(90-lat)*20",
+  "blueprint_px_per_degree": 20.0,
+  "meters_formula": "gx=(lon+180)*deg_m; gz=(90-lat)*deg_m",
+  "meters_per_degree": 55850.5361,
+  "name": "Equirectangular (Plate Carree)"
+ },
+ "local_projection": {
+  "axes": "+X east, +Z south, +Y up (meters)",
+  "formula": "x=(lon-origin_lon)*m_lon; z=(origin_lat-lat)*m_lat; y=elev",
+  "inverse_formula": "lon=origin_lon+x/m_lon; lat=origin_lat-z/m_lat",
+  "local_bounds": [
+   -192.0,
+   -192.0,
+   192.0,
+   192.0
+  ],
+  "meters_per_degree_lat": 55850.5361,
+  "meters_per_degree_lon": 47873.2532,
+  "name": "Local tangent-plane equirectangular",
+  "note": "技术原型取样区，锚定关都枢纽附近(86E,31N)，不代表最终投影；正式投影需按全球覆盖评估后冻结。",
+  "origin": {
+   "lat": 31.0,
+   "lon": 86.0
+  }
+ },
+ "name": "PPWorld Coordinate System (Prototype V2)",
+ "planet": {
+  "circumference_km": 20106.193,
+  "deg_meters": 55850.5361,
+  "radius_km": 3200.0
+ },
+ "runtime": {
+  "chunk_cells": 128,
+  "chunk_size": 128,
+  "coordinate_type": "Godot Vector3 float32",
+  "height_quantization": {
+   "bits": 16,
+   "offset": -8.0,
+   "scale": 0.0010986495765621424
+  },
+  "sample_spacing": 1.0,
+  "units": "meters"
+ }
+}

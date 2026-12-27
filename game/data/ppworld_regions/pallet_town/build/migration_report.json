@@ -1,0 +1,71 @@
+{
+ "format_version": 2,
+ "generator": "tools/ppworld_migrate.py",
+ "timestamp": "2026-12-27 00:00:52",
+ "chunk_size": 64,
+ "region_id": "pallet_town",
+ "data_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_regions\\pallet_town",
+ "dry_run": false,
+ "before": {
+  "data_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_regions\\pallet_town",
+  "required_version": 2,
+  "exists": true,
+  "format": "PPWorld",
+  "version": 2,
+  "status": "incomplete",
+  "action": "rebuild_missing",
+  "missing": [
+   "terrain/surface_type/c_0_0.srf"
+  ]
+ },
+ "backup_dir": "",
+ "builder": {
+  "cmd": [
+   "C:\\Users\\lin17\\AppData\\Local\\Programs\\OfficeAce\\tools\\python\\python.exe",
+   "D:\\code\\精灵宝可梦\\game\\tools\\ppworld_build.py",
+   "--region=pallet_town"
+  ],
+  "returncode": 0,
+  "stdout_tail": [
+   "[ppworld] 建筑 3 栋",
+   "[ppworld] 地标 68 个",
+   "[ppworld] Special Geometry 1 个：sg_wood_arch_north(wood_arch)",
+   "[ppworld] 植被实例 4644",
+   "[ppworld] 水域格 56805 / 湿地格 4388 / 桥面格 147",
+   "[ppworld] 导航源：可行走采样 204501 / 263169 (77.7%)",
+   "[ppworld] 写出文件：变更 1，跳过 394（内容未变）",
+   "[ppworld] 植被总数 4644：{'tree_island_a': 314, 'tree_island_b': 275, 'tree_fir': 60, 'tree_jacaranda': 218, 'fern': 374, 'shrub_a': 524, 'grass_clump_a': 1963, 'flower_clump': 607, 'boulder': 156, 'rock_moss': 153}"
+  ],
+  "stderr_tail": []
+ },
+ "verify": {
+  "cmd": [
+   "C:\\Users\\lin17\\AppData\\Local\\Programs\\OfficeAce\\tools\\python\\python.exe",
+   "D:\\code\\精灵宝可梦\\game\\tools\\ppworld_verify.py",
+   "--region=pallet_town"
+  ],
+  "returncode": 0,
+  "stdout_tail": [
+   "[PASS] layers_complete: manifest 图层=13，缺失文件=0",
+   "[PASS] fallback_coarse: 低精度回退高度场 grid=129, 33310 bytes",
+   "",
+   "校验结果：全部通过（31 项）"
+  ]
+ },
+ "after": {
+  "data_dir": "D:\\code\\精灵宝可梦\\game\\data\\ppworld_regions\\pallet_town",
+  "required_version": 2,
+  "exists": true,
+  "format": "PPWorld",
+  "version": 2,
+  "status": "up_to_date",
+  "action": "none",
+  "missing": []
+ },
+ "actions": [
+  "repair: 增量重建缺失文件 terrain/surface_type/c_0_0.srf",
+  "build: 完成",
+  "verify: 全部通过"
+ ],
+ "ok": true
+}

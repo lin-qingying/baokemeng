@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 肩带 -->
+<path d="M17 21C12.5 17 13.5 10.5 19.5 11" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<path d="M47 21C51.5 17 50.5 10.5 44.5 11" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<!-- 提手 -->
+<path d="M25 15.5C25 9.5 39 9.5 39 15.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<!-- 包身 -->
+<rect x="13.5" y="18" width="37" height="38" rx="10" fill="#FFFFFF"/>
+<!-- 底部暗面 -->
+<path d="M15 45C21 51 43 51 49 45V47.5C49 52.5 45 55 40 55H24C19 55 15 52.5 15 47.5Z" fill="#000000" fill-opacity="0.12"/>
+<!-- 翻盖 -->
+<path d="M13.5 27C14.5 21.5 20 18.5 32 18.5C44 18.5 49.5 21.5 50.5 27V32.5C43 37.5 36 40.5 32 40.5C28 40.5 21 37.5 13.5 32.5Z" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M18 25.5C22 22 42 22 46 25.5" fill="none" stroke="#000000" stroke-opacity="0.22" stroke-width="1.8" stroke-linecap="round"/>
+<!-- 搭扣 -->
+<rect x="20" y="31.5" width="5.2" height="7" rx="1.7" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="1.8"/>
+<rect x="38.8" y="31.5" width="5.2" height="7" rx="1.7" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="1.8"/>
+<!-- 前袋 -->
+<rect x="20.5" y="39.5" width="23" height="13.5" rx="5.2" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2.4"/>
+<path d="M25 45.5H39" fill="none" stroke="#000000" stroke-opacity="0.4" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M32.5 42.5V43.8" fill="none" stroke="#000000" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/></svg>

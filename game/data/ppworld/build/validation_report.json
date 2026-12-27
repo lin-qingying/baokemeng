@@ -1,0 +1,169 @@
+{
+ "format_version": 2,
+ "generator": "tools/ppworld_verify.py",
+ "all_passed": true,
+ "checks": [
+  {
+   "name": "version",
+   "ok": true,
+   "detail": "PPWorld format_version=2"
+  },
+  {
+   "name": "coordinate_roundtrip",
+   "ok": true,
+   "detail": "origin roundtrip err=0.000e+00 deg"
+  },
+  {
+   "name": "projection_consistency",
+   "ok": true,
+   "detail": "blueprint<->equirect meters diff=0.000000 m"
+  },
+  {
+   "name": "surface_mask_tile_hashes",
+   "ok": true,
+   "detail": "36 块 PPST/PPGM 结构/哈希/统计一致"
+  },
+  {
+   "name": "height_quantization",
+   "ok": true,
+   "detail": "max quantization error=0.000549 m (1 LSB=0.001099 m)"
+  },
+  {
+   "name": "weight_normalization",
+   "ok": true,
+   "detail": "max |sum(weights)-255|=1.0"
+  },
+  {
+   "name": "chunk_boundary_heights",
+   "ok": true,
+   "detail": "相邻块共享边界最大高度差=0.000000000 m（逐位一致）"
+  },
+  {
+   "name": "chunk_boundary_normals",
+   "ok": true,
+   "detail": "跨块中心差分法线边界最大夹角=0.000001°"
+  },
+  {
+   "name": "road_route_proto_cross_chunk",
+   "ok": true,
+   "detail": "跨 7 块 ['c_0_2', 'c_1_2', 'c_2_2', 'c_2_3', 'c_3_3', 'c_3_4', 'c_4_4']，最大采样间距=0.500 m，总长=361.1 m"
+  },
+  {
+   "name": "river_river_proto_cross_chunk",
+   "ok": true,
+   "detail": "跨 6 块 ['c_0_3', 'c_1_3', 'c_2_3', 'c_3_3', 'c_3_4', 'c_4_4']，最大采样间距=0.500 m，总长=328.5 m"
+  },
+  {
+   "name": "road_bridge_span",
+   "ok": true,
+   "detail": "桥梁段 306.5..330.3 m，桥面高于水面 1.15 m"
+  },
+  {
+   "name": "buildings",
+   "ok": true,
+   "detail": "6 栋建筑，地形贴合最大误差=0.0003 m"
+  },
+  {
+   "name": "vegetation",
+   "ok": true,
+   "detail": "1449 个实例，地形贴合最大误差=0.0000 m"
+  },
+  {
+   "name": "nav_tile_hash",
+   "ok": true,
+   "detail": "36 块 PPNV 导航源结构/哈希一致"
+  },
+  {
+   "name": "nav_boundary_consistency",
+   "ok": true,
+   "detail": "导航高度边界最大差=0.000000000 m"
+  },
+  {
+   "name": "nav_connectivity_bridge",
+   "ok": true,
+   "detail": "BFS 村庄->河南岸 可达=True，路径 433 格，经过桥区=True（桥格可走=True）"
+  },
+  {
+   "name": "nav_connectivity_forest",
+   "ok": true,
+   "detail": "BFS 村庄->森林 可达=True"
+  },
+  {
+   "name": "nav_obstacles",
+   "ok": true,
+   "detail": "河道中心不可走=True，建筑中心不可走=True"
+  },
+  {
+   "name": "surface_mask_grid_valid",
+   "ok": true,
+   "detail": "surface values<=9, mask bits valid, 跨块边界 surface差=0 mask差=0"
+  },
+  {
+   "name": "surface_type_classification",
+   "ok": true,
+   "detail": "lake_mirror=s9/m2, pond_west=s9/m2, sea=s9/m2, river=s9/m2, village_stone=s4/m1, bridge=s5/m1, tunnel=s8/m1, dirt_road=s1/m1；类型齐全=True 湿地格=3591"
+  },
+  {
+   "name": "lakes_and_ocean",
+   "ok": true,
+   "detail": "lake_mirror level=2.56 area=468 chunks=2; pond_west level=4.33 area=178 chunks=3；海洋 chunks=6 海平面=0.0 海底低于海平面=True"
+  },
+  {
+   "name": "road_extensions",
+   "ok": true,
+   "detail": "surface段=['stone_bridge', 'stone_paved', 'tunnel']；节点8(最大偏离折线0.00m/贴合0.0005m)；隧道刻蚀最大超高=0.000m 可走=True；装饰规则=7"
+  },
+  {
+   "name": "special_geometry",
+   "ok": true,
+   "detail": "stone_arch@(-126,-54), cave_entrance@(120,128), waterfall@(118,98)；Chunk 关联一致=True；导航障碍生效=True"
+  },
+  {
+   "name": "landmarks_and_decoration_rules",
+   "ok": true,
+   "detail": "地标36 类型=['crate', 'fence', 'lamp', 'signpost'] 贴合0.0007m 导航阻挡=True 规则放置=True Chunk引用=True 状态=True 重要对象=True"
+  },
+  {
+   "name": "vegetation_collision_and_nav_exclusion",
+   "ok": true,
+   "detail": "碰撞规格=True；水域内植被=0；树木/岩石导航排除 650 个=True"
+  },
+  {
+   "name": "nav_water_wetland_tunnel",
+   "ok": true,
+   "detail": "湖泊中心不可走=True 海洋不可走=True 湿地可走格=2973 隧道可走=True"
+  },
+  {
+   "name": "layers_complete",
+   "ok": true,
+   "detail": "manifest 图层=13，缺失文件=0"
+  },
+  {
+   "name": "fallback_coarse",
+   "ok": true,
+   "detail": "低精度回退高度场 grid=97, 18846 bytes"
+  }
+ ],
+ "summary": {
+  "chunks": 36,
+  "source_height_min": -7.0,
+  "source_height_max": 46.9702,
+  "max_quantization_error_m": 0.000549,
+  "max_boundary_height_diff_m": 0.0,
+  "max_boundary_normal_angle_deg": 0.0001,
+  "buildings": 6,
+  "vegetation_total": 1449,
+  "max_vegetation_fit_error_m": 0.0,
+  "nav_walkable_cells": 126666,
+  "nav_path_cells_village_to_south": 433,
+  "nav_bridge_cell_walkable": true,
+  "nav_forest_reachable": true,
+  "landmarks": 36,
+  "special_geometry": 3,
+  "lakes": 2,
+  "water_cells": 13629,
+  "wetland_cells": 3591,
+  "max_surface_boundary_diff": 0,
+  "max_mask_boundary_diff": 0
+ }
+}

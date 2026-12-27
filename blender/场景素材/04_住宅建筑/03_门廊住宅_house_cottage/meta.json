@@ -1,0 +1,394 @@
+{
+  "asset": "house_cottage",
+  "name_cn": "门廊住宅",
+  "name_en": "Veranda Cottage",
+  "category": "04_住宅建筑",
+  "kind": "house",
+  "version": "1.1",
+  "skin": "bright_natural_stylized_v1",
+  "skin_status": "done",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "house_cottage.blend",
+  "footprint_m": [
+    6.0,
+    4.0
+  ],
+  "floors": 1,
+  "eaves_height_m": 3.45,
+  "dimensions_m": [
+    7.42,
+    5.45,
+    6.21
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "glb": "house_cottage_lod0.glb",
+      "tris": 3300,
+      "breakdown": {
+        "structure": 2464,
+        "door": 236,
+        "windows": 600
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "house_cottage_lod1.glb",
+      "tris": 1944,
+      "breakdown": {
+        "structure": 1432,
+        "door": 212,
+        "windows": 300
+      },
+      "suggested_switch_m": 55
+    },
+    {
+      "level": 2,
+      "glb": "house_cottage_lod2.glb",
+      "tris": 204,
+      "breakdown": {
+        "structure": 204
+      },
+      "suggested_switch_m": 140
+    }
+  ],
+  "collision": {
+    "node": "COL_House",
+    "shape": "box",
+    "size_m": [
+      6.24,
+      4.24,
+      3.45
+    ],
+    "offset_m": [
+      0.0,
+      0.0,
+      1.73
+    ],
+    "note": "外墙轮廓盒到檐口高度；屋顶与阳台不参与行走碰撞，台阶/地基可另行按 meta 里的基础高度做地面衔接"
+  },
+  "modules_used": {
+    "foundation_6x4": 1,
+    "wall_window_2m": 5,
+    "wall_door_2m": 1,
+    "wall_plain_2m": 4,
+    "corner_post": 4,
+    "roof_gable_6x4": 1,
+    "chimney": 1,
+    "step_2m": 1,
+    "flower_box": 2,
+    "sign_board": 1,
+    "door_front": 1,
+    "window_2m": 5
+  },
+  "module_count": 27,
+  "attachments": [
+    {
+      "name": "ATT_Entry",
+      "role": "entry",
+      "position_m": [
+        -0.01,
+        -3.15,
+        0.0
+      ],
+      "extras": {
+        "role": "entry",
+        "interact_radius_m": 2.0,
+        "facing": "<bpy id property array [3]>"
+      }
+    },
+    {
+      "name": "ATT_Door_Hinge",
+      "role": "door_hinge",
+      "position_m": [
+        -0.55,
+        -2.0,
+        0.45
+      ],
+      "extras": {
+        "role": "door_hinge",
+        "swing_axis": "Z",
+        "hinge_side": "left",
+        "open_angle_deg": 95.0
+      }
+    },
+    {
+      "name": "ATT_Door_Handle",
+      "role": "door_handle",
+      "position_m": [
+        0.39,
+        -2.1,
+        1.5
+      ],
+      "extras": {
+        "role": "door_handle"
+      }
+    },
+    {
+      "name": "ATT_Door_Interact",
+      "role": "door_interact",
+      "position_m": [
+        -0.01,
+        -2.55,
+        1.55
+      ],
+      "extras": {
+        "role": "door_interact",
+        "interact_radius_m": 1.6
+      }
+    },
+    {
+      "name": "ATT_Chimney_Smoke",
+      "role": "smoke_emitter",
+      "position_m": [
+        -1.8,
+        0.6,
+        6.3
+      ],
+      "extras": {
+        "role": "smoke_emitter"
+      }
+    },
+    {
+      "name": "ATT_Sign_Read",
+      "role": "sign",
+      "position_m": [
+        3.55,
+        -3.2,
+        1.5
+      ],
+      "extras": {
+        "role": "sign",
+        "interact_radius_m": 2.2
+      }
+    },
+    {
+      "name": "ATT_Window_01",
+      "role": "window_interact",
+      "position_m": [
+        -2.0,
+        -2.35,
+        2.05
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 1,
+        "open_type": "casement"
+      }
+    },
+    {
+      "name": "ATT_Window_02",
+      "role": "window_interact",
+      "position_m": [
+        2.0,
+        -2.35,
+        2.05
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 2,
+        "open_type": "casement"
+      }
+    },
+    {
+      "name": "ATT_Window_03",
+      "role": "window_interact",
+      "position_m": [
+        -2.0,
+        2.35,
+        2.05
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 3,
+        "open_type": "casement"
+      }
+    },
+    {
+      "name": "ATT_Window_04",
+      "role": "window_interact",
+      "position_m": [
+        -3.35,
+        1.0,
+        2.05
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 4,
+        "open_type": "casement"
+      }
+    },
+    {
+      "name": "ATT_Window_05",
+      "role": "window_interact",
+      "position_m": [
+        3.35,
+        1.0,
+        2.05
+      ],
+      "extras": {
+        "role": "window_interact",
+        "index": 5,
+        "open_type": "casement"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Plaster",
+      "key": "plaster",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Stone",
+      "key": "stone",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Wood",
+      "key": "wood",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_WoodDark",
+      "key": "wood_dark",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_RoofTile",
+      "key": "roof",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Brick",
+      "key": "brick",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_DoorPaint",
+      "key": "door",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Glass",
+      "key": "glass",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Brass",
+      "key": "brass",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Trim",
+      "key": "trim",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_SignPaint",
+      "key": "sign",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_Soil",
+      "key": "soil",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_LeafGreen",
+      "key": "leaf",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_FlowerRed",
+      "key": "flower_red",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_FlowerYellow",
+      "key": "flower_yel",
+      "textures_dir": "../_共享/textures/"
+    },
+    {
+      "name": "M_FlowerWhite",
+      "key": "flower_white",
+      "textures_dir": "../_共享/textures/"
+    }
+  ],
+  "textures": {
+    "plaster": {
+      "albedo": "../_共享/textures/plaster_albedo.png",
+      "normal": "../_共享/textures/plaster_normal.png",
+      "roughness": "../_共享/textures/plaster_rough.png"
+    },
+    "stone": {
+      "albedo": "../_共享/textures/stone_albedo.png",
+      "normal": "../_共享/textures/stone_normal.png",
+      "roughness": "../_共享/textures/stone_rough.png"
+    },
+    "wood": {
+      "albedo": "../_共享/textures/wood_albedo.png",
+      "normal": "../_共享/textures/wood_normal.png",
+      "roughness": "../_共享/textures/wood_rough.png"
+    },
+    "wood_dark": {
+      "albedo": "../_共享/textures/wood_dark_albedo.png",
+      "normal": "../_共享/textures/wood_dark_normal.png",
+      "roughness": "../_共享/textures/wood_dark_rough.png"
+    },
+    "roof_tile": {
+      "albedo": "../_共享/textures/roof_tile_albedo.png",
+      "normal": "../_共享/textures/roof_tile_normal.png",
+      "roughness": "../_共享/textures/roof_tile_rough.png"
+    },
+    "brick": {
+      "albedo": "../_共享/textures/brick_albedo.png",
+      "normal": "../_共享/textures/brick_normal.png",
+      "roughness": "../_共享/textures/brick_rough.png"
+    }
+  },
+  "interaction": {
+    "door": {
+      "object": "SM_Door_LOD0",
+      "hinge_anchor": "ATT_Door_Hinge",
+      "handle_anchor": "ATT_Door_Handle",
+      "interact_anchor": "ATT_Door_Interact",
+      "open_angle_deg": 95.0,
+      "swing_axis": "Z"
+    },
+    "entry": {
+      "anchor": "ATT_Entry"
+    },
+    "sign": {
+      "anchor": "ATT_Sign_Read",
+      "enabled": true
+    },
+    "balcony": {
+      "anchor": "ATT_Balcony_Stand",
+      "enabled": false
+    },
+    "chimney": {
+      "anchor": "ATT_Chimney_Smoke"
+    },
+    "windows": [
+      "ATT_Window_01",
+      "ATT_Window_02",
+      "ATT_Window_03",
+      "ATT_Window_04",
+      "ATT_Window_05"
+    ]
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_buildings.py -- --only=house_cottage"
+}

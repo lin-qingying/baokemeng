@@ -1,0 +1,10 @@
+00:03.969  blend            | Read blend: "D:\code\精灵宝可梦\art\pikachu\pikachu.blend"
+00:10.625  render           | Saved: 'D:\code\精灵宝可梦\.ref\pikachu_ref\vt_0_Khronos.png'
+00:17.563  render           | Saved: 'D:\code\精灵宝可梦\.ref\pikachu_ref\vt_1_Standard.png'
+00:23.453  render           | Saved: 'D:\code\精灵宝可梦\.ref\pikachu_ref\vt_2_AgX.png'
+OK Khronos PBR Neutral None 0.0
+OK Standard None -0.35
+OK AgX AgX - Punchy 0.15
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

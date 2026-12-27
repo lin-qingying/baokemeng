@@ -1,0 +1,95 @@
+{
+ "format_version": 2,
+ "note": "Special Geometry：按 AABB 关联 Chunk；碰撞为独立 BoxShape，nav_blocks 用于离线导航排除",
+ "objects": [
+  {
+   "aabb": [
+    -2.545,
+    7.023,
+    -242.853,
+    3.202,
+    11.773,
+    -241.366
+   ],
+   "chunks": [
+    "c_3_0",
+    "c_4_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      2.777,
+      8.923,
+      -242.212
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -177.614
+    },
+    {
+     "center": [
+      -2.119,
+      8.923,
+      -242.008
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.3,
+      0.55
+     ],
+     "yaw_deg": -177.614
+    }
+   ],
+   "id": "sg_wood_arch_north",
+   "important": false,
+   "interactive": false,
+   "name": "真新镇北口木牌坊",
+   "nav_blocks": [
+    {
+     "center": [
+      2.777,
+      -242.212
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -177.614
+    },
+    {
+     "center": [
+      -2.119,
+      -242.008
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -177.614
+    }
+   ],
+   "params": {
+    "beam_height": 0.45,
+    "depth": 0.55,
+    "opening_half": 2.2,
+    "post_height": 3.3,
+    "post_width": 0.5,
+    "roof_height": 0.55,
+    "sign_height": 0.7,
+    "sign_width": 2.4
+   },
+   "position": [
+    0.329,
+    7.273,
+    -242.11
+   ],
+   "rotation_deg": -177.614,
+   "type": "wood_arch"
+  }
+ ]
+}

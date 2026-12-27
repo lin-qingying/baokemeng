@@ -1,0 +1,259 @@
+{
+  "asset": "oak",
+  "name_cn": "阔叶树",
+  "name_en": "Broadleaf Oak",
+  "category": "01_树木",
+  "kind": "tree",
+  "size_class": "large",
+  "version": "1.1",
+  "skin": "bright_natural_stylized_v1",
+  "skin_status": "done",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "oak.blend",
+  "dimensions_m": [
+    10.4,
+    9.85,
+    9.59
+  ],
+  "height_m": 9.52,
+  "canopy_radius_m": 4.08,
+  "canopy_center_m": [
+    0.0,
+    0.0,
+    6.35
+  ],
+  "trunk_radius_m": 0.56,
+  "base_season": "summer",
+  "lods": [
+    {
+      "level": 0,
+      "glb": "oak_lod0.glb",
+      "tris": 5460,
+      "breakdown": {
+        "wood": 2820,
+        "foliage": 2640
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "oak_lod1.glb",
+      "tris": 1249,
+      "breakdown": {
+        "wood": 721,
+        "foliage": 528
+      },
+      "suggested_switch_m": 45
+    },
+    {
+      "level": 2,
+      "glb": "oak_lod2.glb",
+      "tris": 184,
+      "breakdown": {
+        "wood": 120,
+        "foliage": 64
+      },
+      "suggested_switch_m": 120
+    }
+  ],
+  "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "radius_m": 0.56,
+    "height_m": 5.6,
+    "offset_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "capsule_note": "引擎可把 COL_Trunk 转为半径 radius_m、总高 height_m 的胶囊体；树冠不参与行走碰撞"
+  },
+  "attachments": [
+    {
+      "name": "ATT_Chop",
+      "role": "chop",
+      "position_m": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "extras": {
+        "role": "chop",
+        "interact_radius_m": 1.6,
+        "stump_height_m": 0.35,
+        "fall_dir": "<bpy id property array [3]>",
+        "tool": "axe"
+      }
+    },
+    {
+      "name": "ATT_Shake",
+      "role": "shake",
+      "position_m": [
+        0.0,
+        0.0,
+        6.35
+      ],
+      "extras": {
+        "role": "shake",
+        "radius_m": 4.085,
+        "fruit_drop_m": 0.0
+      }
+    },
+    {
+      "name": "ATT_CanopyCenter",
+      "role": "occlusion",
+      "position_m": [
+        0.0,
+        0.0,
+        6.35
+      ],
+      "extras": {
+        "role": "occlusion",
+        "radius_m": 4.085
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Oak_Bark",
+      "role": "trunk_branches",
+      "textures": {
+        "albedo": "textures/bark_albedo.png",
+        "normal": "textures/bark_normal.png",
+        "roughness": "textures/bark_rough.png"
+      },
+      "pbr": {
+        "roughness_from_texture": true,
+        "metallic": 0.0,
+        "tile_m": 1.4
+      }
+    },
+    {
+      "name": "M_Oak_Leaf",
+      "role": "foliage",
+      "textures": {
+        "albedo": "textures/leaf_oak_albedo.png"
+      },
+      "pbr": {
+        "alpha_mode": "MASK",
+        "alpha_cutoff": 0.5,
+        "double_sided": true,
+        "roughness": 0.58,
+        "metallic": 0.0
+      }
+    }
+  ],
+  "textures": {
+    "albedo": "textures/leaf_oak_albedo.png",
+    "bark_albedo": "textures/bark_albedo.png",
+    "bark_normal": "textures/bark_normal.png",
+    "bark_rough": "textures/bark_rough.png"
+  },
+  "seasons": {
+    "spring": {
+      "label_cn": "春 · 嫩绿新叶",
+      "material_in_blend": "M_Oak_Leaf_Spring",
+      "atlas": "textures/leaf_oak_albedo.png",
+      "hue_shift": 0.525,
+      "saturation": 0.9,
+      "value": 1.16,
+      "mix_color": null,
+      "mix_factor": 0.0,
+      "fruit_visible": true
+    },
+    "summer": {
+      "label_cn": "夏 · 浓绿",
+      "material_in_blend": "M_Oak_Leaf_Summer",
+      "atlas": "textures/leaf_oak_albedo.png",
+      "hue_shift": 0.5,
+      "saturation": 1.0,
+      "value": 1.0,
+      "mix_color": null,
+      "mix_factor": 0.0,
+      "fruit_visible": true
+    },
+    "autumn": {
+      "label_cn": "秋 · 橙黄",
+      "material_in_blend": "M_Oak_Leaf_Autumn",
+      "atlas": "textures/leaf_oak_albedo.png",
+      "hue_shift": 0.425,
+      "saturation": 1.08,
+      "value": 1.05,
+      "mix_color": [
+        0.86,
+        0.44,
+        0.1
+      ],
+      "mix_factor": 0.34,
+      "fruit_visible": true
+    },
+    "winter": {
+      "label_cn": "冬 · 枯枝灰绿",
+      "material_in_blend": "M_Oak_Leaf_Winter",
+      "atlas": "textures/leaf_oak_albedo.png",
+      "hue_shift": 0.51,
+      "saturation": 0.3,
+      "value": 0.82,
+      "mix_color": [
+        0.7,
+        0.74,
+        0.8
+      ],
+      "mix_factor": 0.18,
+      "fruit_visible": true
+    }
+  },
+  "wind": {
+    "vertex_color": "Col",
+    "gltf_attribute": "COLOR_0",
+    "channels": {
+      "r": "wind_weight 0..1",
+      "g": "foliage_mask 0/1",
+      "b": "phase 0..1",
+      "a": "1.0"
+    },
+    "suggested": "offset = sway_dir * (R^2) * amp * sin(TIME * speed + B * TAU); 树干仅做极轻微摆动"
+  },
+  "interaction": {
+    "chop": {
+      "anchor": "ATT_Chop",
+      "stump_height_m": 0.35,
+      "interact_radius_m": 1.6,
+      "tool": "axe",
+      "fall_dir": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "shake": {
+      "anchor": "ATT_Shake",
+      "radius_m": 4.08,
+      "drops": [
+        "leaf"
+      ]
+    },
+    "harvest": {
+      "enabled": false
+    }
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "seasons": "seasons.png",
+    "raw_seasons": {
+      "spring": "renders/raw_season_spring.png",
+      "summer": "renders/raw_season_summer.png",
+      "autumn": "renders/raw_season_autumn.png",
+      "winter": "renders/raw_season_winter.png"
+    },
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_trees.py -- --only=oak"
+}

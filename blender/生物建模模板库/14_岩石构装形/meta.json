@@ -1,0 +1,63 @@
+{
+  "number": "14",
+  "cn": "岩石构装形",
+  "en": "CONSTRUCT / GOLEM",
+  "slug": "construct",
+  "creature_cn": "翠玉守卫",
+  "creature_en": "JADE SENTINEL",
+  "blurb": "岩石/构装形基础模板 · 悬浮石构体 + 4 肢 IK（极向），核心/头/浮游碎片 FK",
+  "raw_preview": "renders/raw_preview.png",
+  "raw_rig": "renders/raw_rig.png",
+  "deform_bones": [
+    "Root",
+    "Core",
+    "Head",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "Hand.L",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "Foot.Leg.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "Hand.R",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "Foot.Leg.R",
+    "Shard.01",
+    "Shard.02",
+    "Shard.03"
+  ],
+  "control_bones": [
+    "IK.Arm.L",
+    "Target.Arm.L",
+    "Pole.Arm.L",
+    "IK.Leg.L",
+    "Target.Leg.L",
+    "Pole.Leg.L",
+    "IK.Arm.R",
+    "Target.Arm.R",
+    "Pole.Arm.R",
+    "IK.Leg.R",
+    "Target.Leg.R",
+    "Pole.Leg.R"
+  ],
+  "joints": 30,
+  "parts": 100,
+  "cage_verts": 6617,
+  "cage_faces": 6527,
+  "ik_chains": [
+    "IK.Arm.L",
+    "IK.Leg.L",
+    "IK.Arm.R",
+    "IK.Leg.R"
+  ],
+  "size_m": [
+    1.716,
+    0.918,
+    1.54
+  ],
+  "dais_radius": 1.0,
+  "blend": "construct.blend",
+  "glb": "construct_deform.glb"
+}

@@ -1,0 +1,7347 @@
+{
+ "format": "PPWorldAssetCatalog",
+ "format_version": 1,
+ "generated_by": "game/tools/ppworld_asset_catalog.py",
+ "source_root": "blender/场景素材",
+ "description": "场景资产目录（建模/美术资产库 ↔ 地图数据/运行时的绑定层）：地图层只存 asset_id，运行时按本目录解析 LOD / COL / ATT / 门扇 / 皮肤。",
+ "skin_default": "bright_natural_stylized_v1",
+ "runtime_sync": {
+  "runtime_root": "res://assets/library",
+  "tool": "game/tools/ppworld_asset_sync.py",
+  "rule": "运行 ppworld_asset_sync.py 把 source_glb 同步到 <runtime_root>/<category>/<asset_id>/<file>，再执行 Godot --headless --path game --import；运行时 pp_world_data/pp_building 按 asset_id 读本目录的 runtime_glb，缺失的 GLB 自动回退程序化占位。",
+  "note": "source_glb 为仓库相对路径，仅供离线工具/同步脚本使用，Godot 运行时不能直接以 res:// 读取 game/ 之外的 blender/。"
+ },
+ "map_layers": {
+  "01_树木": {
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "tree",
+   "instanced": true,
+   "note": "按 Chunk 的 objects/vegetation/*.veg 实例化；LOD / 碰撞见 catalog"
+  },
+  "02_花草灌木": {
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "small",
+   "instanced": true,
+   "note": "灌木 / 草丛 / 花丛；地表覆盖类资产未来并入本类或 10_自然装饰"
+  },
+  "03_岩石山体": {
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "rock",
+   "instanced": true,
+   "note": "当前运行时 scatter 表的 kind=rock；建议后续把目录改名/泛化为 objects/scatter"
+  },
+  "04_住宅建筑": {
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "instanced": false,
+   "note": "普通房屋：模块化资产 + 预组合住宅单元（house_small / house_two_story / house_cottage）"
+  },
+  "05_公共建筑": {
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "instanced": false,
+   "note": "FRLG 官方公共建筑复刻（宝可梦中心 / 友好商店 / 大木研究所 / 关都八大道馆）；独立设计"
+  },
+  "06_特殊地标": {
+   "map_layer": "objects/special_geometry/special_geometry.json",
+   "scatter_kind": "special_geometry",
+   "instanced": false,
+   "note": "独立碰撞与 nav_blocks 的 Special Geometry"
+  },
+  "07_桥梁道路": {
+   "map_layer": "infrastructure/roads/roads.json",
+   "scatter_kind": "road_module",
+   "instanced": false,
+   "note": "桥墩 / 桥面 / 栏杆等模块；路面本身由道路系统矢量生成"
+  },
+  "08_街道设施": {
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "instanced": false,
+   "note": "路牌 / 路灯 / 长椅 / 围栏等；可由 roads.json 的 decoration_rules 引用 asset_id 展开"
+  },
+  "09_室内家具": {
+   "map_layer": "interior_scene",
+   "scatter_kind": "furniture",
+   "instanced": false,
+   "note": "不进地图 Chunk 层，作为建筑内部独立场景资源"
+  },
+  "10_自然装饰": {
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "small",
+   "instanced": true,
+   "note": "地表覆盖 / 苔藓 / 落叶等自然装饰，按实例层 scatter 放置"
+  },
+  "11_交互物件": {
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "interactive",
+   "instanced": false,
+   "note": "可交互物件（宝箱 / 告示牌 / 机关），带 ATT_* 挂点"
+  }
+ },
+ "placeholders": {
+  "vegetation": {
+   "note": "ppworld_build.py VEG_ASSETS（旧 GLB 名）→ 资产库 asset_id；构建时 resolve_region_veg_assets() 把映射写入 vegetation.json 的 asset_id / library_lods，并用资产库碰撞规格；null = 暂无对应资产（fern 仍走旧 GLB）",
+   "map": {
+    "tree_island_a": "oak",
+    "tree_island_b": "oak",
+    "tree_fir": "fir",
+    "tree_jacaranda": "blossom",
+    "fern": null,
+    "shrub_a": "shrub",
+    "grass_clump_a": "grass_clump",
+    "flower_clump": "flower_patch",
+    "boulder": "rock_small",
+    "rock_moss": "rock_flat"
+   }
+  },
+  "buildings": {
+   "note": "settlements/buildings.json 的 style / resource_id → 资产库 asset_id（新增 asset_id 字段后由 catalog 解析）",
+   "map": {
+    "building_style_0": "house_small",
+    "building_style_1": "oak_lab",
+    "building_style_2": "house_two_story",
+    "building_style_3": null
+   }
+  },
+  "landmarks": {
+   "note": "objects/landmarks/landmarks.json 的 type → 资产库 asset_id（08_街道设施）；无资产库映射的 type 走旧 props GLB / 程序化。运行时 pp_landmarks.gd 解析顺序：spec.model → catalog:asset_id → catalog:placeholders.landmarks[type] → 旧 props GLB（res://assets/models_gl/props/*.glb）→ 程序化部件。",
+   "map": {
+    "signpost": "signpost",
+    "lamp": "lamp",
+    "fence": "fence",
+    "crate": "crate",
+    "flower_bed": "flower_bed",
+    "bench": "bench",
+    "well": null,
+    "market_stall": null,
+    "barrel": null,
+    "hay_bale": null,
+    "boat": null
+   }
+  }
+ },
+ "categories": {
+  "00_通用规范": {
+   "assets": 0,
+   "ids": []
+  },
+  "01_树木": {
+   "assets": 4,
+   "ids": [
+    "blossom",
+    "fir",
+    "fruit",
+    "oak"
+   ]
+  },
+  "02_花草灌木": {
+   "assets": 3,
+   "ids": [
+    "flower_patch",
+    "grass_clump",
+    "shrub"
+   ]
+  },
+  "03_岩石山体": {
+   "assets": 3,
+   "ids": [
+    "boulder_large",
+    "rock_flat",
+    "rock_small"
+   ]
+  },
+  "04_住宅建筑": {
+   "assets": 3,
+   "ids": [
+    "house_cottage",
+    "house_small",
+    "house_two_story"
+   ]
+  },
+  "05_公共建筑": {
+   "assets": 11,
+   "ids": [
+    "celadon",
+    "cerulean",
+    "cinnabar",
+    "fuchsia",
+    "oak_lab",
+    "pewter",
+    "poke_mart",
+    "pokemon_center",
+    "saffron",
+    "vermilion",
+    "viridian"
+   ]
+  },
+  "06_特殊地标": {
+   "assets": 0,
+   "ids": []
+  },
+  "07_桥梁道路": {
+   "assets": 0,
+   "ids": []
+  },
+  "08_街道设施": {
+   "assets": 6,
+   "ids": [
+    "bench",
+    "crate",
+    "fence",
+    "flower_bed",
+    "lamp",
+    "signpost"
+   ]
+  },
+  "09_室内家具": {
+   "assets": 0,
+   "ids": []
+  },
+  "10_自然装饰": {
+   "assets": 0,
+   "ids": []
+  },
+  "11_交互物件": {
+   "assets": 0,
+   "ids": []
+  }
+ },
+ "assets": {
+  "oak": {
+   "id": "oak",
+   "name_cn": "阔叶树",
+   "name_en": "Broadleaf Oak",
+   "category": "01_树木",
+   "kind": "tree",
+   "meta_path": "blender/场景素材/01_树木/01_阔叶树_oak/meta.json",
+   "blend": "blender/场景素材/01_树木/01_阔叶树_oak/oak.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "oak_lod0.glb",
+     "source_glb": "blender/场景素材/01_树木/01_阔叶树_oak/oak_lod0.glb",
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod0.glb",
+     "source_exists": true,
+     "tris": 5460,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "oak_lod1.glb",
+     "source_glb": "blender/场景素材/01_树木/01_阔叶树_oak/oak_lod1.glb",
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod1.glb",
+     "source_exists": true,
+     "tris": 1249,
+     "switch_m": 45
+    },
+    {
+     "level": 2,
+     "file": "oak_lod2.glb",
+     "source_glb": "blender/场景素材/01_树木/01_阔叶树_oak/oak_lod2.glb",
+     "runtime_glb": "res://assets/library/01_树木/oak/oak_lod2.glb",
+     "source_exists": true,
+     "tris": 184,
+     "switch_m": 120
+    }
+   ],
+   "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.56,
+    "height_m": 5.6,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Chop",
+     "role": "chop",
+     "position_m": [
+      0.0,
+      0.0,
+      1.2
+     ],
+     "extras": {
+      "role": "chop",
+      "interact_radius_m": 1.6,
+      "stump_height_m": 0.35,
+      "fall_dir": "<bpy id property array [3]>",
+      "tool": "axe"
+     }
+    },
+    {
+     "name": "ATT_Shake",
+     "role": "shake",
+     "position_m": [
+      0.0,
+      0.0,
+      6.35
+     ],
+     "extras": {
+      "role": "shake",
+      "radius_m": 4.085,
+      "fruit_drop_m": 0.0
+     }
+    },
+    {
+     "name": "ATT_CanopyCenter",
+     "role": "occlusion",
+     "position_m": [
+      0.0,
+      0.0,
+      6.35
+     ],
+     "extras": {
+      "role": "occlusion",
+      "radius_m": 4.085
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    10.4,
+    9.85,
+    9.59
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "tree",
+   "version": "1.1"
+  },
+  "fir": {
+   "id": "fir",
+   "name_cn": "针叶树",
+   "name_en": "Fir Spruce",
+   "category": "01_树木",
+   "kind": "tree",
+   "meta_path": "blender/场景素材/01_树木/02_针叶树_fir/meta.json",
+   "blend": "blender/场景素材/01_树木/02_针叶树_fir/fir.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "fir_lod0.glb",
+     "source_glb": "blender/场景素材/01_树木/02_针叶树_fir/fir_lod0.glb",
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod0.glb",
+     "source_exists": true,
+     "tris": 3834,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "fir_lod1.glb",
+     "source_glb": "blender/场景素材/01_树木/02_针叶树_fir/fir_lod1.glb",
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod1.glb",
+     "source_exists": true,
+     "tris": 1421,
+     "switch_m": 45
+    },
+    {
+     "level": 2,
+     "file": "fir_lod2.glb",
+     "source_glb": "blender/场景素材/01_树木/02_针叶树_fir/fir_lod2.glb",
+     "runtime_glb": "res://assets/library/01_树木/fir/fir_lod2.glb",
+     "source_exists": true,
+     "tris": 771,
+     "switch_m": 120
+    }
+   ],
+   "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.5,
+    "height_m": 11.6,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Chop",
+     "role": "chop",
+     "position_m": [
+      0.0,
+      0.0,
+      1.2
+     ],
+     "extras": {
+      "role": "chop",
+      "interact_radius_m": 1.6,
+      "stump_height_m": 0.35,
+      "fall_dir": "<bpy id property array [3]>",
+      "tool": "axe"
+     }
+    },
+    {
+     "name": "ATT_Shake",
+     "role": "shake",
+     "position_m": [
+      0.0,
+      0.0,
+      5.659
+     ],
+     "extras": {
+      "role": "shake",
+      "radius_m": 2.196,
+      "fruit_drop_m": 0.0
+     }
+    },
+    {
+     "name": "ATT_CanopyCenter",
+     "role": "occlusion",
+     "position_m": [
+      0.0,
+      0.0,
+      5.659
+     ],
+     "extras": {
+      "role": "occlusion",
+      "radius_m": 2.196
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    8.13,
+    8.31,
+    13.18
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "tree",
+   "version": "1.1"
+  },
+  "blossom": {
+   "id": "blossom",
+   "name_cn": "花树",
+   "name_en": "Blossom Tree",
+   "category": "01_树木",
+   "kind": "tree",
+   "meta_path": "blender/场景素材/01_树木/03_花树_blossom/meta.json",
+   "blend": "blender/场景素材/01_树木/03_花树_blossom/blossom.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "blossom_lod0.glb",
+     "source_glb": "blender/场景素材/01_树木/03_花树_blossom/blossom_lod0.glb",
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod0.glb",
+     "source_exists": true,
+     "tris": 3972,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "blossom_lod1.glb",
+     "source_glb": "blender/场景素材/01_树木/03_花树_blossom/blossom_lod1.glb",
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod1.glb",
+     "source_exists": true,
+     "tris": 995,
+     "switch_m": 45
+    },
+    {
+     "level": 2,
+     "file": "blossom_lod2.glb",
+     "source_glb": "blender/场景素材/01_树木/03_花树_blossom/blossom_lod2.glb",
+     "runtime_glb": "res://assets/library/01_树木/blossom/blossom_lod2.glb",
+     "source_exists": true,
+     "tris": 169,
+     "switch_m": 120
+    }
+   ],
+   "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.4,
+    "height_m": 2.5,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Chop",
+     "role": "chop",
+     "position_m": [
+      0.0,
+      0.0,
+      1.2
+     ],
+     "extras": {
+      "role": "chop",
+      "interact_radius_m": 1.6,
+      "stump_height_m": 0.35,
+      "fall_dir": "<bpy id property array [3]>",
+      "tool": "axe"
+     }
+    },
+    {
+     "name": "ATT_Shake",
+     "role": "shake",
+     "position_m": [
+      0.0,
+      0.0,
+      5.15
+     ],
+     "extras": {
+      "role": "shake",
+      "radius_m": 3.657,
+      "fruit_drop_m": 0.0
+     }
+    },
+    {
+     "name": "ATT_CanopyCenter",
+     "role": "occlusion",
+     "position_m": [
+      0.0,
+      0.0,
+      5.15
+     ],
+     "extras": {
+      "role": "occlusion",
+      "radius_m": 3.657
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    9.08,
+    9.2,
+    7.38
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "tree",
+   "version": "1.1"
+  },
+  "fruit": {
+   "id": "fruit",
+   "name_cn": "果树",
+   "name_en": "Fruit Tree",
+   "category": "01_树木",
+   "kind": "tree",
+   "meta_path": "blender/场景素材/01_树木/04_果树_fruit/meta.json",
+   "blend": "blender/场景素材/01_树木/04_果树_fruit/fruit.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "fruit_lod0.glb",
+     "source_glb": "blender/场景素材/01_树木/04_果树_fruit/fruit_lod0.glb",
+     "runtime_glb": "res://assets/library/01_树木/fruit/fruit_lod0.glb",
+     "source_exists": true,
+     "tris": 3491,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "fruit_lod1.glb",
+     "source_glb": "blender/场景素材/01_树木/04_果树_fruit/fruit_lod1.glb",
+     "runtime_glb": "res://assets/library/01_树木/fruit/fruit_lod1.glb",
+     "source_exists": true,
+     "tris": 1027,
+     "switch_m": 45
+    },
+    {
+     "level": 2,
+     "file": "fruit_lod2.glb",
+     "source_glb": "blender/场景素材/01_树木/04_果树_fruit/fruit_lod2.glb",
+     "runtime_glb": "res://assets/library/01_树木/fruit/fruit_lod2.glb",
+     "source_exists": true,
+     "tris": 169,
+     "switch_m": 120
+    }
+   ],
+   "collision": {
+    "node": "COL_Trunk",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.32,
+    "height_m": 2.1,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Chop",
+     "role": "chop",
+     "position_m": [
+      0.0,
+      0.0,
+      1.2
+     ],
+     "extras": {
+      "role": "chop",
+      "interact_radius_m": 1.6,
+      "stump_height_m": 0.35,
+      "fall_dir": "<bpy id property array [3]>",
+      "tool": "axe"
+     }
+    },
+    {
+     "name": "ATT_Shake",
+     "role": "shake",
+     "position_m": [
+      0.0,
+      0.0,
+      3.95
+     ],
+     "extras": {
+      "role": "shake",
+      "radius_m": 2.612,
+      "fruit_drop_m": 0.0
+     }
+    },
+    {
+     "name": "ATT_CanopyCenter",
+     "role": "occlusion",
+     "position_m": [
+      0.0,
+      0.0,
+      3.95
+     ],
+     "extras": {
+      "role": "occlusion",
+      "radius_m": 2.612
+     }
+    },
+    {
+     "name": "ATT_Fruit_01",
+     "role": "fruit_slot",
+     "position_m": [
+      2.25,
+      0.169,
+      3.441
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 1,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_02",
+     "role": "fruit_slot",
+     "position_m": [
+      -2.057,
+      1.126,
+      3.517
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 2,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_03",
+     "role": "fruit_slot",
+     "position_m": [
+      0.301,
+      -2.324,
+      3.603
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 3,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_04",
+     "role": "fruit_slot",
+     "position_m": [
+      1.373,
+      1.91,
+      3.704
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 4,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_05",
+     "role": "fruit_slot",
+     "position_m": [
+      -2.304,
+      -0.38,
+      3.839
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 5,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_06",
+     "role": "fruit_slot",
+     "position_m": [
+      1.886,
+      -1.273,
+      3.898
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 6,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_07",
+     "role": "fruit_slot",
+     "position_m": [
+      -1.064,
+      2.023,
+      4.067
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 7,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_08",
+     "role": "fruit_slot",
+     "position_m": [
+      -1.51,
+      -1.949,
+      4.158
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 8,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_09",
+     "role": "fruit_slot",
+     "position_m": [
+      2.31,
+      0.325,
+      4.257
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 9,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_10",
+     "role": "fruit_slot",
+     "position_m": [
+      -2.191,
+      0.527,
+      4.328
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 10,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_11",
+     "role": "fruit_slot",
+     "position_m": [
+      1.058,
+      -2.028,
+      4.478
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 11,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_12",
+     "role": "fruit_slot",
+     "position_m": [
+      0.429,
+      1.959,
+      4.488
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 12,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_13",
+     "role": "fruit_slot",
+     "position_m": [
+      -1.619,
+      -1.388,
+      4.729
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 13,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    },
+    {
+     "name": "ATT_Fruit_14",
+     "role": "fruit_slot",
+     "position_m": [
+      1.797,
+      -0.49,
+      4.735
+     ],
+     "extras": {
+      "role": "fruit_slot",
+      "index": 14,
+      "fruit_radius_m": 0.085,
+      "grow_season": "summer",
+      "ripe_season": "autumn"
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    5.85,
+    6.44,
+    5.97
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "tree",
+   "version": "1.1"
+  },
+  "shrub": {
+   "id": "shrub",
+   "name_cn": "灌木",
+   "name_en": "Shrub",
+   "category": "02_花草灌木",
+   "kind": "plant",
+   "meta_path": "blender/场景素材/02_花草灌木/01_灌木_shrub/meta.json",
+   "blend": "blender/场景素材/02_花草灌木/01_灌木_shrub/shrub.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "shrub_lod0.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/01_灌木_shrub/shrub_lod0.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod0.glb",
+     "source_exists": true,
+     "tris": 364,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "shrub_lod1.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/01_灌木_shrub/shrub_lod1.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod1.glb",
+     "source_exists": true,
+     "tris": 78,
+     "switch_m": 28
+    },
+    {
+     "level": 2,
+     "file": "shrub_lod2.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/01_灌木_shrub/shrub_lod2.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/shrub/shrub_lod2.glb",
+     "source_exists": true,
+     "tris": 28,
+     "switch_m": 75
+    }
+   ],
+   "collision": {
+    "node": "COL_Shrub",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.58,
+    "height_m": 1.0,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Shake",
+     "role": "shake",
+     "position_m": [
+      0.0,
+      0.0,
+      0.55
+     ],
+     "extras": {
+      "role": "shake",
+      "radius_m": 0.8
+     }
+    },
+    {
+     "name": "ATT_Hide",
+     "role": "hide",
+     "position_m": [
+      0.0,
+      0.0,
+      0.5
+     ],
+     "extras": {
+      "role": "hide",
+      "radius_m": 0.7
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    1.89,
+    1.9,
+    1.45
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "small",
+   "version": "1.0"
+  },
+  "grass_clump": {
+   "id": "grass_clump",
+   "name_cn": "草丛",
+   "name_en": "Grass Clump",
+   "category": "02_花草灌木",
+   "kind": "plant",
+   "meta_path": "blender/场景素材/02_花草灌木/02_草丛_grass_clump/meta.json",
+   "blend": "blender/场景素材/02_花草灌木/02_草丛_grass_clump/grass_clump.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "grass_clump_lod0.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/02_草丛_grass_clump/grass_clump_lod0.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod0.glb",
+     "source_exists": true,
+     "tris": 28,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "grass_clump_lod1.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/02_草丛_grass_clump/grass_clump_lod1.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod1.glb",
+     "source_exists": true,
+     "tris": 8,
+     "switch_m": 28
+    },
+    {
+     "level": 2,
+     "file": "grass_clump_lod2.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/02_草丛_grass_clump/grass_clump_lod2.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/grass_clump/grass_clump_lod2.glb",
+     "source_exists": true,
+     "tris": 4,
+     "switch_m": 75
+    }
+   ],
+   "collision": {
+    "node": null,
+    "shape": null,
+    "size_m": null,
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0,
+     0,
+     0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Rustle",
+     "role": "rustle",
+     "position_m": [
+      0.0,
+      0.0,
+      0.25
+     ],
+     "extras": {
+      "role": "rustle",
+      "radius_m": 0.45
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    0.6,
+    0.67,
+    0.69
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "small",
+   "version": "1.0"
+  },
+  "flower_patch": {
+   "id": "flower_patch",
+   "name_cn": "花丛",
+   "name_en": "Flower Patch",
+   "category": "02_花草灌木",
+   "kind": "plant",
+   "meta_path": "blender/场景素材/02_花草灌木/03_花丛_flower_patch/meta.json",
+   "blend": "blender/场景素材/02_花草灌木/03_花丛_flower_patch/flower_patch.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "flower_patch_lod0.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/03_花丛_flower_patch/flower_patch_lod0.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod0.glb",
+     "source_exists": true,
+     "tris": 36,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "flower_patch_lod1.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/03_花丛_flower_patch/flower_patch_lod1.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod1.glb",
+     "source_exists": true,
+     "tris": 10,
+     "switch_m": 28
+    },
+    {
+     "level": 2,
+     "file": "flower_patch_lod2.glb",
+     "source_glb": "blender/场景素材/02_花草灌木/03_花丛_flower_patch/flower_patch_lod2.glb",
+     "runtime_glb": "res://assets/library/02_花草灌木/flower_patch/flower_patch_lod2.glb",
+     "source_exists": true,
+     "tris": 4,
+     "switch_m": 75
+    }
+   ],
+   "collision": {
+    "node": null,
+    "shape": null,
+    "size_m": null,
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0,
+     0,
+     0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Pick",
+     "role": "pick",
+     "position_m": [
+      0.0,
+      0.0,
+      0.28
+     ],
+     "extras": {
+      "role": "pick",
+      "interact_radius_m": 1.2,
+      "respawn_s": 600
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    0.71,
+    0.64,
+    0.66
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "small",
+   "version": "1.0"
+  },
+  "rock_small": {
+   "id": "rock_small",
+   "name_cn": "小岩石",
+   "name_en": "Small Rock",
+   "category": "03_岩石山体",
+   "kind": "rock",
+   "meta_path": "blender/场景素材/03_岩石山体/01_岩石_rock_small/meta.json",
+   "blend": "blender/场景素材/03_岩石山体/01_岩石_rock_small/rock_small.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "rock_small_lod0.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/01_岩石_rock_small/rock_small_lod0.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod0.glb",
+     "source_exists": true,
+     "tris": 320,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "rock_small_lod1.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/01_岩石_rock_small/rock_small_lod1.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod1.glb",
+     "source_exists": true,
+     "tris": 80,
+     "switch_m": 40
+    },
+    {
+     "level": 2,
+     "file": "rock_small_lod2.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/01_岩石_rock_small/rock_small_lod2.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_small/rock_small_lod2.glb",
+     "source_exists": true,
+     "tris": 20,
+     "switch_m": 110
+    }
+   ],
+   "collision": {
+    "node": "COL_Rock",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.42,
+    "height_m": 0.55,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Mine",
+     "role": "mine",
+     "position_m": [
+      0.0,
+      0.0,
+      0.25
+     ],
+     "extras": {
+      "role": "mine",
+      "interact_radius_m": 1.4,
+      "tool": "pickaxe",
+      "drops": "stone"
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    0.97,
+    0.85,
+    0.59
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "rock",
+   "version": "1.0"
+  },
+  "rock_flat": {
+   "id": "rock_flat",
+   "name_cn": "扁平岩石",
+   "name_en": "Flat Rock",
+   "category": "03_岩石山体",
+   "kind": "rock",
+   "meta_path": "blender/场景素材/03_岩石山体/02_岩石_rock_flat/meta.json",
+   "blend": "blender/场景素材/03_岩石山体/02_岩石_rock_flat/rock_flat.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "rock_flat_lod0.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/02_岩石_rock_flat/rock_flat_lod0.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod0.glb",
+     "source_exists": true,
+     "tris": 320,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "rock_flat_lod1.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/02_岩石_rock_flat/rock_flat_lod1.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod1.glb",
+     "source_exists": true,
+     "tris": 80,
+     "switch_m": 40
+    },
+    {
+     "level": 2,
+     "file": "rock_flat_lod2.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/02_岩石_rock_flat/rock_flat_lod2.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/rock_flat/rock_flat_lod2.glb",
+     "source_exists": true,
+     "tris": 20,
+     "switch_m": 110
+    }
+   ],
+   "collision": {
+    "node": "COL_Rock",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 0.72,
+    "height_m": 0.46,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Mine",
+     "role": "mine",
+     "position_m": [
+      0.0,
+      0.0,
+      0.22
+     ],
+     "extras": {
+      "role": "mine",
+      "interact_radius_m": 1.5,
+      "tool": "pickaxe",
+      "drops": "stone"
+     }
+    },
+    {
+     "name": "ATT_Sit",
+     "role": "sit",
+     "position_m": [
+      0.0,
+      0.0,
+      0.46
+     ],
+     "extras": {
+      "role": "sit",
+      "seat_height_m": 0.46,
+      "interact_radius_m": 1.4
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    1.79,
+    1.36,
+    0.42
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "rock",
+   "version": "1.0"
+  },
+  "boulder_large": {
+   "id": "boulder_large",
+   "name_cn": "巨石",
+   "name_en": "Large Boulder",
+   "category": "03_岩石山体",
+   "kind": "rock",
+   "meta_path": "blender/场景素材/03_岩石山体/03_巨石_boulder_large/meta.json",
+   "blend": "blender/场景素材/03_岩石山体/03_巨石_boulder_large/boulder_large.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "boulder_large_lod0.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/03_巨石_boulder_large/boulder_large_lod0.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/boulder_large/boulder_large_lod0.glb",
+     "source_exists": true,
+     "tris": 320,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "boulder_large_lod1.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/03_巨石_boulder_large/boulder_large_lod1.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/boulder_large/boulder_large_lod1.glb",
+     "source_exists": true,
+     "tris": 80,
+     "switch_m": 40
+    },
+    {
+     "level": 2,
+     "file": "boulder_large_lod2.glb",
+     "source_glb": "blender/场景素材/03_岩石山体/03_巨石_boulder_large/boulder_large_lod2.glb",
+     "runtime_glb": "res://assets/library/03_岩石山体/boulder_large/boulder_large_lod2.glb",
+     "source_exists": true,
+     "tris": 20,
+     "switch_m": 110
+    }
+   ],
+   "collision": {
+    "node": "COL_Rock",
+    "shape": "cylinder",
+    "size_m": null,
+    "radius_m": 1.22,
+    "height_m": 1.9,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Mine",
+     "role": "mine",
+     "position_m": [
+      0.0,
+      0.0,
+      0.9
+     ],
+     "extras": {
+      "role": "mine",
+      "interact_radius_m": 2.4,
+      "tool": "pickaxe",
+      "drops": "stone"
+     }
+    },
+    {
+     "name": "ATT_Hide",
+     "role": "hide",
+     "position_m": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "extras": {
+      "role": "hide",
+      "radius_m": 1.2
+     }
+    }
+   ],
+   "footprint_m": null,
+   "dimensions_m": [
+    2.99,
+    2.66,
+    2.03
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "wip_pending_v1_restyle",
+   "map_layer": "objects/vegetation",
+   "scatter_kind": "rock",
+   "version": "1.0"
+  },
+  "house_small": {
+   "id": "house_small",
+   "name_cn": "一层小屋",
+   "name_en": "One-storey Cottage",
+   "category": "04_住宅建筑",
+   "kind": "house",
+   "meta_path": "blender/场景素材/04_住宅建筑/01_一层小屋_house_small/meta.json",
+   "blend": "blender/场景素材/04_住宅建筑/01_一层小屋_house_small/house_small.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "house_small_lod0.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/01_一层小屋_house_small/house_small_lod0.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_small/house_small_lod0.glb",
+     "source_exists": true,
+     "tris": 2308,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "house_small_lod1.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/01_一层小屋_house_small/house_small_lod1.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_small/house_small_lod1.glb",
+     "source_exists": true,
+     "tris": 1608,
+     "switch_m": 55
+    },
+    {
+     "level": 2,
+     "file": "house_small_lod2.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/01_一层小屋_house_small/house_small_lod2.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_small/house_small_lod2.glb",
+     "source_exists": true,
+     "tris": 180,
+     "switch_m": 140
+    }
+   ],
+   "collision": {
+    "node": "COL_House",
+    "shape": "box",
+    "size_m": [
+     4.24,
+     4.24,
+     3.45
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     1.73
+    ],
+    "note": "外墙轮廓盒到檐口高度；屋顶与阳台不参与行走碰撞，台阶/地基可另行按 meta 里的基础高度做地面衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.99,
+      -3.15,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.0,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      0.45,
+      -2.0,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      1.39,
+      -2.1,
+      1.5
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.99,
+      -2.55,
+      1.55
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 1.6
+     }
+    },
+    {
+     "name": "ATT_Chimney_Smoke",
+     "role": "smoke_emitter",
+     "position_m": [
+      -1.0,
+      0.5,
+      6.3
+     ],
+     "extras": {
+      "role": "smoke_emitter"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -1.0,
+      -2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      1.0,
+      2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement"
+     }
+    }
+   ],
+   "footprint_m": [
+    4.0,
+    4.0
+   ],
+   "dimensions_m": [
+    4.8,
+    5.45,
+    6.21
+   ],
+   "doors": {
+    "type": "single_hinged",
+    "opening_m": null,
+    "leaves": [
+     {
+      "node": "SM_Door",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": null
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "1.1",
+   "modules_used": {
+    "foundation_4x4": 1,
+    "wall_window_2m": 4,
+    "wall_door_2m": 1,
+    "wall_plain_2m": 3,
+    "corner_post": 4,
+    "roof_gable_4x4": 1,
+    "chimney": 1,
+    "step_2m": 1,
+    "flower_box": 1,
+    "door_front": 1,
+    "window_2m": 4
+   }
+  },
+  "house_two_story": {
+   "id": "house_two_story",
+   "name_cn": "二层住宅",
+   "name_en": "Two-storey Town House",
+   "category": "04_住宅建筑",
+   "kind": "house",
+   "meta_path": "blender/场景素材/04_住宅建筑/02_二层住宅_house_two_story/meta.json",
+   "blend": "blender/场景素材/04_住宅建筑/02_二层住宅_house_two_story/house_two_story.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "house_two_story_lod0.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/02_二层住宅_house_two_story/house_two_story_lod0.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_two_story/house_two_story_lod0.glb",
+     "source_exists": true,
+     "tris": 4636,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "house_two_story_lod1.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/02_二层住宅_house_two_story/house_two_story_lod1.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_two_story/house_two_story_lod1.glb",
+     "source_exists": true,
+     "tris": 3152,
+     "switch_m": 55
+    },
+    {
+     "level": 2,
+     "file": "house_two_story_lod2.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/02_二层住宅_house_two_story/house_two_story_lod2.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_two_story/house_two_story_lod2.glb",
+     "source_exists": true,
+     "tris": 276,
+     "switch_m": 140
+    }
+   ],
+   "collision": {
+    "node": "COL_House",
+    "shape": "box",
+    "size_m": [
+     4.24,
+     4.24,
+     6.45
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     3.23
+    ],
+    "note": "外墙轮廓盒到檐口高度；屋顶与阳台不参与行走碰撞，台阶/地基可另行按 meta 里的基础高度做地面衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.99,
+      -3.15,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.0,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      0.45,
+      -2.0,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      1.39,
+      -2.1,
+      1.5
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.99,
+      -2.55,
+      1.55
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 1.6
+     }
+    },
+    {
+     "name": "ATT_Chimney_Smoke",
+     "role": "smoke_emitter",
+     "position_m": [
+      -1.0,
+      0.5,
+      9.3
+     ],
+     "extras": {
+      "role": "smoke_emitter"
+     }
+    },
+    {
+     "name": "ATT_Balcony_Stand",
+     "role": "balcony_stand",
+     "position_m": [
+      1.0,
+      -2.57,
+      3.45
+     ],
+     "extras": {
+      "role": "balcony_stand",
+      "width_m": 2.0,
+      "depth_m": 0.95
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -1.0,
+      -2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      1.0,
+      2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      -1.0,
+      -2.35,
+      5.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      1.0,
+      2.35,
+      5.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -1.0,
+      5.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      1.0,
+      5.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement"
+     }
+    }
+   ],
+   "footprint_m": [
+    4.0,
+    4.0
+   ],
+   "dimensions_m": [
+    4.8,
+    5.63,
+    9.21
+   ],
+   "doors": {
+    "type": "single_hinged",
+    "opening_m": null,
+    "leaves": [
+     {
+      "node": "SM_Door",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": null
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "1.1",
+   "modules_used": {
+    "foundation_4x4": 1,
+    "wall_window_2m": 8,
+    "wall_door_2m": 2,
+    "wall_plain_2m": 6,
+    "corner_post": 8,
+    "roof_gable_4x4": 1,
+    "chimney": 1,
+    "balcony_2m": 1,
+    "step_2m": 1,
+    "flower_box": 2,
+    "door_front": 2,
+    "window_2m": 8
+   }
+  },
+  "house_cottage": {
+   "id": "house_cottage",
+   "name_cn": "门廊住宅",
+   "name_en": "Veranda Cottage",
+   "category": "04_住宅建筑",
+   "kind": "house",
+   "meta_path": "blender/场景素材/04_住宅建筑/03_门廊住宅_house_cottage/meta.json",
+   "blend": "blender/场景素材/04_住宅建筑/03_门廊住宅_house_cottage/house_cottage.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "house_cottage_lod0.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/03_门廊住宅_house_cottage/house_cottage_lod0.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_cottage/house_cottage_lod0.glb",
+     "source_exists": true,
+     "tris": 3300,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "house_cottage_lod1.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/03_门廊住宅_house_cottage/house_cottage_lod1.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_cottage/house_cottage_lod1.glb",
+     "source_exists": true,
+     "tris": 1944,
+     "switch_m": 55
+    },
+    {
+     "level": 2,
+     "file": "house_cottage_lod2.glb",
+     "source_glb": "blender/场景素材/04_住宅建筑/03_门廊住宅_house_cottage/house_cottage_lod2.glb",
+     "runtime_glb": "res://assets/library/04_住宅建筑/house_cottage/house_cottage_lod2.glb",
+     "source_exists": true,
+     "tris": 204,
+     "switch_m": 140
+    }
+   ],
+   "collision": {
+    "node": "COL_House",
+    "shape": "box",
+    "size_m": [
+     6.24,
+     4.24,
+     3.45
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     1.73
+    ],
+    "note": "外墙轮廓盒到檐口高度；屋顶与阳台不参与行走碰撞，台阶/地基可另行按 meta 里的基础高度做地面衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      -0.01,
+      -3.15,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.0,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.55,
+      -2.0,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.39,
+      -2.1,
+      1.5
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      -0.01,
+      -2.55,
+      1.55
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 1.6
+     }
+    },
+    {
+     "name": "ATT_Chimney_Smoke",
+     "role": "smoke_emitter",
+     "position_m": [
+      -1.8,
+      0.6,
+      6.3
+     ],
+     "extras": {
+      "role": "smoke_emitter"
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      3.55,
+      -3.2,
+      1.5
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -2.0,
+      -2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      2.0,
+      -2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.0,
+      2.35,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      -3.35,
+      1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement"
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.35,
+      1.0,
+      2.05
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement"
+     }
+    }
+   ],
+   "footprint_m": [
+    6.0,
+    4.0
+   ],
+   "dimensions_m": [
+    7.42,
+    5.45,
+    6.21
+   ],
+   "doors": {
+    "type": "single_hinged",
+    "opening_m": null,
+    "leaves": [
+     {
+      "node": "SM_Door",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": null
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "1.1",
+   "modules_used": {
+    "foundation_6x4": 1,
+    "wall_window_2m": 5,
+    "wall_door_2m": 1,
+    "wall_plain_2m": 4,
+    "corner_post": 4,
+    "roof_gable_6x4": 1,
+    "chimney": 1,
+    "step_2m": 1,
+    "flower_box": 2,
+    "sign_board": 1,
+    "door_front": 1,
+    "window_2m": 5
+   }
+  },
+  "pokemon_center": {
+   "id": "pokemon_center",
+   "name_cn": "宝可梦中心",
+   "name_en": "Pokémon Center",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/01_宝可梦中心_pokemon_center/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/01_宝可梦中心_pokemon_center/pokemon_center.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "pokemon_center_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/01_宝可梦中心_pokemon_center/pokemon_center_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pokemon_center/pokemon_center_lod0.glb",
+     "source_exists": true,
+     "tris": 3685,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "pokemon_center_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/01_宝可梦中心_pokemon_center/pokemon_center_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pokemon_center/pokemon_center_lod1.glb",
+     "source_exists": true,
+     "tris": 2701,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "pokemon_center_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/01_宝可梦中心_pokemon_center/pokemon_center_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pokemon_center/pokemon_center_lod2.glb",
+     "source_exists": true,
+     "tris": 380,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_PokemonCenter",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.24,
+     4.35
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.175
+    ],
+    "note": "外墙轮廓盒到檐口；大屋顶 / 台阶 / 花坛 / 前广场不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.25,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.6,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Slide_L",
+     "role": "door_slide",
+     "position_m": [
+      -0.605,
+      -3.5,
+      0.45
+     ],
+     "extras": {
+      "role": "door_slide",
+      "slide_axis": "X",
+      "slide_direction": -1.0,
+      "slide_distance_m": 1.1,
+      "auto": true
+     }
+    },
+    {
+     "name": "ATT_Door_Slide_R",
+     "role": "door_slide",
+     "position_m": [
+      0.605,
+      -3.5,
+      0.45
+     ],
+     "extras": {
+      "role": "door_slide",
+      "slide_axis": "X",
+      "slide_direction": 1.0,
+      "slide_distance_m": 1.1,
+      "auto": true
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.3,
+      1.65
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      0.0,
+      -4.4,
+      2.9
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 5.0,
+      "sign_kind": "pc_emblem"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -1.95,
+      -3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.5,
+      -3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      1.95,
+      -3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      3.5,
+      -3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.2,
+      3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      -3.2,
+      3.97,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.6,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.6,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.6,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.6,
+      2.825
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.0
+   ],
+   "dimensions_m": [
+    15.2,
+    11.86,
+    7.67
+   ],
+   "doors": {
+    "type": "sliding_glass",
+    "opening_m": [
+     2.6,
+     2.66
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "slide",
+      "anchor": "ATT_Door_Slide_L",
+      "origin_m": [
+       -0.605,
+       -3.5,
+       0.45
+      ],
+      "slide_axis": "X",
+      "slide_direction": -1.0,
+      "slide_distance_m": 1.1,
+      "size_m": [
+       1.19,
+       2.48
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "slide",
+      "anchor": "ATT_Door_Slide_R",
+      "origin_m": [
+       0.605,
+       -3.5,
+       0.45
+      ],
+      "slide_axis": "X",
+      "slide_direction": 1.0,
+      "slide_distance_m": 1.1,
+      "size_m": [
+       1.19,
+       2.48
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 7.55
+   }
+  },
+  "poke_mart": {
+   "id": "poke_mart",
+   "name_cn": "友好商店",
+   "name_en": "Poké Mart",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/02_友好商店_poke_mart/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/02_友好商店_poke_mart/poke_mart.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "poke_mart_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/02_友好商店_poke_mart/poke_mart_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/poke_mart/poke_mart_lod0.glb",
+     "source_exists": true,
+     "tris": 2993,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "poke_mart_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/02_友好商店_poke_mart/poke_mart_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/poke_mart/poke_mart_lod1.glb",
+     "source_exists": true,
+     "tris": 2225,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "poke_mart_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/02_友好商店_poke_mart/poke_mart_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/poke_mart/poke_mart_lod2.glb",
+     "source_exists": true,
+     "tris": 436,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_PokeMart",
+    "shape": "box",
+    "size_m": [
+     8.64,
+     5.64,
+     3.95
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     1.975
+    ],
+    "note": "外墙轮廓盒到檐口；屋顶 / 台阶 / 前广场不参与行走碰撞"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -4.35,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.2,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Slide_L",
+     "role": "door_slide",
+     "position_m": [
+      -0.505,
+      -2.7,
+      0.45
+     ],
+     "extras": {
+      "role": "door_slide",
+      "slide_axis": "X",
+      "slide_direction": -1.0,
+      "slide_distance_m": 0.95,
+      "auto": true
+     }
+    },
+    {
+     "name": "ATT_Door_Slide_R",
+     "role": "door_slide",
+     "position_m": [
+      0.505,
+      -2.7,
+      0.45
+     ],
+     "extras": {
+      "role": "door_slide",
+      "slide_axis": "X",
+      "slide_direction": 1.0,
+      "slide_distance_m": 0.95,
+      "auto": true
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -3.5,
+      1.65
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      0.0,
+      -3.55,
+      2.6
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 4.5,
+      "sign_kind": "mart_emblem"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -2.55,
+      -3.17,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      2.55,
+      -3.17,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      1.5,
+      3.17,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      -1.5,
+      3.17,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      4.67,
+      -1.2,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      4.67,
+      1.2,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      -4.67,
+      1.2,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      -4.67,
+      -1.2,
+      2.85
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    8.4,
+    5.4
+   ],
+   "dimensions_m": [
+    11.0,
+    9.41,
+    6.57
+   ],
+   "doors": {
+    "type": "sliding_glass",
+    "opening_m": [
+     2.2,
+     2.5
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "slide",
+      "anchor": "ATT_Door_Slide_L",
+      "origin_m": [
+       -0.505,
+       -2.7,
+       0.45
+      ],
+      "slide_axis": "X",
+      "slide_direction": -1.0,
+      "slide_distance_m": 0.95,
+      "size_m": [
+       0.99,
+       2.32
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "slide",
+      "anchor": "ATT_Door_Slide_R",
+      "origin_m": [
+       0.505,
+       -2.7,
+       0.45
+      ],
+      "slide_axis": "X",
+      "slide_direction": 1.0,
+      "slide_distance_m": 0.95,
+      "size_m": [
+       0.99,
+       2.32
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.45
+   }
+  },
+  "oak_lab": {
+   "id": "oak_lab",
+   "name_cn": "大木研究所",
+   "name_en": "Oak's Lab (Pallet Town)",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/03_大木研究所_oak_lab/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/03_大木研究所_oak_lab/oak_lab.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "oak_lab_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/03_大木研究所_oak_lab/oak_lab_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/oak_lab/oak_lab_lod0.glb",
+     "source_exists": true,
+     "tris": 3356,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "oak_lab_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/03_大木研究所_oak_lab/oak_lab_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/oak_lab/oak_lab_lod1.glb",
+     "source_exists": true,
+     "tris": 2864,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "oak_lab_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/03_大木研究所_oak_lab/oak_lab_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/oak_lab/oak_lab_lod2.glb",
+     "source_exists": true,
+     "tris": 404,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_OakLab",
+    "shape": "box",
+    "size_m": [
+     13.24,
+     7.24,
+     5.45
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.725
+    ],
+    "note": "外墙轮廓盒到檐口（平屋顶）；屋顶天窗 / 设备箱 / 台阶 / 前广场不参与行走碰撞"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -4.95,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.4,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.6,
+      -3.5,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.42,
+      -3.64,
+      1.65
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.2,
+      1.7
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.2
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -3.5,
+      -3.97,
+      2.65
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      3.5,
+      -3.97,
+      2.65
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      3.6,
+      3.97,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      3.97,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      -3.6,
+      3.97,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      6.97,
+      -1.5,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      6.97,
+      1.5,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      -6.97,
+      1.5,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -6.97,
+      -1.5,
+      2.75
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    13.0,
+    7.0
+   ],
+   "dimensions_m": [
+    16.0,
+    11.02,
+    7.3
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     1.4,
+     2.5
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.6,
+       -3.5,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       1.14,
+       2.38
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "roof": {
+    "type": "flat",
+    "ridge_height_m": 6.27
+   }
+  },
+  "pewter": {
+   "id": "pewter",
+   "name_cn": "尼比道馆",
+   "name_en": "Pewter Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/04_尼比道馆_pewter_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/04_尼比道馆_pewter_gym/pewter.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "pewter_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/04_尼比道馆_pewter_gym/pewter_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pewter/pewter_lod0.glb",
+     "source_exists": true,
+     "tris": 6658,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "pewter_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/04_尼比道馆_pewter_gym/pewter_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pewter/pewter_lod1.glb",
+     "source_exists": true,
+     "tris": 5230,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "pewter_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/04_尼比道馆_pewter_gym/pewter_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/pewter/pewter_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 灰色徽章",
+      "badge": "boulder"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.68
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "尼比市",
+    "leader": "小刚",
+    "type_cn": "岩石",
+    "badge_key": "boulder",
+    "badge_cn": "灰色徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "cerulean": {
+   "id": "cerulean",
+   "name_cn": "华蓝道馆",
+   "name_en": "Cerulean Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/05_华蓝道馆_cerulean_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/05_华蓝道馆_cerulean_gym/cerulean.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "cerulean_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/05_华蓝道馆_cerulean_gym/cerulean_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cerulean/cerulean_lod0.glb",
+     "source_exists": true,
+     "tris": 7191,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "cerulean_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/05_华蓝道馆_cerulean_gym/cerulean_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cerulean/cerulean_lod1.glb",
+     "source_exists": true,
+     "tris": 5491,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "cerulean_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/05_华蓝道馆_cerulean_gym/cerulean_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cerulean/cerulean_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 蓝色徽章",
+      "badge": "cascade"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.42
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "华蓝市",
+    "leader": "小霞",
+    "type_cn": "水",
+    "badge_key": "cascade",
+    "badge_cn": "蓝色徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "vermilion": {
+   "id": "vermilion",
+   "name_cn": "枯叶道馆",
+   "name_en": "Vermilion Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/06_枯叶道馆_vermilion_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/06_枯叶道馆_vermilion_gym/vermilion.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "vermilion_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/06_枯叶道馆_vermilion_gym/vermilion_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/vermilion/vermilion_lod0.glb",
+     "source_exists": true,
+     "tris": 6842,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "vermilion_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/06_枯叶道馆_vermilion_gym/vermilion_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/vermilion/vermilion_lod1.glb",
+     "source_exists": true,
+     "tris": 5342,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "vermilion_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/06_枯叶道馆_vermilion_gym/vermilion_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/vermilion/vermilion_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 橙色徽章",
+      "badge": "thunder"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    8.14
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "枯叶市",
+    "leader": "马志士",
+    "type_cn": "电",
+    "badge_key": "thunder",
+    "badge_cn": "橙色徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "celadon": {
+   "id": "celadon",
+   "name_cn": "玉虹道馆",
+   "name_en": "Celadon Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/07_玉虹道馆_celadon_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/07_玉虹道馆_celadon_gym/celadon.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "celadon_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/07_玉虹道馆_celadon_gym/celadon_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/celadon/celadon_lod0.glb",
+     "source_exists": true,
+     "tris": 8994,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "celadon_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/07_玉虹道馆_celadon_gym/celadon_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/celadon/celadon_lod1.glb",
+     "source_exists": true,
+     "tris": 5506,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "celadon_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/07_玉虹道馆_celadon_gym/celadon_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/celadon/celadon_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 彩虹徽章",
+      "badge": "rainbow"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.42
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "玉虹市",
+    "leader": "莉佳",
+    "type_cn": "草",
+    "badge_key": "rainbow",
+    "badge_cn": "彩虹徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "fuchsia": {
+   "id": "fuchsia",
+   "name_cn": "浅红道馆",
+   "name_en": "Fuchsia Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/08_浅红道馆_fuchsia_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/08_浅红道馆_fuchsia_gym/fuchsia.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "fuchsia_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/08_浅红道馆_fuchsia_gym/fuchsia_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/fuchsia/fuchsia_lod0.glb",
+     "source_exists": true,
+     "tris": 6999,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "fuchsia_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/08_浅红道馆_fuchsia_gym/fuchsia_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/fuchsia/fuchsia_lod1.glb",
+     "source_exists": true,
+     "tris": 5563,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "fuchsia_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/08_浅红道馆_fuchsia_gym/fuchsia_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/fuchsia/fuchsia_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 粉红徽章",
+      "badge": "soul"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.42
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "浅红市",
+    "leader": "阿桔",
+    "type_cn": "毒 / 忍者",
+    "badge_key": "soul",
+    "badge_cn": "粉红徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "saffron": {
+   "id": "saffron",
+   "name_cn": "金黄道馆",
+   "name_en": "Saffron Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/09_金黄道馆_saffron_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/09_金黄道馆_saffron_gym/saffron.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "saffron_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/09_金黄道馆_saffron_gym/saffron_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/saffron/saffron_lod0.glb",
+     "source_exists": true,
+     "tris": 6850,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "saffron_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/09_金黄道馆_saffron_gym/saffron_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/saffron/saffron_lod1.glb",
+     "source_exists": true,
+     "tris": 5422,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "saffron_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/09_金黄道馆_saffron_gym/saffron_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/saffron/saffron_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 金色徽章",
+      "badge": "marsh"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    7.04
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "金黄市",
+    "leader": "娜姿",
+    "type_cn": "超能",
+    "badge_key": "marsh",
+    "badge_cn": "金色徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "cinnabar": {
+   "id": "cinnabar",
+   "name_cn": "红莲道馆",
+   "name_en": "Cinnabar Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/10_红莲道馆_cinnabar_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/10_红莲道馆_cinnabar_gym/cinnabar.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "cinnabar_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/10_红莲道馆_cinnabar_gym/cinnabar_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cinnabar/cinnabar_lod0.glb",
+     "source_exists": true,
+     "tris": 6872,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "cinnabar_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/10_红莲道馆_cinnabar_gym/cinnabar_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cinnabar/cinnabar_lod1.glb",
+     "source_exists": true,
+     "tris": 5444,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "cinnabar_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/10_红莲道馆_cinnabar_gym/cinnabar_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/cinnabar/cinnabar_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 深红徽章",
+      "badge": "volcano"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.42
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "红莲岛",
+    "leader": "夏伯",
+    "type_cn": "火",
+    "badge_key": "volcano",
+    "badge_cn": "深红徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "viridian": {
+   "id": "viridian",
+   "name_cn": "常磐道馆",
+   "name_en": "Viridian Gym",
+   "category": "05_公共建筑",
+   "kind": "public_building",
+   "meta_path": "blender/场景素材/05_公共建筑/11_常磐道馆_viridian_gym/meta.json",
+   "blend": "blender/场景素材/05_公共建筑/11_常磐道馆_viridian_gym/viridian.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "viridian_lod0.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/11_常磐道馆_viridian_gym/viridian_lod0.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/viridian/viridian_lod0.glb",
+     "source_exists": true,
+     "tris": 6806,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "viridian_lod1.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/11_常磐道馆_viridian_gym/viridian_lod1.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/viridian/viridian_lod1.glb",
+     "source_exists": true,
+     "tris": 5258,
+     "switch_m": 70
+    },
+    {
+     "level": 2,
+     "file": "viridian_lod2.glb",
+     "source_glb": "blender/场景素材/05_公共建筑/11_常磐道馆_viridian_gym/viridian_lod2.glb",
+     "runtime_glb": "res://assets/library/05_公共建筑/viridian/viridian_lod2.glb",
+     "source_exists": true,
+     "tris": 336,
+     "switch_m": 160
+    }
+   ],
+   "collision": {
+    "node": "COL_Gym",
+    "shape": "box",
+    "size_m": [
+     12.24,
+     7.74,
+     5.05
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     2.525
+    ],
+    "note": "基座外墙轮廓盒到檐口；门廊（凸出入口）/ 屋顶 / 立牌 / 主题装饰 / 台阶不参与行走碰撞，入口由 ATT_Entry 衔接"
+   },
+   "attachments": [
+    {
+     "name": "ATT_Entry",
+     "role": "entry",
+     "position_m": [
+      0.0,
+      -5.6,
+      0.0
+     ],
+     "extras": {
+      "role": "entry",
+      "interact_radius_m": 2.8,
+      "facing": "<bpy id property array [3]>"
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge",
+     "role": "door_hinge",
+     "position_m": [
+      -0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "left",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": -95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Hinge_R",
+     "role": "door_hinge",
+     "position_m": [
+      0.95,
+      -4.15,
+      0.45
+     ],
+     "extras": {
+      "role": "door_hinge",
+      "swing_axis": "Z",
+      "hinge_side": "right",
+      "open_angle_deg": 95.0,
+      "open_angle_signed_deg": 95.0
+     }
+    },
+    {
+     "name": "ATT_Door_Handle",
+     "role": "door_handle",
+     "position_m": [
+      0.0,
+      -4.25,
+      1.55
+     ],
+     "extras": {
+      "role": "door_handle"
+     }
+    },
+    {
+     "name": "ATT_Door_Interact",
+     "role": "door_interact",
+     "position_m": [
+      0.0,
+      -4.9,
+      1.6
+     ],
+     "extras": {
+      "role": "door_interact",
+      "interact_radius_m": 2.4
+     }
+    },
+    {
+     "name": "ATT_Gym_Emblem",
+     "role": "gym_emblem",
+     "position_m": [
+      0.0,
+      -4.55,
+      3.5
+     ],
+     "extras": {
+      "role": "gym_emblem",
+      "interact_radius_m": 3.5,
+      "name_cn": "道馆徽记 · 绿色徽章",
+      "badge": "earth"
+     }
+    },
+    {
+     "name": "ATT_Gym_Challenge",
+     "role": "gym_challenge",
+     "position_m": [
+      0.0,
+      -5.3,
+      0.3
+     ],
+     "extras": {
+      "role": "gym_challenge",
+      "interact_radius_m": 3.2
+     }
+    },
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      -5.35,
+      -5.55,
+      1.35
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.2,
+      "sign_kind": "standing_board"
+     }
+    },
+    {
+     "name": "ATT_Window_01",
+     "role": "window_interact",
+     "position_m": [
+      -5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 1,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_02",
+     "role": "window_interact",
+     "position_m": [
+      -3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 2,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_03",
+     "role": "window_interact",
+     "position_m": [
+      -2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 3,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_04",
+     "role": "window_interact",
+     "position_m": [
+      2.35,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 4,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_05",
+     "role": "window_interact",
+     "position_m": [
+      3.62,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 5,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_06",
+     "role": "window_interact",
+     "position_m": [
+      5.0,
+      -4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 6,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_07",
+     "role": "window_interact",
+     "position_m": [
+      2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 7,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_08",
+     "role": "window_interact",
+     "position_m": [
+      0.0,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 8,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_09",
+     "role": "window_interact",
+     "position_m": [
+      -2.7,
+      4.22,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 9,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_10",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 10,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_11",
+     "role": "window_interact",
+     "position_m": [
+      6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 11,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_12",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 12,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    },
+    {
+     "name": "ATT_Window_13",
+     "role": "window_interact",
+     "position_m": [
+      -6.47,
+      -1.9,
+      3.025
+     ],
+     "extras": {
+      "role": "window_interact",
+      "index": 13,
+      "open_type": "casement",
+      "interact_radius_m": 1.5
+     }
+    }
+   ],
+   "footprint_m": [
+    12.0,
+    7.5
+   ],
+   "dimensions_m": [
+    15.2,
+    12.26,
+    6.42
+   ],
+   "doors": {
+    "type": "double_hinged",
+    "opening_m": [
+     2.0,
+     2.45
+    ],
+    "leaves": [
+     {
+      "node": "SM_Door_L",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge",
+      "hinge_m": [
+       -0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "left",
+      "open_angle_signed_deg": -95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     },
+     {
+      "node": "SM_Door_R",
+      "type": "hinged",
+      "anchor": "ATT_Door_Hinge_R",
+      "hinge_m": [
+       0.95,
+       -4.15,
+       0.45
+      ],
+      "hinge_side": "right",
+      "open_angle_signed_deg": 95.0,
+      "size_m": [
+       0.92,
+       2.34
+      ]
+     }
+    ]
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "settlements/buildings.json",
+   "scatter_kind": "building",
+   "version": "3.1",
+   "gym": {
+    "city": "常磐市",
+    "leader": "坂木",
+    "type_cn": "地面",
+    "badge_key": "earth",
+    "badge_cn": "绿色徽章"
+   },
+   "roof": {
+    "type": "hip",
+    "ridge_height_m": 6.3
+   }
+  },
+  "lamp": {
+   "id": "lamp",
+   "name_cn": "街灯",
+   "name_en": "Street Lamp",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/01_街灯_lamp/meta.json",
+   "blend": "blender/场景素材/08_街道设施/01_街灯_lamp/lamp.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "lamp_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/01_街灯_lamp/lamp_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/lamp/lamp_lod0.glb",
+     "source_exists": true,
+     "tris": 368,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "lamp_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/01_街灯_lamp/lamp_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/lamp/lamp_lod1.glb",
+     "source_exists": true,
+     "tris": 304,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "lamp_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/01_街灯_lamp/lamp_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/lamp/lamp_lod2.glb",
+     "source_exists": true,
+     "tris": 176,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_Lamp",
+    "shape": "box",
+    "size_m": [
+     0.24,
+     2.8,
+     0.24
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     1.4
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Lamp_Light",
+     "role": "lamp_light",
+     "position_m": [
+      0.38,
+      0.0,
+      2.35
+     ],
+     "extras": {
+      "role": "lamp_light"
+     }
+    },
+    {
+     "name": "ATT_Lamp_Interact",
+     "role": "lamp_switch",
+     "position_m": [
+      0.0,
+      -0.42,
+      1.2
+     ],
+     "extras": {
+      "role": "lamp_switch",
+      "interact_radius_m": 1.8
+     }
+    }
+   ],
+   "footprint_m": [
+    0.75,
+    0.36
+   ],
+   "dimensions_m": [
+    0.75,
+    0.36,
+    2.72
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  },
+  "signpost": {
+   "id": "signpost",
+   "name_cn": "路牌",
+   "name_en": "Signpost",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/02_路牌_signpost/meta.json",
+   "blend": "blender/场景素材/08_街道设施/02_路牌_signpost/signpost.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "signpost_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/02_路牌_signpost/signpost_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/signpost/signpost_lod0.glb",
+     "source_exists": true,
+     "tris": 184,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "signpost_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/02_路牌_signpost/signpost_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/signpost/signpost_lod1.glb",
+     "source_exists": true,
+     "tris": 148,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "signpost_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/02_路牌_signpost/signpost_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/signpost/signpost_lod2.glb",
+     "source_exists": true,
+     "tris": 60,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_Signpost",
+    "shape": "box",
+    "size_m": [
+     0.32,
+     2.2,
+     0.28
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     1.1
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Sign_Read",
+     "role": "sign",
+     "position_m": [
+      0.0,
+      -0.55,
+      1.55
+     ],
+     "extras": {
+      "role": "sign",
+      "interact_radius_m": 2.0
+     }
+    }
+   ],
+   "footprint_m": [
+    1.29,
+    0.36
+   ],
+   "dimensions_m": [
+    1.29,
+    0.36,
+    2.08
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  },
+  "fence": {
+   "id": "fence",
+   "name_cn": "木围栏",
+   "name_en": "Wooden Fence",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/03_木围栏_fence/meta.json",
+   "blend": "blender/场景素材/08_街道设施/03_木围栏_fence/fence.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "fence_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/03_木围栏_fence/fence_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/fence/fence_lod0.glb",
+     "source_exists": true,
+     "tris": 156,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "fence_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/03_木围栏_fence/fence_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/fence/fence_lod1.glb",
+     "source_exists": true,
+     "tris": 96,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "fence_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/03_木围栏_fence/fence_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/fence/fence_lod2.glb",
+     "source_exists": true,
+     "tris": 72,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_Fence",
+    "shape": "box",
+    "size_m": [
+     2.2,
+     1.0,
+     0.14
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.5
+    ],
+    "note": ""
+   },
+   "attachments": [],
+   "footprint_m": [
+    2.06,
+    0.22
+   ],
+   "dimensions_m": [
+    2.06,
+    0.22,
+    1.0
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  },
+  "crate": {
+   "id": "crate",
+   "name_cn": "木箱",
+   "name_en": "Wooden Crate",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/04_木箱_crate/meta.json",
+   "blend": "blender/场景素材/08_街道设施/04_木箱_crate/crate.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "crate_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/04_木箱_crate/crate_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/crate/crate_lod0.glb",
+     "source_exists": true,
+     "tris": 132,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "crate_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/04_木箱_crate/crate_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/crate/crate_lod1.glb",
+     "source_exists": true,
+     "tris": 108,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "crate_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/04_木箱_crate/crate_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/crate/crate_lod2.glb",
+     "source_exists": true,
+     "tris": 36,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_Crate",
+    "shape": "box",
+    "size_m": [
+     0.8,
+     0.8,
+     0.8
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.4
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Lid_Hinge",
+     "role": "lid_hinge",
+     "position_m": [
+      0.0,
+      0.42,
+      0.76
+     ],
+     "extras": {
+      "role": "lid_hinge",
+      "swing_axis": "X",
+      "open_angle_deg": 72.0
+     }
+    },
+    {
+     "name": "ATT_Container_Open",
+     "role": "container_open",
+     "position_m": [
+      0.0,
+      -0.58,
+      0.45
+     ],
+     "extras": {
+      "role": "container_open",
+      "interact_radius_m": 1.6
+     }
+    }
+   ],
+   "footprint_m": [
+    0.86,
+    0.87
+   ],
+   "dimensions_m": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  },
+  "flower_bed": {
+   "id": "flower_bed",
+   "name_cn": "花坛",
+   "name_en": "Flower Bed",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/05_花坛_flower_bed/meta.json",
+   "blend": "blender/场景素材/08_街道设施/05_花坛_flower_bed/flower_bed.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "flower_bed_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/05_花坛_flower_bed/flower_bed_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/flower_bed/flower_bed_lod0.glb",
+     "source_exists": true,
+     "tris": 682,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "flower_bed_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/05_花坛_flower_bed/flower_bed_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/flower_bed/flower_bed_lod1.glb",
+     "source_exists": true,
+     "tris": 582,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "flower_bed_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/05_花坛_flower_bed/flower_bed_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/flower_bed/flower_bed_lod2.glb",
+     "source_exists": true,
+     "tris": 242,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_FlowerBed",
+    "shape": "box",
+    "size_m": [
+     1.8,
+     0.45,
+     1.1
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.225
+    ],
+    "note": ""
+   },
+   "attachments": [],
+   "footprint_m": [
+    1.84,
+    1.24
+   ],
+   "dimensions_m": [
+    1.84,
+    1.24,
+    0.7
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  },
+  "bench": {
+   "id": "bench",
+   "name_cn": "木长椅",
+   "name_en": "Park Bench",
+   "category": "08_街道设施",
+   "kind": "street_furniture",
+   "meta_path": "blender/场景素材/08_街道设施/06_长椅_bench/meta.json",
+   "blend": "blender/场景素材/08_街道设施/06_长椅_bench/bench.blend",
+   "lods": [
+    {
+     "level": 0,
+     "file": "bench_lod0.glb",
+     "source_glb": "blender/场景素材/08_街道设施/06_长椅_bench/bench_lod0.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/bench/bench_lod0.glb",
+     "source_exists": true,
+     "tris": 240,
+     "switch_m": 0
+    },
+    {
+     "level": 1,
+     "file": "bench_lod1.glb",
+     "source_glb": "blender/场景素材/08_街道设施/06_长椅_bench/bench_lod1.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/bench/bench_lod1.glb",
+     "source_exists": true,
+     "tris": 156,
+     "switch_m": 35
+    },
+    {
+     "level": 2,
+     "file": "bench_lod2.glb",
+     "source_glb": "blender/场景素材/08_街道设施/06_长椅_bench/bench_lod2.glb",
+     "runtime_glb": "res://assets/library/08_街道设施/bench/bench_lod2.glb",
+     "source_exists": true,
+     "tris": 48,
+     "switch_m": 90
+    }
+   ],
+   "collision": {
+    "node": "COL_Bench",
+    "shape": "box",
+    "size_m": [
+     1.9,
+     0.95,
+     0.62
+    ],
+    "radius_m": null,
+    "height_m": null,
+    "offset_m": [
+     0.0,
+     0.0,
+     0.475
+    ],
+    "note": ""
+   },
+   "attachments": [
+    {
+     "name": "ATT_Bench_Seat",
+     "role": "seat",
+     "position_m": [
+      0.0,
+      -0.04,
+      0.46
+     ],
+     "extras": {
+      "role": "seat",
+      "width_m": 1.6,
+      "depth_m": 0.45,
+      "interact_radius_m": 1.6
+     }
+    }
+   ],
+   "footprint_m": [
+    1.72,
+    0.55
+   ],
+   "dimensions_m": [
+    1.72,
+    0.55,
+    1.0
+   ],
+   "doors": {
+    "type": null,
+    "opening_m": null,
+    "leaves": []
+   },
+   "skin": "bright_natural_stylized_v1",
+   "skin_status": "bright_natural_stylized_v1",
+   "map_layer": "objects/landmarks/landmarks.json",
+   "scatter_kind": "landmark",
+   "version": "1.0"
+  }
+ },
+ "modules": [
+  {
+   "name": "foundation_4x4",
+   "name_cn": "地基 4×4",
+   "category": "基础",
+   "tris": 36,
+   "glb": "foundation_4x4.glb",
+   "size_m": [
+    4.72,
+    4.72,
+    0.45
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/foundation_4x4.glb"
+  },
+  {
+   "name": "foundation_6x4",
+   "name_cn": "地基 6×4",
+   "category": "基础",
+   "tris": 36,
+   "glb": "foundation_6x4.glb",
+   "size_m": [
+    6.72,
+    4.72,
+    0.45
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/foundation_6x4.glb"
+  },
+  {
+   "name": "wall_plain_2m",
+   "name_cn": "实墙板 2m",
+   "category": "墙体",
+   "tris": 72,
+   "glb": "wall_plain_2m.glb",
+   "size_m": [
+    2.02,
+    0.27,
+    3.0
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/wall_plain_2m.glb"
+  },
+  {
+   "name": "wall_window_2m",
+   "name_cn": "窗墙板 2m",
+   "category": "墙体",
+   "tris": 144,
+   "glb": "wall_window_2m.glb",
+   "size_m": [
+    2.02,
+    0.3,
+    3.0
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/wall_window_2m.glb"
+  },
+  {
+   "name": "wall_door_2m",
+   "name_cn": "门墙板 2m",
+   "category": "墙体",
+   "tris": 108,
+   "glb": "wall_door_2m.glb",
+   "size_m": [
+    2.02,
+    0.3,
+    3.0
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/wall_door_2m.glb"
+  },
+  {
+   "name": "corner_post",
+   "name_cn": "转角柱",
+   "category": "墙体",
+   "tris": 36,
+   "glb": "corner_post.glb",
+   "size_m": [
+    0.42,
+    0.42,
+    3.01
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/corner_post.glb"
+  },
+  {
+   "name": "roof_gable_4x4",
+   "name_cn": "人字屋顶 4×4",
+   "category": "屋顶",
+   "tris": 124,
+   "glb": "roof_gable_4x4.glb",
+   "size_m": [
+    4.8,
+    5.108,
+    2.32
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/roof_gable_4x4.glb"
+  },
+  {
+   "name": "roof_gable_6x4",
+   "name_cn": "人字屋顶 6×4",
+   "category": "屋顶",
+   "tris": 124,
+   "glb": "roof_gable_6x4.glb",
+   "size_m": [
+    6.8,
+    5.108,
+    2.32
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/roof_gable_6x4.glb"
+  },
+  {
+   "name": "door_front",
+   "name_cn": "入户门",
+   "category": "门窗（可交互）",
+   "tris": 236,
+   "glb": "door_front.glb",
+   "size_m": [
+    1.085,
+    0.285,
+    2.18
+   ],
+   "attachments": [
+    "ATT_Door_Hinge",
+    "ATT_Door_Handle",
+    "ATT_Door_Interact"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/door_front.glb"
+  },
+  {
+   "name": "window_2m",
+   "name_cn": "窗户 2m",
+   "category": "门窗（可交互）",
+   "tris": 120,
+   "glb": "window_2m.glb",
+   "size_m": [
+    1.82,
+    0.38,
+    1.37
+   ],
+   "attachments": [
+    "ATT_Window_Interact"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/window_2m.glb"
+  },
+  {
+   "name": "chimney",
+   "name_cn": "烟囱",
+   "category": "屋顶",
+   "tris": 48,
+   "glb": "chimney.glb",
+   "size_m": [
+    0.8,
+    0.8,
+    1.96
+   ],
+   "attachments": [
+    "ATT_Chimney_Smoke"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/chimney.glb"
+  },
+  {
+   "name": "balcony_2m",
+   "name_cn": "阳台 2m",
+   "category": "构件",
+   "tris": 252,
+   "glb": "balcony_2m.glb",
+   "size_m": [
+    2.0,
+    0.99,
+    1.656
+   ],
+   "attachments": [
+    "ATT_Balcony_Stand"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/balcony_2m.glb"
+  },
+  {
+   "name": "sign_board",
+   "name_cn": "招牌",
+   "category": "构件",
+   "tris": 340,
+   "glb": "sign_board.glb",
+   "size_m": [
+    0.94,
+    0.36,
+    1.92
+   ],
+   "attachments": [
+    "ATT_Sign_Read"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/sign_board.glb"
+  },
+  {
+   "name": "flower_box",
+   "name_cn": "花箱",
+   "category": "装饰",
+   "tris": 316,
+   "glb": "flower_box.glb",
+   "size_m": [
+    1.02,
+    0.34,
+    0.587
+   ],
+   "attachments": [
+    "ATT_Flower_Interact"
+   ],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/flower_box.glb"
+  },
+  {
+   "name": "step_2m",
+   "name_cn": "台阶 2m",
+   "category": "构件",
+   "tris": 24,
+   "glb": "step_2m.glb",
+   "size_m": [
+    2.0,
+    0.78,
+    0.45
+   ],
+   "attachments": [],
+   "runtime_glb": "res://assets/library/04_住宅建筑/_模块/step_2m.glb"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+  "format": "PPWorldRegion",
+  "version": 1,
+  "id": "route_1",
+  "name": "1号道路",
+  "title": "宝可梦星球 · 1号道路（关都地区 · 真新镇—常磐市）",
+  "default_zone": "1号道路 · 草丛",
+  "world": {
+    "size_m": 512.0,
+    "min": [
+      -256.0,
+      -256.0
+    ],
+    "max": [
+      256.0,
+      256.0
+    ],
+    "chunk_size": 64,
+    "sample_spacing": 1.0,
+    "height_min": -8.0,
+    "height_max": 64.0,
+    "sea_level": 0.0
+  },
+  "spawn": {
+    "x": 0.7,
+    "z": 240.0,
+    "yaw_deg": 0.0
+  },
+  "poi": [
+    {
+      "id": "spawn",
+      "name": "出生点（1号道路南口）",
+      "position": [
+        0.7,
+        240.0
+      ]
+    },
+    {
+      "id": "south_gate",
+      "name": "1号道路南口（真新镇方向）",
+      "position": [
+        0.0,
+        232.0
+      ]
+    },
+    {
+      "id": "rest_house",
+      "name": "1号道路休息小屋",
+      "position": [
+        -22.0,
+        150.0
+      ]
+    },
+    {
+      "id": "pond",
+      "name": "1号道路池塘",
+      "position": [
+        125.0,
+        20.0
+      ]
+    },
+    {
+      "id": "route_mid",
+      "name": "1号道路中段",
+      "position": [
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "id": "north_gate",
+      "name": "1号道路北口（常磐市方向）",
+      "position": [
+        0.0,
+        -232.0
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "rest_house",
+      "name": "1号道路 · 休息小屋",
+      "priority": 70,
+      "type": "circle",
+      "center": [
+        -22.0,
+        150.0
+      ],
+      "radius": 22.0
+    },
+    {
+      "id": "pond",
+      "name": "1号道路 · 池塘",
+      "priority": 65,
+      "type": "circle",
+      "center": [
+        125.0,
+        20.0
+      ],
+      "radius": 26.0
+    },
+    {
+      "id": "south_gate",
+      "name": "1号道路 · 南口（真新镇方向）",
+      "priority": 60,
+      "type": "circle",
+      "center": [
+        0.0,
+        228.0
+      ],
+      "radius": 26.0
+    },
+    {
+      "id": "north_gate",
+      "name": "1号道路 · 北口（常磐市方向）",
+      "priority": 60,
+      "type": "circle",
+      "center": [
+        0.0,
+        -228.0
+      ],
+      "radius": 26.0
+    },
+    {
+      "id": "grass_south",
+      "name": "1号道路 · 南侧草丛",
+      "priority": 30,
+      "type": "circle",
+      "center": [
+        -60.0,
+        115.0
+      ],
+      "radius": 60.0
+    },
+    {
+      "id": "grass_east",
+      "name": "1号道路 · 东侧草丛",
+      "priority": 30,
+      "type": "circle",
+      "center": [
+        62.0,
+        0.0
+      ],
+      "radius": 62.0
+    },
+    {
+      "id": "grass_north",
+      "name": "1号道路 · 北侧草丛",
+      "priority": 30,
+      "type": "circle",
+      "center": [
+        -55.0,
+        -130.0
+      ],
+      "radius": 58.0
+    },
+    {
+      "id": "west_hills",
+      "name": "1号道路 · 西侧林坡",
+      "priority": 20,
+      "type": "circle",
+      "center": [
+        -150.0,
+        0.0
+      ],
+      "radius": 90.0
+    },
+    {
+      "id": "east_hills",
+      "name": "1号道路 · 东侧林坡",
+      "priority": 20,
+      "type": "circle",
+      "center": [
+        150.0,
+        -60.0
+      ],
+      "radius": 90.0
+    }
+  ],
+  "style": {
+    "preset": "bright_natural_stylized_v1",
+    "note": "V1.0 明亮自然风格化 3D：表现参数见 game/data/styles/bright_natural_stylized_v1.json（改预设不改地图数据）"
+  },
+  "selftest": {
+    "collision_points": [
+      [
+        0.7,
+        240.0
+      ],
+      [
+        -2.0,
+        180.0
+      ],
+      [
+        4.0,
+        0.0
+      ],
+      [
+        -22.0,
+        145.0
+      ],
+      [
+        1.5,
+        -180.0
+      ],
+      [
+        0.0,
+        -238.0
+      ]
+    ],
+    "nav_route": {
+      "id": "spawn_to_north_gate",
+      "from": [
+        0.7,
+        240.0
+      ],
+      "to": [
+        0.0,
+        -238.0
+      ],
+      "expect_bridge": false
+    },
+    "extra_nav_routes": [
+      {
+        "id": "spawn_to_rest_house",
+        "from": [
+          0.7,
+          240.0
+        ],
+        "to": [
+          -22.0,
+          145.0
+        ],
+        "expect_bridge": false
+      }
+    ],
+    "nav_check_points": [
+      [
+        0.7,
+        240.0
+      ],
+      [
+        -2.0,
+        180.0
+      ],
+      [
+        4.0,
+        0.0
+      ],
+      [
+        -22.0,
+        145.0
+      ],
+      [
+        0.0,
+        -238.0
+      ],
+      [
+        125.0,
+        20.0
+      ],
+      [
+        -22.0,
+        150.0
+      ]
+    ],
+    "crate_id": "lm_crate_rest_01",
+    "sg_required_types": [
+      "wood_arch"
+    ],
+    "required_landmark_types": [
+      "signpost",
+      "lamp",
+      "fence",
+      "crate",
+      "flower_bed"
+    ],
+    "required_surface_types": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      9
+    ],
+    "required_node_kinds": [
+      "endpoint",
+      "village_gate",
+      "junction",
+      "midpoint"
+    ],
+    "road_min_chunks": 2,
+    "expect_river": false,
+    "expect_bridge": false,
+    "bridge_min_chunks": 0,
+    "min_tree_rock_checked": 50,
+    "observer_points": [
+      [
+        0.7,
+        240.0
+      ],
+      [
+        4.0,
+        20.0
+      ]
+    ],
+    "wet_required": true,
+    "speed_stone": 1.05
+  }
+}

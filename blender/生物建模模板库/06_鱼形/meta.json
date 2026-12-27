@@ -1,0 +1,56 @@
+{
+  "number": "06",
+  "cn": "鱼形",
+  "en": "FISH / AQUATIC",
+  "slug": "fish",
+  "creature_cn": "翠鳍鲤",
+  "creature_en": "EMERALD KOI",
+  "blurb": "鱼形/水生基础模板 · 5 节脊柱 FK、尾鳍 IK、胸鳍 IK、腹鳍/背鳍/颌 FK",
+  "raw_preview": "renders/raw_preview.png",
+  "raw_rig": "renders/raw_rig.png",
+  "deform_bones": [
+    "Root",
+    "Body.01",
+    "Body.02",
+    "Body.03",
+    "Body.04",
+    "Body.05",
+    "Dorsal.01",
+    "Dorsal.02",
+    "Upper.Fin.L",
+    "Lower.Fin.L",
+    "Upper.Fin.R",
+    "Lower.Fin.R",
+    "Pelvic.L",
+    "Pelvic.R",
+    "Head",
+    "Jaw"
+  ],
+  "control_bones": [
+    "IK.Fin.L",
+    "Target.Fin.L",
+    "Pole.Fin.L",
+    "IK.Fin.R",
+    "Target.Fin.R",
+    "Pole.Fin.R",
+    "IK.Tail",
+    "Target.Tail"
+  ],
+  "joints": 24,
+  "parts": 74,
+  "cage_verts": 5862,
+  "cage_faces": 6062,
+  "ik_chains": [
+    "IK.Fin.L",
+    "IK.Fin.R",
+    "IK.Tail"
+  ],
+  "size_m": [
+    1.585,
+    1.732,
+    0.923
+  ],
+  "dais_radius": 0.98,
+  "blend": "fish.blend",
+  "glb": "fish_deform.glb"
+}

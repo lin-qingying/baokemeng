@@ -1,0 +1,182 @@
+{
+ "format_version": 2,
+ "note": "Special Geometry：按 AABB 关联 Chunk；碰撞为独立 BoxShape，nav_blocks 用于离线导航排除",
+ "objects": [
+  {
+   "aabb": [
+    -2.478,
+    4.224,
+    -84.772,
+    3.478,
+    9.074,
+    -83.228
+   ],
+   "chunks": [
+    "c_1_0"
+   ],
+   "collision": [
+    {
+     "center": [
+      3.047,
+      6.174,
+      -84.128
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.4,
+      0.55
+     ],
+     "yaw_deg": -177.123
+    },
+    {
+     "center": [
+      -2.047,
+      6.174,
+      -83.872
+     ],
+     "shape": "box",
+     "size": [
+      0.5,
+      3.4,
+      0.55
+     ],
+     "yaw_deg": -177.123
+    }
+   ],
+   "id": "sg_wood_arch_north",
+   "important": false,
+   "interactive": false,
+   "name": "真新镇北口木牌坊",
+   "nav_blocks": [
+    {
+     "center": [
+      3.047,
+      -84.128
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -177.123
+    },
+    {
+     "center": [
+      -2.047,
+      -83.872
+     ],
+     "half": [
+      0.35,
+      0.42500000000000004
+     ],
+     "yaw_deg": -177.123
+    }
+   ],
+   "params": {
+    "beam_height": 0.45,
+    "depth": 0.55,
+    "opening_half": 2.3,
+    "post_height": 3.4,
+    "post_width": 0.5,
+    "roof_height": 0.55,
+    "sign_height": 0.72,
+    "sign_width": 2.6
+   },
+   "position": [
+    0.5,
+    4.474,
+    -84.0
+   ],
+   "rotation_deg": -177.123,
+   "type": "wood_arch"
+  },
+  {
+   "aabb": [
+    -6.47,
+    0.146,
+    59.925,
+    -1.53,
+    4.276,
+    61.075
+   ],
+   "chunks": [
+    "c_1_2"
+   ],
+   "collision": [
+    {
+     "center": [
+      -1.89,
+      1.846,
+      60.5
+     ],
+     "shape": "box",
+     "size": [
+      0.42,
+      2.9,
+      0.45
+     ],
+     "yaw_deg": -180.0
+    },
+    {
+     "center": [
+      -6.11,
+      1.846,
+      60.5
+     ],
+     "shape": "box",
+     "size": [
+      0.42,
+      2.9,
+      0.45
+     ],
+     "yaw_deg": -180.0
+    }
+   ],
+   "id": "sg_wood_arch_pier",
+   "important": false,
+   "interactive": false,
+   "name": "海边栈桥木门",
+   "nav_blocks": [
+    {
+     "center": [
+      -1.89,
+      60.5
+     ],
+     "half": [
+      0.31,
+      0.375
+     ],
+     "yaw_deg": -180.0
+    },
+    {
+     "center": [
+      -6.11,
+      60.5
+     ],
+     "half": [
+      0.31,
+      0.375
+     ],
+     "yaw_deg": -180.0
+    }
+   ],
+   "params": {
+    "beam_height": 0.36,
+    "depth": 0.45,
+    "opening_half": 1.9,
+    "post_height": 2.9,
+    "post_width": 0.42,
+    "roof_height": 0.42,
+    "sign_height": 0.58,
+    "sign_width": 2.1
+   },
+   "position": [
+    -4.0,
+    0.396,
+    60.5
+   ],
+   "rotation_deg": -180.0,
+   "type": "wood_arch"
+  }
+ ]
+}

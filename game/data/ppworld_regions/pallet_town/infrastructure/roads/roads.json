@@ -1,0 +1,591 @@
+{
+ "format_version": 2,
+ "roads": [
+  {
+   "bridge": {
+    "deck_above_water": 1.0,
+    "material": "wood",
+    "note": "桥梁：桥面由运行时按水面上方 deck_above_water 抬升并生成护栏",
+    "rail_height": 0.85,
+    "s0": 127.316,
+    "s1": 133.224,
+    "surface": "wood_bridge",
+    "water_level_at_cross": 4.445
+   },
+   "chunks": [
+    "c_3_0",
+    "c_3_1",
+    "c_3_2",
+    "c_3_3",
+    "c_4_0",
+    "c_4_3",
+    "c_4_4",
+    "c_4_5",
+    "c_4_6"
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_plaza",
+     "name": "广场石板路路灯",
+     "offset": 3.1,
+     "s_range": [
+      244.44,
+      298.49
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 14.0,
+     "type": "lamp"
+    },
+    {
+     "at_s": [
+      256.24
+     ],
+     "id": "sign_town",
+     "name": "真新镇入口路牌",
+     "offset": 3.0,
+     "sides": [
+      "right"
+     ],
+     "type": "signpost"
+    },
+    {
+     "at_s": [
+      13.82
+     ],
+     "id": "sign_north",
+     "name": "1号道路路牌",
+     "offset": 3.2,
+     "sides": [
+      "left"
+     ],
+     "type": "signpost"
+    },
+    {
+     "id": "fence_north_lane",
+     "name": "北口乡道木栅栏",
+     "offset": 2.75,
+     "s_range": [
+      26.16,
+      54.32
+     ],
+     "sides": [
+      "left",
+      "right"
+     ],
+     "spacing": 2.2,
+     "type": "fence"
+    }
+   ],
+   "height_fit": "terrain",
+   "id": "road_main",
+   "length_m": 403.906,
+   "name": "真新镇南北主路（1号道路北口 → 镇中心广场 → 海边栈桥）",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "north_endpoint",
+     "kind": "endpoint",
+     "position": [
+      0.0,
+      7.227,
+      -250.0
+     ],
+     "position_geo": [
+      86.0,
+      31.0044762
+     ],
+     "position_local": [
+      0.0,
+      -250.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "route1_gate",
+     "kind": "village_gate",
+     "position": [
+      0.329,
+      7.273,
+      -242.11
+     ],
+     "position_geo": [
+      86.0000069,
+      31.004335
+     ],
+     "position_local": [
+      0.329,
+      -242.11
+     ],
+     "s": 7.897
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "town_north",
+     "kind": "town_north",
+     "position": [
+      0.0,
+      4.6,
+      -6.033
+     ],
+     "position_geo": [
+      86.0,
+      31.000108
+     ],
+     "position_local": [
+      0.0,
+      -6.033
+     ],
+     "s": 244.439
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "town_center",
+     "kind": "village_center",
+     "position": [
+      0.0,
+      4.6,
+      22.0
+     ],
+     "position_geo": [
+      86.0,
+      30.9996061
+     ],
+     "position_local": [
+      0.0,
+      22.0
+     ],
+     "s": 272.471
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "town_south",
+     "kind": "village_south",
+     "position": [
+      1.0,
+      4.6,
+      48.0
+     ],
+     "position_geo": [
+      86.0000209,
+      30.9991406
+     ],
+     "position_local": [
+      1.0,
+      48.0
+     ],
+     "s": 298.491
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "lab_junction",
+     "kind": "junction",
+     "position": [
+      0.0,
+      4.6,
+      18.066
+     ],
+     "position_geo": [
+      86.0,
+      30.9996765
+     ],
+     "position_local": [
+      0.0,
+      18.066
+     ],
+     "s": 268.537
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "south_beach",
+     "kind": "coast_endpoint",
+     "position": [
+      6.0,
+      0.644,
+      153.0
+     ],
+     "position_geo": [
+      86.0001253,
+      30.9972605
+     ],
+     "position_local": [
+      6.0,
+      153.0
+     ],
+     "s": 403.906
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "road_main_bridge_start",
+     "kind": "bridge_start",
+     "position": [
+      -5.43,
+      4.665,
+      -122.982
+     ],
+     "position_geo": [
+      85.9998866,
+      31.002202
+     ],
+     "position_local": [
+      -5.43,
+      -122.982
+     ],
+     "s": 127.316
+    },
+    {
+     "connected_roads": [
+      "road_main"
+     ],
+     "id": "road_main_bridge_end",
+     "kind": "bridge_end",
+     "position": [
+      -5.423,
+      4.587,
+      -117.077
+     ],
+     "position_geo": [
+      85.9998867,
+      31.0020963
+     ],
+     "position_local": [
+      -5.423,
+      -117.077
+     ],
+     "s": 133.224
+    }
+   ],
+   "points_geo": [
+    [
+     86.0,
+     31.0044762
+    ],
+    [
+     86.0000313,
+     31.0038317
+    ],
+    [
+     85.9999791,
+     31.0031871
+    ],
+    [
+     85.9999269,
+     31.0026857
+    ],
+    [
+     85.9998851,
+     31.0021844
+    ],
+    [
+     85.9998956,
+     31.0016114
+    ],
+    [
+     85.9999478,
+     31.0010385
+    ],
+    [
+     85.9999896,
+     31.0004655
+    ],
+    [
+     86.0,
+     31.0001432
+    ],
+    [
+     86.0,
+     30.9996061
+    ],
+    [
+     86.0000209,
+     30.9991406
+    ],
+    [
+     86.0000836,
+     30.9986034
+    ],
+    [
+     86.0001462,
+     30.9980663
+    ],
+    [
+     86.0001671,
+     30.9976365
+    ],
+    [
+     86.0001253,
+     30.9972605
+    ]
+   ],
+   "points_local": [
+    [
+     0.0,
+     -250.0
+    ],
+    [
+     1.5,
+     -214.0
+    ],
+    [
+     -1.0,
+     -178.0
+    ],
+    [
+     -3.5,
+     -150.0
+    ],
+    [
+     -5.5,
+     -122.0
+    ],
+    [
+     -5.0,
+     -90.0
+    ],
+    [
+     -2.5,
+     -58.0
+    ],
+    [
+     -0.5,
+     -26.0
+    ],
+    [
+     0.0,
+     -8.0
+    ],
+    [
+     0.0,
+     22.0
+    ],
+    [
+     1.0,
+     48.0
+    ],
+    [
+     4.0,
+     78.0
+    ],
+    [
+     7.0,
+     108.0
+    ],
+    [
+     8.0,
+     132.0
+    ],
+    [
+     6.0,
+     153.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [
+    {
+     "id": "bridge",
+     "s0": 127.316,
+     "s1": 133.224,
+     "surface": "wood_bridge"
+    },
+    {
+     "id": "plaza_stone",
+     "s0": 240.525,
+     "s1": 298.491,
+     "surface": "stone_paved"
+    }
+   ],
+   "tunnel": null,
+   "width": 3.6
+  },
+  {
+   "bridge": null,
+   "chunks": [
+    "c_3_4"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_lab_path",
+   "length_m": 29.973,
+   "name": "研究所门前土路",
+   "nodes": [],
+   "points_geo": [
+    [
+     85.9994465,
+     30.9999194
+    ],
+    [
+     85.9994465,
+     30.9998478
+    ],
+    [
+     85.999624,
+     30.9997941
+    ],
+    [
+     85.9998329,
+     30.9997404
+    ],
+    [
+     85.9999478,
+     30.9996777
+    ]
+   ],
+   "points_local": [
+    [
+     -26.5,
+     4.5
+    ],
+    [
+     -26.5,
+     8.5
+    ],
+    [
+     -18.0,
+     11.5
+    ],
+    [
+     -8.0,
+     14.5
+    ],
+    [
+     -2.5,
+     18.0
+    ]
+   ],
+   "surface": "dirt",
+   "surface_segments": [],
+   "tunnel": null,
+   "width": 1.8
+  },
+  {
+   "bridge": {
+    "deck_above_water": 0.9,
+    "material": "wood",
+    "note": "桥梁：桥面由运行时按水面上方 deck_above_water 抬升并生成护栏",
+    "rail_height": 0.85,
+    "s0": 0.0,
+    "s1": 33.0,
+    "surface": "wood_bridge",
+    "water_level_at_cross": 0.0
+   },
+   "chunks": [
+    "c_4_6"
+   ],
+   "decoration_rules": [],
+   "height_fit": "terrain",
+   "id": "road_pier",
+   "length_m": 33.0,
+   "name": "海边木栈桥",
+   "nodes": [
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "road_pier_bridge_start",
+     "kind": "bridge_start",
+     "position": [
+      6.0,
+      0.644,
+      153.0
+     ],
+     "position_geo": [
+      86.0001253,
+      30.9972605
+     ],
+     "position_local": [
+      6.0,
+      153.0
+     ],
+     "s": 0.0
+    },
+    {
+     "connected_roads": [
+      "road_pier"
+     ],
+     "id": "road_pier_bridge_end",
+     "kind": "bridge_end",
+     "position": [
+      6.0,
+      -7.0,
+      186.0
+     ],
+     "position_geo": [
+      86.0001253,
+      30.9966697
+     ],
+     "position_local": [
+      6.0,
+      186.0
+     ],
+     "s": 33.0
+    }
+   ],
+   "points_geo": [
+    [
+     86.0001253,
+     30.9972605
+    ],
+    [
+     86.0001253,
+     30.9970278
+    ],
+    [
+     86.0001253,
+     30.9968129
+    ],
+    [
+     86.0001253,
+     30.9966697
+    ]
+   ],
+   "points_local": [
+    [
+     6.0,
+     153.0
+    ],
+    [
+     6.0,
+     166.0
+    ],
+    [
+     6.0,
+     178.0
+    ],
+    [
+     6.0,
+     186.0
+    ]
+   ],
+   "surface": "wood_bridge",
+   "surface_segments": [
+    {
+     "id": "bridge",
+     "s0": 0.0,
+     "s1": 33.0,
+     "surface": "wood_bridge"
+    }
+   ],
+   "tunnel": null,
+   "width": 2.8
+  }
+ ]
+}

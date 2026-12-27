@@ -1,0 +1,21 @@
+# Godot 引擎与本地 Python 依赖（体积大，不入库）
+/.tools/
+/game/.godot/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 截图临时目录
+/.screenshots/.tmp/
+
+# 归档的 ROM 与存档（版权内容，仅本地保留）
+/legacy/roms/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# Blender 自动备份
+*.blend1
+*.blend2

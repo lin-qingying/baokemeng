@@ -1,0 +1,3639 @@
+{
+ "format": "PPWorldRegionLayout",
+ "version": 1,
+ "note": "真新镇样板：3D 生活化小镇，非原作复刻。统一世界 192×192m，3×3 个 64m Chunk；镇中心广场、住宅区、杂货铺、镇公所、谷仓果园、静水塘、东溪木桥、船屋与海边栈桥。",
+ "terrain": {
+  "base_height": 4.2,
+  "north_rise": {
+   "per_m": 0.0,
+   "start_z": 0.0
+  },
+  "low_freq": {
+   "sin_amp": 0.35,
+   "sin_fx": 0.03,
+   "sin_fz": 0.027,
+   "sin_px": 0.7,
+   "sin_pz": -0.3,
+   "fbm_amp": 0.55,
+   "fbm_freq": 0.035,
+   "fbm_seed": 41,
+   "fbm_octaves": 3,
+   "fbm_amp2": 0.2,
+   "fbm2_freq": 0.08,
+   "fbm2_seed": 59
+  },
+  "hills": [
+   {
+    "id": "west_hill",
+    "center": [
+     -104.0,
+     -16.0
+    ],
+    "radius": 50.0,
+    "height": 7.5
+   },
+   {
+    "id": "east_hill",
+    "center": [
+     104.0,
+     -22.0
+    ],
+    "radius": 52.0,
+    "height": 8.5
+   },
+   {
+    "id": "northwest_hill",
+    "center": [
+     -80.0,
+     -94.0
+    ],
+    "radius": 44.0,
+    "height": 6.5
+   },
+   {
+    "id": "northeast_hill",
+    "center": [
+     76.0,
+     -92.0
+    ],
+    "radius": 42.0,
+    "height": 6.0
+   },
+   {
+    "id": "pond_basin",
+    "center": [
+     -42.0,
+     26.0
+    ],
+    "radius": 13.0,
+    "height": -1.2
+   },
+   {
+    "id": "west_headland",
+    "center": [
+     -108.0,
+     58.0
+    ],
+    "radius": 28.0,
+    "height": 9.0
+   },
+   {
+    "id": "east_headland",
+    "center": [
+     108.0,
+     58.0
+    ],
+    "radius": 28.0,
+    "height": 9.0
+   }
+  ],
+  "plateaus": [],
+  "coast": {
+   "enabled": true,
+   "base_z": 62.0,
+   "amp1": 3.0,
+   "freq1": 0.05,
+   "phase1": 0.3,
+   "amp2": 1.2,
+   "freq2": 0.12,
+   "phase2": -0.4,
+   "shore_height": 0.2,
+   "inland_height": 2.4,
+   "blend_width": 16.0,
+   "sea_drop": 1.2,
+   "sea_blend": 4.0,
+   "sea_slope": 0.35,
+   "max_depth": 6.0,
+   "beach_width": 9.0
+  },
+  "perimeter_ridge": {
+   "enabled": true,
+   "width": 11.0,
+   "inner": 0.32,
+   "height": 8.5
+  },
+  "rivers": [
+   {
+    "id": "brook_east",
+    "name": "东溪（东丘 → 镇东木桥 → 南海）",
+    "points": [
+     [
+      80.0,
+      -66.0
+     ],
+     [
+      64.0,
+      -52.0
+     ],
+     [
+      50.0,
+      -36.0
+     ],
+     [
+      40.0,
+      -20.0
+     ],
+     [
+      35.0,
+      -4.0
+     ],
+     [
+      34.0,
+      12.0
+     ],
+     [
+      36.0,
+      28.0
+     ],
+     [
+      40.0,
+      44.0
+     ],
+     [
+      44.0,
+      62.0
+     ]
+    ],
+    "half_width": {
+     "downstream": 1.8,
+     "source_extra": 0.9,
+     "power": 1.3
+    },
+    "water_level": {
+     "base": 3.3,
+     "gain": 0.8,
+     "power": 1.3
+    },
+    "bed_drop": 0.75,
+    "bed_center_extra": 0.25,
+    "bank_rise": 0.15,
+    "bank_slope": 0.12,
+    "bank_blend": [
+     4.0,
+     10.0
+    ]
+   }
+  ],
+  "lakes": [
+   {
+    "id": "pond_west",
+    "name": "静水塘",
+    "center": [
+     -42.0,
+     26.0
+    ],
+    "rx": 9.5,
+    "rz": 6.5,
+    "depth": 1.5,
+    "seed": 73,
+    "phase": 1.1,
+    "points": 18,
+    "bank_rise": 0.1,
+    "bank_slope": 0.3,
+    "bank_blend": 5.0
+   }
+  ],
+  "tunnel": null,
+  "weights": {
+   "rock_slope": [
+    0.18,
+    0.36
+   ],
+   "rock_height": [
+    8.5,
+    11.5
+   ],
+   "wetland_river_band": 2.2,
+   "wetland_lake_band": 3.5,
+   "wetland_coast_band": 3.0
+  }
+ },
+ "navigation": {
+  "max_slope": 0.95
+ },
+ "plazas": [
+  {
+   "id": "plaza_town",
+   "name": "镇中心广场",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "radius": 15.0,
+   "surface": "stone_paved"
+  },
+  {
+   "id": "plaza_waterfront",
+   "name": "海边小广场",
+   "center": [
+    -4.0,
+    58.0
+   ],
+   "radius": 8.0,
+   "surface": "stone_paved"
+  }
+ ],
+ "roads": [
+  {
+   "id": "road_main",
+   "name": "真新镇南北主路（北口林道 → 镇中心广场 → 海边栈桥）",
+   "width": 4.2,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 2.5,
+   "flatten_falloff": 5.0,
+   "points": [
+    [
+     0.0,
+     -86.4
+    ],
+    [
+     0.5,
+     -84.0
+    ],
+    [
+     -1.2,
+     -68.0
+    ],
+    [
+     1.0,
+     -52.0
+    ],
+    [
+     -0.8,
+     -36.0
+    ],
+    [
+     0.4,
+     -22.0
+    ],
+    [
+     0.0,
+     -10.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     12.0
+    ],
+    [
+     0.8,
+     24.0
+    ],
+    [
+     -0.6,
+     36.0
+    ],
+    [
+     -2.2,
+     48.0
+    ],
+    [
+     -4.0,
+     58.0
+    ],
+    [
+     -4.0,
+     60.0
+    ]
+   ],
+   "surface_segments": [
+    {
+     "id": "plaza_stone",
+     "from_point": [
+      0.0,
+      -10.0
+     ],
+     "to_point": [
+      0.0,
+      12.0
+     ],
+     "surface": "stone_paved"
+    }
+   ],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "north_endpoint",
+     "kind": "endpoint",
+     "at_point": [
+      0.0,
+      -86.4
+     ]
+    },
+    {
+     "id": "town_gate",
+     "kind": "village_gate",
+     "at_point": [
+      0.0,
+      -84.0
+     ]
+    },
+    {
+     "id": "plaza_north",
+     "kind": "junction",
+     "at_point": [
+      0.0,
+      -10.0
+     ]
+    },
+    {
+     "id": "town_center",
+     "kind": "village_center",
+     "at_point": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "plaza_south",
+     "kind": "junction",
+     "at_point": [
+      0.0,
+      12.0
+     ]
+    },
+    {
+     "id": "waterfront_junction",
+     "kind": "junction",
+     "at_point": [
+      -4.0,
+      58.0
+     ]
+    },
+    {
+     "id": "pier_base",
+     "kind": "endpoint",
+     "at_point": [
+      -4.0,
+      60.0
+     ]
+    }
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_plaza",
+     "type": "lamp",
+     "name": "广场主路路灯",
+     "spacing": 12.0,
+     "offset": 3.2,
+     "sides": [
+      "left",
+      "right"
+     ],
+     "s_range_points": [
+      [
+       0.0,
+       -8.0
+      ],
+      [
+       0.0,
+       10.0
+      ]
+     ]
+    },
+    {
+     "id": "fence_north_lane",
+     "type": "fence",
+     "name": "北口林道木栅栏",
+     "spacing": 2.2,
+     "offset": 3.0,
+     "sides": [
+      "left",
+      "right"
+     ],
+     "s_range_points": [
+      [
+       0.0,
+       -74.0
+      ],
+      [
+       0.0,
+       -56.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "road_shop",
+   "name": "广场西北杂货铺小路",
+   "width": 2.6,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 1.8,
+   "flatten_falloff": 3.5,
+   "points": [
+    [
+     -8.0,
+     -8.0
+    ],
+    [
+     -11.0,
+     -8.2
+    ],
+    [
+     -14.0,
+     -8.6
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "shop_junction",
+     "kind": "junction",
+     "at_point": [
+      -8.0,
+      -8.0
+     ]
+    },
+    {
+     "id": "shop_end",
+     "kind": "endpoint",
+     "at_point": [
+      -14.0,
+      -8.6
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_community",
+   "name": "广场东北镇公所小路",
+   "width": 2.6,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 1.8,
+   "flatten_falloff": 3.5,
+   "points": [
+    [
+     8.0,
+     -8.0
+    ],
+    [
+     11.0,
+     -8.8
+    ],
+    [
+     14.0,
+     -9.8
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "community_junction",
+     "kind": "junction",
+     "at_point": [
+      8.0,
+      -8.0
+     ]
+    },
+    {
+     "id": "community_end",
+     "kind": "endpoint",
+     "at_point": [
+      14.0,
+      -9.8
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_west",
+   "name": "西街主巷",
+   "width": 3.2,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 2.0,
+   "flatten_falloff": 4.5,
+   "points": [
+    [
+     -12.0,
+     0.0
+    ],
+    [
+     -24.0,
+     -4.0
+    ],
+    [
+     -38.0,
+     -10.0
+    ],
+    [
+     -52.0,
+     -18.0
+    ],
+    [
+     -64.0,
+     -26.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "west_plaza",
+     "kind": "endpoint",
+     "at_point": [
+      -12.0,
+      0.0
+     ]
+    },
+    {
+     "id": "west_junction",
+     "kind": "junction",
+     "at_point": [
+      -24.0,
+      -4.0
+     ]
+    },
+    {
+     "id": "west_end",
+     "kind": "endpoint",
+     "at_point": [
+      -64.0,
+      -26.0
+     ]
+    }
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_west",
+     "type": "lamp",
+     "name": "西街路灯",
+     "spacing": 14.0,
+     "offset": 2.7,
+     "sides": [
+      "left"
+     ],
+     "s_range_points": [
+      [
+       -14.0,
+       -0.8
+      ],
+      [
+       -62.0,
+       -24.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "road_west_south",
+   "name": "西街南巷（通往静水塘与西南民居）",
+   "width": 2.8,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 2.0,
+   "flatten_falloff": 4.0,
+   "points": [
+    [
+     -24.0,
+     -4.0
+    ],
+    [
+     -30.0,
+     10.0
+    ],
+    [
+     -32.0,
+     22.0
+    ],
+    [
+     -28.0,
+     34.0
+    ],
+    [
+     -22.0,
+     44.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "west_south_junction",
+     "kind": "junction",
+     "at_point": [
+      -24.0,
+      -4.0
+     ]
+    },
+    {
+     "id": "west_south_end",
+     "kind": "endpoint",
+     "at_point": [
+      -22.0,
+      44.0
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_east",
+   "name": "东街主巷（东溪木桥 → 东南农舍）",
+   "width": 3.2,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 2.0,
+   "flatten_falloff": 4.5,
+   "points": [
+    [
+     12.0,
+     0.0
+    ],
+    [
+     24.0,
+     0.0
+    ],
+    [
+     34.0,
+     0.0
+    ],
+    [
+     46.0,
+     2.0
+    ],
+    [
+     56.0,
+     8.0
+    ],
+    [
+     62.0,
+     20.0
+    ],
+    [
+     60.0,
+     32.0
+    ],
+    [
+     56.0,
+     38.0
+    ],
+    [
+     52.0,
+     43.5
+    ],
+    [
+     52.0,
+     45.2
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": {
+    "auto_over_river": true,
+    "surface": "wood_bridge",
+    "material": "wood",
+    "deck_above_water": 1.0,
+    "rail_height": 0.85,
+    "margin": 0.6
+   },
+   "nodes": [
+    {
+     "id": "east_plaza",
+     "kind": "endpoint",
+     "at_point": [
+      12.0,
+      0.0
+     ]
+    },
+    {
+     "id": "bridge_west",
+     "kind": "bridge_start",
+     "at_point": [
+      30.0,
+      0.0
+     ]
+    },
+    {
+     "id": "bridge_east",
+     "kind": "bridge_end",
+     "at_point": [
+      38.0,
+      0.0
+     ]
+    },
+    {
+     "id": "east_center",
+     "kind": "junction",
+     "at_point": [
+      56.0,
+      8.0
+     ]
+    },
+    {
+     "id": "east_south_junction",
+     "kind": "junction",
+     "at_point": [
+      60.0,
+      32.0
+     ]
+    },
+    {
+     "id": "barn_end",
+     "kind": "endpoint",
+     "at_point": [
+      52.0,
+      45.2
+     ]
+    }
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_east",
+     "type": "lamp",
+     "name": "东街路灯",
+     "spacing": 14.0,
+     "offset": 2.7,
+     "sides": [
+      "right"
+     ],
+     "s_range_points": [
+      [
+       14.0,
+       0.0
+      ],
+      [
+       44.0,
+       2.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "road_east_north",
+   "name": "东街北巷",
+   "width": 2.6,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 1.8,
+   "flatten_falloff": 3.5,
+   "points": [
+    [
+     40.0,
+     1.0
+    ],
+    [
+     42.0,
+     -6.0
+    ],
+    [
+     44.0,
+     -9.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "east_north_junction",
+     "kind": "junction",
+     "at_point": [
+      40.0,
+      1.0
+     ]
+    },
+    {
+     "id": "east_north_end",
+     "kind": "endpoint",
+     "at_point": [
+      44.0,
+      -9.5
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_boathouse",
+   "name": "船屋小路",
+   "width": 2.4,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 1.6,
+   "flatten_falloff": 3.2,
+   "points": [
+    [
+     -4.0,
+     54.0
+    ],
+    [
+     -12.0,
+     52.0
+    ],
+    [
+     -17.0,
+     53.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "boathouse_junction",
+     "kind": "junction",
+     "at_point": [
+      -4.0,
+      54.0
+     ]
+    },
+    {
+     "id": "boathouse_end",
+     "kind": "endpoint",
+     "at_point": [
+      -17.0,
+      53.5
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_bait",
+   "name": "海边茶棚小路",
+   "width": 2.2,
+   "surface": "dirt",
+   "flatten": true,
+   "flatten_extra": 1.6,
+   "flatten_falloff": 3.0,
+   "points": [
+    [
+     -2.0,
+     48.0
+    ],
+    [
+     6.0,
+     51.0
+    ],
+    [
+     10.0,
+     53.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [
+    {
+     "id": "bait_junction",
+     "kind": "junction",
+     "at_point": [
+      -2.0,
+      48.0
+     ]
+    },
+    {
+     "id": "bait_end",
+     "kind": "endpoint",
+     "at_point": [
+      10.0,
+      53.5
+     ]
+    }
+   ],
+   "decoration_rules": []
+  },
+  {
+   "id": "road_pier",
+   "name": "海边木栈桥",
+   "width": 2.8,
+   "surface": "wood_bridge",
+   "flatten": false,
+   "points": [
+    [
+     -4.0,
+     60.0
+    ],
+    [
+     -4.0,
+     68.0
+    ],
+    [
+     -5.0,
+     78.0
+    ],
+    [
+     -6.0,
+     84.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": {
+    "whole_road": true,
+    "surface": "wood_bridge",
+    "material": "wood",
+    "deck_above_water": 0.9,
+    "rail_height": 0.85,
+    "water_level_at_cross": 0.0
+   },
+   "nodes": [
+    {
+     "id": "pier_start",
+     "kind": "endpoint",
+     "at_point": [
+      -4.0,
+      60.0
+     ]
+    },
+    {
+     "id": "pier_end",
+     "kind": "endpoint",
+     "at_point": [
+      -6.0,
+      84.0
+     ]
+    }
+   ],
+   "decoration_rules": [
+    {
+     "id": "lamps_pier",
+     "type": "lamp",
+     "name": "栈桥路灯",
+     "spacing": 8.0,
+     "offset": 1.7,
+     "sides": [
+      "left",
+      "right"
+     ],
+     "s_range_points": [
+      [
+       -4.0,
+       62.0
+      ],
+      [
+       -6.0,
+       82.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path_west1",
+   "name": "西街一号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -36.0,
+     -20.2
+    ],
+    [
+     -37.0,
+     -15.5
+    ],
+    [
+     -38.0,
+     -11.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_west2",
+   "name": "西街二号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -50.2,
+     -30.0
+    ],
+    [
+     -48.8,
+     -25.0
+    ],
+    [
+     -50.5,
+     -21.5
+    ],
+    [
+     -53.5,
+     -20.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_west3",
+   "name": "南巷三号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -20.0,
+     15.5
+    ],
+    [
+     -22.0,
+     19.0
+    ],
+    [
+     -27.0,
+     21.5
+    ],
+    [
+     -30.5,
+     21.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_west4",
+   "name": "塘边四号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -38.5,
+     8.0
+    ],
+    [
+     -34.5,
+     9.0
+    ],
+    [
+     -31.5,
+     9.8
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_west5",
+   "name": "西南五号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -18.0,
+     41.8
+    ],
+    [
+     -20.0,
+     43.0
+    ],
+    [
+     -22.0,
+     44.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_east1",
+   "name": "东街一号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     44.0,
+     -9.5
+    ],
+    [
+     44.0,
+     -10.2
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_east2",
+   "name": "溪东二号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     58.5,
+     -6.0
+    ],
+    [
+     57.0,
+     -1.0
+    ],
+    [
+     56.0,
+     8.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_east3",
+   "name": "东街三号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     48.0,
+     25.7
+    ],
+    [
+     54.0,
+     28.0
+    ],
+    [
+     60.0,
+     31.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_east4",
+   "name": "东南四号门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     64.5,
+     36.0
+    ],
+    [
+     62.0,
+     34.0
+    ],
+    [
+     60.0,
+     32.0
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_boathouse",
+   "name": "船屋门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     -22.0,
+     53.5
+    ],
+    [
+     -17.0,
+     53.5
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  },
+  {
+   "id": "path_bait",
+   "name": "茶棚门前石径",
+   "width": 1.6,
+   "surface": "stone_paved",
+   "flatten": true,
+   "flatten_extra": 1.2,
+   "flatten_falloff": 2.6,
+   "points": [
+    [
+     10.0,
+     53.5
+    ],
+    [
+     14.0,
+     53.8
+    ]
+   ],
+   "surface_segments": [],
+   "bridge": null,
+   "nodes": [],
+   "decoration_rules": []
+  }
+ ],
+ "buildings": [
+  {
+   "id": "shop_general",
+   "name": "真新镇杂货铺",
+   "style": 2,
+   "position": [
+    -14.0,
+    -13.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    11.0,
+    8.0
+   ],
+   "door_offset": 7.0,
+   "model": "res://assets/models_gl/buildings/shop_general.glb"
+  },
+  {
+   "id": "community_hall",
+   "name": "镇公所与社区小屋",
+   "style": 1,
+   "position": [
+    14.0,
+    -14.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    12.0,
+    8.0
+   ],
+   "door_offset": 5.5,
+   "model": "res://assets/models_gl/buildings/community_hall.glb"
+  },
+  {
+   "id": "house_west_1",
+   "name": "西街民居一号",
+   "style": 0,
+   "position": [
+    -36.0,
+    -24.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    10.0,
+    7.0
+   ],
+   "door_offset": 4.5,
+   "model": "res://assets/models_gl/buildings/house_a.glb"
+  },
+  {
+   "id": "house_west_2",
+   "name": "西街民居二号",
+   "style": 2,
+   "position": [
+    -54.0,
+    -30.0
+   ],
+   "rotation_deg": 90.0,
+   "size": [
+    9.0,
+    7.0
+   ],
+   "door_offset": 4.0,
+   "model": "res://assets/models_gl/buildings/house_b.glb"
+  },
+  {
+   "id": "house_west_3",
+   "name": "南巷民居三号",
+   "style": 1,
+   "position": [
+    -20.0,
+    12.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    9.0,
+    6.5
+   ],
+   "door_offset": 5.2,
+   "model": "res://assets/models_gl/buildings/house_c.glb"
+  },
+  {
+   "id": "house_west_4",
+   "name": "塘边民居四号",
+   "style": 0,
+   "position": [
+    -42.0,
+    8.0
+   ],
+   "rotation_deg": 90.0,
+   "size": [
+    9.0,
+    6.5
+   ],
+   "door_offset": 5.2,
+   "model": "res://assets/models_gl/buildings/house_c.glb"
+  },
+  {
+   "id": "house_west_5",
+   "name": "西南民居五号",
+   "style": 2,
+   "position": [
+    -18.0,
+    38.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    9.0,
+    7.0
+   ],
+   "door_offset": 4.0,
+   "model": "res://assets/models_gl/buildings/house_b.glb"
+  },
+  {
+   "id": "house_east_1",
+   "name": "东街民居一号",
+   "style": 0,
+   "position": [
+    44.0,
+    -14.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    10.0,
+    7.0
+   ],
+   "door_offset": 4.5,
+   "model": "res://assets/models_gl/buildings/house_a.glb"
+  },
+  {
+   "id": "house_east_2",
+   "name": "溪东民居二号",
+   "style": 2,
+   "position": [
+    62.0,
+    -6.0
+   ],
+   "rotation_deg": -90.0,
+   "size": [
+    9.0,
+    6.5
+   ],
+   "door_offset": 5.2,
+   "model": "res://assets/models_gl/buildings/house_c.glb"
+  },
+  {
+   "id": "house_east_3",
+   "name": "东街民居三号",
+   "style": 1,
+   "position": [
+    48.0,
+    22.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    9.0,
+    7.0
+   ],
+   "door_offset": 4.0,
+   "model": "res://assets/models_gl/buildings/house_b.glb"
+  },
+  {
+   "id": "house_east_4",
+   "name": "东南民居四号",
+   "style": 0,
+   "position": [
+    68.0,
+    36.0
+   ],
+   "rotation_deg": -90.0,
+   "size": [
+    9.0,
+    6.5
+   ],
+   "door_offset": 5.2,
+   "model": "res://assets/models_gl/buildings/house_c.glb"
+  },
+  {
+   "id": "barn_farm",
+   "name": "谷仓与农具棚",
+   "style": 2,
+   "position": [
+    52.0,
+    40.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    11.0,
+    7.0
+   ],
+   "door_offset": 5.0,
+   "model": "res://assets/models_gl/buildings/barn_farm.glb"
+  },
+  {
+   "id": "boathouse",
+   "name": "船屋与渔具棚",
+   "style": 1,
+   "position": [
+    -22.0,
+    50.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    10.0,
+    6.5
+   ],
+   "door_offset": 3.7,
+   "model": "res://assets/models_gl/buildings/boathouse.glb"
+  },
+  {
+   "id": "bait_shed",
+   "name": "海边茶棚与渔具店",
+   "style": 2,
+   "position": [
+    14.0,
+    50.0
+   ],
+   "rotation_deg": 0.0,
+   "size": [
+    7.0,
+    6.0
+   ],
+   "door_offset": 3.0,
+   "model": "res://assets/models_gl/buildings/bait_shed.glb"
+  }
+ ],
+ "fence_runs": [
+  {
+   "id": "yard_west1_front_w",
+   "name": "西街一号院前栅栏（西）",
+   "from": [
+    -42.0,
+    -19.0
+   ],
+   "to": [
+    -37.5,
+    -19.0
+   ]
+  },
+  {
+   "id": "yard_west1_front_e",
+   "name": "西街一号院前栅栏（东）",
+   "from": [
+    -34.5,
+    -19.0
+   ],
+   "to": [
+    -30.0,
+    -19.0
+   ]
+  },
+  {
+   "id": "yard_west1_west",
+   "name": "西街一号院西栅栏",
+   "from": [
+    -41.5,
+    -27.0
+   ],
+   "to": [
+    -41.5,
+    -19.0
+   ]
+  },
+  {
+   "id": "yard_west1_east",
+   "name": "西街一号院东栅栏",
+   "from": [
+    -30.5,
+    -27.0
+   ],
+   "to": [
+    -30.5,
+    -19.0
+   ]
+  },
+  {
+   "id": "pond_north_w",
+   "name": "静水塘北侧栅栏（西）",
+   "from": [
+    -51.0,
+    17.5
+   ],
+   "to": [
+    -44.0,
+    17.5
+   ]
+  },
+  {
+   "id": "pond_north_e",
+   "name": "静水塘北侧栅栏（东）",
+   "from": [
+    -40.0,
+    17.5
+   ],
+   "to": [
+    -33.0,
+    17.5
+   ]
+  },
+  {
+   "id": "promenade_w",
+   "name": "海边步道护栏（西）",
+   "from": [
+    -32.0,
+    57.0
+   ],
+   "to": [
+    -9.0,
+    57.0
+   ]
+  },
+  {
+   "id": "promenade_e",
+   "name": "海边步道护栏（东）",
+   "from": [
+    1.0,
+    57.0
+   ],
+   "to": [
+    26.0,
+    57.0
+   ]
+  },
+  {
+   "id": "yard_west2_front_n",
+   "name": "西街二号院前栅栏（北）",
+   "from": [
+    -47.8,
+    -28.6
+   ],
+   "to": [
+    -47.8,
+    -24.5
+   ]
+  },
+  {
+   "id": "yard_west2_front_s",
+   "name": "西街二号院前栅栏（南）",
+   "from": [
+    -47.8,
+    -36.5
+   ],
+   "to": [
+    -47.8,
+    -31.4
+   ]
+  },
+  {
+   "id": "yard_west2_south",
+   "name": "西街二号院南栅栏",
+   "from": [
+    -58.0,
+    -36.5
+   ],
+   "to": [
+    -47.8,
+    -36.5
+   ]
+  },
+  {
+   "id": "yard_west3_front_w",
+   "name": "南巷三号院前栅栏（西）",
+   "from": [
+    -25.2,
+    16.8
+   ],
+   "to": [
+    -21.2,
+    16.8
+   ]
+  },
+  {
+   "id": "yard_west3_front_e",
+   "name": "南巷三号院前栅栏（东）",
+   "from": [
+    -18.8,
+    16.8
+   ],
+   "to": [
+    -14.2,
+    16.8
+   ]
+  },
+  {
+   "id": "yard_west3_west",
+   "name": "南巷三号院西栅栏",
+   "from": [
+    -25.2,
+    8.2
+   ],
+   "to": [
+    -25.2,
+    16.8
+   ]
+  },
+  {
+   "id": "yard_west3_east",
+   "name": "南巷三号院东栅栏",
+   "from": [
+    -14.2,
+    8.2
+   ],
+   "to": [
+    -14.2,
+    16.8
+   ]
+  },
+  {
+   "id": "yard_west4_front_n",
+   "name": "塘边四号院前栅栏（北）",
+   "from": [
+    -36.6,
+    2.8
+   ],
+   "to": [
+    -36.6,
+    6.6
+   ]
+  },
+  {
+   "id": "yard_west4_front_s",
+   "name": "塘边四号院前栅栏（南）",
+   "from": [
+    -36.6,
+    9.4
+   ],
+   "to": [
+    -36.6,
+    13.4
+   ]
+  },
+  {
+   "id": "yard_west4_north",
+   "name": "塘边四号院北栅栏",
+   "from": [
+    -45.5,
+    2.8
+   ],
+   "to": [
+    -36.6,
+    2.8
+   ]
+  },
+  {
+   "id": "yard_west4_south",
+   "name": "塘边四号院南栅栏",
+   "from": [
+    -45.5,
+    13.4
+   ],
+   "to": [
+    -36.6,
+    13.4
+   ]
+  },
+  {
+   "id": "yard_west5_front_w",
+   "name": "西南五号院前栅栏（西）",
+   "from": [
+    -23.2,
+    43.2
+   ],
+   "to": [
+    -19.2,
+    43.2
+   ]
+  },
+  {
+   "id": "yard_west5_front_e",
+   "name": "西南五号院前栅栏（东）",
+   "from": [
+    -16.8,
+    43.2
+   ],
+   "to": [
+    -12.8,
+    43.2
+   ]
+  },
+  {
+   "id": "yard_west5_west",
+   "name": "西南五号院西栅栏",
+   "from": [
+    -23.2,
+    34.2
+   ],
+   "to": [
+    -23.2,
+    43.2
+   ]
+  },
+  {
+   "id": "yard_west5_east",
+   "name": "西南五号院东栅栏",
+   "from": [
+    -12.8,
+    34.2
+   ],
+   "to": [
+    -12.8,
+    43.2
+   ]
+  },
+  {
+   "id": "yard_east1_front_w",
+   "name": "东街一号院前栅栏（西）",
+   "from": [
+    38.8,
+    -9.2
+   ],
+   "to": [
+    42.6,
+    -9.2
+   ]
+  },
+  {
+   "id": "yard_east1_front_e",
+   "name": "东街一号院前栅栏（东）",
+   "from": [
+    45.4,
+    -9.2
+   ],
+   "to": [
+    49.4,
+    -9.2
+   ]
+  },
+  {
+   "id": "yard_east1_west",
+   "name": "东街一号院西栅栏",
+   "from": [
+    38.8,
+    -18.0
+   ],
+   "to": [
+    38.8,
+    -9.2
+   ]
+  },
+  {
+   "id": "yard_east1_east",
+   "name": "东街一号院东栅栏",
+   "from": [
+    49.4,
+    -18.0
+   ],
+   "to": [
+    49.4,
+    -9.2
+   ]
+  },
+  {
+   "id": "yard_east2_front_n",
+   "name": "溪东二号院前栅栏（北）",
+   "from": [
+    56.6,
+    -12.2
+   ],
+   "to": [
+    56.6,
+    -7.2
+   ]
+  },
+  {
+   "id": "yard_east2_front_s",
+   "name": "溪东二号院前栅栏（南）",
+   "from": [
+    56.6,
+    -4.8
+   ],
+   "to": [
+    56.6,
+    0.2
+   ]
+  },
+  {
+   "id": "yard_east2_north",
+   "name": "溪东二号院北栅栏",
+   "from": [
+    56.6,
+    -12.2
+   ],
+   "to": [
+    65.6,
+    -12.2
+   ]
+  },
+  {
+   "id": "yard_east2_south",
+   "name": "溪东二号院南栅栏",
+   "from": [
+    56.6,
+    0.2
+   ],
+   "to": [
+    65.6,
+    0.2
+   ]
+  },
+  {
+   "id": "yard_east3_front_w",
+   "name": "东街三号院前栅栏（西）",
+   "from": [
+    43.2,
+    26.8
+   ],
+   "to": [
+    46.8,
+    26.8
+   ]
+  },
+  {
+   "id": "yard_east3_front_e",
+   "name": "东街三号院前栅栏（东）",
+   "from": [
+    49.2,
+    26.8
+   ],
+   "to": [
+    52.8,
+    26.8
+   ]
+  },
+  {
+   "id": "yard_east3_west",
+   "name": "东街三号院西栅栏",
+   "from": [
+    43.2,
+    18.2
+   ],
+   "to": [
+    43.2,
+    26.8
+   ]
+  },
+  {
+   "id": "yard_east3_east",
+   "name": "东街三号院东栅栏",
+   "from": [
+    52.8,
+    18.2
+   ],
+   "to": [
+    52.8,
+    26.8
+   ]
+  },
+  {
+   "id": "yard_east4_front_n",
+   "name": "东南四号院前栅栏（北）",
+   "from": [
+    62.8,
+    30.2
+   ],
+   "to": [
+    62.8,
+    34.2
+   ]
+  },
+  {
+   "id": "yard_east4_front_s",
+   "name": "东南四号院前栅栏（南）",
+   "from": [
+    62.8,
+    37.8
+   ],
+   "to": [
+    62.8,
+    41.8
+   ]
+  },
+  {
+   "id": "yard_east4_north",
+   "name": "东南四号院北栅栏",
+   "from": [
+    62.8,
+    30.2
+   ],
+   "to": [
+    72.0,
+    30.2
+   ]
+  },
+  {
+   "id": "yard_east4_south",
+   "name": "东南四号院南栅栏",
+   "from": [
+    62.8,
+    41.8
+   ],
+   "to": [
+    72.0,
+    41.8
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "id": "flowerbed_plaza_nw",
+   "name": "广场花坛（西北）",
+   "position": [
+    -9.0,
+    -9.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_plaza_ne",
+   "name": "广场花坛（东北）",
+   "position": [
+    9.0,
+    -9.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_plaza_sw",
+   "name": "广场花坛（西南）",
+   "position": [
+    -9.0,
+    9.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_plaza_se",
+   "name": "广场花坛（东南）",
+   "position": [
+    9.0,
+    9.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_shop_w",
+   "name": "杂货铺花坛（西）",
+   "position": [
+    -18.0,
+    -8.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_shop_e",
+   "name": "杂货铺花坛（东）",
+   "position": [
+    -10.0,
+    -8.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_community_w",
+   "name": "镇公所花坛（西）",
+   "position": [
+    9.0,
+    -10.5
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_community_e",
+   "name": "镇公所花坛（东）",
+   "position": [
+    19.0,
+    -10.5
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_pond_north",
+   "name": "静水塘北侧花坛",
+   "position": [
+    -42.0,
+    16.5
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_boathouse",
+   "name": "船屋前花坛",
+   "position": [
+    -27.0,
+    54.2
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west1_w",
+   "name": "西街一号花坛（西）",
+   "position": [
+    -38.8,
+    -21.2
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west1_e",
+   "name": "西街一号花坛（东）",
+   "position": [
+    -33.2,
+    -21.2
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west2_n",
+   "name": "西街二号花坛（北）",
+   "position": [
+    -49.0,
+    -32.6
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_west2_s",
+   "name": "西街二号花坛（南）",
+   "position": [
+    -49.0,
+    -27.4
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_west3_w",
+   "name": "南巷三号花坛（西）",
+   "position": [
+    -22.6,
+    15.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west3_e",
+   "name": "南巷三号花坛（东）",
+   "position": [
+    -17.4,
+    15.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west4_n",
+   "name": "塘边四号花坛（北）",
+   "position": [
+    -37.8,
+    5.8
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_west4_s",
+   "name": "塘边四号花坛（南）",
+   "position": [
+    -37.8,
+    10.4
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_west5_w",
+   "name": "西南五号花坛（西）",
+   "position": [
+    -20.8,
+    41.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_west5_e",
+   "name": "西南五号花坛（东）",
+   "position": [
+    -15.2,
+    41.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_east1_w",
+   "name": "东街一号花坛（西）",
+   "position": [
+    41.8,
+    -10.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_east1_e",
+   "name": "东街一号花坛（东）",
+   "position": [
+    46.2,
+    -10.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_east2_n",
+   "name": "溪东二号花坛（北）",
+   "position": [
+    58.0,
+    -8.8
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_east2_s",
+   "name": "溪东二号花坛（南）",
+   "position": [
+    58.0,
+    -3.2
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_east3_w",
+   "name": "东街三号花坛（西）",
+   "position": [
+    46.0,
+    25.6
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_east3_e",
+   "name": "东街三号花坛（东）",
+   "position": [
+    50.0,
+    25.6
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "flowerbed_east4_n",
+   "name": "东南四号花坛（北）",
+   "position": [
+    64.0,
+    33.4
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "flowerbed_east4_s",
+   "name": "东南四号花坛（南）",
+   "position": [
+    64.0,
+    38.6
+   ],
+   "rotation_deg": 90.0
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lm_sign_town",
+   "type": "signpost",
+   "name": "真新镇路牌",
+   "position": [
+    3.2,
+    -78.0
+   ],
+   "rotation_deg": 180.0,
+   "important": true,
+   "text": "真新镇\n北：1号道路方向\n南：海边栈桥"
+  },
+  {
+   "id": "lm_sign_north_boundary",
+   "type": "signpost",
+   "name": "1号道路方向路牌",
+   "position": [
+    3.0,
+    -82.4
+   ],
+   "rotation_deg": 0.0,
+   "important": true,
+   "text": "北：1号道路\n沿林道翻过山脊"
+  },
+  {
+   "id": "lm_sign_shop",
+   "type": "signpost",
+   "name": "杂货铺路牌",
+   "position": [
+    -8.2,
+    -7.6
+   ],
+   "rotation_deg": 0.0,
+   "important": true,
+   "text": "真新镇杂货铺\n日用杂货与旅行补给"
+  },
+  {
+   "id": "lm_sign_community",
+   "type": "signpost",
+   "name": "镇公所路牌",
+   "position": [
+    8.2,
+    -9.2
+   ],
+   "rotation_deg": 0.0,
+   "important": true,
+   "text": "镇公所与社区小屋\n公告与居民事务"
+  },
+  {
+   "id": "lm_sign_pier",
+   "type": "signpost",
+   "name": "海边栈桥路牌",
+   "position": [
+    -1.6,
+    58.8
+   ],
+   "rotation_deg": 0.0,
+   "important": true,
+   "text": "海边栈桥\n小心海浪"
+  },
+  {
+   "id": "lm_sign_pond",
+   "type": "signpost",
+   "name": "静水塘路牌",
+   "position": [
+    -30.0,
+    24.0
+   ],
+   "rotation_deg": 0.0,
+   "important": false,
+   "text": "静水塘\n镇西的小池塘"
+  },
+  {
+   "id": "lm_sign_brook",
+   "type": "signpost",
+   "name": "东溪木桥路牌",
+   "position": [
+    31.5,
+    -2.6
+   ],
+   "rotation_deg": 0.0,
+   "important": true,
+   "text": "东溪木桥\n桥下溪水通向南海"
+  },
+  {
+   "id": "lm_sign_barn",
+   "type": "signpost",
+   "name": "谷仓路牌",
+   "position": [
+    58.2,
+    45.4
+   ],
+   "rotation_deg": 0.0,
+   "important": false,
+   "text": "谷仓与农具棚\n东侧是小果园"
+  },
+  {
+   "id": "lm_crate_shop_01",
+   "type": "crate",
+   "name": "杂货铺木箱",
+   "position": [
+    -19.6,
+    -7.8
+   ],
+   "rotation_deg": 15.0
+  },
+  {
+   "id": "lm_crate_shop_02",
+   "type": "crate",
+   "name": "杂货铺木箱",
+   "position": [
+    -8.2,
+    -16.0
+   ],
+   "rotation_deg": -20.0
+  },
+  {
+   "id": "lm_crate_boathouse_01",
+   "type": "crate",
+   "name": "船屋木箱",
+   "position": [
+    -26.6,
+    54.0
+   ],
+   "rotation_deg": 10.0
+  },
+  {
+   "id": "lm_crate_pier_01",
+   "type": "crate",
+   "name": "栈桥木箱",
+   "position": [
+    -1.6,
+    59.6
+   ],
+   "rotation_deg": -15.0
+  },
+  {
+   "id": "lm_crate_pier_02",
+   "type": "crate",
+   "name": "栈桥木箱",
+   "position": [
+    -8.0,
+    82.6
+   ],
+   "rotation_deg": 20.0
+  },
+  {
+   "id": "lm_crate_barn_01",
+   "type": "crate",
+   "name": "谷仓木箱",
+   "position": [
+    45.8,
+    41.8
+   ],
+   "rotation_deg": 5.0
+  },
+  {
+   "id": "lm_lamp_shop",
+   "type": "lamp",
+   "name": "杂货铺门口路灯",
+   "position": [
+    -20.2,
+    -8.2
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_community",
+   "type": "lamp",
+   "name": "镇公所门口路灯",
+   "position": [
+    20.2,
+    -9.6
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_pier_base",
+   "type": "lamp",
+   "name": "栈桥入口路灯",
+   "position": [
+    -1.4,
+    60.6
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_pond",
+   "type": "lamp",
+   "name": "静水塘边路灯",
+   "position": [
+    -31.0,
+    22.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_bridge_w",
+   "type": "lamp",
+   "name": "东溪桥头路灯（西）",
+   "position": [
+    30.6,
+    -2.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_bridge_e",
+   "type": "lamp",
+   "name": "东溪桥头路灯（东）",
+   "position": [
+    37.6,
+    2.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_boathouse",
+   "type": "lamp",
+   "name": "船屋门口路灯",
+   "position": [
+    -16.0,
+    54.6
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_lamp_barn",
+   "type": "lamp",
+   "name": "谷仓门口路灯",
+   "position": [
+    45.8,
+    45.0
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_well_plaza",
+   "type": "well",
+   "name": "广场石砌水井",
+   "position": [
+    -6.2,
+    6.2
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_bench_plaza_w",
+   "type": "bench",
+   "name": "广场木长椅",
+   "position": [
+    -6.2,
+    9.9
+   ],
+   "rotation_deg": 180.0
+  },
+  {
+   "id": "lm_bench_plaza_e",
+   "type": "bench",
+   "name": "广场木长椅",
+   "position": [
+    6.2,
+    9.9
+   ],
+   "rotation_deg": 180.0
+  },
+  {
+   "id": "lm_stall_plaza",
+   "type": "market_stall",
+   "name": "广场集市木摊",
+   "position": [
+    6.3,
+    5.4
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_bench_pond_e",
+   "type": "bench",
+   "name": "静水塘木长椅",
+   "position": [
+    -28.8,
+    27.2
+   ],
+   "rotation_deg": -90.0
+  },
+  {
+   "id": "lm_bench_pond_n",
+   "type": "bench",
+   "name": "静水塘木长椅",
+   "position": [
+    -42.0,
+    35.9
+   ],
+   "rotation_deg": 180.0
+  },
+  {
+   "id": "lm_bench_waterfront",
+   "type": "bench",
+   "name": "海边木长椅",
+   "position": [
+    -10.2,
+    57.8
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_barrel_waterfront",
+   "type": "barrel",
+   "name": "海边木桶",
+   "position": [
+    2.6,
+    59.0
+   ],
+   "rotation_deg": 15.0
+  },
+  {
+   "id": "lm_barrel_shop_1",
+   "type": "barrel",
+   "name": "杂货铺木桶",
+   "position": [
+    -20.6,
+    -11.5
+   ],
+   "rotation_deg": 20.0
+  },
+  {
+   "id": "lm_barrel_shop_2",
+   "type": "barrel",
+   "name": "杂货铺木桶",
+   "position": [
+    -20.4,
+    -12.8
+   ],
+   "rotation_deg": -15.0
+  },
+  {
+   "id": "lm_barrel_boathouse_1",
+   "type": "barrel",
+   "name": "船屋木桶",
+   "position": [
+    -27.8,
+    51.6
+   ],
+   "rotation_deg": 10.0
+  },
+  {
+   "id": "lm_barrel_boathouse_2",
+   "type": "barrel",
+   "name": "船屋木桶",
+   "position": [
+    -27.4,
+    50.3
+   ],
+   "rotation_deg": -20.0
+  },
+  {
+   "id": "lm_barrel_bait",
+   "type": "barrel",
+   "name": "渔具棚木桶",
+   "position": [
+    9.7,
+    50.8
+   ],
+   "rotation_deg": 25.0
+  },
+  {
+   "id": "lm_barrel_barn",
+   "type": "barrel",
+   "name": "谷仓木桶",
+   "position": [
+    45.8,
+    43.8
+   ],
+   "rotation_deg": 10.0
+  },
+  {
+   "id": "lm_hay_barn_1",
+   "type": "hay_bale",
+   "name": "谷仓干草垛",
+   "position": [
+    43.6,
+    40.4
+   ],
+   "rotation_deg": 0.0
+  },
+  {
+   "id": "lm_hay_barn_2",
+   "type": "hay_bale",
+   "name": "谷仓干草垛",
+   "position": [
+    43.9,
+    42.7
+   ],
+   "rotation_deg": 90.0
+  },
+  {
+   "id": "lm_hay_barn_3",
+   "type": "hay_bale",
+   "name": "谷仓干草垛",
+   "position": [
+    59.4,
+    37.4
+   ],
+   "rotation_deg": 15.0
+  },
+  {
+   "id": "lm_boat_beach",
+   "type": "boat",
+   "name": "船屋旁搁浅的小木船",
+   "position": [
+    -29.8,
+    56.6
+   ],
+   "rotation_deg": 25.0
+  }
+ ],
+ "special_geometry": [
+  {
+   "id": "sg_wood_arch_north",
+   "type": "wood_arch",
+   "name": "真新镇北口木牌坊",
+   "anchor_road": "road_main",
+   "anchor_point": [
+    0.0,
+    -84.0
+   ],
+   "params": {
+    "opening_half": 2.3,
+    "post_width": 0.5,
+    "post_height": 3.4,
+    "beam_height": 0.45,
+    "depth": 0.55,
+    "roof_height": 0.55,
+    "sign_width": 2.6,
+    "sign_height": 0.72
+   }
+  },
+  {
+   "id": "sg_wood_arch_pier",
+   "type": "wood_arch",
+   "name": "海边栈桥木门",
+   "anchor_road": "road_pier",
+   "anchor_point": [
+    -4.0,
+    60.6
+   ],
+   "params": {
+    "opening_half": 1.9,
+    "post_width": 0.42,
+    "post_height": 2.9,
+    "beam_height": 0.36,
+    "depth": 0.45,
+    "roof_height": 0.42,
+    "sign_width": 2.1,
+    "sign_height": 0.58
+   }
+  }
+ ],
+ "keepout_areas": [
+  {
+   "id": "town_core",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "rx": 64.0,
+   "rz": 56.0
+  }
+ ],
+ "vegetation": {
+  "rules": [
+   {
+    "id": "forest_boundary",
+    "area": {
+     "type": "all"
+    },
+    "step": 7.5,
+    "density": 0.34,
+    "seed": 101,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.62,
+       0.95
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 24.0,
+     "max_slope": 0.85
+    },
+    "avoid": {
+     "road": 5.0,
+     "river": 4.5,
+     "lake": 4.0,
+     "coast": 14.0,
+     "building": 5.0,
+     "landmark": 2.4,
+     "sg": 5.5,
+     "keepouts": [
+      "town_core"
+     ]
+    }
+   },
+   {
+    "id": "forest_west_edge",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -96.0,
+      -96.0,
+      -76.0,
+      96.0
+     ]
+    },
+    "step": 4.0,
+    "density": 0.85,
+    "seed": 102,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 24.0,
+     "max_slope": 0.9
+    },
+    "avoid": {
+     "road": 3.5,
+     "river": 3.5,
+     "lake": 3.0,
+     "coast": 2.0,
+     "building": 4.0,
+     "landmark": 2.2,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "forest_east_edge",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      76.0,
+      -96.0,
+      96.0,
+      96.0
+     ]
+    },
+    "step": 4.0,
+    "density": 0.85,
+    "seed": 103,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 24.0,
+     "max_slope": 0.9
+    },
+    "avoid": {
+     "road": 3.5,
+     "river": 3.5,
+     "lake": 3.0,
+     "coast": 2.0,
+     "building": 4.0,
+     "landmark": 2.2,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "forest_north_belt",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -76.0,
+      -96.0,
+      76.0,
+      -64.0
+     ]
+    },
+    "step": 4.5,
+    "density": 0.8,
+    "seed": 104,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 22.0,
+     "max_slope": 0.85
+    },
+    "avoid": {
+     "road": 4.5,
+     "river": 4.0,
+     "lake": 4.0,
+     "coast": 14.0,
+     "building": 4.5,
+     "landmark": 2.2,
+     "sg": 5.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "orchard_east",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      58.0,
+      22.0,
+      80.0,
+      42.0
+     ]
+    },
+    "step": 5.0,
+    "density": 0.8,
+    "seed": 105,
+    "assets": [
+     {
+      "id": 3,
+      "weight": 0.6,
+      "scale": [
+       0.5,
+       0.65
+      ]
+     },
+     {
+      "id": 0,
+      "weight": 0.4,
+      "scale": [
+       0.5,
+       0.65
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 9.0,
+     "max_slope": 0.5
+    },
+    "avoid": {
+     "road": 3.0,
+     "river": 3.0,
+     "lake": 3.0,
+     "coast": 12.0,
+     "building": 4.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "trees_town_gardens",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -64.0,
+      -44.0,
+      64.0,
+      50.0
+     ]
+    },
+    "step": 9.0,
+    "density": 0.28,
+    "seed": 106,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.4,
+      "scale": [
+       0.55,
+       0.78
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.35,
+      "scale": [
+       0.52,
+       0.75
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.25,
+      "scale": [
+       0.5,
+       0.72
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 9.0,
+     "max_slope": 0.45
+    },
+    "avoid": {
+     "road": 3.0,
+     "river": 4.0,
+     "lake": 5.0,
+     "coast": 14.0,
+     "building": 4.2,
+     "landmark": 2.2,
+     "sg": 5.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "grass_meadow",
+    "area": {
+     "type": "all"
+    },
+    "step": 4.0,
+    "density": 0.42,
+    "seed": 401,
+    "assets": [
+     {
+      "id": 6,
+      "weight": 0.78,
+      "scale": [
+       0.28,
+       0.44
+      ]
+     },
+     {
+      "id": 7,
+      "weight": 0.22,
+      "scale": [
+       0.32,
+       0.48
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 10.0,
+     "max_slope": 0.55
+    },
+    "avoid": {
+     "road": 2.4,
+     "river": 2.4,
+     "lake": 2.6,
+     "coast": 11.0,
+     "building": 1.2,
+     "landmark": 1.0,
+     "sg": 2.5,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "flowers_gardens",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -66.0,
+      -46.0,
+      66.0,
+      52.0
+     ]
+    },
+    "step": 4.2,
+    "density": 0.32,
+    "seed": 451,
+    "assets": [
+     {
+      "id": 7,
+      "weight": 1.0,
+      "scale": [
+       0.35,
+       0.55
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 6.5,
+     "max_slope": 0.35
+    },
+    "avoid": {
+     "road": 2.6,
+     "river": 3.0,
+     "lake": 3.0,
+     "coast": 14.0,
+     "building": 2.0,
+     "landmark": 1.2,
+     "sg": 3.5,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "shrubs_ferns",
+    "area": {
+     "type": "all"
+    },
+    "step": 5.5,
+    "density": 0.22,
+    "seed": 501,
+    "assets": [
+     {
+      "id": 4,
+      "weight": 0.45,
+      "scale": [
+       0.4,
+       0.68
+      ]
+     },
+     {
+      "id": 5,
+      "weight": 0.55,
+      "scale": [
+       0.42,
+       0.72
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 15.0,
+     "max_slope": 0.72
+    },
+    "avoid": {
+     "road": 3.2,
+     "river": 3.0,
+     "lake": 3.0,
+     "coast": 12.0,
+     "building": 2.5,
+     "landmark": 1.5,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "reeds_pond",
+    "area": {
+     "type": "ellipse",
+     "center": [
+      -42.0,
+      26.0
+     ],
+     "rx": 15.0,
+     "rz": 11.0
+    },
+    "step": 2.2,
+    "density": 0.35,
+    "seed": 551,
+    "assets": [
+     {
+      "id": 4,
+      "weight": 0.5,
+      "scale": [
+       0.35,
+       0.55
+      ]
+     },
+     {
+      "id": 5,
+      "weight": 0.5,
+      "scale": [
+       0.35,
+       0.55
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 8.0,
+     "max_slope": 0.5
+    },
+    "avoid": {
+     "road": 2.0,
+     "river": 2.0,
+     "lake": 1.0,
+     "coast": 14.0,
+     "building": 3.0,
+     "landmark": 1.5,
+     "sg": 3.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "rocks_beach",
+    "area": {
+     "type": "all"
+    },
+    "step": 5.5,
+    "density": 0.34,
+    "seed": 601,
+    "allow_coast": true,
+    "assets": [
+     {
+      "id": 8,
+      "weight": 0.5,
+      "scale": [
+       0.42,
+       0.85
+      ]
+     },
+     {
+      "id": 9,
+      "weight": 0.5,
+      "scale": [
+       0.4,
+       0.8
+      ]
+     }
+    ],
+    "constraints": {
+     "min_height": 0.05,
+     "max_height": 2.0,
+     "max_slope": 0.6,
+     "coast_s_range": [
+      -11.0,
+      -1.0
+     ]
+    },
+    "avoid": {
+     "road": 3.0,
+     "river": 3.0,
+     "lake": 3.0,
+     "coast": 0.0,
+     "building": 4.0,
+     "landmark": 1.8,
+     "sg": 4.5,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "rocks_hills",
+    "area": {
+     "type": "all"
+    },
+    "step": 8.0,
+    "density": 0.24,
+    "seed": 651,
+    "assets": [
+     {
+      "id": 8,
+      "weight": 0.55,
+      "scale": [
+       0.5,
+       0.95
+      ]
+     },
+     {
+      "id": 9,
+      "weight": 0.45,
+      "scale": [
+       0.48,
+       0.9
+      ]
+     }
+    ],
+    "constraints": {
+     "min_height": 7.0,
+     "max_slope": 0.8
+    },
+    "avoid": {
+     "road": 4.0,
+     "river": 4.0,
+     "lake": 4.0,
+     "coast": 14.0,
+     "building": 4.0,
+     "landmark": 1.8,
+     "sg": 4.5,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_west_wall",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -96.0,
+      -96.0,
+      -86.0,
+      96.0
+     ]
+    },
+    "step": 3.5,
+    "density": 0.85,
+    "seed": 701,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.5,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 2.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_east_wall",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      86.0,
+      -96.0,
+      96.0,
+      96.0
+     ]
+    },
+    "step": 3.5,
+    "density": 0.85,
+    "seed": 702,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.5,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 2.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_north_wall",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -96.0,
+      -96.0,
+      96.0,
+      -88.0
+     ]
+    },
+    "step": 3.5,
+    "density": 0.85,
+    "seed": 703,
+    "assets": [
+     {
+      "id": 0,
+      "weight": 0.34,
+      "scale": [
+       0.6,
+       0.92
+      ]
+     },
+     {
+      "id": 1,
+      "weight": 0.32,
+      "scale": [
+       0.58,
+       0.9
+      ]
+     },
+     {
+      "id": 3,
+      "weight": 0.22,
+      "scale": [
+       0.56,
+       0.88
+      ]
+     },
+     {
+      "id": 2,
+      "weight": 0.12,
+      "scale": [
+       0.55,
+       0.85
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.2,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 2.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_boulders_w",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -96.0,
+      -96.0,
+      -91.0,
+      96.0
+     ]
+    },
+    "step": 3.2,
+    "density": 0.85,
+    "seed": 711,
+    "allow_coast": true,
+    "assets": [
+     {
+      "id": 8,
+      "weight": 0.55,
+      "scale": [
+       1.0,
+       1.9
+      ]
+     },
+     {
+      "id": 9,
+      "weight": 0.45,
+      "scale": [
+       0.9,
+       1.7
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.5,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 1.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_boulders_e",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      91.0,
+      -96.0,
+      96.0,
+      96.0
+     ]
+    },
+    "step": 3.2,
+    "density": 0.85,
+    "seed": 712,
+    "allow_coast": true,
+    "assets": [
+     {
+      "id": 8,
+      "weight": 0.55,
+      "scale": [
+       1.0,
+       1.9
+      ]
+     },
+     {
+      "id": 9,
+      "weight": 0.45,
+      "scale": [
+       0.9,
+       1.7
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.5,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 1.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   },
+   {
+    "id": "boundary_boulders_n",
+    "area": {
+     "type": "rect",
+     "bounds": [
+      -96.0,
+      -96.0,
+      96.0,
+      -91.0
+     ]
+    },
+    "step": 3.2,
+    "density": 0.85,
+    "seed": 713,
+    "allow_coast": true,
+    "assets": [
+     {
+      "id": 8,
+      "weight": 0.55,
+      "scale": [
+       1.0,
+       1.9
+      ]
+     },
+     {
+      "id": 9,
+      "weight": 0.45,
+      "scale": [
+       0.9,
+       1.7
+      ]
+     }
+    ],
+    "constraints": {
+     "max_height": 30.0,
+     "max_slope": 1.2
+    },
+    "avoid": {
+     "road": 2.5,
+     "river": 2.5,
+     "lake": 2.5,
+     "coast": 1.0,
+     "building": 3.0,
+     "landmark": 2.0,
+     "sg": 4.0,
+     "keepouts": []
+    }
+   }
+  ]
+ }
+}

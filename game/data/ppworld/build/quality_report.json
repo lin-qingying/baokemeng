@@ -1,0 +1,89 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "detail": "truncated / version=3 / bad magic / bad coords rejected for height/weight/nav/surface/mask; valid tiles accepted",
+      "name": "parser_rejects_corrupt_and_version",
+      "ok": true
+    },
+    {
+      "detail": "manifest/index format_version=2",
+      "name": "format_version_check",
+      "ok": true
+    },
+    {
+      "detail": "corrupt c_0_0 fallback=true",
+      "name": "corrupt_tile_fallback",
+      "ok": true
+    },
+    {
+      "detail": "edge_diff=0.00000 m, LOD1 interp dev=0.0566 m < skirt 4.0 m, skirt_ok=true",
+      "name": "lod_boundary_no_crack",
+      "ok": true
+    },
+    {
+      "detail": "tiles=6 (<=6), height_tiles=6 (<=6)",
+      "name": "cache_budget_lru",
+      "ok": true
+    },
+    {
+      "detail": "queued=3 -> after cancel loaded=0 queued=0",
+      "name": "load_cancel",
+      "ok": true
+    },
+    {
+      "detail": "peak_loaded=14, loaded=14, queued=0, static_mem_delta=58.5 MB",
+      "name": "rapid_roundtrip_memory_stable",
+      "ok": true
+    },
+    {
+      "detail": "loaded=0, tile_cache=23/48",
+      "name": "resource_release",
+      "ok": true
+    },
+    {
+      "detail": "low: shadows=false ssao=false density=0.40 sse=3.5 small=325 | high: shadows=true ssao=true density=1.00 sse=1.6 small=799",
+      "name": "quality_presets",
+      "ok": true
+    }
+  ],
+  "format_version": 1,
+  "scene": "pp_prototype",
+  "stats": {
+    "bridge_chunks": 10,
+    "chunks_loaded": 0,
+    "chunks_loaded_total": 142,
+    "chunks_queued": 0,
+    "chunks_unloaded": 143,
+    "collision_bodies": 142,
+    "fallback_activations": 1,
+    "fallback_loaded": 0,
+    "landmark_nodes": 156,
+    "landmarks_loaded": 0,
+    "last_build_ms": 16.648,
+    "loaded_ids": [],
+    "lod_counts": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+    },
+    "lod_mode": "sse",
+    "lod_sse_px": 1.6,
+    "lod_switches": 83,
+    "max_build_ms": 228.443,
+    "multi_mesh_nodes": 0,
+    "nav_polygons": 476723,
+    "nav_regions": 142,
+    "observers_active": 1,
+    "quality_preset": "high",
+    "special_geometry_loaded": 0,
+    "special_geometry_nodes": 16,
+    "tree_instances": 0,
+    "tunnel_chunks": 6,
+    "veg_collision_shapes": 3405,
+    "veg_small_density": 1.0,
+    "water_fragments": 48,
+    "water_fragments_loaded": 0,
+    "worker_tasks_started": 38
+  }
+}

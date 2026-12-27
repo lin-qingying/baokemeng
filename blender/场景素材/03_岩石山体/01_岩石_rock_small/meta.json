@@ -1,0 +1,113 @@
+{
+  "asset": "rock_small",
+  "name_cn": "小岩石",
+  "name_en": "Small Rock",
+  "category": "03_岩石山体",
+  "kind": "rock",
+  "version": "1.0",
+  "coordinate_system": "blender_z_up_meters",
+  "gltf_axis_note": "导出 glTF 为 Y 轴向上：(x, y, z)_blender -> (x, z, -y)_gltf",
+  "blend": "rock_small.blend",
+  "dimensions_m": [
+    0.97,
+    0.85,
+    0.59
+  ],
+  "height_m": 0.59,
+  "summary_line": "小岩石 · 0.97 × 0.85 × 0.59 m · LOD0/1/2 = 320 / 80 / 20 面 · 碰撞体 COL_Rock r=0.42 m",
+  "lods": [
+    {
+      "level": 0,
+      "glb": "rock_small_lod0.glb",
+      "tris": 320,
+      "breakdown": {
+        "rock": 320
+      },
+      "suggested_switch_m": 0
+    },
+    {
+      "level": 1,
+      "glb": "rock_small_lod1.glb",
+      "tris": 80,
+      "breakdown": {
+        "rock": 80
+      },
+      "suggested_switch_m": 40
+    },
+    {
+      "level": 2,
+      "glb": "rock_small_lod2.glb",
+      "tris": 20,
+      "breakdown": {
+        "rock": 20
+      },
+      "suggested_switch_m": 110
+    }
+  ],
+  "collision": {
+    "node": "COL_Rock",
+    "shape": "cylinder",
+    "radius_m": 0.42,
+    "height_m": 0.55,
+    "offset_m": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "attachments": [
+    {
+      "name": "ATT_Mine",
+      "role": "mine",
+      "position_m": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "extras": {
+        "role": "mine",
+        "interact_radius_m": 1.4,
+        "tool": "pickaxe",
+        "drops": "stone"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Rock",
+      "role": "rock",
+      "textures": {
+        "albedo": "../_共享/textures/rock_albedo.png",
+        "normal": "../_共享/textures/rock_normal.png",
+        "roughness": "../_共享/textures/rock_rough.png"
+      },
+      "pbr": {
+        "roughness_from_texture": true,
+        "metallic": 0.0,
+        "tile_m": 1.2,
+        "uv_projection": "box"
+      }
+    }
+  ],
+  "textures": {
+    "albedo": "../_共享/textures/rock_albedo.png",
+    "normal": "../_共享/textures/rock_normal.png",
+    "roughness": "../_共享/textures/rock_rough.png"
+  },
+  "interaction": {
+    "mine": true,
+    "sit": false,
+    "hide": false
+  },
+  "renders": {
+    "preview": "preview.png",
+    "raw_preview": "renders/raw_preview.png",
+    "lod_sheet": "lod_sheet.png",
+    "raw_lods": {
+      "0": "renders/raw_lod_0.png",
+      "1": "renders/raw_lod_1.png",
+      "2": "renders/raw_lod_2.png"
+    }
+  },
+  "rebuild": "blender -b --factory-startup --python blender/场景素材/_共享/scripts/build_rocks.py -- --only=rock_small"
+}

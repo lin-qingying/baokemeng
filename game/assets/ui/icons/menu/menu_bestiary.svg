@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 封面 + 书页侧边 -->
+<rect x="14.5" y="10" width="34" height="44" rx="5.5" fill="#FFFFFF"/>
+<rect x="48.5" y="14" width="6" height="36" rx="2.4" fill="#FFFFFF" opacity="0.9"/>
+<!-- 书脊折线与页边线 -->
+<path d="M20.5 11.5V52.5" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="2.2"/>
+<path d="M51 20H53M51 25.5H53M51 31H53M51 36.5H53" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="1.5"/>
+<!-- 书签绸带 -->
+<path d="M36.5 5.5H44.5V19.5L40.5 16.2L36.5 19.5Z" fill="#FFFFFF"/>
+<path d="M40.5 8V15" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="1.4"/>
+<!-- 封面徽记：小人偶 -->
+<circle cx="30" cy="23.5" r="4.2" fill="#000000" fill-opacity="0.55"/>
+<path d="M22.5 42C22.8 34 25.5 30.5 30 30.5C34.5 30.5 37.2 34 37.5 42" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="41" cy="20" r="1.7" fill="#000000" fill-opacity="0.38"/>
+<!-- 页角 -->
+<path d="M24 47.5H42" fill="none" stroke="#000000" stroke-opacity="0.26" stroke-width="1.6"/></svg>

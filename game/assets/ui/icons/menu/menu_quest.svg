@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 任务板 -->
+<rect x="14" y="10.5" width="36" height="44.5" rx="6" fill="#FFFFFF"/>
+<!-- 纸页 -->
+<rect x="19" y="17" width="26" height="33.5" rx="3" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2.3"/>
+<!-- 夹子 -->
+<rect x="23.8" y="6" width="16.4" height="9.6" rx="3.6" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2.3"/>
+<circle cx="32" cy="10.4" r="1.7" fill="#000000" fill-opacity="0.5"/>
+<!-- 条目线 -->
+<path d="M23.4 24H40.6" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M23.4 30H37.4" fill="none" stroke="#000000" stroke-opacity="0.42" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M23.4 36H33.6" fill="none" stroke="#000000" stroke-opacity="0.42" stroke-width="2.2" stroke-linecap="round"/>
+<!-- 完成勾 -->
+<circle cx="37.8" cy="42.2" r="4.7" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.55" stroke-width="2"/>
+<path d="M35.6 42.4L37.2 44L40.2 40.4" fill="none" stroke="#000000" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>

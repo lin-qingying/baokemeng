@@ -1,0 +1,46 @@
+{
+  "number": "12",
+  "cn": "软体不定形",
+  "en": "AMORPHOUS",
+  "slug": "amorphous",
+  "creature_cn": "碧露灵",
+  "creature_en": "EMERALD SLIME",
+  "blurb": "软体/不定形基础模板 · 胶体躯干 FK + 双凝胶臂 IK，半透明碧露材质与发光内核",
+  "raw_preview": "renders/raw_preview.png",
+  "raw_rig": "renders/raw_rig.png",
+  "deform_bones": [
+    "Root",
+    "Body.01",
+    "Body.02",
+    "Body.03",
+    "Sprout",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R"
+  ],
+  "control_bones": [
+    "IK.Arm.L",
+    "Target.Arm.L",
+    "Pole.Arm.L",
+    "IK.Arm.R",
+    "Target.Arm.R",
+    "Pole.Arm.R"
+  ],
+  "joints": 15,
+  "parts": 45,
+  "cage_verts": 3250,
+  "cage_faces": 3318,
+  "ik_chains": [
+    "IK.Arm.L",
+    "IK.Arm.R"
+  ],
+  "size_m": [
+    1.3,
+    0.83,
+    1.023
+  ],
+  "dais_radius": 0.95,
+  "blend": "amorphous.blend",
+  "glb": "amorphous_deform.glb"
+}

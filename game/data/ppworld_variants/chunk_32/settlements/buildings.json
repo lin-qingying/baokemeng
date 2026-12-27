@@ -1,0 +1,100 @@
+{
+ "buildings": [
+  {
+   "door_offset": 0,
+   "id": "village_house_a",
+   "position": [
+    -119.0,
+    3.1,
+    -70.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 0.0,
+   "size": [
+    6.0,
+    5.0
+   ],
+   "style": 0
+  },
+  {
+   "door_offset": 0,
+   "id": "village_shop",
+   "position": [
+    -103.0,
+    3.1,
+    -72.0
+   ],
+   "resource_id": "building_style_2",
+   "rotation_deg": 0.0,
+   "size": [
+    7.0,
+    5.2
+   ],
+   "style": 2
+  },
+  {
+   "door_offset": 0,
+   "id": "village_house_b",
+   "position": [
+    -87.0,
+    3.1,
+    -68.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 0.0,
+   "size": [
+    6.0,
+    4.8
+   ],
+   "style": 0
+  },
+  {
+   "door_offset": 0,
+   "id": "village_lab",
+   "position": [
+    -116.0,
+    3.1,
+    -47.0
+   ],
+   "resource_id": "building_style_1",
+   "rotation_deg": 180.0,
+   "size": [
+    8.0,
+    6.0
+   ],
+   "style": 1
+  },
+  {
+   "door_offset": 0,
+   "id": "village_house_c",
+   "position": [
+    -96.0,
+    3.1,
+    -44.0
+   ],
+   "resource_id": "building_style_0",
+   "rotation_deg": 180.0,
+   "size": [
+    6.0,
+    5.0
+   ],
+   "style": 0
+  },
+  {
+   "door_offset": 0,
+   "id": "village_gym",
+   "position": [
+    -80.0,
+    2.805,
+    -46.0
+   ],
+   "resource_id": "building_style_3",
+   "rotation_deg": 180.0,
+   "size": [
+    7.0,
+    5.5
+   ],
+   "style": 3
+  }
+ ]
+}

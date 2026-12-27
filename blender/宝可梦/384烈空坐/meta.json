@@ -1,0 +1,105 @@
+{
+  "number": 384,
+  "cn": "烈空坐",
+  "en": "Rayquaza",
+  "form": "普通形态",
+  "units": "meters",
+  "height_reference": "按项目规范：静置盘旋模型总高 7 米，最低点 z=0；中心线长度单独记录",
+  "blend": "rayquaza.blend",
+  "glb": "rayquaza.glb",
+  "preview": "renders/rayquaza_hero.png",
+  "fps": 24,
+  "actions": {
+    "Idle": {
+      "frames": 96,
+      "duration_s": 4.0,
+      "sample_frame": 25
+    },
+    "Fly": {
+      "frames": 60,
+      "duration_s": 2.5,
+      "sample_frame": 16
+    },
+    "Attack": {
+      "frames": 72,
+      "duration_s": 3.0,
+      "sample_frame": 37
+    }
+  },
+  "source": {
+    "parts": 134,
+    "cage_vertices": 22419,
+    "cage_faces": 21302,
+    "centerline_length_m": 23.863277,
+    "size_m": [
+      8.881445407867432,
+      6.345160961151123,
+      7.0000005039997895
+    ],
+    "floor_z_m": -2.716263125535079e-08,
+    "ik_fk_rest_matrix_error": 0.0,
+    "deform_bones": [
+      "Root",
+      "Body.05",
+      "Body.06",
+      "Body.07",
+      "Body.08",
+      "Body.09",
+      "Body.10",
+      "Body.11",
+      "Body.12",
+      "Body.13",
+      "Body.14",
+      "Body.15",
+      "Body.16",
+      "Body.17",
+      "Body.18",
+      "Body.19",
+      "Body.20",
+      "Body.21",
+      "Body.22",
+      "Body.23",
+      "Body.24",
+      "Body.04",
+      "Body.03",
+      "Body.02",
+      "Body.01",
+      "Head",
+      "Jaw",
+      "Arm.Upper.L",
+      "Arm.Fore.L",
+      "Arm.Hand.L",
+      "Claw.1.L",
+      "Claw.2.L",
+      "Claw.3.L",
+      "Arm.Upper.R",
+      "Arm.Fore.R",
+      "Arm.Hand.R",
+      "Claw.1.R",
+      "Claw.2.R",
+      "Claw.3.R"
+    ],
+    "control_bones": [
+      "IK.Head",
+      "Target.Head",
+      "IK.Tail",
+      "Target.Tail",
+      "IK.Arm.L",
+      "Target.Arm.L",
+      "Pole.Arm.L",
+      "IK.Arm.R",
+      "Target.Arm.R",
+      "Pole.Arm.R"
+    ]
+  },
+  "export": {
+    "mesh_objects": 1,
+    "vertices": 107660,
+    "triangles": 214860,
+    "materials": 16
+  },
+  "references": [
+    "https://pokedex.pokemon.cn/play/pokedex/0384"
+  ],
+  "status": "独立建模资产"
+}

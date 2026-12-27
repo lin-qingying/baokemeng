@@ -1,0 +1,49 @@
+{
+ "build_index": "build/index.json",
+ "coordinate_system": "coordinate_system.json",
+ "format": "PPWorld",
+ "format_version": 1,
+ "layers": {
+  "build": {
+   "format": "index + fallback coarse height + validation report",
+   "path": "build/"
+  },
+  "build_navigation": {
+   "chunks": 144,
+   "format": "PPNV binary walkable grid + nav heights (bridge-aware)",
+   "path": "build/navigation/"
+  },
+  "geography_rivers": {
+   "format": "vector polyline + width/level profiles",
+   "path": "geography/rivers/rivers.json"
+  },
+  "infrastructure_roads": {
+   "format": "vector polyline + width/bridge span",
+   "path": "infrastructure/roads/roads.json"
+  },
+  "objects_vegetation": {
+   "format": "binary instance transforms + asset table",
+   "path": "objects/vegetation/vegetation.json"
+  },
+  "settlements": {
+   "format": "building instance records",
+   "path": "settlements/buildings.json"
+  },
+  "terrain_height": {
+   "chunks": 144,
+   "format": "PPHT binary 16-bit quantized height tiles",
+   "path": "terrain/height/"
+  },
+  "terrain_material_weights": {
+   "chunks": 144,
+   "format": "PPWT RGBA8 weights (grass,dirt,rock,sand)",
+   "path": "terrain/material_weights/"
+  }
+ },
+ "name": "宝可梦星球 PPWorld 源数据（第一阶段技术原型）",
+ "notes": [
+  "所有尺寸、LOD 阈值、缓存预算均为初始测试值，需经原型测量后冻结。",
+  "行政/地区边界不参与 Chunk 或源数据切分。",
+  "道路与河流为完整连续矢量源，运行时按 Chunk 裁切渲染片段。"
+ ]
+}

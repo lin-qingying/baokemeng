@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ctwhgr4alihxr"]
+
+[ext_resource type="Script" path="res://scripts/map_scene.gd" id="1_kanto"]
+
+[node name="KantoMap" type="Node2D" unique_id=64384131]
+script = ExtResource("1_kanto")
