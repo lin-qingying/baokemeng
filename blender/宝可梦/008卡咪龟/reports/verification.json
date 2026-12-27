@@ -1,0 +1,7257 @@
+{
+  "blender": "4.3.2",
+  "source_bounds_m": [
+    [
+      -0.3961784839630127,
+      -0.2806122899055481,
+      -3.175415486111888e-11
+    ],
+    [
+      0.3967622220516205,
+      0.6159176230430603,
+      1.0
+    ]
+  ],
+  "source_topology_by_mesh": {
+    "Cheek.L": {
+      "vertices": 29,
+      "faces": 28,
+      "quads": 0,
+      "tris_equiv": 28,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Cheek.R": {
+      "vertices": 29,
+      "faces": 28,
+      "quads": 0,
+      "tris_equiv": 28,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.L.1": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.L.2": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.L.3": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.R.1": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.R.2": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Claw.Arm.R.3": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Ear.Pinna.L": {
+      "vertices": 448,
+      "faces": 422,
+      "quads": 420,
+      "tris_equiv": 892,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Ear.Pinna.R": {
+      "vertices": 448,
+      "faces": 422,
+      "quads": 420,
+      "tris_equiv": 892,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.L": {
+      "vertices": 248,
+      "faces": 200,
+      "quads": 200,
+      "tris_equiv": 400,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Pigment.R": {
+      "vertices": 248,
+      "faces": 200,
+      "quads": 200,
+      "tris_equiv": 400,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Fang.L": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Fang.R": {
+      "vertices": 60,
+      "faces": 50,
+      "quads": 48,
+      "tris_equiv": 116,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Flipper.Arm.L": {
+      "vertices": 338,
+      "faces": 314,
+      "quads": 312,
+      "tris_equiv": 672,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Flipper.Arm.R": {
+      "vertices": 338,
+      "faces": 314,
+      "quads": 312,
+      "tris_equiv": 672,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.Leg.L": {
+      "vertices": 528,
+      "faces": 482,
+      "quads": 480,
+      "tris_equiv": 1052,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.Leg.R": {
+      "vertices": 528,
+      "faces": 482,
+      "quads": 480,
+      "tris_equiv": 1052,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Head · sculpted mouth pocket": {
+      "vertices": 1728,
+      "faces": 1666,
+      "quads": 1664,
+      "tris_equiv": 3452,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Neck · collar": {
+      "vertices": 240,
+      "faces": 222,
+      "quads": 220,
+      "tris_equiv": 476,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.L": {
+      "vertices": 29,
+      "faces": 28,
+      "quads": 0,
+      "tris_equiv": 28,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Nostril.R": {
+      "vertices": 29,
+      "faces": 28,
+      "quads": 0,
+      "tris_equiv": 28,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Shell · carapace rim and plastron": {
+      "vertices": 1176,
+      "faces": 1122,
+      "quads": 1120,
+      "tris_equiv": 2348,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail · twin cloud plume": {
+      "vertices": 2592,
+      "faces": 2522,
+      "quads": 2520,
+      "tris_equiv": 5180,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    }
+  },
+  "source_skin": {
+    "meshes": 24,
+    "vertices": 9456,
+    "max_influences": 2,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "blended_vertices": 2726,
+    "unused_mesh_vertex_groups": [],
+    "errors": []
+  },
+  "source_bones": 45,
+  "deform_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Ear.Base.L",
+    "Ear.Mid.L",
+    "Ear.Tip.L",
+    "Eye.R",
+    "Ear.Base.R",
+    "Ear.Mid.R",
+    "Ear.Tip.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Shell",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R"
+  ],
+  "parent_map": {
+    "Root": null,
+    "Hips": "Root",
+    "Spine": "Hips",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "Jaw": "Head",
+    "Eye.L": "Head",
+    "Ear.Base.L": "Head",
+    "Ear.Mid.L": "Ear.Base.L",
+    "Ear.Tip.L": "Ear.Mid.L",
+    "Eye.R": "Head",
+    "Ear.Base.R": "Head",
+    "Ear.Mid.R": "Ear.Base.R",
+    "Ear.Tip.R": "Ear.Mid.R",
+    "Upper.Arm.L": "Chest",
+    "Lower.Arm.L": "Upper.Arm.L",
+    "End.Arm.L": "Lower.Arm.L",
+    "Upper.Arm.R": "Chest",
+    "Lower.Arm.R": "Upper.Arm.R",
+    "End.Arm.R": "Lower.Arm.R",
+    "Tail.01": "Hips",
+    "Tail.02": "Tail.01",
+    "Tail.03": "Tail.02",
+    "Tail.04": "Tail.03",
+    "Tail.05": "Tail.04",
+    "Shell": "Hips",
+    "Upper.Leg.L": "Hips",
+    "Lower.Leg.L": "Upper.Leg.L",
+    "End.Leg.L": "Lower.Leg.L",
+    "Upper.Leg.R": "Hips",
+    "Lower.Leg.R": "Upper.Leg.R",
+    "End.Leg.R": "Lower.Leg.R"
+  },
+  "ik_handle_count": 4,
+  "target_mechanisms": 4,
+  "pole_helpers": 4,
+  "blink_targets": 2,
+  "source_materials": [
+    "carapace",
+    "claw",
+    "eye",
+    "fin",
+    "ink",
+    "mark",
+    "mouth",
+    "plastron",
+    "rim",
+    "tail",
+    "tongue",
+    "water"
+  ],
+  "source_images": [
+    "carapace.png",
+    "eye.png",
+    "fin.png",
+    "plastron.png",
+    "tail.png"
+  ],
+  "root_location": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_ik_fk": {
+    "Arm.L": {
+      "IK_delta_target_error_m": [
+        0.010000020246394608,
+        3.6166026888317614e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.008617570199105664
+    },
+    "Arm.R": {
+      "IK_delta_target_error_m": [
+        0.010000020246350199,
+        2.0489096641540527e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.008617570199105664
+    },
+    "Leg.L": {
+      "IK_delta_target_error_m": [
+        0.009999998054711579,
+        1.5472292644750466e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.033250029295524536
+    },
+    "Leg.R": {
+      "IK_delta_target_error_m": [
+        0.009999983138973342,
+        1.7172739761495752e-08
+      ],
+      "FK_ignores_IK_delta_m": 0.0,
+      "FK_upper_rotation_moves_ankle_m": 0.033250029295524536
+    }
+  },
+  "independent_controls_m": {
+    "Eye.L": [
+      0.0010000169277191162,
+      0.0
+    ],
+    "Eye.R": [
+      0.0010000169277191162,
+      0.0
+    ],
+    "Jaw": 0.019532151520252228,
+    "Tail.03": 0.08421850949525833
+  },
+  "source_blink_height_open_closed_other_delta_m": {
+    "L": [
+      0.19104915857315063,
+      0.02129650115966797,
+      0.0
+    ],
+    "R": [
+      0.19105428457260132,
+      0.021303772926330566,
+      0.0
+    ]
+  },
+  "GLB": {
+    "bytes": 2439512,
+    "triangles": 69616,
+    "meshes": 24,
+    "materials": 12,
+    "joints": [
+      "Root",
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Jaw",
+      "Eye.L",
+      "Ear.Base.L",
+      "Ear.Mid.L",
+      "Ear.Tip.L",
+      "Eye.R",
+      "Ear.Base.R",
+      "Ear.Mid.R",
+      "Ear.Tip.R",
+      "Upper.Arm.L",
+      "Lower.Arm.L",
+      "End.Arm.L",
+      "Upper.Arm.R",
+      "Lower.Arm.R",
+      "End.Arm.R",
+      "Tail.01",
+      "Tail.02",
+      "Tail.03",
+      "Tail.04",
+      "Tail.05",
+      "Shell",
+      "Upper.Leg.L",
+      "Lower.Leg.L",
+      "End.Leg.L",
+      "Upper.Leg.R",
+      "Lower.Leg.R",
+      "End.Leg.R"
+    ],
+    "images": [
+      {
+        "bufferView": 42,
+        "mimeType": "image/png",
+        "name": "fin"
+      },
+      {
+        "bufferView": 55,
+        "mimeType": "image/png",
+        "name": "eye"
+      },
+      {
+        "bufferView": 142,
+        "mimeType": "image/png",
+        "name": "plastron"
+      },
+      {
+        "bufferView": 155,
+        "mimeType": "image/png",
+        "name": "carapace"
+      },
+      {
+        "bufferView": 162,
+        "mimeType": "image/png",
+        "name": "tail"
+      }
+    ],
+    "animations": {
+      "Idle": 101,
+      "Walk": 101,
+      "Run": 101,
+      "Jump": 101,
+      "Attack": 101,
+      "Hit": 101
+    },
+    "weights": {
+      "rows": 35442,
+      "out_of_range_indices": 0,
+      "max_sum_error": 1.1920928955078125e-07,
+      "joint_names_actually_weighted": [
+        "Ear.Base.L",
+        "Ear.Base.R",
+        "Ear.Mid.L",
+        "Ear.Mid.R",
+        "Ear.Tip.L",
+        "Ear.Tip.R",
+        "End.Arm.L",
+        "End.Arm.R",
+        "End.Leg.L",
+        "End.Leg.R",
+        "Eye.L",
+        "Eye.R",
+        "Head",
+        "Jaw",
+        "Lower.Arm.L",
+        "Lower.Arm.R",
+        "Lower.Leg.L",
+        "Lower.Leg.R",
+        "Neck",
+        "Shell",
+        "Tail.01",
+        "Tail.02",
+        "Tail.03",
+        "Tail.04",
+        "Tail.05",
+        "Upper.Arm.L",
+        "Upper.Arm.R",
+        "Upper.Leg.L",
+        "Upper.Leg.R"
+      ]
+    },
+    "Yup_+Z_forward_landmarks": {
+      "Head": [
+        -2.992750580688153e-08,
+        0.6086657047271729,
+        0.06920995563268661
+      ],
+      "Hips": [
+        -2.992749870145417e-08,
+        0.1869017332792282,
+        -0.025184882804751396
+      ],
+      "Eye.L": [
+        0.11548300087451935,
+        0.6468251943588257,
+        0.23389875888824463
+      ],
+      "Root": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "import": {
+    "bounds": [
+      [
+        -0.39617833495140076,
+        -0.2806122303009033,
+        -2.7802633084661466e-08
+      ],
+      [
+        0.39676207304000854,
+        0.6159177422523499,
+        1.0
+      ]
+    ],
+    "armature": "Creature.Rig",
+    "bones": 33,
+    "shape_targets": 2,
+    "skin": {
+      "meshes": 24,
+      "vertices": 35442,
+      "max_influences": 3,
+      "max_weight_sum_error": 1.0058283805847168e-07,
+      "blended_vertices": 11580,
+      "errors": [],
+      "shared_skin_importer_empty_groups_per_mesh": {
+        "Cheek.L": 32,
+        "Cheek.R": 32,
+        "Claw.Arm.L.1": 32,
+        "Claw.Arm.L.2": 32,
+        "Claw.Arm.L.3": 32,
+        "Claw.Arm.R.1": 32,
+        "Claw.Arm.R.2": 32,
+        "Claw.Arm.R.3": 32,
+        "Ear.Pinna.L": 30,
+        "Ear.Pinna.R": 30,
+        "Readback.Eye.Pigment.L": 32,
+        "Readback.Eye.Pigment.R": 32,
+        "Fang.L": 32,
+        "Fang.R": 32,
+        "Flipper.Arm.L": 30,
+        "Flipper.Arm.R": 30,
+        "Foot.Leg.L": 30,
+        "Foot.Leg.R": 30,
+        "Head · sculpted mouth pocket": 31,
+        "Neck · collar": 32,
+        "Nostril.L": 32,
+        "Nostril.R": 32,
+        "Shell · carapace rim and plastron": 32,
+        "Tail · twin cloud plume": 28
+      }
+    },
+    "nla": {
+      "Creature.Rig": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Creature.Rig",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Creature.Rig",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Creature.Rig",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Creature.Rig",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Creature.Rig",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.L": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.L.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.L.001",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.L.001",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.L.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.L.001",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.L.001",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ],
+      "Eye.Pigment.R": [
+        [
+          "Hit",
+          [
+            [
+              "Hit_Eye.Pigment.R.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Attack",
+          [
+            [
+              "Attack_Eye.Pigment.R.001",
+              1.0,
+              29.0
+            ]
+          ]
+        ],
+        [
+          "Jump",
+          [
+            [
+              "Jump_Eye.Pigment.R.001",
+              1.0,
+              35.0
+            ]
+          ]
+        ],
+        [
+          "Run",
+          [
+            [
+              "Run_Eye.Pigment.R.001",
+              1.0,
+              25.0
+            ]
+          ]
+        ],
+        [
+          "Walk",
+          [
+            [
+              "Walk_Eye.Pigment.R.001",
+              1.0,
+              33.0
+            ]
+          ]
+        ],
+        [
+          "Idle",
+          [
+            [
+              "Idle_Eye.Pigment.R.001",
+              1.0,
+              49.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "sole_contact_xy_center_m": [
+      -1.4901161193847656e-08,
+      -7.450580596923828e-09
+    ],
+    "neutral_bidirectional_surface_max_m": 4.7706993200336e-07,
+    "neutral_largest": [
+      [
+        5e-07,
+        "Flipper.Arm.R"
+      ],
+      [
+        5e-07,
+        "Flipper.Arm.L"
+      ],
+      [
+        4e-07,
+        "Ear.Pinna.R"
+      ]
+    ]
+  },
+  "animation_reimport_comparison": {
+    "Idle:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Idle:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 6.114925099609536e-07,
+      "largest_objects": [
+        [
+          6.114925099609536e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.53465838493139e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.91526634505135e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2805330753326416,
+          4.8722636591946866e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6139268279075623,
+          0.9987449645996094
+        ]
+      ],
+      "extent_change_m": 0.0019909143447875977
+    },
+    "Idle:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 6.776445502509887e-07,
+      "largest_objects": [
+        [
+          6.776445502509887e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.271647864901752e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.6671806330778054e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2804509401321411,
+          3.5248703511570056e-08
+        ],
+        [
+          0.396761953830719,
+          0.6122331023216248,
+          0.9998570680618286
+        ]
+      ],
+      "extent_change_m": 0.0036846399307250977
+    },
+    "Idle:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 5.849536250934761e-07,
+      "largest_objects": [
+        [
+          5.849536250934761e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.868742280450533e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.544243381587876e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2803676724433899,
+          1.9879296431213334e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6105301976203918,
+          1.0010067224502563
+        ]
+      ],
+      "extent_change_m": 0.005387544631958008
+    },
+    "Idle:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 6.799649554523057e-07,
+      "largest_objects": [
+        [
+          6.799649554523057e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.206884452491067e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.960969022249628e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2802852392196655,
+          3.8091886978008915e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6088241934776306,
+          1.0021758079528809
+        ]
+      ],
+      "extent_change_m": 0.007093548774719238
+    },
+    "Idle:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 7.873680942793726e-07,
+      "largest_objects": [
+        [
+          7.873680942793726e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.39125551313191e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.962332695868099e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.28020578622817993,
+          1.7151798203940416e-08
+        ],
+        [
+          0.3967618942260742,
+          0.6071511507034302,
+          1.0033470392227173
+        ]
+      ],
+      "extent_change_m": 0.008766591548919678
+    },
+    "Idle:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 6.618133170377405e-07,
+      "largest_objects": [
+        [
+          6.618133170377405e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.224691446732322e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.093168056191644e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2801312506198883,
+          -5.605629738170137e-09
+        ],
+        [
+          0.3967619836330414,
+          0.6055501103401184,
+          1.0045030117034912
+        ]
+      ],
+      "extent_change_m": 0.010367631912231445
+    },
+    "Idle:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 6.508925594062021e-07,
+      "largest_objects": [
+        [
+          6.508925594062021e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.674682483913784e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.446573254630493e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2800638973712921,
+          3.2321736398444045e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6040778756141663,
+          1.0056371688842773
+        ]
+      ],
+      "extent_change_m": 0.011839866638183594
+    },
+    "Idle:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 6.864650003990391e-07,
+      "largest_objects": [
+        [
+          6.864650003990391e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.205488602972764e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.028988650541578e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2800057530403137,
+          2.609254678986872e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6027887463569641,
+          1.0067248344421387
+        ]
+      ],
+      "extent_change_m": 0.013128995895385742
+    },
+    "Idle:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 6.464854891419236e-07,
+      "largest_objects": [
+        [
+          6.464854891419236e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.209549271967262e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.960654678143328e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.27995842695236206,
+          2.4161323608495877e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6016931533813477,
+          1.0077495574951172
+        ]
+      ],
+      "extent_change_m": 0.014224588871002197
+    },
+    "Idle:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 7.921827887003019e-07,
+      "largest_objects": [
+        [
+          7.921827887003019e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.422885689971736e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.080331331759226e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.27992352843284607,
+          6.327061541355761e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6008278131484985,
+          1.008697271347046
+        ]
+      ],
+      "extent_change_m": 0.015089929103851318
+    },
+    "Idle:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 7.483662329832441e-07,
+      "largest_objects": [
+        [
+          7.483662329832441e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.931055397923046e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.349505786649388e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2799021601676941,
+          2.866305948145964e-08
+        ],
+        [
+          0.3967619836330414,
+          0.600224494934082,
+          1.0095542669296265
+        ]
+      ],
+      "extent_change_m": 0.015693247318267822
+    },
+    "Idle:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 6.060670898477838e-07,
+      "largest_objects": [
+        [
+          6.060670898477838e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.971274165654904e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          4.865748337579134e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.27989500761032104,
+          4.187782565168163e-09
+        ],
+        [
+          0.39676201343536377,
+          0.5999082326889038,
+          1.0103076696395874
+        ]
+      ],
+      "extent_change_m": 0.016009509563446045
+    },
+    "Idle:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 7.442007472491241e-07,
+      "largest_objects": [
+        [
+          7.442007472491241e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.537540914701822e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.349505786649388e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2799021601676941,
+          2.3484822975206043e-08
+        ],
+        [
+          0.396761953830719,
+          0.599895715713501,
+          1.0109455585479736
+        ]
+      ],
+      "extent_change_m": 0.016022026538848877
+    },
+    "Idle:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 7.27567396552331e-07,
+      "largest_objects": [
+        [
+          7.27567396552331e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.594079309252265e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.364418029785156e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.27992352843284607,
+          -8.146741947712144e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6001951098442078,
+          1.011457085609436
+        ]
+      ],
+      "extent_change_m": 0.01572263240814209
+    },
+    "Idle:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 7.112475941539742e-07,
+      "largest_objects": [
+        [
+          7.112475941539742e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.666851166097331e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.000777036912041e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.27995842695236206,
+          3.981542207043276e-08
+        ],
+        [
+          0.396761953830719,
+          0.6008098125457764,
+          1.0118327140808105
+        ]
+      ],
+      "extent_change_m": 0.015107929706573486
+    },
+    "Idle:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 6.934345719855628e-07,
+      "largest_objects": [
+        [
+          6.934345719855628e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.977320824968047e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.698111067431455e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2800057530403137,
+          5.452477580547566e-09
+        ],
+        [
+          0.396761953830719,
+          0.6017200946807861,
+          1.0120640993118286
+        ]
+      ],
+      "extent_change_m": 0.01419764757156372
+    },
+    "Idle:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 6.678978934360202e-07,
+      "largest_objects": [
+        [
+          6.678978934360202e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.333283752406714e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.345036472841457e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.2800638973712921,
+          1.2565827489652293e-08
+        ],
+        [
+          0.3967618942260742,
+          0.6029003858566284,
+          1.012144923210144
+        ]
+      ],
+      "extent_change_m": 0.013017356395721436
+    },
+    "Idle:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 6.413127948690089e-07,
+      "largest_objects": [
+        [
+          6.413127948690089e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.451157676361618e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.6861723035362957e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2801312506198883,
+          2.8997497736327205e-09
+        ],
+        [
+          0.396761953830719,
+          0.6043217778205872,
+          1.0120701789855957
+        ]
+      ],
+      "extent_change_m": 0.012070178985595703
+    },
+    "Idle:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 6.750078114237112e-07,
+      "largest_objects": [
+        [
+          6.750078114237112e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.441100370262575e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.980756216355076e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.28020575642585754,
+          4.709740153430175e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6059570908546448,
+          1.0118376016616821
+        ]
+      ],
+      "extent_change_m": 0.011837601661682129
+    },
+    "Idle:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 7.668309081054758e-07,
+      "largest_objects": [
+        [
+          7.668309081054758e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.991611260469654e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.908549951527675e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.396178275346756,
+          -0.2802852392196655,
+          2.6790523577346903e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6077552437782288,
+          1.0114476680755615
+        ]
+      ],
+      "extent_change_m": 0.011447668075561523
+    },
+    "Idle:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 7.456538924088818e-07,
+      "largest_objects": [
+        [
+          7.456538924088818e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.734527803724632e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.54397621751923e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2803676724433899,
+          5.112067213985938e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6096670627593994,
+          1.0109033584594727
+        ]
+      ],
+      "extent_change_m": 0.010903358459472656
+    },
+    "Idle:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 6.665667910965567e-07,
+      "largest_objects": [
+        [
+          6.665667910965567e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.878408728676732e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.4229096829440095e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2804509401321411,
+          5.225582455636868e-08
+        ],
+        [
+          0.3967619240283966,
+          0.6116417646408081,
+          1.0102105140686035
+        ]
+      ],
+      "extent_change_m": 0.010210514068603516
+    },
+    "Idle:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 6.542950359289534e-07,
+      "largest_objects": [
+        [
+          6.542950359289534e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.084922574700613e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.878408728676732e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2805330753326416,
+          -3.332186793159053e-08
+        ],
+        [
+          0.396761953830719,
+          0.6136280298233032,
+          1.0093789100646973
+        ]
+      ],
+      "extent_change_m": 0.009378910064697266
+    },
+    "Idle:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 7.407334692288714e-07,
+      "largest_objects": [
+        [
+          7.407334692288714e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.83123687394982e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.510534037966863e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.28061234951019287,
+          4.5477893451106866e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6155766248703003,
+          1.0084208250045776
+        ]
+      ],
+      "extent_change_m": 0.008420825004577637
+    },
+    "Idle:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 6.20861840161524e-07,
+      "largest_objects": [
+        [
+          6.20861840161524e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.873330906069896e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.272569296721485e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2806873023509979,
+          -3.332186793159053e-08
+        ],
+        [
+          0.396761953830719,
+          0.6174420118331909,
+          1.0073521137237549
+        ]
+      ],
+      "extent_change_m": 0.007352113723754883
+    },
+    "Idle:27": {
+      "import_frame": 26,
+      "max_rest_correspondence_error_m": 7.242408628371777e-07,
+      "largest_objects": [
+        [
+          7.242408628371777e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.724839411413996e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.055975407231017e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28075674176216125,
+          5.225582455636868e-08
+        ],
+        [
+          0.3967619240283966,
+          0.6192030310630798,
+          1.0061925649642944
+        ]
+      ],
+      "extent_change_m": 0.006192564964294434
+    },
+    "Idle:28": {
+      "import_frame": 27,
+      "max_rest_correspondence_error_m": 6.608539706576266e-07,
+      "largest_objects": [
+        [
+          6.608539706576266e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.410270773609227e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.871021701546852e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.280819833278656,
+          5.112067213985938e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6209354400634766,
+          1.0049700736999512
+        ]
+      ],
+      "extent_change_m": 0.005017697811126709
+    },
+    "Idle:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 6.481577088379709e-07,
+      "largest_objects": [
+        [
+          6.481577088379709e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.234048441911e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.930587008151633e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.396178275346756,
+          -0.2808759808540344,
+          2.6790523577346903e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6225290894508362,
+          1.0037002563476562
+        ]
+      ],
+      "extent_change_m": 0.006611347198486328
+    },
+    "Idle:30": {
+      "import_frame": 29,
+      "max_rest_correspondence_error_m": 6.638964578087325e-07,
+      "largest_objects": [
+        [
+          6.638964578087325e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.030024337633222e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.980756216355076e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.280924916267395,
+          4.709740153430175e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6239128708839417,
+          1.0024069547653198
+        ]
+      ],
+      "extent_change_m": 0.007995128631591797
+    },
+    "Idle:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 6.423506988539884e-07,
+      "largest_objects": [
+        [
+          6.423506988539884e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.938070444244659e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.849536250934761e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.280966579914093,
+          2.8997497736327205e-09
+        ],
+        [
+          0.396761953830719,
+          0.6250740885734558,
+          1.0011157989501953
+        ]
+      ],
+      "extent_change_m": 0.009156346321105957
+    },
+    "Idle:32": {
+      "import_frame": 31,
+      "max_rest_correspondence_error_m": 6.252386697269685e-07,
+      "largest_objects": [
+        [
+          6.252386697269685e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.284268809191417e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.106230105411669e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.2810010612010956,
+          1.2565827489652293e-08
+        ],
+        [
+          0.3967618942260742,
+          0.6260243654251099,
+          0.9998519420623779
+        ]
+      ],
+      "extent_change_m": 0.01010662317276001
+    },
+    "Idle:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 5.693725597666344e-07,
+      "largest_objects": [
+        [
+          5.693725597666344e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.556055384658976e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          5.438923835754395e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2810286581516266,
+          5.452477580547566e-09
+        ],
+        [
+          0.396761953830719,
+          0.626772940158844,
+          0.9986408948898315
+        ]
+      ],
+      "extent_change_m": 0.01085519790649414
+    },
+    "Idle:34": {
+      "import_frame": 33,
+      "max_rest_correspondence_error_m": 6.694337457702204e-07,
+      "largest_objects": [
+        [
+          6.694337457702204e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.251387958400301e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.079532113290043e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810496985912323,
+          3.981542207043276e-08
+        ],
+        [
+          0.396761953830719,
+          0.6272978186607361,
+          0.9975066184997559
+        ]
+      ],
+      "extent_change_m": 0.01138007640838623
+    },
+    "Idle:35": {
+      "import_frame": 34,
+      "max_rest_correspondence_error_m": 5.654592882819998e-07,
+      "largest_objects": [
+        [
+          5.654592882819998e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.407833327808476e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.364418029785156e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810644507408142,
+          -8.146741947712144e-09
+        ],
+        [
+          0.39676201343536377,
+          0.627609133720398,
+          0.9964711666107178
+        ]
+      ],
+      "extent_change_m": 0.011691391468048096
+    },
+    "Idle:36": {
+      "import_frame": 35,
+      "max_rest_correspondence_error_m": 6.862628083581512e-07,
+      "largest_objects": [
+        [
+          6.862628083581512e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.40587472844345e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.398587177296577e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810731530189514,
+          2.3484822975206043e-08
+        ],
+        [
+          0.396761953830719,
+          0.6277188658714294,
+          0.99555504322052
+        ]
+      ],
+      "extent_change_m": 0.01180112361907959
+    },
+    "Idle:37": {
+      "import_frame": 36,
+      "max_rest_correspondence_error_m": 6.802506504755002e-07,
+      "largest_objects": [
+        [
+          6.802506504755002e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.198348844714928e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.971274165654904e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28107601404190063,
+          4.187782565168163e-09
+        ],
+        [
+          0.39676201343536377,
+          0.627640426158905,
+          0.9947750568389893
+        ]
+      ],
+      "extent_change_m": 0.011722683906555176
+    },
+    "Idle:38": {
+      "import_frame": 37,
+      "max_rest_correspondence_error_m": 6.83019550251629e-07,
+      "largest_objects": [
+        [
+          6.83019550251629e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.336060778266983e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.380028997275076e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810731530189514,
+          2.866305948145964e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6273868680000305,
+          0.994145393371582
+        ]
+      ],
+      "extent_change_m": 0.011469125747680664
+    },
+    "Idle:39": {
+      "import_frame": 38,
+      "max_rest_correspondence_error_m": 6.769888614144293e-07,
+      "largest_objects": [
+        [
+          6.769888614144293e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.711248149964376e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.965827429259662e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.2810644507408142,
+          6.327061541355761e-09
+        ],
+        [
+          0.39676201343536377,
+          0.626972496509552,
+          0.9936764240264893
+        ]
+      ],
+      "extent_change_m": 0.011054754257202148
+    },
+    "Idle:40": {
+      "import_frame": 39,
+      "max_rest_correspondence_error_m": 6.057005634829693e-07,
+      "largest_objects": [
+        [
+          6.057005634829693e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.495276695910434e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.161913918527716e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810496985912323,
+          2.4161323608495877e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6264127492904663,
+          0.993375301361084
+        ]
+      ],
+      "extent_change_m": 0.010495007038116455
+    },
+    "Idle:41": {
+      "import_frame": 40,
+      "max_rest_correspondence_error_m": 6.672430572507437e-07,
+      "largest_objects": [
+        [
+          6.672430572507437e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.274432848840661e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.127385520609096e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810286581516266,
+          2.609254678986872e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6257018446922302,
+          0.993245005607605
+        ]
+      ],
+      "extent_change_m": 0.009784102439880371
+    },
+    "Idle:42": {
+      "import_frame": 41,
+      "max_rest_correspondence_error_m": 6.437857678065484e-07,
+      "largest_objects": [
+        [
+          6.437857678065484e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.104476710788731e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.732591148444044e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2810010612010956,
+          3.2321736398444045e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6248446106910706,
+          0.9932852983474731
+        ]
+      ],
+      "extent_change_m": 0.008926868438720703
+    },
+    "Idle:43": {
+      "import_frame": 42,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.230039844012936e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.626175152428914e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.280966579914093,
+          -5.605629738170137e-09
+        ],
+        [
+          0.3967619836330414,
+          0.6238449811935425,
+          0.9934927225112915
+        ]
+      ],
+      "extent_change_m": 0.007927238941192627
+    },
+    "Idle:44": {
+      "import_frame": 43,
+      "max_rest_correspondence_error_m": 6.139500214885629e-07,
+      "largest_objects": [
+        [
+          6.139500214885629e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.99956820224179e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.161913918527716e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.2809249460697174,
+          1.7151798203940416e-08
+        ],
+        [
+          0.3967618942260742,
+          0.6227152943611145,
+          0.993860125541687
+        ]
+      ],
+      "extent_change_m": 0.0067975521087646484
+    },
+    "Idle:45": {
+      "import_frame": 44,
+      "max_rest_correspondence_error_m": 6.032785222487291e-07,
+      "largest_objects": [
+        [
+          6.032785222487291e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.864700369784259e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.84763768074481e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2808759808540344,
+          3.8091886978008915e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6214585900306702,
+          0.9943780899047852
+        ]
+      ],
+      "extent_change_m": 0.005621910095214844
+    },
+    "Idle:46": {
+      "import_frame": 45,
+      "max_rest_correspondence_error_m": 5.990192448734888e-07,
+      "largest_objects": [
+        [
+          5.990192448734888e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.092622927804769e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.608682502293959e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.280819833278656,
+          1.9879296431213334e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6200730800628662,
+          0.9950346350669861
+        ]
+      ],
+      "extent_change_m": 0.004965364933013916
+    },
+    "Idle:47": {
+      "import_frame": 46,
+      "max_rest_correspondence_error_m": 7.31372324480617e-07,
+      "largest_objects": [
+        [
+          7.31372324480617e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.79423385715927e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.055975407231017e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28075674176216125,
+          3.5248703511570056e-08
+        ],
+        [
+          0.396761953830719,
+          0.6186099648475647,
+          0.9958159327507019
+        ]
+      ],
+      "extent_change_m": 0.004184067249298096
+    },
+    "Idle:48": {
+      "import_frame": 47,
+      "max_rest_correspondence_error_m": 6.476436169577937e-07,
+      "largest_objects": [
+        [
+          6.476436169577937e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.855701488144405e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.047184004070004e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2806873023509979,
+          4.8722636591946866e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6171427965164185,
+          0.9967066645622253
+        ]
+      ],
+      "extent_change_m": 0.003293335437774658
+    },
+    "Idle:49": {
+      "import_frame": 48,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Walk:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Walk:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 6.951036084501538e-07,
+      "largest_objects": [
+        [
+          6.951036084501538e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.267351295718981e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.224273647603695e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39482659101486206,
+          -0.28080159425735474,
+          9.037414372414787e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6127038598060608,
+          0.9992605447769165
+        ]
+      ],
+      "extent_change_m": 0.0032138824462890625
+    },
+    "Walk:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 7.77229843151872e-07,
+      "largest_objects": [
+        [
+          7.77229843151872e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.618971610805602e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.123203206698236e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39224332571029663,
+          -0.28136253356933594,
+          -5.28802424071273e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6101645827293396,
+          1.001077651977539
+        ]
+      ],
+      "extent_change_m": 0.005753159523010254
+    },
+    "Walk:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 5.931055397923046e-07,
+      "largest_objects": [
+        [
+          5.931055397923046e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.755904908255616e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.693725597666344e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3898792564868927,
+          -0.2822754383087158,
+          5.03858927913825e-08
+        ],
+        [
+          0.39676210284233093,
+          0.6072765588760376,
+          1.0030052661895752
+        ]
+      ],
+      "extent_change_m": 0.008641183376312256
+    },
+    "Walk:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 6.822063483014063e-07,
+      "largest_objects": [
+        [
+          6.822063483014063e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.665667910965567e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.829097062814981e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38785040378570557,
+          -0.28350767493247986,
+          9.783981624877924e-08
+        ],
+        [
+          0.3967626988887787,
+          0.6041193604469299,
+          1.0048675537109375
+        ]
+      ],
+      "extent_change_m": 0.011798381805419922
+    },
+    "Walk:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 7.954018315103895e-07,
+      "largest_objects": [
+        [
+          7.954018315103895e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.743598532921169e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.166750725038582e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38625627756118774,
+          -0.2850149869918823,
+          8.077013546881062e-08
+        ],
+        [
+          0.3967643976211548,
+          0.6009339094161987,
+          1.0064719915390015
+        ]
+      ],
+      "extent_change_m": 0.014983832836151123
+    },
+    "Walk:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 8.366657198166649e-07,
+      "largest_objects": [
+        [
+          8.366657198166649e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.535535478884412e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          3.9789171069060103e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38517409563064575,
+          -0.2867424786090851,
+          5.323138907442626e-08
+        ],
+        [
+          0.39676591753959656,
+          0.5979343056678772,
+          1.0076333284378052
+        ]
+      ],
+      "extent_change_m": 0.017983436584472656
+    },
+    "Walk:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 7.068241529850638e-07,
+      "largest_objects": [
+        [
+          7.068241529850638e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.568458843503322e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.537964054587064e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3846554756164551,
+          -0.2886267602443695,
+          -1.510427338757836e-10
+        ],
+        [
+          0.396766722202301,
+          0.5953888297080994,
+          1.0082006454467773
+        ]
+      ],
+      "extent_change_m": 0.02052891254425049
+    },
+    "Walk:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 6.861009751446545e-07,
+      "largest_objects": [
+        [
+          6.861009751446545e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.447228315664688e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.031289672137063e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3847242295742035,
+          -0.2905970513820648,
+          5.1559922553678916e-08
+        ],
+        [
+          0.39676809310913086,
+          0.5934814214706421,
+          1.0080797672271729
+        ]
+      ],
+      "extent_change_m": 0.022436320781707764
+    },
+    "Walk:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 6.423182412618189e-07,
+      "largest_objects": [
+        [
+          6.423182412618189e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.367522473738063e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.123203206698236e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38537612557411194,
+          -0.2925785779953003,
+          2.4510413254574814e-08
+        ],
+        [
+          0.3967684507369995,
+          0.5924620628356934,
+          1.0072460174560547
+        ]
+      ],
+      "extent_change_m": 0.023455679416656494
+    },
+    "Walk:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 7.382092803709384e-07,
+      "largest_objects": [
+        [
+          7.382092803709384e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.835476256128459e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.665667910965567e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38657987117767334,
+          -0.2944945693016052,
+          -4.068478887120364e-09
+        ],
+        [
+          0.39676687121391296,
+          0.5923935174942017,
+          1.005751371383667
+        ]
+      ],
+      "extent_change_m": 0.023524224758148193
+    },
+    "Walk:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 6.670662742180866e-07,
+      "largest_objects": [
+        [
+          6.670662742180866e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.662441253662109e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.464887635753257e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38828033208847046,
+          -0.2962699234485626,
+          9.591536809239187e-08
+        ],
+        [
+          0.39676621556282043,
+          0.5933049917221069,
+          1.0037188529968262
+        ]
+      ],
+      "extent_change_m": 0.02261275053024292
+    },
+    "Walk:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 6.797608307351766e-07,
+      "largest_objects": [
+        [
+          6.797608307351766e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.637710612267256e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.006849844197859e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3904024660587311,
+          -0.2978334128856659,
+          5.128541857857272e-08
+        ],
+        [
+          0.39676475524902344,
+          0.5951361060142517,
+          1.0013262033462524
+        ]
+      ],
+      "extent_change_m": 0.020781636238098145
+    },
+    "Walk:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 6.147970452730078e-07,
+      "largest_objects": [
+        [
+          6.147970452730078e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.79423385715927e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.008125754102366e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3928552567958832,
+          -0.2991219758987427,
+          3.1733513594645046e-08
+        ],
+        [
+          0.3967627286911011,
+          0.5977351069450378,
+          0.9987869262695312
+        ]
+      ],
+      "extent_change_m": 0.018509745597839355
+    },
+    "Walk:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 8.613077397967572e-07,
+      "largest_objects": [
+        [
+          8.613077397967572e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.647738359788491e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.543552674680541e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3955339789390564,
+          -0.30008259415626526,
+          3.509806134616156e-08
+        ],
+        [
+          0.39676231145858765,
+          0.6009232997894287,
+          0.9963208436965942
+        ]
+      ],
+      "extent_change_m": 0.01947036385536194
+    },
+    "Walk:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 6.027146923770488e-07,
+      "largest_objects": [
+        [
+          6.027146923770488e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.022929485676286e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.814712610823335e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.396178275346756,
+          -0.3006754219532013,
+          5.420462656502423e-08
+        ],
+        [
+          0.39676207304000854,
+          0.6044245362281799,
+          0.9941283464431763
+        ]
+      ],
+      "extent_change_m": 0.020063191652297974
+    },
+    "Walk:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 6.587341658814694e-07,
+      "largest_objects": [
+        [
+          6.587341658814694e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.674682483913784e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.324982907950471e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.30087581276893616,
+          -1.0119265425601043e-09
+        ],
+        [
+          0.3967619836330414,
+          0.6079353094100952,
+          0.9923669695854187
+        ]
+      ],
+      "extent_change_m": 0.020263582468032837
+    },
+    "Walk:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 6.586182621504122e-07,
+      "largest_objects": [
+        [
+          6.586182621504122e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.321300591276668e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.336884273925534e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.396178275346756,
+          -0.3006754219532013,
+          6.675702479697065e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6112889051437378,
+          0.9926992654800415
+        ]
+      ],
+      "extent_change_m": 0.020063191652297974
+    },
+    "Walk:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 8.107193707473925e-07,
+      "largest_objects": [
+        [
+          8.107193707473925e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.198328037498868e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.81384028919274e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617854356765747,
+          -0.30008259415626526,
+          4.39915446293071e-08
+        ],
+        [
+          0.3961176872253418,
+          0.6142866015434265,
+          0.9935157895088196
+        ]
+      ],
+      "extent_change_m": 0.01947036385536194
+    },
+    "Walk:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 6.421345801754796e-07,
+      "largest_objects": [
+        [
+          6.421345801754796e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.371117819981009e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.630982968796161e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961789608001709,
+          -0.2991219758987427,
+          2.4198538284281312e-08
+        ],
+        [
+          0.39343899488449097,
+          0.6168819665908813,
+          0.9947158694267273
+        ]
+      ],
+      "extent_change_m": 0.018509745597839355
+    },
+    "Walk:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 6.485108769993531e-07,
+      "largest_objects": [
+        [
+          6.485108769993531e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.081357923903852e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.917937642152538e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961809277534485,
+          -0.2978334128856659,
+          7.037644422780431e-08
+        ],
+        [
+          0.39098620414733887,
+          0.6188163757324219,
+          0.9961503744125366
+        ]
+      ],
+      "extent_change_m": 0.017221182584762573
+    },
+    "Walk:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 5.990453360027459e-07,
+      "largest_objects": [
+        [
+          5.990453360027459e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.80380628889543e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.416001218032761e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961823880672455,
+          -0.2962699234485626,
+          5.025594518315302e-08
+        ],
+        [
+          0.3888639807701111,
+          0.6201322078704834,
+          0.9976439476013184
+        ]
+      ],
+      "extent_change_m": 0.015657693147659302
+    },
+    "Walk:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 7.539457556049456e-07,
+      "largest_objects": [
+        [
+          7.539457556049456e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.362139058386674e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.693725597666344e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39618319272994995,
+          -0.2944945693016052,
+          1.7779285599317518e-08
+        ],
+        [
+          0.38716351985931396,
+          0.6208826899528503,
+          0.9990190267562866
+        ]
+      ],
+      "extent_change_m": 0.013882339000701904
+    },
+    "Walk:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 7.540929800597951e-07,
+      "largest_objects": [
+        [
+          7.540929800597951e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.252079399222566e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.855227414031106e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39618465304374695,
+          -0.2925785779953003,
+          8.060918332830624e-08
+        ],
+        [
+          0.38595980405807495,
+          0.6211867332458496,
+          1.000121831893921
+        ]
+      ],
+      "extent_change_m": 0.011966347694396973
+    },
+    "Walk:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.080331331759226e-07,
+      "largest_objects": [
+        [
+          6.080331331759226e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.999633003739291e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.879825266674743e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961843252182007,
+          -0.2905970811843872,
+          2.2096674712202002e-08
+        ],
+        [
+          0.3853079676628113,
+          0.6211333274841309,
+          1.0008423328399658
+        ]
+      ],
+      "extent_change_m": 0.011454105377197266
+    },
+    "Walk:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 7.234356189655955e-07,
+      "largest_objects": [
+        [
+          7.234356189655955e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.226920277185855e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.083183734517661e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961831033229828,
+          -0.2886267602443695,
+          1.1558709545056445e-08
+        ],
+        [
+          0.3852391839027405,
+          0.6209076642990112,
+          1.0011298656463623
+        ]
+      ],
+      "extent_change_m": 0.011522889137268066
+    },
+    "Walk:27": {
+      "import_frame": 26,
+      "max_rest_correspondence_error_m": 7.780418513902987e-07,
+      "largest_objects": [
+        [
+          7.780418513902987e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.859018301634933e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.167422045815329e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961821496486664,
+          -0.2867424786090851,
+          2.207316640578938e-08
+        ],
+        [
+          0.38575780391693115,
+          0.6205301284790039,
+          1.0009992122650146
+        ]
+      ],
+      "extent_change_m": 0.011004269123077393
+    },
+    "Walk:28": {
+      "import_frame": 27,
+      "max_rest_correspondence_error_m": 7.202056622190867e-07,
+      "largest_objects": [
+        [
+          7.202056622190867e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.202056622190867e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.566660661315836e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961805999279022,
+          -0.2850150167942047,
+          4.6507135920137443e-08
+        ],
+        [
+          0.38684001564979553,
+          0.6200452446937561,
+          1.0005245208740234
+        ]
+      ],
+      "extent_change_m": 0.009922057390213013
+    },
+    "Walk:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 7.058810638227442e-07,
+      "largest_objects": [
+        [
+          7.058810638227442e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.976644044698332e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.796383331675315e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961789011955261,
+          -0.28350767493247986,
+          9.482909035796183e-08
+        ],
+        [
+          0.3884340524673462,
+          0.6194404363632202,
+          0.9998282790184021
+        ]
+      ],
+      "extent_change_m": 0.008328020572662354
+    },
+    "Walk:30": {
+      "import_frame": 29,
+      "max_rest_correspondence_error_m": 7.430063533320208e-07,
+      "largest_objects": [
+        [
+          7.430063533320208e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.804240229030256e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.5033518719938e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.2822754383087158,
+          3.177849805524602e-08
+        ],
+        [
+          0.39046287536621094,
+          0.6186511516571045,
+          0.9990586638450623
+        ]
+      ],
+      "extent_change_m": 0.006299197673797607
+    },
+    "Walk:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 7.550585223725648e-07,
+      "largest_objects": [
+        [
+          7.550585223725648e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.773167910978373e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.052880507922964e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.396178275346756,
+          -0.28136253356933594,
+          -1.8858045791603217e-08
+        ],
+        [
+          0.39282697439193726,
+          0.6176131367683411,
+          0.9983667135238647
+        ]
+      ],
+      "extent_change_m": 0.003935098648071289
+    },
+    "Walk:32": {
+      "import_frame": 31,
+      "max_rest_correspondence_error_m": 7.953647696012922e-07,
+      "largest_objects": [
+        [
+          7.953647696012922e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.623897093049891e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.22232028288272e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.28080159425735474,
+          7.525855494350253e-08
+        ],
+        [
+          0.39541029930114746,
+          0.6163447499275208,
+          0.9978815317153931
+        ]
+      ],
+      "extent_change_m": 0.0021184682846069336
+    },
+    "Walk:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Run:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.146836201674887e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.9939072132110596
+        ]
+      ],
+      "extent_change_m": 0.00609278678894043
+    },
+    "Run:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 7.638934675924247e-07,
+      "largest_objects": [
+        [
+          7.638934675924247e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          7.084812523316941e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.617288252324215e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39323240518569946,
+          -0.281414270401001,
+          1.2452226805237387e-08
+        ],
+        [
+          0.39676207304000854,
+          0.6119078993797302,
+          1.0001639127731323
+        ]
+      ],
+      "extent_change_m": 0.004009842872619629
+    },
+    "Run:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 6.180389959808963e-07,
+      "largest_objects": [
+        [
+          6.180389959808963e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.078533374420658e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.842304406338371e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3893311619758606,
+          -0.28376346826553345,
+          3.743520693433311e-08
+        ],
+        [
+          0.39676225185394287,
+          0.6082826852798462,
+          1.0069186687469482
+        ]
+      ],
+      "extent_change_m": 0.007635056972503662
+    },
+    "Run:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 7.638934675924247e-07,
+      "largest_objects": [
+        [
+          7.638934675924247e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.665667910965567e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.304881594587641e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3861936330795288,
+          -0.2874942123889923,
+          8.123286932004703e-08
+        ],
+        [
+          0.39676374197006226,
+          0.6041193604469299,
+          1.0135197639465332
+        ]
+      ],
+      "extent_change_m": 0.013519763946533203
+    },
+    "Run:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 7.375533641607035e-07,
+      "largest_objects": [
+        [
+          7.375533641607035e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.367509056166455e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.009649726162024e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3841148614883423,
+          -0.29234421253204346,
+          5.0844349175349635e-08
+        ],
+        [
+          0.3967662751674652,
+          0.5998895764350891,
+          1.0191667079925537
+        ]
+      ],
+      "extent_change_m": 0.01916670799255371
+    },
+    "Run:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 6.981416618145886e-07,
+      "largest_objects": [
+        [
+          6.981416618145886e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.585234473277524e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.810019843011105e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3832668364048004,
+          -0.29797422885894775,
+          2.9541492807538816e-08
+        ],
+        [
+          0.3967687785625458,
+          0.5961780548095703,
+          1.0232083797454834
+        ]
+      ],
+      "extent_change_m": 0.0232083797454834
+    },
+    "Run:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 7.750036274956074e-07,
+      "largest_objects": [
+        [
+          7.750036274956074e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.031289672137063e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.879825266674743e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3836904466152191,
+          -0.3040267825126648,
+          6.042709799203294e-08
+        ],
+        [
+          0.396771639585495,
+          0.5934814214706421,
+          1.025200366973877
+        ]
+      ],
+      "extent_change_m": 0.025200366973876953
+    },
+    "Run:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 7.566008548565151e-07,
+      "largest_objects": [
+        [
+          7.566008548565151e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.665667910965567e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.125808909018815e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38529857993125916,
+          -0.3101130723953247,
+          3.137665771646425e-08
+        ],
+        [
+          0.39676880836486816,
+          0.5923306345939636,
+          1.0249807834625244
+        ]
+      ],
+      "extent_change_m": 0.029500842094421387
+    },
+    "Run:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 8.26980908641417e-07,
+      "largest_objects": [
+        [
+          8.26980908641417e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.100838163547451e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.83433291012625e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3878929913043976,
+          -0.3157620429992676,
+          6.640250660439051e-08
+        ],
+        [
+          0.3967664837837219,
+          0.5928940773010254,
+          1.0226857662200928
+        ]
+      ],
+      "extent_change_m": 0.03514981269836426
+    },
+    "Run:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 6.823690341661859e-07,
+      "largest_objects": [
+        [
+          6.823690341661859e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.797608307351766e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.280984964883828e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39119797945022583,
+          -0.3205946683883667,
+          8.994776834470031e-08
+        ],
+        [
+          0.3967648148536682,
+          0.5951361060142517,
+          1.018704891204834
+        ]
+      ],
+      "extent_change_m": 0.03998243808746338
+    },
+    "Run:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 7.408739861602953e-07,
+      "largest_objects": [
+        [
+          7.408739861602953e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.495693014585413e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.660602937496151e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.394903302192688,
+          -0.3242909908294678,
+          5.065409425242251e-08
+        ],
+        [
+          0.3967626690864563,
+          0.5987349152565002,
+          1.0135916471481323
+        ]
+      ],
+      "extent_change_m": 0.04367876052856445
+    },
+    "Run:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 7.252749014696747e-07,
+      "largest_objects": [
+        [
+          7.252749014696747e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.632272402384842e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.206884452491067e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.3266090154647827,
+          3.5117203367462935e-08
+        ],
+        [
+          0.39676210284233093,
+          0.6032430529594421,
+          1.0079498291015625
+        ]
+      ],
+      "extent_change_m": 0.045996785163879395
+    },
+    "Run:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 7.178896339610219e-07,
+      "largest_objects": [
+        [
+          7.178896339610219e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.587341658814694e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.014238351781387e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.32739874720573425,
+          -1.0119265425601043e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6079353094100952,
+          1.0023247003555298
+        ]
+      ],
+      "extent_change_m": 0.04678651690483093
+    },
+    "Run:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 6.665277396677993e-07,
+      "largest_objects": [
+        [
+          6.665277396677993e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.122183435763873e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.377337402023841e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.3266090154647827,
+          1.9022341035679347e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6123098731040955,
+          0.9996677041053772
+        ]
+      ],
+      "extent_change_m": 0.045996785163879395
+    },
+    "Run:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 6.419616624953051e-07,
+      "largest_objects": [
+        [
+          6.419616624953051e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.778044283033523e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.349911020857689e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961789608001709,
+          -0.3242909908294678,
+          5.058928920220751e-08
+        ],
+        [
+          0.395486980676651,
+          0.6160937547683716,
+          0.9974397420883179
+        ]
+      ],
+      "extent_change_m": 0.04367876052856445
+    },
+    "Run:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 6.520961051137419e-07,
+      "largest_objects": [
+        [
+          6.520961051137419e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.081357923903852e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.425255835689313e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39618098735809326,
+          -0.3205946683883667,
+          7.99955444108491e-08
+        ],
+        [
+          0.39178168773651123,
+          0.6188163757324219,
+          0.9955368041992188
+        ]
+      ],
+      "extent_change_m": 0.03998243808746338
+    },
+    "Run:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 7.373275821009884e-07,
+      "largest_objects": [
+        [
+          7.373275821009884e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.712141953357786e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.310712024060194e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961827754974365,
+          -0.3157620429992676,
+          5.145589554444996e-08
+        ],
+        [
+          0.38847675919532776,
+          0.6204273700714111,
+          0.9938315749168396
+        ]
+      ],
+      "extent_change_m": 0.03514981269836426
+    },
+    "Run:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 7.105838903953554e-07,
+      "largest_objects": [
+        [
+          7.105838903953554e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.98459643899696e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.81384028919274e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961850702762604,
+          -0.3101130723953247,
+          1.2857910292041197e-08
+        ],
+        [
+          0.38588225841522217,
+          0.6211327910423279,
+          0.9922081232070923
+        ]
+      ],
+      "extent_change_m": 0.029500842094421387
+    },
+    "Run:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 6.515851396216021e-07,
+      "largest_objects": [
+        [
+          6.515851396216021e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.080331331759226e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.540046572605206e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961878716945648,
+          -0.3040268123149872,
+          5.6262191350242574e-08
+        ],
+        [
+          0.3842742145061493,
+          0.6211333274841309,
+          0.9906052350997925
+        ]
+      ],
+      "extent_change_m": 0.023414582014083862
+    },
+    "Run:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 7.964806627569487e-07,
+      "largest_objects": [
+        [
+          7.964806627569487e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.027146923770488e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.127385520609096e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961850702762604,
+          -0.29797422885894775,
+          4.2570118097273735e-08
+        ],
+        [
+          0.3838505148887634,
+          0.6207954287528992,
+          0.9891468286514282
+        ]
+      ],
+      "extent_change_m": 0.017361998558044434
+    },
+    "Run:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 7.209760042314883e-07,
+      "largest_objects": [
+        [
+          7.209760042314883e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.632272402384842e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.086624241812387e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961825370788574,
+          -0.29234421253204346,
+          3.4454792796623224e-08
+        ],
+        [
+          0.3846985697746277,
+          0.6202184557914734,
+          0.9880938529968262
+        ]
+      ],
+      "extent_change_m": 0.01206350326538086
+    },
+    "Run:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 6.796383331675315e-07,
+      "largest_objects": [
+        [
+          6.796383331675315e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.570043638021161e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.700667884411814e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961799144744873,
+          -0.2874942123889923,
+          8.140719387483841e-08
+        ],
+        [
+          0.38677728176116943,
+          0.6194404363632202,
+          0.987787663936615
+        ]
+      ],
+      "extent_change_m": 0.01221233606338501
+    },
+    "Run:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 6.151129809950362e-07,
+      "largest_objects": [
+        [
+          6.151129809950362e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.876165687368484e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.531522901947028e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961784243583679,
+          -0.28376349806785583,
+          3.628023392820978e-08
+        ],
+        [
+          0.38991475105285645,
+          0.618330180644989,
+          0.9885533452033997
+        ]
+      ],
+      "extent_change_m": 0.011446654796600342
+    },
+    "Run:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 7.309547527256655e-07,
+      "largest_objects": [
+        [
+          7.309547527256655e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.290778742368275e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.601825705525698e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.281414270401001,
+          -4.3842369734647946e-09
+        ],
+        [
+          0.3938160538673401,
+          0.6167755722999573,
+          0.9905940294265747
+        ]
+      ],
+      "extent_change_m": 0.009405970573425293
+    },
+    "Run:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.146836201674887e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.9939072132110596
+        ]
+      ],
+      "extent_change_m": 0.00609278678894043
+    },
+    "Jump:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.146836201674887e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.9939072132110596
+        ]
+      ],
+      "extent_change_m": 0.00609278678894043
+    },
+    "Jump:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 6.092301987337123e-07,
+      "largest_objects": [
+        [
+          6.092301987337123e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.004192414366116e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.5275074828387e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.28064796328544617,
+          -1.8824517056259538e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6132280230522156,
+          0.9973259568214417
+        ]
+      ],
+      "extent_change_m": 0.0026897192001342773
+    },
+    "Jump:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 6.02760735546326e-07,
+      "largest_objects": [
+        [
+          6.02760735546326e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.668595690622169e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.205284878684324e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28090900182724,
+          6.629429094573425e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6108319163322449,
+          1.0004775524139404
+        ]
+      ],
+      "extent_change_m": 0.0050858259201049805
+    },
+    "Jump:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 6.803424525969604e-07,
+      "largest_objects": [
+        [
+          6.803424525969604e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.377975410032377e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.698111067431455e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28177201747894287,
+          3.513604696081529e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6084264516830444,
+          1.0028223991394043
+        ]
+      ],
+      "extent_change_m": 0.00749129056930542
+    },
+    "Jump:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 7.474755534531141e-07,
+      "largest_objects": [
+        [
+          7.474755534531141e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.357489041874942e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.223914172347577e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.2836042642593384,
+          -5.937174307746318e-09
+        ],
+        [
+          0.3967619836330414,
+          0.6061043739318848,
+          1.003840684890747
+        ]
+      ],
+      "extent_change_m": 0.009813368320465088
+    },
+    "Jump:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 6.766915703337872e-07,
+      "largest_objects": [
+        [
+          6.766915703337872e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.077339437775663e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          4.814712610823335e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.28627997636795044,
+          1.0664084726386136e-08
+        ],
+        [
+          0.396761953830719,
+          0.6039974093437195,
+          1.003489375114441
+        ]
+      ],
+      "extent_change_m": 0.011920332908630371
+    },
+    "Jump:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 7.392237648673472e-07,
+      "largest_objects": [
+        [
+          7.392237648673472e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.505494868884853e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.213277063376154e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2888856530189514,
+          -5.103684586060808e-09
+        ],
+        [
+          0.39676204323768616,
+          0.6022467017173767,
+          1.0027374029159546
+        ]
+      ],
+      "extent_change_m": 0.013671040534973145
+    },
+    "Jump:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 6.447228315664688e-07,
+      "largest_objects": [
+        [
+          6.447228315664688e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.99204554418975e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.481116431838018e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39648717641830444,
+          -0.2896251976490021,
+          0.004428486805409193
+        ],
+        [
+          0.39707088470458984,
+          0.6009165644645691,
+          1.0064970254898071
+        ]
+      ],
+      "extent_change_m": 0.015001177787780762
+    },
+    "Jump:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 8.217284630518407e-07,
+      "largest_objects": [
+        [
+          8.217284630518407e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.051045602362137e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.230817237134033e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3980220556259155,
+          -0.28619033098220825,
+          0.026428671553730965
+        ],
+        [
+          0.3986058533191681,
+          0.6001007556915283,
+          1.0256301164627075
+        ]
+      ],
+      "extent_change_m": 0.02642869935636405
+    },
+    "Jump:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 7.384066407212231e-07,
+      "largest_objects": [
+        [
+          7.384066407212231e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.785875032415788e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.887944555775903e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39727160334587097,
+          -0.2812115550041199,
+          0.04782372713088989
+        ],
+        [
+          0.397855281829834,
+          0.5998672842979431,
+          1.0454267263412476
+        ]
+      ],
+      "extent_change_m": 0.04782375493352298
+    },
+    "Jump:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 6.152060336717113e-07,
+      "largest_objects": [
+        [
+          6.152060336717113e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.424104756457382e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.973506975147757e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39556655287742615,
+          -0.2758707106113434,
+          0.06812351942062378
+        ],
+        [
+          0.3961501717567444,
+          0.6002508401870728,
+          1.0640463829040527
+        ]
+      ],
+      "extent_change_m": 0.06812354722325686
+    },
+    "Jump:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 7.598131332997582e-07,
+      "largest_objects": [
+        [
+          7.598131332997582e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          7.408739861602953e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.02760735546326e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39391666650772095,
+          -0.2712010145187378,
+          0.08686324208974838
+        ],
+        [
+          0.3945003151893616,
+          0.6012566089630127,
+          1.0800734758377075
+        ]
+      ],
+      "extent_change_m": 0.08686326989238147
+    },
+    "Jump:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 6.082613026592298e-07,
+      "largest_objects": [
+        [
+          6.082613026592298e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.931055397923046e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.807789650840277e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3924911320209503,
+          -0.26760271191596985,
+          0.10361363738775253
+        ],
+        [
+          0.39307481050491333,
+          0.6028240919113159,
+          1.092944622039795
+        ]
+      ],
+      "extent_change_m": 0.10361366519038562
+    },
+    "Jump:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 6.481577088379709e-07,
+      "largest_objects": [
+        [
+          6.481577088379709e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.152060336717113e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.06387573043321e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.391323447227478,
+          -0.2649767994880676,
+          0.11799126118421555
+        ],
+        [
+          0.39190709590911865,
+          0.6048774719238281,
+          1.1026558876037598
+        ]
+      ],
+      "extent_change_m": 0.11799128898684863
+    },
+    "Jump:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 7.27567396552331e-07,
+      "largest_objects": [
+        [
+          7.27567396552331e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.22290770024847e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          6.151129809950362e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39039820432662964,
+          -0.263084352016449,
+          0.12966673076152802
+        ],
+        [
+          0.3909820318222046,
+          0.6073200106620789,
+          1.1093816757202148
+        ]
+      ],
+      "extent_change_m": 0.1296667585641611
+    },
+    "Jump:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 6.976544568715326e-07,
+      "largest_objects": [
+        [
+          6.976544568715326e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.138482717688021e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          5.460950092128769e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3897102475166321,
+          -0.2617817521095276,
+          0.13837279379367828
+        ],
+        [
+          0.3902939260005951,
+          0.6100122928619385,
+          1.113201379776001
+        ]
+      ],
+      "extent_change_m": 0.13837282159631137
+    },
+    "Jump:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 6.377975410032377e-07,
+      "largest_objects": [
+        [
+          6.377975410032377e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.569527274928987e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.280984964883828e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3892696499824524,
+          -0.260992169380188,
+          0.1439099758863449
+        ],
+        [
+          0.3898533582687378,
+          0.6128118634223938,
+          1.1141561269760132
+        ]
+      ],
+      "extent_change_m": 0.143910003688978
+    },
+    "Jump:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 6.006849844197859e-07,
+      "largest_objects": [
+        [
+          6.006849844197859e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.300395855556417e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.853754376199504e-07,
+          "Head · sculpted mouth pocket"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3890901803970337,
+          -0.26067471504211426,
+          0.14615148305892944
+        ],
+        [
+          0.3896738588809967,
+          0.6155765652656555,
+          1.1123069524765015
+        ]
+      ],
+      "extent_change_m": 0.14615151086156253
+    },
+    "Jump:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 6.558204290740832e-07,
+      "largest_objects": [
+        [
+          6.558204290740832e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.81718097691919e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.540672987081052e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3891783356666565,
+          -0.26082924008369446,
+          0.14504604041576385
+        ],
+        [
+          0.3897620439529419,
+          0.6181765794754028,
+          1.1077641248703003
+        ]
+      ],
+      "extent_change_m": 0.14504606821839694
+    },
+    "Jump:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 6.584839411516441e-07,
+      "largest_objects": [
+        [
+          6.584839411516441e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.056547476873675e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.186722660255327e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38952934741973877,
+          -0.2614487409591675,
+          0.14061887562274933
+        ],
+        [
+          0.390112966299057,
+          0.6206339597702026,
+          1.100700855255127
+        ]
+      ],
+      "extent_change_m": 0.1406189034253824
+    },
+    "Jump:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 6.20861840161524e-07,
+      "largest_objects": [
+        [
+          6.20861840161524e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.805480102731963e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.097142038972379e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3901253342628479,
+          -0.26252225041389465,
+          0.13297155499458313
+        ],
+        [
+          0.39070892333984375,
+          0.6228741407394409,
+          1.091343641281128
+        ]
+      ],
+      "extent_change_m": 0.13297158279721621
+    },
+    "Jump:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 7.598131332997582e-07,
+      "largest_objects": [
+        [
+          7.598131332997582e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.954990456302767e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.29987175923452e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3909359872341156,
+          -0.2640635669231415,
+          0.1222788617014885
+        ],
+        [
+          0.3915197253227234,
+          0.6246901154518127,
+          1.0799888372421265
+        ]
+      ],
+      "extent_change_m": 0.12227888950412158
+    },
+    "Jump:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 7.929882031021407e-07,
+      "largest_objects": [
+        [
+          7.929882031021407e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          7.539825332969485e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.705936357320752e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39192211627960205,
+          -0.2660106420516968,
+          0.10878601670265198
+        ],
+        [
+          0.39250585436820984,
+          0.6260747909545898,
+          1.0669276714324951
+        ]
+      ],
+      "extent_change_m": 0.10878604450528506
+    },
+    "Jump:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 5.496412995853461e-07,
+      "largest_objects": [
+        [
+          5.496412995853461e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.417960551312717e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          5.339525159797631e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3930482864379883,
+          -0.2683873176574707,
+          0.09280181676149368
+        ],
+        [
+          0.3936319351196289,
+          0.6270473599433899,
+          1.052392601966858
+        ]
+      ],
+      "extent_change_m": 0.09280184456412677
+    },
+    "Jump:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.426530489989091e-07,
+      "largest_objects": [
+        [
+          6.426530489989091e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.5275074828387e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.39125551313191e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3943058252334595,
+          -0.27134737372398376,
+          0.07469239085912704
+        ],
+        [
+          0.3948894739151001,
+          0.6275832653045654,
+          1.036522388458252
+        ]
+      ],
+      "extent_change_m": 0.07469241866176013
+    },
+    "Jump:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 6.723710157530149e-07,
+      "largest_objects": [
+        [
+          6.723710157530149e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.674682483913784e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.902827299702039e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39571183919906616,
+          -0.27515214681625366,
+          0.05487243831157684
+        ],
+        [
+          0.3962955176830292,
+          0.6277145147323608,
+          1.0193194150924683
+        ]
+      ],
+      "extent_change_m": 0.05487246611420993
+    },
+    "Jump:27": {
+      "import_frame": 26,
+      "max_rest_correspondence_error_m": 5.848112323292298e-07,
+      "largest_objects": [
+        [
+          5.848112323292298e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.841939128004014e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.933759782943525e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39720892906188965,
+          -0.2797967493534088,
+          0.033795882016420364
+        ],
+        [
+          0.3977925777435303,
+          0.627478837966919,
+          1.0009890794754028
+        ]
+      ],
+      "extent_change_m": 0.03379590981905345
+    },
+    "Jump:28": {
+      "import_frame": 27,
+      "max_rest_correspondence_error_m": 6.224691446732322e-07,
+      "largest_objects": [
+        [
+          6.224691446732322e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.651156129715673e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          5.106230105411669e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3970116376876831,
+          -0.2844753861427307,
+          0.011945290490984917
+        ],
+        [
+          0.3975953459739685,
+          0.6269147396087646,
+          0.9826111793518066
+        ]
+      ],
+      "extent_change_m": 0.01738882064819336
+    },
+    "Jump:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 6.836694410594646e-07,
+      "largest_objects": [
+        [
+          6.836694410594646e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.560050340136513e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.917383193969727e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.28658515214920044,
+          1.0434565211880908e-08
+        ],
+        [
+          0.39676204323768616,
+          0.6260548830032349,
+          0.973426103591919
+        ]
+      ],
+      "extent_change_m": 0.026573896408081055
+    },
+    "Jump:30": {
+      "import_frame": 29,
+      "max_rest_correspondence_error_m": 6.387107873706555e-07,
+      "largest_objects": [
+        [
+          6.387107873706555e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.662441253662109e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.415910777628596e-07,
+          "Head · sculpted mouth pocket"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2853897511959076,
+          -3.3533567034282896e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6248990297317505,
+          0.975698709487915
+        ]
+      ],
+      "extent_change_m": 0.02430129051208496
+    },
+    "Jump:31": {
+      "import_frame": 30,
+      "max_rest_correspondence_error_m": 7.33948354536551e-07,
+      "largest_objects": [
+        [
+          7.33948354536551e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.464425155172648e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.210406695572601e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.28328654170036316,
+          2.2686901246515845e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6234586238861084,
+          0.979620099067688
+        ]
+      ],
+      "extent_change_m": 0.02037990093231201
+    },
+    "Jump:32": {
+      "import_frame": 31,
+      "max_rest_correspondence_error_m": 5.742266466768342e-07,
+      "largest_objects": [
+        [
+          5.742266466768342e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.345531803868653e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.405933395901229e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.2816099524497986,
+          2.115159603022221e-08
+        ],
+        [
+          0.39676204323768616,
+          0.6217659711837769,
+          0.9836584329605103
+        ]
+      ],
+      "extent_change_m": 0.016341567039489746
+    },
+    "Jump:33": {
+      "import_frame": 32,
+      "max_rest_correspondence_error_m": 6.194296133799071e-07,
+      "largest_objects": [
+        [
+          6.194296133799071e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.372689884097781e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.3213367462158203e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.28083524107933044,
+          3.3389646603154688e-09
+        ],
+        [
+          0.3967619836330414,
+          0.6198155283927917,
+          0.9872177839279175
+        ]
+      ],
+      "extent_change_m": 0.01278221607208252
+    },
+    "Jump:34": {
+      "import_frame": 33,
+      "max_rest_correspondence_error_m": 4.842304406338371e-07,
+      "largest_objects": [
+        [
+          4.842304406338371e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.655271652609372e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.2987977622033213e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2806335687637329,
+          2.3484822975206043e-08
+        ],
+        [
+          0.396761953830719,
+          0.6177595257759094,
+          0.9905370473861694
+        ]
+      ],
+      "extent_change_m": 0.009462952613830566
+    },
+    "Jump:35": {
+      "import_frame": 34,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.146836201674887e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.9939072132110596
+        ]
+      ],
+      "extent_change_m": 0.00609278678894043
+    },
+    "Attack:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Attack:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 7.540929800597951e-07,
+      "largest_objects": [
+        [
+          7.540929800597951e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.237795335233386e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.840154019802867e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2774158716201782,
+          4.030165712265443e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6164798140525818,
+          0.996863842010498
+        ]
+      ],
+      "extent_change_m": 0.0031963586807250977
+    },
+    "Attack:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 7.615645358782785e-07,
+      "largest_objects": [
+        [
+          7.615645358782785e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          7.252749014696747e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.729590040777111e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.394814133644104,
+          -0.26881057024002075,
+          3.109830615244391e-08
+        ],
+        [
+          0.3958272337913513,
+          0.6191475987434387,
+          0.9930545091629028
+        ]
+      ],
+      "extent_change_m": 0.011801660060882568
+    },
+    "Attack:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 6.223353352652339e-07,
+      "largest_objects": [
+        [
+          6.223353352652339e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.651156129715673e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.642800147143134e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3909013271331787,
+          -0.2581673860549927,
+          -1.1683816580898565e-08
+        ],
+        [
+          0.39400213956832886,
+          0.6215637922286987,
+          0.9873207211494446
+        ]
+      ],
+      "extent_change_m": 0.022444844245910645
+    },
+    "Attack:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 6.618867018914898e-07,
+      "largest_objects": [
+        [
+          6.618867018914898e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.386673021552269e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.859491807314043e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3869146406650543,
+          -0.24923822283744812,
+          4.966587496824104e-08
+        ],
+        [
+          0.3926946222782135,
+          0.6224986910820007,
+          0.981855034828186
+        ]
+      ],
+      "extent_change_m": 0.0313740074634552
+    },
+    "Attack:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 7.178896339610219e-07,
+      "largest_objects": [
+        [
+          7.178896339610219e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.880803766762256e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.724839411413996e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3853003978729248,
+          -0.24556830525398254,
+          -2.5851624840811382e-08
+        ],
+        [
+          0.39231452345848083,
+          0.621040940284729,
+          0.9791895151138306
+        ]
+      ],
+      "extent_change_m": 0.035043925046920776
+    },
+    "Attack:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 6.454112622122921e-07,
+      "largest_objects": [
+        [
+          6.454112622122921e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.499820758814167e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.469456709761289e-07,
+          "Head · sculpted mouth pocket"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3871927261352539,
+          -0.2487127035856247,
+          2.8578661215306056e-08
+        ],
+        [
+          0.39296257495880127,
+          0.6171842217445374,
+          0.9804632663726807
+        ]
+      ],
+      "extent_change_m": 0.031899526715278625
+    },
+    "Attack:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 6.226920277185855e-07,
+      "largest_objects": [
+        [
+          6.226920277185855e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.364418029785156e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.5783195901094587e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39157241582870483,
+          -0.2573380470275879,
+          4.290938449003079e-08
+        ],
+        [
+          0.39450687170028687,
+          0.6116204261779785,
+          0.9846855998039246
+        ]
+      ],
+      "extent_change_m": 0.02327418327331543
+    },
+    "Attack:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 7.633482255187118e-07,
+      "largest_objects": [
+        [
+          7.633482255187118e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.450580596923828e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.617164902105287e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3959227502346039,
+          -0.267963171005249,
+          -2.3265560145091513e-08
+        ],
+        [
+          0.3965306878089905,
+          0.6058846712112427,
+          0.9894046783447266
+        ]
+      ],
+      "extent_change_m": 0.012649059295654297
+    },
+    "Attack:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 6.109476089477539e-07,
+      "largest_objects": [
+        [
+          6.109476089477539e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.79423385715927e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.914136866318586e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.27749329805374146,
+          2.3461304010652384e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6014657616615295,
+          0.9927413463592529
+        ]
+      ],
+      "extent_change_m": 0.014451980590820312
+    },
+    "Attack:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 7.638934675924247e-07,
+      "largest_objects": [
+        [
+          7.638934675924247e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.02760735546326e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.362249796940887e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.28460222482681274,
+          6.919167461205689e-09
+        ],
+        [
+          0.396761953830719,
+          0.5991694331169128,
+          0.9946735501289368
+        ]
+      ],
+      "extent_change_m": 0.01674830913543701
+    },
+    "Attack:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 7.330780817937921e-07,
+      "largest_objects": [
+        [
+          7.330780817937921e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.172750772748259e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.853754376199504e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.2907414734363556,
+          3.1608053063791886e-08
+        ],
+        [
+          0.39676201343536377,
+          0.5987914800643921,
+          0.995994508266449
+        ]
+      ],
+      "extent_change_m": 0.017126262187957764
+    },
+    "Attack:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 7.252079399222566e-07,
+      "largest_objects": [
+        [
+          7.252079399222566e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.094208740454633e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.901028998778202e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782157421112,
+          -0.2988364100456238,
+          5.06437558556172e-09
+        ],
+        [
+          0.3967618942260742,
+          0.5993112325668335,
+          0.997840404510498
+        ]
+      ],
+      "extent_change_m": 0.01822417974472046
+    },
+    "Attack:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 6.079532113290043e-07,
+      "largest_objects": [
+        [
+          6.079532113290043e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.895382173548569e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.935412221129809e-07,
+          "Eye.Pigment.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3954682946205139,
+          -0.31019413471221924,
+          3.217457589244077e-08
+        ],
+        [
+          0.396761953830719,
+          0.6006033420562744,
+          0.999712347984314
+        ]
+      ],
+      "extent_change_m": 0.029581904411315918
+    },
+    "Attack:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 7.252749014696747e-07,
+      "largest_objects": [
+        [
+          7.252749014696747e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.084096071390377e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.29987175923452e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3917062282562256,
+          -0.3217863440513611,
+          2.1710576447731e-08
+        ],
+        [
+          0.3967618942260742,
+          0.6023003458976746,
+          1.0012487173080444
+        ]
+      ],
+      "extent_change_m": 0.041174113750457764
+    },
+    "Attack:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 9.961512432710151e-07,
+      "largest_objects": [
+        [
+          9.961512432710151e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.377975410032377e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.234048441911e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38751906156539917,
+          -0.3321453034877777,
+          5.401608049737661e-09
+        ],
+        [
+          0.396761953830719,
+          0.6041353344917297,
+          1.0023261308670044
+        ]
+      ],
+      "extent_change_m": 0.05153307318687439
+    },
+    "Attack:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 8.683682608534582e-07,
+      "largest_objects": [
+        [
+          8.683682608534582e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          7.953036629260168e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.585234473277524e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3839372396469116,
+          -0.3400964140892029,
+          5.985152995435783e-08
+        ],
+        [
+          0.3967619240283966,
+          0.605714738368988,
+          1.0030218362808228
+        ]
+      ],
+      "extent_change_m": 0.05948418378829956
+    },
+    "Attack:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 7.686746243962261e-07,
+      "largest_objects": [
+        [
+          7.686746243962261e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.07896140536468e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.308244794832717e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38184916973114014,
+          -0.3445299565792084,
+          4.061334024640928e-08
+        ],
+        [
+          0.396761953830719,
+          0.6069526672363281,
+          1.003497838973999
+        ]
+      ],
+      "extent_change_m": 0.06391772627830505
+    },
+    "Attack:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 9.030890737449226e-07,
+      "largest_objects": [
+        [
+          9.030890737449226e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          8.680565883878444e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.292543730523903e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38176023960113525,
+          -0.345081627368927,
+          2.7421840798069752e-08
+        ],
+        [
+          0.396761953830719,
+          0.6078278422355652,
+          1.003873348236084
+        ]
+      ],
+      "extent_change_m": 0.06446939706802368
+    },
+    "Attack:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 8.026682394302043e-07,
+      "largest_objects": [
+        [
+          8.026682394302043e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          7.803660651006794e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.551429123646813e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3836938738822937,
+          -0.34171757102012634,
+          4.6254342578322394e-08
+        ],
+        [
+          0.396761953830719,
+          0.6082143187522888,
+          1.004119873046875
+        ]
+      ],
+      "extent_change_m": 0.06110534071922302
+    },
+    "Attack:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 7.052516934891173e-07,
+      "largest_objects": [
+        [
+          7.052516934891173e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.800976279919269e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.607768684967596e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3871811032295227,
+          -0.3346520662307739,
+          -5.0028923226363986e-08
+        ],
+        [
+          0.39676207304000854,
+          0.608352541923523,
+          1.004061222076416
+        ]
+      ],
+      "extent_change_m": 0.054039835929870605
+    },
+    "Attack:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 6.490135433523392e-07,
+      "largest_objects": [
+        [
+          6.490135433523392e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.082613026592298e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.272569296721485e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3913380801677704,
+          -0.32479989528656006,
+          5.5367568307929105e-08
+        ],
+        [
+          0.396761953830719,
+          0.6083751916885376,
+          1.0034842491149902
+        ]
+      ],
+      "extent_change_m": 0.04418766498565674
+    },
+    "Attack:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 7.208220154097944e-07,
+      "largest_objects": [
+        [
+          7.208220154097944e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.761683835065924e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.65655625450745e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39509326219558716,
+          -0.31352776288986206,
+          2.5084734289748667e-08
+        ],
+        [
+          0.396761953830719,
+          0.6085827946662903,
+          1.0022597312927246
+        ]
+      ],
+      "extent_change_m": 0.03291553258895874
+    },
+    "Attack:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 7.777206860737351e-07,
+      "largest_objects": [
+        [
+          7.777206860737351e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.799649554523057e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.576624175773759e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.301887184381485,
+          1.6197144958596255e-08
+        ],
+        [
+          0.3967619836330414,
+          0.6090676188468933,
+          1.0004857778549194
+        ]
+      ],
+      "extent_change_m": 0.021274954080581665
+    },
+    "Attack:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 6.529361940010858e-07,
+      "largest_objects": [
+        [
+          6.529361940010858e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.410270773609227e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.7426911464754085e-07,
+          "Eye.Pigment.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2928844094276428,
+          7.637427756890247e-08
+        ],
+        [
+          0.396761953830719,
+          0.6100362539291382,
+          0.9985225200653076
+        ]
+      ],
+      "extent_change_m": 0.012272179126739502
+    },
+    "Attack:26": {
+      "import_frame": 25,
+      "max_rest_correspondence_error_m": 7.543965807599307e-07,
+      "largest_objects": [
+        [
+          7.543965807599307e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.147970452730078e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.87226736570301e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617830514907837,
+          -0.2860720455646515,
+          3.666056613838009e-08
+        ],
+        [
+          0.396761953830719,
+          0.6112889051437378,
+          0.9969260096549988
+        ]
+      ],
+      "extent_change_m": 0.005459815263748169
+    },
+    "Attack:27": {
+      "import_frame": 26,
+      "max_rest_correspondence_error_m": 6.836694410594646e-07,
+      "largest_objects": [
+        [
+          6.836694410594646e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.750078114237112e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.445585884444881e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3961782455444336,
+          -0.28185731172561646,
+          3.924461466908724e-08
+        ],
+        [
+          0.39676201343536377,
+          0.6126287579536438,
+          0.9962407946586609
+        ]
+      ],
+      "extent_change_m": 0.0037592053413391113
+    },
+    "Attack:28": {
+      "import_frame": 27,
+      "max_rest_correspondence_error_m": 6.627667517022928e-07,
+      "largest_objects": [
+        [
+          6.627667517022928e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.627531436402933e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.537540914701822e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617833495140076,
+          -0.28061234951019287,
+          1.2183448916402995e-08
+        ],
+        [
+          0.396761953830719,
+          0.6137678027153015,
+          0.996776819229126
+        ]
+      ],
+      "extent_change_m": 0.0032231807708740234
+    },
+    "Attack:29": {
+      "import_frame": 28,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.585234473277524e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6147353053092957,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Hit:1": {
+      "import_frame": 0,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    },
+    "Hit:2": {
+      "import_frame": 1,
+      "max_rest_correspondence_error_m": 6.435594173126447e-07,
+      "largest_objects": [
+        [
+          6.435594173126447e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.705413173018314e-07,
+          "Eye.Pigment.R"
+        ],
+        [
+          5.312948587743449e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3959619998931885,
+          -0.27873700857162476,
+          4.170558298710603e-08
+        ],
+        [
+          0.3965456485748291,
+          0.6127738356590271,
+          0.9979425668716431
+        ]
+      ],
+      "extent_change_m": 0.003143906593322754
+    },
+    "Hit:3": {
+      "import_frame": 2,
+      "max_rest_correspondence_error_m": 6.230039844012936e-07,
+      "largest_objects": [
+        [
+          6.230039844012936e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.806779543287121e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.472831278690137e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3950446844100952,
+          -0.2732773721218109,
+          3.618483290779295e-08
+        ],
+        [
+          0.39592424035072327,
+          0.6109185218811035,
+          0.9968060255050659
+        ]
+      ],
+      "extent_change_m": 0.007334858179092407
+    },
+    "Hit:4": {
+      "import_frame": 3,
+      "max_rest_correspondence_error_m": 6.861009751446545e-07,
+      "largest_objects": [
+        [
+          6.861009751446545e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.796893785576685e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.160148018352629e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39129966497421265,
+          -0.2647523581981659,
+          1.0285564400192015e-08
+        ],
+        [
+          0.39497679471969604,
+          0.6100130677223206,
+          0.9941921830177307
+        ]
+      ],
+      "extent_change_m": 0.015859872102737427
+    },
+    "Hit:5": {
+      "import_frame": 4,
+      "max_rest_correspondence_error_m": 7.27567396552331e-07,
+      "largest_objects": [
+        [
+          7.27567396552331e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.99204554418975e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.040167820880015e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3855530023574829,
+          -0.2541331946849823,
+          -7.497831688851875e-09
+        ],
+        [
+          0.39382386207580566,
+          0.610133945941925,
+          0.9901396036148071
+        ]
+      ],
+      "extent_change_m": 0.02647903561592102
+    },
+    "Hit:6": {
+      "import_frame": 5,
+      "max_rest_correspondence_error_m": 7.180442480603233e-07,
+      "largest_objects": [
+        [
+          7.180442480603233e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          7.115206699381815e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.330801625153981e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.37840771675109863,
+          -0.24288728833198547,
+          2.4392686981400402e-08
+        ],
+        [
+          0.39121001958847046,
+          0.6112022399902344,
+          0.9850032925605774
+        ]
+      ],
+      "extent_change_m": 0.03772494196891785
+    },
+    "Hit:7": {
+      "import_frame": 6,
+      "max_rest_correspondence_error_m": 6.014238351781387e-07,
+      "largest_objects": [
+        [
+          6.014238351781387e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.5033518719938e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.917383193969727e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.37111538648605347,
+          -0.2322227954864502,
+          -1.9538234141691646e-08
+        ],
+        [
+          0.3874938488006592,
+          0.6130734086036682,
+          0.9795536994934082
+        ]
+      ],
+      "extent_change_m": 0.048389434814453125
+    },
+    "Hit:8": {
+      "import_frame": 7,
+      "max_rest_correspondence_error_m": 5.575503791988012e-07,
+      "largest_objects": [
+        [
+          5.575503791988012e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          4.782901328326261e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.355245266651764e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3650611639022827,
+          -0.22363367676734924,
+          -1.7267765883843822e-08
+        ],
+        [
+          0.38414469361305237,
+          0.6155573725700378,
+          0.9745736718177795
+        ]
+      ],
+      "extent_change_m": 0.05697855353355408
+    },
+    "Hit:9": {
+      "import_frame": 8,
+      "max_rest_correspondence_error_m": 5.979526349619846e-07,
+      "largest_objects": [
+        [
+          5.979526349619846e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.979061938887753e-07,
+          "Flipper.Arm.L"
+        ],
+        [
+          5.380949232858256e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3613278269767761,
+          -0.21838009357452393,
+          -3.504725043512735e-08
+        ],
+        [
+          0.3819790482521057,
+          0.6184062957763672,
+          0.9709718227386475
+        ]
+      ],
+      "extent_change_m": 0.062232136726379395
+    },
+    "Hit:10": {
+      "import_frame": 9,
+      "max_rest_correspondence_error_m": 6.670662742180866e-07,
+      "largest_objects": [
+        [
+          6.670662742180866e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.421345801754796e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.155189566925401e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3605259656906128,
+          -0.21725255250930786,
+          -1.9823573893518187e-09
+        ],
+        [
+          0.38150498270988464,
+          0.6212903261184692,
+          0.9693846702575684
+        ]
+      ],
+      "extent_change_m": 0.06335967779159546
+    },
+    "Hit:11": {
+      "import_frame": 10,
+      "max_rest_correspondence_error_m": 4.87201873511367e-07,
+      "largest_objects": [
+        [
+          4.87201873511367e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          4.786961653735489e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.380028997275076e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3627800941467285,
+          -0.22042223811149597,
+          1.586768050287901e-08
+        ],
+        [
+          0.3828299045562744,
+          0.6239284873008728,
+          0.9699900150299072
+        ]
+      ],
+      "extent_change_m": 0.06018999218940735
+    },
+    "Hit:12": {
+      "import_frame": 11,
+      "max_rest_correspondence_error_m": 7.408739861602953e-07,
+      "largest_objects": [
+        [
+          7.408739861602953e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.027146923770488e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.385203394325799e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.367733895778656,
+          -0.227409228682518,
+          -2.5720446217292192e-08
+        ],
+        [
+          0.3856496810913086,
+          0.626043438911438,
+          0.9724717736244202
+        ]
+      ],
+      "extent_change_m": 0.053203001618385315
+    },
+    "Hit:13": {
+      "import_frame": 12,
+      "max_rest_correspondence_error_m": 6.723710157530149e-07,
+      "largest_objects": [
+        [
+          6.723710157530149e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.497296911016747e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.453193807625212e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.37454313039779663,
+          -0.23717238008975983,
+          1.3507060359074785e-08
+        ],
+        [
+          0.3892883062362671,
+          0.6274557113647461,
+          0.9761499166488647
+        ]
+      ],
+      "extent_change_m": 0.043439850211143494
+    },
+    "Hit:14": {
+      "import_frame": 13,
+      "max_rest_correspondence_error_m": 6.107658805376559e-07,
+      "largest_objects": [
+        [
+          6.107658805376559e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.692263016499055e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.935412221129809e-07,
+          "Flipper.Arm.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.3819427192211151,
+          -0.2483065128326416,
+          2.584363301139092e-08
+        ],
+        [
+          0.3928613066673279,
+          0.6281296014785767,
+          0.9802149534225464
+        ]
+      ],
+      "extent_change_m": 0.03230571746826172
+    },
+    "Hit:15": {
+      "import_frame": 14,
+      "max_rest_correspondence_error_m": 6.108595584919385e-07,
+      "largest_objects": [
+        [
+          6.108595584919385e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.877936928300187e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.196212669034139e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.38854271173477173,
+          -0.25939181447029114,
+          3.404899473480327e-08
+        ],
+        [
+          0.3943940997123718,
+          0.6284488439559937,
+          0.983976423740387
+        ]
+      ],
+      "extent_change_m": 0.021220415830612183
+    },
+    "Hit:16": {
+      "import_frame": 15,
+      "max_rest_correspondence_error_m": 6.796893785576685e-07,
+      "largest_objects": [
+        [
+          6.796893785576685e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.14390614828153e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.990192448734888e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39335209131240845,
+          -0.269179105758667,
+          3.6762553889957417e-08
+        ],
+        [
+          0.3954654932022095,
+          0.6283153295516968,
+          0.9871283769607544
+        ]
+      ],
+      "extent_change_m": 0.012871623039245605
+    },
+    "Hit:17": {
+      "import_frame": 16,
+      "max_rest_correspondence_error_m": 5.871115149602701e-07,
+      "largest_objects": [
+        [
+          5.871115149602701e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.867066192877246e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.479090532389819e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39568549394607544,
+          -0.2763211727142334,
+          -5.22345544595737e-09
+        ],
+        [
+          0.39626914262771606,
+          0.6280049085617065,
+          0.9894039630889893
+        ]
+      ],
+      "extent_change_m": 0.01208716630935669
+    },
+    "Hit:18": {
+      "import_frame": 17,
+      "max_rest_correspondence_error_m": 6.267351295718981e-07,
+      "largest_objects": [
+        [
+          6.267351295718981e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.998555820951879e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          5.972094641037984e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39611929655075073,
+          -0.28010255098342896,
+          2.343987226538502e-08
+        ],
+        [
+          0.3967030644416809,
+          0.6277564764022827,
+          0.9908190965652466
+        ]
+      ],
+      "extent_change_m": 0.011838734149932861
+    },
+    "Hit:19": {
+      "import_frame": 18,
+      "max_rest_correspondence_error_m": 7.944656772451708e-07,
+      "largest_objects": [
+        [
+          7.944656772451708e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.98926385211962e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.852038841818285e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.627640426158905,
+          0.9915173649787903
+        ]
+      ],
+      "extent_change_m": 0.011722683906555176
+    },
+    "Hit:20": {
+      "import_frame": 19,
+      "max_rest_correspondence_error_m": 7.14255804723507e-07,
+      "largest_objects": [
+        [
+          7.14255804723507e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.128640279712272e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.022929485676286e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.626972496509552,
+          0.9922926425933838
+        ]
+      ],
+      "extent_change_m": 0.011054754257202148
+    },
+    "Hit:21": {
+      "import_frame": 20,
+      "max_rest_correspondence_error_m": 6.805056500525097e-07,
+      "largest_objects": [
+        [
+          6.805056500525097e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.490563464467414e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          6.213198844307044e-07,
+          "Ear.Pinna.L"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6257018446922302,
+          0.9932601451873779
+        ]
+      ],
+      "extent_change_m": 0.009784102439880371
+    },
+    "Hit:22": {
+      "import_frame": 21,
+      "max_rest_correspondence_error_m": 6.982907621022605e-07,
+      "largest_objects": [
+        [
+          6.982907621022605e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.468241622314963e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.887372935831081e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6238449811935425,
+          0.994364321231842
+        ]
+      ],
+      "extent_change_m": 0.007927238941192627
+    },
+    "Hit:23": {
+      "import_frame": 22,
+      "max_rest_correspondence_error_m": 6.622325940952578e-07,
+      "largest_objects": [
+        [
+          6.622325940952578e-07,
+          "Tail · twin cloud plume"
+        ],
+        [
+          6.364034561556764e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.012854214532126e-07,
+          "Ear.Pinna.R"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6214585900306702,
+          0.9955311417579651
+        ]
+      ],
+      "extent_change_m": 0.0055408477783203125
+    },
+    "Hit:24": {
+      "import_frame": 23,
+      "max_rest_correspondence_error_m": 6.914203254382301e-07,
+      "largest_objects": [
+        [
+          6.914203254382301e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          5.462856051963172e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          4.92108597427432e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6186099648475647,
+          0.9966716766357422
+        ]
+      ],
+      "extent_change_m": 0.0033283233642578125
+    },
+    "Hit:25": {
+      "import_frame": 24,
+      "max_rest_correspondence_error_m": 7.384724654002639e-07,
+      "largest_objects": [
+        [
+          7.384724654002639e-07,
+          "Ear.Pinna.L"
+        ],
+        [
+          6.033705517438648e-07,
+          "Ear.Pinna.R"
+        ],
+        [
+          5.513429641723633e-07,
+          "Tail · twin cloud plume"
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.39617836475372314,
+          -0.28061234951019287,
+          5.001646208313559e-09
+        ],
+        [
+          0.39676201343536377,
+          0.6155765652656555,
+          0.997688889503479
+        ]
+      ],
+      "extent_change_m": 0.002311110496520996
+    }
+  },
+  "checks": {
+    "metric": true,
+    "identity_root": true,
+    "source_height_ground": true,
+    "source_skin": true,
+    "IK_FK_Arm.L": true,
+    "IK_FK_Arm.R": true,
+    "IK_FK_Leg.L": true,
+    "IK_FK_Leg.R": true,
+    "independent_blink_L": true,
+    "independent_blink_R": true,
+    "independent_eye_motion_L": true,
+    "independent_eye_motion_R": true,
+    "dedicated_control_Jaw": true,
+    "dedicated_control_Tail.03": true,
+    "glb_deform_only": true,
+    "no_studio_or_control_nodes": true,
+    "embedded_maps": true,
+    "six_clips": true,
+    "eye_alpha_shell_tail_maps": true,
+    "GLB_raw_skin_indices_and_norms": true,
+    "glTF_forward_up": true,
+    "import_morph": true,
+    "import_height_ground": true,
+    "import_skin": true,
+    "hierarchy": true,
+    "mesh_names_preserved": true,
+    "import_materials": true,
+    "sole_origin": true,
+    "import_forward": true,
+    "neutral_geometry_matches": true,
+    "anim_geometry_Idle1": true,
+    "anim_geometry_Idle2": true,
+    "anim_geometry_Idle3": true,
+    "anim_geometry_Idle4": true,
+    "anim_geometry_Idle5": true,
+    "anim_geometry_Idle6": true,
+    "anim_geometry_Idle7": true,
+    "anim_geometry_Idle8": true,
+    "anim_geometry_Idle9": true,
+    "anim_geometry_Idle10": true,
+    "anim_geometry_Idle11": true,
+    "anim_geometry_Idle12": true,
+    "anim_geometry_Idle13": true,
+    "anim_geometry_Idle14": true,
+    "anim_geometry_Idle15": true,
+    "anim_geometry_Idle16": true,
+    "anim_geometry_Idle17": true,
+    "anim_geometry_Idle18": true,
+    "anim_geometry_Idle19": true,
+    "anim_geometry_Idle20": true,
+    "anim_geometry_Idle21": true,
+    "anim_geometry_Idle22": true,
+    "anim_geometry_Idle23": true,
+    "anim_geometry_Idle24": true,
+    "anim_geometry_Idle25": true,
+    "anim_geometry_Idle26": true,
+    "anim_geometry_Idle27": true,
+    "anim_geometry_Idle28": true,
+    "anim_geometry_Idle29": true,
+    "anim_geometry_Idle30": true,
+    "anim_geometry_Idle31": true,
+    "anim_geometry_Idle32": true,
+    "anim_geometry_Idle33": true,
+    "anim_geometry_Idle34": true,
+    "anim_geometry_Idle35": true,
+    "anim_geometry_Idle36": true,
+    "anim_geometry_Idle37": true,
+    "anim_geometry_Idle38": true,
+    "anim_geometry_Idle39": true,
+    "anim_geometry_Idle40": true,
+    "anim_geometry_Idle41": true,
+    "anim_geometry_Idle42": true,
+    "anim_geometry_Idle43": true,
+    "anim_geometry_Idle44": true,
+    "anim_geometry_Idle45": true,
+    "anim_geometry_Idle46": true,
+    "anim_geometry_Idle47": true,
+    "anim_geometry_Idle48": true,
+    "anim_geometry_Idle49": true,
+    "anim_geometry_Walk1": true,
+    "anim_geometry_Walk2": true,
+    "anim_geometry_Walk3": true,
+    "anim_geometry_Walk4": true,
+    "anim_geometry_Walk5": true,
+    "anim_geometry_Walk6": true,
+    "anim_geometry_Walk7": true,
+    "anim_geometry_Walk8": true,
+    "anim_geometry_Walk9": true,
+    "anim_geometry_Walk10": true,
+    "anim_geometry_Walk11": true,
+    "anim_geometry_Walk12": true,
+    "anim_geometry_Walk13": true,
+    "anim_geometry_Walk14": true,
+    "anim_geometry_Walk15": true,
+    "anim_geometry_Walk16": true,
+    "anim_geometry_Walk17": true,
+    "anim_geometry_Walk18": true,
+    "anim_geometry_Walk19": true,
+    "anim_geometry_Walk20": true,
+    "anim_geometry_Walk21": true,
+    "anim_geometry_Walk22": true,
+    "anim_geometry_Walk23": true,
+    "anim_geometry_Walk24": true,
+    "anim_geometry_Walk25": true,
+    "anim_geometry_Walk26": true,
+    "anim_geometry_Walk27": true,
+    "anim_geometry_Walk28": true,
+    "anim_geometry_Walk29": true,
+    "anim_geometry_Walk30": true,
+    "anim_geometry_Walk31": true,
+    "anim_geometry_Walk32": true,
+    "anim_geometry_Walk33": true,
+    "anim_geometry_Run1": true,
+    "anim_geometry_Run2": true,
+    "anim_geometry_Run3": true,
+    "anim_geometry_Run4": true,
+    "anim_geometry_Run5": true,
+    "anim_geometry_Run6": true,
+    "anim_geometry_Run7": true,
+    "anim_geometry_Run8": true,
+    "anim_geometry_Run9": true,
+    "anim_geometry_Run10": true,
+    "anim_geometry_Run11": true,
+    "anim_geometry_Run12": true,
+    "anim_geometry_Run13": true,
+    "anim_geometry_Run14": true,
+    "anim_geometry_Run15": true,
+    "anim_geometry_Run16": true,
+    "anim_geometry_Run17": true,
+    "anim_geometry_Run18": true,
+    "anim_geometry_Run19": true,
+    "anim_geometry_Run20": true,
+    "anim_geometry_Run21": true,
+    "anim_geometry_Run22": true,
+    "anim_geometry_Run23": true,
+    "anim_geometry_Run24": true,
+    "anim_geometry_Run25": true,
+    "anim_geometry_Jump1": true,
+    "anim_geometry_Jump2": true,
+    "anim_geometry_Jump3": true,
+    "anim_geometry_Jump4": true,
+    "anim_geometry_Jump5": true,
+    "anim_geometry_Jump6": true,
+    "anim_geometry_Jump7": true,
+    "anim_geometry_Jump8": true,
+    "anim_geometry_Jump9": true,
+    "anim_geometry_Jump10": true,
+    "anim_geometry_Jump11": true,
+    "anim_geometry_Jump12": true,
+    "anim_geometry_Jump13": true,
+    "anim_geometry_Jump14": true,
+    "anim_geometry_Jump15": true,
+    "anim_geometry_Jump16": true,
+    "anim_geometry_Jump17": true,
+    "anim_geometry_Jump18": true,
+    "anim_geometry_Jump19": true,
+    "anim_geometry_Jump20": true,
+    "anim_geometry_Jump21": true,
+    "anim_geometry_Jump22": true,
+    "anim_geometry_Jump23": true,
+    "anim_geometry_Jump24": true,
+    "anim_geometry_Jump25": true,
+    "anim_geometry_Jump26": true,
+    "anim_geometry_Jump27": true,
+    "anim_geometry_Jump28": true,
+    "anim_geometry_Jump29": true,
+    "anim_geometry_Jump30": true,
+    "anim_geometry_Jump31": true,
+    "anim_geometry_Jump32": true,
+    "anim_geometry_Jump33": true,
+    "anim_geometry_Jump34": true,
+    "anim_geometry_Jump35": true,
+    "anim_geometry_Attack1": true,
+    "anim_geometry_Attack2": true,
+    "anim_geometry_Attack3": true,
+    "anim_geometry_Attack4": true,
+    "anim_geometry_Attack5": true,
+    "anim_geometry_Attack6": true,
+    "anim_geometry_Attack7": true,
+    "anim_geometry_Attack8": true,
+    "anim_geometry_Attack9": true,
+    "anim_geometry_Attack10": true,
+    "anim_geometry_Attack11": true,
+    "anim_geometry_Attack12": true,
+    "anim_geometry_Attack13": true,
+    "anim_geometry_Attack14": true,
+    "anim_geometry_Attack15": true,
+    "anim_geometry_Attack16": true,
+    "anim_geometry_Attack17": true,
+    "anim_geometry_Attack18": true,
+    "anim_geometry_Attack19": true,
+    "anim_geometry_Attack20": true,
+    "anim_geometry_Attack21": true,
+    "anim_geometry_Attack22": true,
+    "anim_geometry_Attack23": true,
+    "anim_geometry_Attack24": true,
+    "anim_geometry_Attack25": true,
+    "anim_geometry_Attack26": true,
+    "anim_geometry_Attack27": true,
+    "anim_geometry_Attack28": true,
+    "anim_geometry_Attack29": true,
+    "anim_geometry_Hit1": true,
+    "anim_geometry_Hit2": true,
+    "anim_geometry_Hit3": true,
+    "anim_geometry_Hit4": true,
+    "anim_geometry_Hit5": true,
+    "anim_geometry_Hit6": true,
+    "anim_geometry_Hit7": true,
+    "anim_geometry_Hit8": true,
+    "anim_geometry_Hit9": true,
+    "anim_geometry_Hit10": true,
+    "anim_geometry_Hit11": true,
+    "anim_geometry_Hit12": true,
+    "anim_geometry_Hit13": true,
+    "anim_geometry_Hit14": true,
+    "anim_geometry_Hit15": true,
+    "anim_geometry_Hit16": true,
+    "anim_geometry_Hit17": true,
+    "anim_geometry_Hit18": true,
+    "anim_geometry_Hit19": true,
+    "anim_geometry_Hit20": true,
+    "anim_geometry_Hit21": true,
+    "anim_geometry_Hit22": true,
+    "anim_geometry_Hit23": true,
+    "anim_geometry_Hit24": true,
+    "anim_geometry_Hit25": true,
+    "hard_runtime_object_allowlist": true,
+    "import_rig_identity": true,
+    "materials_exact_names": true
+  },
+  "passed": true
+}

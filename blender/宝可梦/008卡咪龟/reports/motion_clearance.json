@@ -1,0 +1,577 @@
+{
+  "method": "source evaluated triangle BVH forbidden distal surface intersections, plus within-mesh nonadjacent faces for tail/ears/limbs; per-vertex edge strain, integer frames; proximal anatomical contacts excluded",
+  "source_frames": 196,
+  "pairs": [
+    [
+      "Shell · carapace rim and plastron",
+      "Foot.Leg.L"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Foot.Leg.R"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Flipper.Arm.L"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Flipper.Arm.R"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Ear.Pinna.L"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Ear.Pinna.R"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.L.1"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.L.2"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.L.3"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.R.1"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.R.2"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Claw.Arm.R.3"
+    ],
+    [
+      "Shell · carapace rim and plastron",
+      "Tail · twin cloud plume"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Foot.Leg.L"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Foot.Leg.R"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Flipper.Arm.L"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Flipper.Arm.R"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.L.1"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.L.2"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.L.3"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.R.1"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.R.2"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Claw.Arm.R.3"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Ear.Pinna.L"
+    ],
+    [
+      "Tail · twin cloud plume",
+      "Ear.Pinna.R"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.L.1"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.L.2"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.L.3"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.R.1"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.R.2"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Claw.Arm.R.3"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Flipper.Arm.L"
+    ],
+    [
+      "Head · sculpted mouth pocket",
+      "Flipper.Arm.R"
+    ],
+    [
+      "Ear.Pinna.L",
+      "Ear.Pinna.R"
+    ],
+    [
+      "Foot.Leg.L",
+      "Foot.Leg.R"
+    ],
+    [
+      "Flipper.Arm.L",
+      "Flipper.Arm.R"
+    ],
+    [
+      "Ear.Pinna.L",
+      "Flipper.Arm.L"
+    ],
+    [
+      "Ear.Pinna.L",
+      "Flipper.Arm.R"
+    ],
+    [
+      "Ear.Pinna.R",
+      "Flipper.Arm.L"
+    ],
+    [
+      "Ear.Pinna.R",
+      "Flipper.Arm.R"
+    ]
+  ],
+  "results": {
+    "Idle": {
+      "frames": 49,
+      "violations": {},
+      "sole_min_over_clip_m": -4.1009947437942174e-08,
+      "sole_max_over_clip_m": 5.325949814505293e-08,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.934141993522644,
+          1.6259284019470215
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999897480010986,
+          1.0000102519989014
+        ],
+        "Tail · twin cloud plume": [
+          0.9416560530662537,
+          1.0584439039230347
+        ],
+        "Ear.Pinna.L": [
+          0.9877908229827881,
+          1.0125906467437744
+        ],
+        "Ear.Pinna.R": [
+          0.9895568490028381,
+          1.0105880498886108
+        ],
+        "Flipper.Arm.L": [
+          0.9144588708877563,
+          1.1006979942321777
+        ],
+        "Flipper.Arm.R": [
+          0.9144571423530579,
+          1.1006993055343628
+        ],
+        "Foot.Leg.L": [
+          0.9234179258346558,
+          1.103438138961792
+        ],
+        "Foot.Leg.R": [
+          0.9236883521080017,
+          1.1073182821273804
+        ],
+        "Claw.Arm.L.1": [
+          0.9999597668647766,
+          1.0000402927398682
+        ],
+        "Claw.Arm.L.2": [
+          0.9998697638511658,
+          1.0001342296600342
+        ],
+        "Claw.Arm.L.3": [
+          0.9999614953994751,
+          1.0000386238098145
+        ],
+        "Claw.Arm.R.1": [
+          0.9999375343322754,
+          1.0000768899917603
+        ],
+        "Claw.Arm.R.2": [
+          0.9999068379402161,
+          1.0000828504562378
+        ],
+        "Claw.Arm.R.3": [
+          0.9999194741249084,
+          1.0000723600387573
+        ]
+      }
+    },
+    "Walk": {
+      "frames": 33,
+      "violations": {},
+      "sole_min_over_clip_m": -2.395976395064281e-08,
+      "sole_max_over_clip_m": 5.212231002360568e-08,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.9998912215232849,
+          1.0001661777496338
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999892711639404,
+          1.0000101327896118
+        ],
+        "Tail · twin cloud plume": [
+          0.9354577660560608,
+          1.0655248165130615
+        ],
+        "Ear.Pinna.L": [
+          0.9877896904945374,
+          1.0125852823257446
+        ],
+        "Ear.Pinna.R": [
+          0.9895588159561157,
+          1.0105929374694824
+        ],
+        "Flipper.Arm.L": [
+          0.3297032117843628,
+          1.5654041767120361
+        ],
+        "Flipper.Arm.R": [
+          0.3297054171562195,
+          1.5654090642929077
+        ],
+        "Foot.Leg.L": [
+          0.9037591814994812,
+          1.1155803203582764
+        ],
+        "Foot.Leg.R": [
+          0.9037593007087708,
+          1.1200168132781982
+        ],
+        "Claw.Arm.L.1": [
+          0.99994295835495,
+          1.000065803527832
+        ],
+        "Claw.Arm.L.2": [
+          0.9999204277992249,
+          1.0000874996185303
+        ],
+        "Claw.Arm.L.3": [
+          0.9999103546142578,
+          1.0000579357147217
+        ],
+        "Claw.Arm.R.1": [
+          0.999923050403595,
+          1.0000863075256348
+        ],
+        "Claw.Arm.R.2": [
+          0.9999138712882996,
+          1.0001217126846313
+        ],
+        "Claw.Arm.R.3": [
+          0.9999194741249084,
+          1.0000723600387573
+        ]
+      }
+    },
+    "Run": {
+      "frames": 25,
+      "violations": {},
+      "sole_min_over_clip_m": -5.1961109193143784e-08,
+      "sole_max_over_clip_m": 5.0985121902158426e-08,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.9998926520347595,
+          1.0001946687698364
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999897480010986,
+          1.0000101327896118
+        ],
+        "Tail · twin cloud plume": [
+          0.93520587682724,
+          1.0655847787857056
+        ],
+        "Ear.Pinna.L": [
+          0.9819288849830627,
+          1.018435001373291
+        ],
+        "Ear.Pinna.R": [
+          0.9807026386260986,
+          1.0220863819122314
+        ],
+        "Flipper.Arm.L": [
+          0.31705933809280396,
+          1.5755778551101685
+        ],
+        "Flipper.Arm.R": [
+          0.31705981492996216,
+          1.5755822658538818
+        ],
+        "Foot.Leg.L": [
+          0.8077754974365234,
+          1.1633524894714355
+        ],
+        "Foot.Leg.R": [
+          0.805512011051178,
+          1.1745234727859497
+        ],
+        "Claw.Arm.L.1": [
+          0.9999415874481201,
+          1.000040888786316
+        ],
+        "Claw.Arm.L.2": [
+          0.9999204277992249,
+          1.0000874996185303
+        ],
+        "Claw.Arm.L.3": [
+          0.9999439120292664,
+          1.0000628232955933
+        ],
+        "Claw.Arm.R.1": [
+          0.9999324083328247,
+          1.0000768899917603
+        ],
+        "Claw.Arm.R.2": [
+          0.9999204277992249,
+          1.0000807046890259
+        ],
+        "Claw.Arm.R.3": [
+          0.9998903274536133,
+          1.0000859498977661
+        ]
+      }
+    },
+    "Jump": {
+      "frames": 35,
+      "violations": {},
+      "sole_min_over_clip_m": -2.124630604782851e-08,
+      "sole_max_over_clip_m": 0.14615154266357422,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.999882161617279,
+          1.000280499458313
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999539852142334,
+          1.0000462532043457
+        ],
+        "Tail · twin cloud plume": [
+          0.9417701959609985,
+          1.0583043098449707
+        ],
+        "Ear.Pinna.L": [
+          0.9819636940956116,
+          1.0183913707733154
+        ],
+        "Ear.Pinna.R": [
+          0.9806016087532043,
+          1.0222046375274658
+        ],
+        "Flipper.Arm.L": [
+          0.7971816062927246,
+          1.2362116575241089
+        ],
+        "Flipper.Arm.R": [
+          0.7971819043159485,
+          1.236210584640503
+        ],
+        "Foot.Leg.L": [
+          0.6579999923706055,
+          1.2555888891220093
+        ],
+        "Foot.Leg.R": [
+          0.6579988598823547,
+          1.2555882930755615
+        ],
+        "Claw.Arm.L.1": [
+          0.9999240040779114,
+          1.000086784362793
+        ],
+        "Claw.Arm.L.2": [
+          0.9999344348907471,
+          1.0000874996185303
+        ],
+        "Claw.Arm.L.3": [
+          0.9999103546142578,
+          1.0000869035720825
+        ],
+        "Claw.Arm.R.1": [
+          0.9998990297317505,
+          1.00008225440979
+        ],
+        "Claw.Arm.R.2": [
+          0.9999068379402161,
+          1.0001217126846313
+        ],
+        "Claw.Arm.R.3": [
+          0.9999074935913086,
+          1.0000882148742676
+        ]
+      }
+    },
+    "Attack": {
+      "frames": 29,
+      "violations": {},
+      "sole_min_over_clip_m": -2.2822575829195557e-08,
+      "sole_max_over_clip_m": 5.08961051082224e-08,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.7400743961334229,
+          4.61532735824585
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999746084213257,
+          1.000024437904358
+        ],
+        "Tail · twin cloud plume": [
+          0.9646564722061157,
+          1.0595494508743286
+        ],
+        "Ear.Pinna.L": [
+          0.9877898693084717,
+          1.0125855207443237
+        ],
+        "Ear.Pinna.R": [
+          0.9895567893981934,
+          1.0105924606323242
+        ],
+        "Flipper.Arm.L": [
+          0.6942432522773743,
+          1.2898730039596558
+        ],
+        "Flipper.Arm.R": [
+          0.46940600872039795,
+          1.411712884902954
+        ],
+        "Foot.Leg.L": [
+          0.7615045309066772,
+          1.1654083728790283
+        ],
+        "Foot.Leg.R": [
+          0.7599654793739319,
+          1.1654082536697388
+        ],
+        "Claw.Arm.L.1": [
+          0.9999392032623291,
+          1.0000568628311157
+        ],
+        "Claw.Arm.L.2": [
+          0.9998972415924072,
+          1.0000874996185303
+        ],
+        "Claw.Arm.L.3": [
+          0.9999341368675232,
+          1.0000592470169067
+        ],
+        "Claw.Arm.R.1": [
+          0.9998924732208252,
+          1.000080943107605
+        ],
+        "Claw.Arm.R.2": [
+          0.9999204277992249,
+          1.0000795125961304
+        ],
+        "Claw.Arm.R.3": [
+          0.9999194741249084,
+          1.000075101852417
+        ]
+      }
+    },
+    "Hit": {
+      "frames": 25,
+      "violations": {},
+      "sole_min_over_clip_m": -2.869688664475234e-08,
+      "sole_max_over_clip_m": 5.584760032206759e-08,
+      "edge_length_ratio_range": {
+        "Head · sculpted mouth pocket": [
+          0.8467004299163818,
+          2.717630624771118
+        ],
+        "Shell · carapace rim and plastron": [
+          0.9999768733978271,
+          1.0000230073928833
+        ],
+        "Tail · twin cloud plume": [
+          0.9418607950210571,
+          1.0582771301269531
+        ],
+        "Ear.Pinna.L": [
+          0.971390426158905,
+          1.0255485773086548
+        ],
+        "Ear.Pinna.R": [
+          0.9743087887763977,
+          1.025547742843628
+        ],
+        "Flipper.Arm.L": [
+          0.7770913243293762,
+          1.279616355895996
+        ],
+        "Flipper.Arm.R": [
+          0.7272233963012695,
+          1.3714566230773926
+        ],
+        "Foot.Leg.L": [
+          0.8248673677444458,
+          1.1198545694351196
+        ],
+        "Foot.Leg.R": [
+          0.8224815130233765,
+          1.117469310760498
+        ],
+        "Claw.Arm.L.1": [
+          0.9999240040779114,
+          1.000076174736023
+        ],
+        "Claw.Arm.L.2": [
+          0.9999204277992249,
+          1.0000874996185303
+        ],
+        "Claw.Arm.L.3": [
+          0.9999296069145203,
+          1.0000895261764526
+        ],
+        "Claw.Arm.R.1": [
+          0.999923050403595,
+          1.0000793933868408
+        ],
+        "Claw.Arm.R.2": [
+          0.9999204277992249,
+          1.0000795125961304
+        ],
+        "Claw.Arm.R.3": [
+          0.9998903274536133,
+          1.0000882148742676
+        ]
+      }
+    }
+  },
+  "passed": true
+}

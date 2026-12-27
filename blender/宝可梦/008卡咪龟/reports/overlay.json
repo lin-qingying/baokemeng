@@ -1,0 +1,34 @@
+{
+  "art": {
+    "alpha_silhouette_iou": 0.7985,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "home": {
+    "alpha_silhouette_iou": 0.8137,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "pro-front": {
+    "alpha_silhouette_iou": 0.7957,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "pro-side": {
+    "alpha_silhouette_iou": 0.7404,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "pro-back": {
+    "alpha_silhouette_iou": 0.7413,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "pro-quarter": {
+    "alpha_silhouette_iou": 0.78,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "scale2": {
+    "alpha_silhouette_iou": 0.7889,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  },
+  "xyrear": {
+    "alpha_silhouette_iou": 0.7809,
+    "registration": "same height, silhouette bottom and horizontal area centroid; no warp/mirror. Not a calibrated official orthographic error."
+  }
+}

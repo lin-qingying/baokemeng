@@ -1,0 +1,146 @@
+{
+  "art": {
+    "camera": [
+      34.0,
+      -1.0
+    ],
+    "control_adjustments": [
+      20.0,
+      -50.0,
+      -4.800000000000001,
+      6.0,
+      -0.038,
+      0.0068000000000000005,
+      -3.0
+    ],
+    "initial_surrogate": 0.5631,
+    "final_surrogate": 0.8358,
+    "collision_safe_relative_strength": 1.0
+  },
+  "home": {
+    "camera": [
+      38.0,
+      -1.0
+    ],
+    "control_adjustments": [
+      20.0,
+      -16.0,
+      0.0,
+      13.0,
+      0.0020000000000000018,
+      -0.0068000000000000005,
+      -3.0
+    ],
+    "initial_surrogate": 0.6217,
+    "final_surrogate": 0.8237,
+    "collision_safe_relative_strength": 1.0
+  },
+  "pro-front": {
+    "camera": [
+      0.0,
+      -9.0
+    ],
+    "control_adjustments": [
+      -10.0,
+      24.8,
+      -20.8,
+      11.600000000000001,
+      0.026000000000000002,
+      -0.009399999999999999,
+      2.0
+    ],
+    "initial_surrogate": 0.6711,
+    "final_surrogate": 0.7964,
+    "collision_safe_relative_strength": 1.0
+  },
+  "pro-side": {
+    "camera": [
+      -78.0,
+      0.0
+    ],
+    "control_adjustments": [
+      -14.0,
+      7.800000000000001,
+      -8.8,
+      5.6000000000000005,
+      0.0,
+      0.0,
+      -8.0
+    ],
+    "initial_surrogate": 0.6793,
+    "final_surrogate": 0.779,
+    "collision_safe_relative_strength": 1.0
+  },
+  "pro-back": {
+    "camera": [
+      -185.0,
+      24.0
+    ],
+    "control_adjustments": [
+      -8.0,
+      -43.2,
+      -16.0,
+      5.6000000000000005,
+      0.016,
+      -0.002599999999999998,
+      4.0
+    ],
+    "initial_surrogate": 0.6457,
+    "final_surrogate": 0.7529,
+    "collision_safe_relative_strength": 1.0
+  },
+  "pro-quarter": {
+    "camera": [
+      -33.0,
+      -12.0
+    ],
+    "control_adjustments": [
+      20.0,
+      -39.8,
+      -20.8,
+      0.39999999999999947,
+      0.03,
+      -0.04,
+      0.0
+    ],
+    "initial_surrogate": 0.5832,
+    "final_surrogate": 0.8023,
+    "collision_safe_relative_strength": 1.0
+  },
+  "xyrear": {
+    "camera": [
+      -143.0,
+      8.0
+    ],
+    "control_adjustments": [
+      20.0,
+      -16.0,
+      -8.8,
+      -15.0,
+      0.042,
+      -0.0366,
+      0.0
+    ],
+    "initial_surrogate": 0.7351,
+    "final_surrogate": 0.8196,
+    "collision_safe_relative_strength": 1.0
+  },
+  "scale2": {
+    "camera": [
+      82.0,
+      0.0
+    ],
+    "control_adjustments": [
+      -16.0,
+      -26.2,
+      4.800000000000001,
+      5.6000000000000005,
+      -0.016,
+      -0.04,
+      9.0
+    ],
+    "initial_surrogate": 0.7378,
+    "final_surrogate": 0.8112,
+    "collision_safe_relative_strength": 1.0
+  }
+}

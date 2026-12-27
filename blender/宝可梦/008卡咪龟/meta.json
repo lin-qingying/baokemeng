@@ -1,0 +1,71 @@
+{
+  "dex": 8,
+  "slug": "wartortle",
+  "name_zh": "卡咪龟",
+  "form": "standard",
+  "height_official_m": 1.0,
+  "weight_official_kg": 22.5,
+  "source": "model.blend",
+  "runtime": "exports/wartortle.glb",
+  "units": "METRIC / 1 BU = 1 m",
+  "forward_source": "-Y",
+  "up_source": "+Z",
+  "forward_gltf": "+Z",
+  "up_gltf": "+Y",
+  "root": "Creature.Rig",
+  "root_origin": "sole center",
+  "type": "water",
+  "cage_vertices": 9456,
+  "cage_faces": 8880,
+  "cage_quads": 8732,
+  "mesh_objects": 24,
+  "GLB_triangles": 69616,
+  "source_bones": 45,
+  "deform_joints": 33,
+  "controls": 4,
+  "target_mechanisms": 4,
+  "pole_helpers": 4,
+  "independent_blink_targets": 2,
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "runtime_maps": 5,
+  "runtime_materials": 12,
+  "source_bbox_m": [
+    [
+      -0.3961784839630127,
+      -0.2806122899055481,
+      -3.175415486111888e-11
+    ],
+    [
+      0.3967622220516205,
+      0.6159176230430603,
+      1.0
+    ]
+  ],
+  "readback_bbox_m": [
+    [
+      -0.39617833495140076,
+      -0.2806122303009033,
+      -2.7802633084661466e-08
+    ],
+    [
+      0.39676207304000854,
+      0.6159177422523499,
+      1.0
+    ]
+  ],
+  "max_frame_surface_error_m": 9.961512432710151e-07,
+  "pose_samples_checked": 196,
+  "art_review": "multi-reference silhouette/appearance study, uncalibrated; reference pose and source differences documented",
+  "game_integration": false,
+  "sha256": {
+    "model.blend": "8a7ad5ccbf6d059c471105500f1659c93b30db6a04335140af989ba1ee1eaac0",
+    "exports/wartortle.glb": "8135901c15e178a3fbdd61783bf8b45f569a09bd84f1ef75325d2c3d5d3f3e07"
+  }
+}
