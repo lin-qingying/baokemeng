@@ -1,0 +1,32 @@
+{
+  "dex": 10,
+  "name_zh": "绿毛虫",
+  "name_en": "Caterpie",
+  "form": "standard, non-shiny",
+  "height_m": 0.3,
+  "scale_unit": "meter",
+  "root": "Creature.Rig",
+  "blender_forward": "-Y",
+  "blender_up": "+Z",
+  "gltf_forward": "+Z",
+  "gltf_up": "+Y",
+  "source": "model.blend",
+  "runtime": "exports/caterpie.glb",
+  "script": "scripts/build.py",
+  "review": "renders/010-绿毛虫-官方多角度对照.png",
+  "checks_passed": true,
+  "actions": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit"
+  ],
+  "game_integrated": false,
+  "provenance": "references/SOURCES.md",
+  "known_limitations": [
+    "Public raster reference cameras are uncalibrated.",
+    "No physical engine or game integration."
+  ]
+}

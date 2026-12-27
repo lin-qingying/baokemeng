@@ -1,0 +1,598 @@
+{
+  "source_bounds": [
+    [
+      -0.08910618722438812,
+      -0.20402134954929352,
+      1.9935677553206688e-09
+    ],
+    [
+      0.08910629898309708,
+      0.14218030869960785,
+      0.30000001192092896
+    ]
+  ],
+  "source_skin": {
+    "meshes": 14,
+    "vertices": 3982,
+    "max_influences": 2,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "blended_vertices": 1124,
+    "unused_mesh_vertex_groups": [],
+    "errors": []
+  },
+  "source_topology": {
+    "Body.Mantle": {
+      "vertices": 698,
+      "faces": 720,
+      "quads": 672,
+      "tris_equiv": 1392,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.GoldRim.L": {
+      "vertices": 242,
+      "faces": 280,
+      "quads": 200,
+      "tris_equiv": 480,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.GoldRim.R": {
+      "vertices": 242,
+      "faces": 280,
+      "quads": 200,
+      "tris_equiv": 480,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Iris.L": {
+      "vertices": 242,
+      "faces": 280,
+      "quads": 200,
+      "tris_equiv": 480,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Eye.Iris.R": {
+      "vertices": 242,
+      "faces": 280,
+      "quads": 200,
+      "tris_equiv": 480,
+      "modifiers": [
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Face.Spinneret": {
+      "vertices": 360,
+      "faces": 338,
+      "quads": 336,
+      "tris_equiv": 716,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.1.L": {
+      "vertices": 222,
+      "faces": 240,
+      "quads": 200,
+      "tris_equiv": 440,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.1.R": {
+      "vertices": 222,
+      "faces": 240,
+      "quads": 200,
+      "tris_equiv": 440,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.2.L": {
+      "vertices": 222,
+      "faces": 240,
+      "quads": 200,
+      "tris_equiv": 440,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Foot.2.R": {
+      "vertices": 222,
+      "faces": 240,
+      "quads": 200,
+      "tris_equiv": 440,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Head.Crown": {
+      "vertices": 610,
+      "faces": 640,
+      "quads": 576,
+      "tris_equiv": 1216,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Osmeterium.Y fork": {
+      "vertices": 58,
+      "faces": 57,
+      "quads": 55,
+      "tris_equiv": 112,
+      "modifiers": [
+        [
+          "SUBSURF",
+          2
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail.Club": {
+      "vertices": 178,
+      "faces": 192,
+      "quads": 160,
+      "tris_equiv": 352,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    },
+    "Tail.Neck": {
+      "vertices": 222,
+      "faces": 240,
+      "quads": 200,
+      "tris_equiv": 440,
+      "modifiers": [
+        [
+          "SUBSURF",
+          1
+        ],
+        [
+          "ARMATURE",
+          null
+        ]
+      ]
+    }
+  },
+  "parent_map": {
+    "Root": null,
+    "Abdomen.02": "Root",
+    "Abdomen.01": "Abdomen.02",
+    "Thorax.02": "Abdomen.01",
+    "Thorax.01": "Thorax.02",
+    "Head": "Thorax.01",
+    "Mouth": "Head",
+    "Fork.Base": "Head",
+    "Fork.L": "Fork.Base",
+    "Fork.R": "Fork.Base",
+    "Eye.L": "Head",
+    "Eye.R": "Head",
+    "Foot.1.L": "Thorax.01",
+    "Foot.1.R": "Thorax.01",
+    "Foot.2.L": "Thorax.02",
+    "Foot.2.R": "Thorax.02",
+    "Abdomen.03": "Abdomen.02",
+    "Tail.Neck": "Abdomen.03",
+    "Tail.Club": "Tail.Neck"
+  },
+  "source_rig": {
+    "deform": 19,
+    "control": 4,
+    "mechanism": 4,
+    "helper": 4,
+    "total": 31
+  },
+  "source_materials": [
+    "Coral",
+    "Cream",
+    "Eye gold",
+    "Iris.L",
+    "Iris.R",
+    "Leaf",
+    "Lip fold",
+    "Mantle",
+    "Muzzle green"
+  ],
+  "checks": {
+    "source_exact_height": true,
+    "source_sole_center": true,
+    "source_identity_metric": true,
+    "native_skin": true,
+    "IK_FK_1.L": true,
+    "IK_FK_2.L": true,
+    "IK_FK_1.R": true,
+    "IK_FK_2.R": true,
+    "blink_L": true,
+    "blink_R": true,
+    "all_closed_editable_solids": true,
+    "GLB_deform_only": true,
+    "GLB_six_actions": true,
+    "GLB_no_studio": true,
+    "images_embedded": true,
+    "GLB_materials": true,
+    "GLB_forward_up": true,
+    "readback_names": true,
+    "readback_skin": true,
+    "readback_hierarchy": true,
+    "readback_eyes": true,
+    "readback_identity": true,
+    "readback_exact_height": true,
+    "readback_support": true,
+    "static_shape": true,
+    "animated_shapes_and_skin_match": true,
+    "native_motion_clear": true,
+    "native_motion_motion_active": true,
+    "native_motion_ground": true,
+    "runtime_motion_clear": true,
+    "runtime_motion_motion_active": true,
+    "runtime_motion_ground": true
+  },
+  "contact_center_m": [
+    4.3655745685100555e-11,
+    -3.841882811883579e-09,
+    1.9935677553206688e-09
+  ],
+  "dimensions_m": [
+    0.1782124862074852,
+    0.34620165824890137,
+    0.3000000099273612
+  ],
+  "native_identity": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "ik_fk_FK_ignores_handle_IK_motion_FK_rotation_m": {
+    "1.L": [
+      0.0,
+      0.007025451215602425,
+      0.00937935121778673
+    ],
+    "2.L": [
+      0.0,
+      0.007030539618094048,
+      0.008577629538099062
+    ],
+    "1.R": [
+      0.0,
+      0.007025451215602425,
+      0.00937935121778673
+    ],
+    "2.R": [
+      0.0,
+      0.007030535737190154,
+      0.008577629538099062
+    ]
+  },
+  "independent_eyes": {
+    "L": {
+      "open_z_span": 0.05858105421066284,
+      "closed_z_span": 0.002741411328315735,
+      "opposite_max_change": 0.0
+    },
+    "R": {
+      "open_z_span": 0.05858072638511658,
+      "closed_z_span": 0.002741411328315735,
+      "opposite_max_change": 0.0
+    }
+  },
+  "nonmanifold_edges": {
+    "Body.Mantle": 0,
+    "Eye.GoldRim.L": 0,
+    "Eye.GoldRim.R": 0,
+    "Eye.Iris.L": 0,
+    "Eye.Iris.R": 0,
+    "Face.Spinneret": 0,
+    "Foot.1.L": 0,
+    "Foot.1.R": 0,
+    "Foot.2.L": 0,
+    "Foot.2.R": 0,
+    "Head.Crown": 0,
+    "Osmeterium.Y fork": 0,
+    "Tail.Club": 0,
+    "Tail.Neck": 0
+  },
+  "native_motion": {
+    "unexpected_pairs": {},
+    "lost_pad_insertions": {},
+    "self_overlap": {},
+    "min_exposed_pad_fraction": 0.5825242718446602,
+    "ground": {
+      "Idle": [
+        1.3092278650095324e-10,
+        1.3092278650095324e-10
+      ],
+      "Walk": [
+        -2.7066562324762344e-09,
+        2.5902409106492996e-09
+      ],
+      "Run": [
+        -2.3283064365386963e-09,
+        1.3969838619232178e-09
+      ],
+      "Jump": [
+        1.3092278650095324e-10,
+        0.06300000101327896
+      ],
+      "Attack": [
+        1.3092278650095324e-10,
+        1.3092278650095324e-10
+      ],
+      "Hit": [
+        1.3092278650095324e-10,
+        1.3092278650095324e-10
+      ]
+    },
+    "frames": 156,
+    "peak_displacement_m": {
+      "Idle": 0.03588166460394859,
+      "Walk": 0.013843825086951256,
+      "Run": 0.022724894806742668,
+      "Jump": 0.0752602368593216,
+      "Attack": 0.050302859395742416,
+      "Hit": 0.05279231071472168
+    }
+  },
+  "GLB": {
+    "bytes": 992964,
+    "triangle_count": 27840,
+    "meshes": 14,
+    "materials": [
+      "Coral",
+      "Cream",
+      "Eye gold",
+      "Iris.L",
+      "Iris.R",
+      "Leaf",
+      "Lip fold",
+      "Mantle",
+      "Muzzle green"
+    ],
+    "animation_channels": {
+      "Idle": 59,
+      "Walk": 59,
+      "Run": 59,
+      "Jump": 59,
+      "Attack": 59,
+      "Hit": 59
+    },
+    "joints": 19,
+    "embedded_images": [
+      {
+        "bufferView": 6,
+        "mimeType": "image/png",
+        "name": "abdomen"
+      },
+      {
+        "bufferView": 25,
+        "mimeType": "image/png",
+        "name": "eye-L"
+      },
+      {
+        "bufferView": 33,
+        "mimeType": "image/png",
+        "name": "eye-R"
+      }
+    ],
+    "landmarks_yup_zfront": {
+      "Mouth": [
+        1.7044728475856807e-11,
+        0.18521136045455933,
+        0.14471124112606049
+      ],
+      "Root": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Tail.Club": [
+        1.704472674113333e-11,
+        0.08330782502889633,
+        -0.11766095459461212
+      ],
+      "Fork.Base": [
+        1.7044728475856807e-11,
+        0.2440693974494934,
+        0.17106561362743378
+      ]
+    }
+  },
+  "reimport": {
+    "bounds": [
+      [
+        -0.08910617977380753,
+        -0.20402133464813232,
+        2.2273762834146282e-09
+      ],
+      [
+        0.08910632133483887,
+        0.14218030869960785,
+        0.30000004172325134
+      ]
+    ],
+    "skin": {
+      "meshes": 14,
+      "vertices": 14151,
+      "max_influences": 2,
+      "max_weight_sum_error": 7.450580596923828e-08,
+      "blended_vertices": 5087,
+      "errors": []
+    },
+    "bones": 19,
+    "morphs": 2,
+    "root_object_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "neutral_correspondence_m": 5.5755039852469285e-08,
+    "all_frame_max_vertex_error_m": {
+      "Idle": 3.6164107086733566e-07,
+      "Walk": 6.191724537529808e-07,
+      "Run": 1.0135880756934057e-06,
+      "Jump": 3.911377461918164e-07,
+      "Attack": 3.6432214756132453e-07,
+      "Hit": 3.6164107086733566e-07
+    }
+  },
+  "runtime_motion": {
+    "unexpected_pairs": {},
+    "lost_pad_insertions": {},
+    "self_overlap": {},
+    "min_exposed_pad_fraction": 0.5825242718446602,
+    "ground": {
+      "Idle": [
+        1.5287056065460547e-09,
+        1.5287056065460547e-09
+      ],
+      "Walk": [
+        -2.338929334655404e-07,
+        7.450580596923828e-09
+      ],
+      "Run": [
+        -2.610177034512162e-07,
+        8.847564458847046e-09
+      ],
+      "Jump": [
+        1.5287056065460547e-09,
+        0.06300000101327896
+      ],
+      "Attack": [
+        1.5287056065460547e-09,
+        1.5287056065460547e-09
+      ],
+      "Hit": [
+        1.5287056065460547e-09,
+        1.5287056065460547e-09
+      ]
+    },
+    "frames": 156,
+    "peak_displacement_m": {
+      "Idle": 0.03588160127401352,
+      "Walk": 0.013843853957951069,
+      "Run": 0.022724905982613564,
+      "Jump": 0.07526007294654846,
+      "Attack": 0.05030284821987152,
+      "Hit": 0.052792392671108246
+    }
+  },
+  "passed": true
+}

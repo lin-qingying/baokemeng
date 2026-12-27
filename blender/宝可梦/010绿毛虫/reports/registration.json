@@ -1,0 +1,107 @@
+{
+  "home": {
+    "reference": "home",
+    "fine_uniform_scale": 1.01,
+    "fine_xy_px_at_height_198": [
+      6,
+      1
+    ],
+    "silhouette_iou": 0.8758,
+    "official_px_masked_at_comparison": 19070,
+    "model_px_masked_at_comparison": 19763,
+    "source_native_dimensions_px": [
+      389,
+      392
+    ]
+  },
+  "art": {
+    "reference": "japan",
+    "fine_uniform_scale": 1.025,
+    "fine_xy_px_at_height_198": [
+      4,
+      0
+    ],
+    "silhouette_iou": 0.8298,
+    "official_px_masked_at_comparison": 21279,
+    "model_px_masked_at_comparison": 20447,
+    "source_native_dimensions_px": [
+      498,
+      499
+    ]
+  },
+  "pro1": {
+    "reference": "frame1-cut",
+    "fine_uniform_scale": 1.11,
+    "fine_xy_px_at_height_198": [
+      4,
+      -8
+    ],
+    "silhouette_iou": 0.8054,
+    "official_px_masked_at_comparison": 22544,
+    "model_px_masked_at_comparison": 22147,
+    "source_native_dimensions_px": [
+      203,
+      155
+    ]
+  },
+  "pro2": {
+    "reference": "frame2-cut",
+    "fine_uniform_scale": 1.065,
+    "fine_xy_px_at_height_198": [
+      -9,
+      0
+    ],
+    "silhouette_iou": 0.7762,
+    "official_px_masked_at_comparison": 21760,
+    "model_px_masked_at_comparison": 20367,
+    "source_native_dimensions_px": [
+      198,
+      157
+    ]
+  },
+  "pro3": {
+    "reference": "frame3-cut",
+    "fine_uniform_scale": 1.005,
+    "fine_xy_px_at_height_198": [
+      -2,
+      2
+    ],
+    "silhouette_iou": 0.8923,
+    "official_px_masked_at_comparison": 16723,
+    "model_px_masked_at_comparison": 16385,
+    "source_native_dimensions_px": [
+      100,
+      175
+    ]
+  },
+  "proQ": {
+    "reference": "quarter21-cut",
+    "fine_uniform_scale": 1.03,
+    "fine_xy_px_at_height_198": [
+      -1,
+      8
+    ],
+    "silhouette_iou": 0.8095,
+    "official_px_masked_at_comparison": 21207,
+    "model_px_masked_at_comparison": 20428,
+    "source_native_dimensions_px": [
+      51,
+      54
+    ]
+  },
+  "proback": {
+    "reference": "rear9-cut",
+    "fine_uniform_scale": 0.98,
+    "fine_xy_px_at_height_198": [
+      2,
+      -2
+    ],
+    "silhouette_iou": 0.8733,
+    "official_px_masked_at_comparison": 18429,
+    "model_px_masked_at_comparison": 17840,
+    "source_native_dimensions_px": [
+      31,
+      51
+    ]
+  }
+}

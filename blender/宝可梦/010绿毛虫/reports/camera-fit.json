@@ -1,0 +1,79 @@
+{
+  "home": {
+    "source": "home",
+    "azimuth_deg": 41.94,
+    "elevation_deg": 3.85,
+    "uniform_scale": 0.965,
+    "xy_offset_relative_height": [
+      0.0318,
+      0.0139
+    ],
+    "planning_silhouette_iou": 0.8759
+  },
+  "art": {
+    "source": "japan",
+    "azimuth_deg": 45.32,
+    "elevation_deg": 4.03,
+    "uniform_scale": 1.004,
+    "xy_offset_relative_height": [
+      0.0144,
+      0.0022
+    ],
+    "planning_silhouette_iou": 0.8404
+  },
+  "pro1": {
+    "source": "frame1-cut",
+    "azimuth_deg": 96.91,
+    "elevation_deg": 29.12,
+    "uniform_scale": 1.079,
+    "xy_offset_relative_height": [
+      0.0069,
+      -0.0291
+    ],
+    "planning_silhouette_iou": 0.8081
+  },
+  "pro2": {
+    "source": "frame2-cut",
+    "azimuth_deg": -81.38,
+    "elevation_deg": -10.11,
+    "uniform_scale": 1.071,
+    "xy_offset_relative_height": [
+      -0.0393,
+      -0.0061
+    ],
+    "planning_silhouette_iou": 0.7844
+  },
+  "pro3": {
+    "source": "frame3-cut",
+    "azimuth_deg": -0.25,
+    "elevation_deg": -3.07,
+    "uniform_scale": 0.99,
+    "xy_offset_relative_height": [
+      0.0041,
+      0.018
+    ],
+    "planning_silhouette_iou": 0.9006
+  },
+  "proQ": {
+    "source": "quarter21-cut",
+    "azimuth_deg": 41.6,
+    "elevation_deg": 3.0,
+    "uniform_scale": 1.012,
+    "xy_offset_relative_height": [
+      -0.0029,
+      0.0411
+    ],
+    "planning_silhouette_iou": 0.8253
+  },
+  "proback": {
+    "source": "rear9-cut",
+    "azimuth_deg": 200.58,
+    "elevation_deg": -3.07,
+    "uniform_scale": 0.956,
+    "xy_offset_relative_height": [
+      0.0102,
+      -0.0065
+    ],
+    "planning_silhouette_iou": 0.8768
+  }
+}
