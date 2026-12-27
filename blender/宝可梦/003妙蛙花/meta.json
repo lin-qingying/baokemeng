@@ -1,0 +1,19 @@
+{
+  "dex_number": 3,
+  "name": "妙蛙花",
+  "species": "Venusaur",
+  "form": "standard_male",
+  "official_height_m": 2.0,
+  "official_weight_kg": 100,
+  "source": "model.blend",
+  "export": "exports/venusaur_deform.glb",
+  "preview": "renders/turnaround.png",
+  "official_reference_comparison": "renders/comparison.png",
+  "validation": "reports/validation.md",
+  "technical_validation_passed": true,
+  "foliage_collision_checks_passed": true,
+  "calibrated_official_game_four_view_available": false,
+  "production_acceptance_complete": false,
+  "production_acceptance_note": "作者已完成独立多角度比对，技术门禁通过。无官方标定四视，美术最终签收由项目负责人决定；未宣称官方像素级复刻。",
+  "game_integration": false
+}

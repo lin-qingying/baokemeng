@@ -1,0 +1,566 @@
+{
+  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
+  "evaluated_meshes": {
+    "Bloom · cup bottom": {
+      "vertices": 470,
+      "faces": 468,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.458239941915963e-05,
+      "signed_volume_m3": 0.001116769531108934
+    },
+    "Bloom · golden staminal cup": {
+      "vertices": 252,
+      "faces": 218,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.0003317836963105947,
+      "signed_volume_m3": 0.005735849815901717
+    },
+    "Bloom · Leaf.01": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.8283946701558307e-05,
+      "signed_volume_m3": 0.016558198270100855
+    },
+    "Bloom · Leaf.02": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.2734484446118586e-05,
+      "signed_volume_m3": 0.022099703269972588
+    },
+    "Bloom · Leaf.03": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.2735197489964776e-05,
+      "signed_volume_m3": 0.02209971816029506
+    },
+    "Bloom · Leaf.04": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.826185871323105e-05,
+      "signed_volume_m3": 0.016558186168387907
+    },
+    "Bloom · Leaf.05": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.2734557205694728e-05,
+      "signed_volume_m3": 0.02209970308033068
+    },
+    "Bloom · Leaf.06": {
+      "vertices": 2946,
+      "faces": 2944,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.2735121092409827e-05,
+      "signed_volume_m3": 0.022099722051626334
+    },
+    "Bloom · Petal.01": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.0680159650510177e-05,
+      "signed_volume_m3": 0.007345513128113062
+    },
+    "Bloom · Petal.02": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.53863693412859e-05,
+      "signed_volume_m3": 0.007628285600292682
+    },
+    "Bloom · Petal.03": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.3999717339174822e-05,
+      "signed_volume_m3": 0.007345549329165071
+    },
+    "Bloom · Petal.04": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.852897730714176e-05,
+      "signed_volume_m3": 0.007628470017064935
+    },
+    "Bloom · Petal.05": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.2492225980386138e-05,
+      "signed_volume_m3": 0.007345703519552696
+    },
+    "Bloom · Petal.06": {
+      "vertices": 858,
+      "faces": 856,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.3256763597601093e-05,
+      "signed_volume_m3": 0.0076284455370590944
+    },
+    "Bloom · tapered barrel trunk": {
+      "vertices": 3330,
+      "faces": 3328,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 6.82676472933963e-05,
+      "signed_volume_m3": 0.10205600604771004
+    },
+    "Body · continuous shoulder hip and feet": {
+      "vertices": 3070,
+      "faces": 3068,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.00037531356792896986,
+      "signed_volume_m3": 3.091207523634398
+    },
+    "Claw.Fore.L.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918998097826261e-05,
+      "signed_volume_m3": 0.00027690463645159744
+    },
+    "Claw.Fore.L.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.5459514543181285e-05,
+      "signed_volume_m3": 0.00039083433197193264
+    },
+    "Claw.Fore.L.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1919198186660651e-05,
+      "signed_volume_m3": 0.00027690466649118615
+    },
+    "Claw.Fore.R.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918872587557416e-05,
+      "signed_volume_m3": 0.0002769047275447107
+    },
+    "Claw.Fore.R.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.5458559573744424e-05,
+      "signed_volume_m3": 0.0003908343485583408
+    },
+    "Claw.Fore.R.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918693417101167e-05,
+      "signed_volume_m3": 0.0002769045453725265
+    },
+    "Claw.Hind.L.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918757081730291e-05,
+      "signed_volume_m3": 0.0002769043409899823
+    },
+    "Claw.Hind.L.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.5458985217264853e-05,
+      "signed_volume_m3": 0.0003908340650184071
+    },
+    "Claw.Hind.L.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918757991224993e-05,
+      "signed_volume_m3": 0.00027690393310751086
+    },
+    "Claw.Hind.R.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.191874616779387e-05,
+      "signed_volume_m3": 0.0002769041257061493
+    },
+    "Claw.Hind.R.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.545886516396422e-05,
+      "signed_volume_m3": 0.000390833979941503
+    },
+    "Claw.Hind.R.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.1918702512048185e-05,
+      "signed_volume_m3": 0.00027690386771840267
+    },
+    "Ear · pinna.L": {
+      "vertices": 156,
+      "faces": 154,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.0002567104820627719,
+      "signed_volume_m3": 0.002755436768838187
+    },
+    "Ear · pinna.R": {
+      "vertices": 156,
+      "faces": 154,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.00025671147159300745,
+      "signed_volume_m3": 0.0027554362945233423
+    },
+    "Eye · iris and sclera.L": {
+      "vertices": 270,
+      "faces": 268,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 9.45683098052541e-07,
+      "signed_volume_m3": 0.000147959257057741
+    },
+    "Eye · iris and sclera.R": {
+      "vertices": 270,
+      "faces": 268,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 9.459143939238857e-07,
+      "signed_volume_m3": 0.00014798999495109057
+    },
+    "Eye.Lid.L": {
+      "vertices": 622,
+      "faces": 620,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.811595423845574e-06,
+      "signed_volume_m3": 0.0018950523458751867
+    },
+    "Eye.Lid.R": {
+      "vertices": 622,
+      "faces": 620,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.81145990913501e-06,
+      "signed_volume_m3": 0.0018950524079640767
+    },
+    "Eye.Shadow.L": {
+      "vertices": 622,
+      "faces": 620,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.3199755812820513e-06,
+      "signed_volume_m3": 5.633325596136825e-05
+    },
+    "Eye.Shadow.R": {
+      "vertices": 622,
+      "faces": 620,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 1.3199535260355333e-06,
+      "signed_volume_m3": 5.6333293673535045e-05
+    },
+    "Head · broad maxilla": {
+      "vertices": 6722,
+      "faces": 6720,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.0001382552582072094,
+      "signed_volume_m3": 0.6436083993352967
+    },
+    "Jaw · lower mandible": {
+      "vertices": 4802,
+      "faces": 4800,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.0001668770710239187,
+      "signed_volume_m3": 0.16782894122705488
+    },
+    "Mouth · cavity": {
+      "vertices": 882,
+      "faces": 880,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.0009282500832341611,
+      "signed_volume_m3": 0.2284608459514331
+    },
+    "Mouth · tongue": {
+      "vertices": 722,
+      "faces": 720,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 0.00014956656377762556,
+      "signed_volume_m3": 0.05192082840105656
+    },
+    "Nostril.L": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.411091473841225e-07,
+      "signed_volume_m3": 9.311256207413666e-06
+    },
+    "Nostril.R": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.411826459247095e-07,
+      "signed_volume_m3": 9.31122286254345e-06
+    },
+    "Skin relief.Fore.L.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.1045841498998925e-06,
+      "signed_volume_m3": 0.00017295317496415302
+    },
+    "Skin relief.Fore.L.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.4691123548545875e-06,
+      "signed_volume_m3": 0.00020506721692499028
+    },
+    "Skin relief.Fore.L.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.644966343723354e-06,
+      "signed_volume_m3": 7.182903597686621e-05
+    },
+    "Skin relief.Fore.R.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.104404979443643e-06,
+      "signed_volume_m3": 0.00017295316108641937
+    },
+    "Skin relief.Fore.R.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.469341547519434e-06,
+      "signed_volume_m3": 0.00020506697201745844
+    },
+    "Skin relief.Fore.R.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.6447467007528758e-06,
+      "signed_volume_m3": 7.182897087358836e-05
+    },
+    "Skin relief.Hind.L.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.7431963139388245e-06,
+      "signed_volume_m3": 0.0002309458509841768
+    },
+    "Skin relief.Hind.L.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.196159807179356e-06,
+      "signed_volume_m3": 0.0001807251880219332
+    },
+    "Skin relief.Hind.L.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.1920774290483678e-06,
+      "signed_volume_m3": 0.0001046259793575822
+    },
+    "Skin relief.Hind.R.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.743064437207067e-06,
+      "signed_volume_m3": 0.00023094590344482346
+    },
+    "Skin relief.Hind.R.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 4.19553089159308e-06,
+      "signed_volume_m3": 0.00018072514051239015
+    },
+    "Skin relief.Hind.R.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.1924471386446385e-06,
+      "signed_volume_m3": 0.0001046260209016345
+    },
+    "Skin relief.Rump.-1.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.1479735298489686e-06,
+      "signed_volume_m3": 0.00012039470249516723
+    },
+    "Skin relief.Rump.-1.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.3839062325569103e-06,
+      "signed_volume_m3": 0.0001391309097210519
+    },
+    "Skin relief.Rump.-1.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.5966455723391846e-06,
+      "signed_volume_m3": 8.194334082031201e-05
+    },
+    "Skin relief.Rump.-1.3": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.7543062515178462e-06,
+      "signed_volume_m3": 9.217711632713516e-05
+    },
+    "Skin relief.Rump.-1.4": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.124706043105107e-06,
+      "signed_volume_m3": 5.4854883407604196e-05
+    },
+    "Skin relief.Rump.1.0": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.1474121442442993e-06,
+      "signed_volume_m3": 0.00012039452283130019
+    },
+    "Skin relief.Rump.1.1": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.3839494335552445e-06,
+      "signed_volume_m3": 0.00013913114089206193
+    },
+    "Skin relief.Rump.1.2": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.5969491161959013e-06,
+      "signed_volume_m3": 8.194346348404206e-05
+    },
+    "Skin relief.Rump.1.3": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.754095248747035e-06,
+      "signed_volume_m3": 9.217688471257152e-05
+    },
+    "Skin relief.Rump.1.4": {
+      "vertices": 314,
+      "faces": 312,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 2.1245991774776485e-06,
+      "signed_volume_m3": 5.485465887273798e-05
+    },
+    "Tooth.L.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.43031841921038e-06,
+      "signed_volume_m3": 0.00018816831251867403
+    },
+    "Tooth.L.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.4374670576653443e-06,
+      "signed_volume_m3": 4.855259612981257e-05
+    },
+    "Tooth.L.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.4413048979331506e-06,
+      "signed_volume_m3": 4.8848958748651423e-05
+    },
+    "Tooth.R.0": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 7.430362984450767e-06,
+      "signed_volume_m3": 0.00018816821090886395
+    },
+    "Tooth.R.1": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.4375004815956345e-06,
+      "signed_volume_m3": 4.855264643529377e-05
+    },
+    "Tooth.R.2": {
+      "vertices": 164,
+      "faces": 162,
+      "nonmanifold_edges": 0,
+      "zero_area_faces_le_1e-14_m2": 0,
+      "smallest_area_m2": 3.441441094764741e-06,
+      "signed_volume_m3": 4.8848857965182234e-05
+    }
+  },
+  "passed": true
+}

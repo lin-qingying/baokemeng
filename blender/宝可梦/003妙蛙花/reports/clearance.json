@@ -1,0 +1,145 @@
+{
+  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
+  "glb_sha256": "6a59c1d0295ae65a2bc8c8f7a6bf7c9ccb08dd7184916c509a60d78c2b238e17",
+  "checker_sha256": "7000e0274f6b1999b26af8aa8934509f98328f7e95c1aef8e79a96546ce0064b",
+  "method": "BVHTree overlap on evaluated triangle surfaces in world space; 6 leaves vs skull, torso, two ears, two eyes and four eyelid/line meshes, plus all six upper flower petals. Positive contacts to stalk and between each ear/skull intentionally expected. This detects surface crossings at integer and half-frame time samples, not a continuous collision proof for arbitrary poses.",
+  "blend": {
+    "rest": {
+      "leaf_anatomy_intersections": {},
+      "leaf_stalk_contacts": {
+        "Bloom · Leaf.01": 494,
+        "Bloom · Leaf.02": 482,
+        "Bloom · Leaf.03": 482,
+        "Bloom · Leaf.04": 500,
+        "Bloom · Leaf.05": 482,
+        "Bloom · Leaf.06": 482
+      },
+      "ear_skull_contacts": {
+        "Ear · pinna.L": 114,
+        "Ear · pinna.R": 114
+      }
+    },
+    "actions": {
+      "Idle": {
+        "integer_frames": 49,
+        "midpoint_frames": 48,
+        "samples": 97,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 478,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Walk": {
+        "integer_frames": 33,
+        "midpoint_frames": 32,
+        "samples": 65,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Run": {
+        "integer_frames": 25,
+        "midpoint_frames": 24,
+        "samples": 49,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 112
+      },
+      "Jump": {
+        "integer_frames": 33,
+        "midpoint_frames": 32,
+        "samples": 65,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 480,
+        "min_ear_skull_triangle_pairs": 112
+      },
+      "Attack": {
+        "integer_frames": 27,
+        "midpoint_frames": 26,
+        "samples": 53,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Hit": {
+        "integer_frames": 23,
+        "midpoint_frames": 22,
+        "samples": 45,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 478,
+        "min_ear_skull_triangle_pairs": 111
+      }
+    },
+    "fails": [],
+    "passed": true
+  },
+  "glb": {
+    "rest": {
+      "leaf_anatomy_intersections": {},
+      "leaf_stalk_contacts": {
+        "Bloom · Leaf.01": 494,
+        "Bloom · Leaf.02": 482,
+        "Bloom · Leaf.03": 482,
+        "Bloom · Leaf.04": 500,
+        "Bloom · Leaf.05": 482,
+        "Bloom · Leaf.06": 482
+      },
+      "ear_skull_contacts": {
+        "Ear · pinna.L": 114,
+        "Ear · pinna.R": 114
+      }
+    },
+    "actions": {
+      "Idle": {
+        "integer_frames": 49,
+        "midpoint_frames": 48,
+        "samples": 97,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 478,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Walk": {
+        "integer_frames": 33,
+        "midpoint_frames": 32,
+        "samples": 65,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Run": {
+        "integer_frames": 25,
+        "midpoint_frames": 24,
+        "samples": 49,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 112
+      },
+      "Jump": {
+        "integer_frames": 33,
+        "midpoint_frames": 32,
+        "samples": 65,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 480,
+        "min_ear_skull_triangle_pairs": 112
+      },
+      "Attack": {
+        "integer_frames": 27,
+        "midpoint_frames": 26,
+        "samples": 53,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 476,
+        "min_ear_skull_triangle_pairs": 114
+      },
+      "Hit": {
+        "integer_frames": 23,
+        "midpoint_frames": 22,
+        "samples": 45,
+        "worst_leaf_anatomy_and_petal_triangle_pair_intersections": 0,
+        "min_leaf_stalk_triangle_pairs": 478,
+        "min_ear_skull_triangle_pairs": 112
+      }
+    },
+    "fails": [],
+    "passed": true
+  },
+  "passed": true
+}

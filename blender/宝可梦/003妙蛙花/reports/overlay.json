@@ -1,0 +1,32 @@
+{
+  "art": {
+    "camera": "ref-home",
+    "projected_silhouette_IoU": 0.7557,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  },
+  "home-front": {
+    "camera": "ref-home",
+    "projected_silhouette_IoU": 0.7777,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  },
+  "scale-1": {
+    "camera": "ref-bandai-1",
+    "projected_silhouette_IoU": 0.7108,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  },
+  "scale-2": {
+    "camera": "ref-bandai-2",
+    "projected_silhouette_IoU": 0.7061,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  },
+  "scale-3": {
+    "camera": "ref-bandai-3",
+    "projected_silhouette_IoU": 0.7746,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  },
+  "xy-rear": {
+    "camera": "ref-xy-rear",
+    "projected_silhouette_IoU": 0.7581,
+    "registration": "isotropic total height, aligned alpha-bbox horizontal midpoint & bottom; estimated view, not certified camera"
+  }
+}

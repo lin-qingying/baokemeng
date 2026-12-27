@@ -1,0 +1,56 @@
+{
+  "source_blend_sha256": "129f28a0af5a0182f8bc835592b618357d7b33115949baafc680e713c76843fd",
+  "total_crown_width_depth_height": [
+    2.0477447509765625,
+    1.955688238143921,
+    0.47480762004852295
+  ],
+  "total_foliage_width_depth_height": [
+    2.7861218452453613,
+    2.387580394744873,
+    0.38940179347991943
+  ],
+  "combined_head_jaw_width_depth_height": [
+    1.763383150100708,
+    1.2438009977340698,
+    0.8917845487594604
+  ],
+  "neck_bone_length_m": 0.17002153396606445,
+  "ear_rest_axis_length_m": 0.2919619679450989,
+  "ear_angle_away_from_vertical_deg": 36.52351690424436,
+  "limbs": {
+    "Fore.L": {
+      "three_bone_chain_length_m": 0.98052878677845,
+      "majority_owned_mesh_bbox_xyz_m": [
+        0.6059084832668304,
+        0.7461293488740921,
+        0.9031549778233057
+      ]
+    },
+    "Fore.R": {
+      "three_bone_chain_length_m": 0.98052878677845,
+      "majority_owned_mesh_bbox_xyz_m": [
+        0.6059083938598633,
+        0.7461293488740921,
+        0.903154878681562
+      ]
+    },
+    "Hind.L": {
+      "three_bone_chain_length_m": 1.089421808719635,
+      "majority_owned_mesh_bbox_xyz_m": [
+        0.7225397825241089,
+        0.9333314001560211,
+        0.9498360252985094
+      ]
+    },
+    "Hind.R": {
+      "three_bone_chain_length_m": 1.089421808719635,
+      "majority_owned_mesh_bbox_xyz_m": [
+        0.7225397825241089,
+        0.9333314150571823,
+        0.9498360311964689
+      ]
+    }
+  },
+  "tail": "Absent"
+}
