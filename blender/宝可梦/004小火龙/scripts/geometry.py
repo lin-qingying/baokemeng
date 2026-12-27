@@ -47,12 +47,12 @@ def tube(C,centers,radii,w,n=12,side=(1,0,0),mat='skin',start=None,cap=True):
  return rings
 def cook(C):
  # Continuous skin shell; mouth loops form inner palate and lower oral wall rather than a decorative strip.
- cfg=[(.065,.029,.038,.020),(.076,.053,.058,.023),(.090,.072,.074,.026),(.115,.085,.089,.029),(.145,.097,.094,.029),(.181,.098,.093,.027),(.217,.092,.086,.022),(.254,.083,.073,.014),(.284,.077,.069,.007),(.314,.073,.064,.002),(.335,.070,.064,-.003),(.353,.070,.066,-.006),(.367,.073,.072,-.012),(.375,.076,.079,-.019),(.385,.092,.091,-.027),(.397,.106,.098,-.034),(.403,.111,.102,-.036),(.407,.110,.100,-.036),(.413,.104,.089,-.032),(.417,.103,.088,-.032),(.423,.114,.104,-.036),(.428,.117,.109,-.036),(.440,.119,.108,-.035),(.457,.117,.099,-.032),(.478,.113,.093,-.030),(.501,.110,.090,-.028),(.526,.106,.087,-.027),(.549,.099,.081,-.026),(.572,.085,.069,-.025),(.589,.064,.053,-.024),(.599,.038,.030,-.024),(.603,.014,.011,-.024)]
+ cfg=[(.061,.031,.042,.019),(.074,.052,.063,.022),(.091,.075,.086,.023),(.111,.093,.104,.023),(.145,.108,.109,.021),(.181,.110,.110,.014),(.217,.105,.104,.006),(.254,.096,.090,-.004),(.284,.090,.082,-.010),(.310,.083,.077,-.009),(.330,.080,.083,-.013),(.345,.080,.090,-.019),(.359,.086,.099,-.028),(.369,.100,.109,-.036),(.379,.114,.114,-.040),(.390,.123,.117,-.043),(.402,.128,.121,-.043),(.408,.128,.120,-.043),(.414,.119,.105,-.041),(.418,.118,.102,-.041),(.424,.128,.118,-.042),(.430,.132,.119,-.041),(.444,.132,.119,-.037),(.462,.131,.114,-.033),(.484,.128,.109,-.031),(.508,.123,.109,-.028),(.531,.115,.103,-.025),(.553,.104,.092,-.024),(.575,.088,.078,-.023),(.591,.062,.055,-.022),(.602,.030,.027,-.022),(.608,.008,.007,-.024)]
  C.reset();N=40;ids=[];holes=[]
  def v(i,t):return ids[i][t%N]
  def addhole(l,h,a,b,n):holes.append((l,h,a,b,n))
  for s,n in [(1,'L'),(-1,'R')]:
-  tab=10*s;addhole(7,10,tab-2,tab+2,'Arm.'+n);addhole(1,5,tab-3,tab+3,'Leg.'+n)
+  tab=10*s;addhole(7,10,tab-3,tab+3,'Arm.'+n);addhole(1,5,tab-3,tab+3,'Leg.'+n)
  addhole(2,5,16,24,'Tail')
  def I(t):return (t+20)%N-20
  def inhole(i,t):
@@ -63,13 +63,14 @@ def cook(C):
    th=2*pi*j/N;a=abs(I(j))*2*pi/N;fr=max(0,cos(th));kk=max(0,min(1,(1.47-a)/.28));kk=kk*kk*(3-2*kk)
    # Feather the dense lip loops into an ordinary cheek profile behind the commissure.
    if 14<=i<=22:
-    backz=.385+(i-14)*.0069;cz=backz*(1-kk)+z*kk
-    plain=[.079,.083,.088,.093,.098,.102,.106,.109,.112][i-14];rrx=rx*kk+plain*(1-kk)
-    rry=ry*kk+(.080+(i-14)*.0018)*(1-kk);ccy=cy*kk+(-.023-(i-14)*.0012)*(1-kk)
+    backz=.379+(i-14)*.008125;cz=backz*(1-kk)+z*kk
+    plain=[.104,.110,.116,.121,.125,.129,.131,.132,.132][i-14];rrx=rx*kk+plain*(1-kk)
+    rry=ry*kk+(.103+(i-14)*.0010)*(1-kk);ccy=cy*kk+(-.030-(i-14)*.000625)*(1-kk)
     if 15<=i<=21:
-     amp=max(.06,1-(a/1.22)**2)
-     smile=.402+.031*abs(sin(min(a,1.22)*1.14))**1.58
-     val=smile+[-.022,-.016,-.012,-.006,.004,.011,.016][i-15]*amp
+     amp=max(.045,1-(a/1.16)**2.5)
+     t=min(1,a/1.16);smile=.403+.022*t*t+.006*t**4
+     # Shape the actual aperture: rounded muzzle above, a deeper lower lip at center, and tapering commissures.
+     val=smile+[-.026,-.019,-.013,-.009,.004,.013,.021][i-15]*amp
      cz=cz*(1-kk)+val*kk
     if i==14:cz-=.006*fr**2
    else:cz=z;rrx=rx;rry=ry;ccy=cy
@@ -83,18 +84,18 @@ def cook(C):
   for j in range(N):
    if inhole(i,j):continue
    corners=[v(i,j),v(i,j+1),v(i+1,j+1),v(i+1,j)]
-   oral=i in [17,18,19] and abs(I(j+.5))*2*pi/N<1.22
-   m=('tongue' if i in [17,18] else 'mouth') if oral else ('belly' if i<13 else 'skin')
+   oral=i in [17,18,19] and abs(I(j+.5))*2*pi/N<1.10
+   m=('tongue' if i==17 else 'mouth') if oral else ('belly' if i<13 else 'skin')
    t0=I(j+.5)-.5;u0=.5+t0/N;u1=u0+1/N
    C.face(corners,m,[(u0,cfg[i][0]/.63),(u1,cfg[i][0]/.63),(u1,cfg[i+1][0]/.63),(u0,cfg[i+1][0]/.63)] if m=='belly' else None)
  C.tip(list(reversed(ids[0])),'belly');C.tip(ids[-1],'skin')
  for l,h,a,b,nm in holes:
   start=[v(l,j) for j in range(a,b)]+[v(ii,b) for ii in range(l,h)]+[v(h,j) for j in range(b,a,-1)]+[v(ii,a) for ii in range(h,l,-1)]
   if nm=='Tail':
-   points=[(0,.125,.120),(.004,.149,.114),(.01,.183,.111),(.014,.213,.114),(.019,.246,.126),(.024,.282,.143),(.030,.322,.167),(.034,.351,.200),(.037,.374,.231),(.039,.392,.272),(.041,.403,.314),(.041,.404,.332)]
-   radii=[(.045,.042),(.043,.040),(.037,.035),(.031,.031),(.027,.028),(.023,.025),(.020,.022),(.017,.020),(.014,.018),(.012,.015),(.0095,.012),(.007,.009)]
+   points=[(0,.121,.128),(.001,.150,.121),(.003,.179,.118),(.005,.209,.119),(.006,.239,.122),(.008,.266,.135),(.009,.291,.154),(.010,.310,.180),(.011,.326,.211),(.012,.337,.244),(.012,.343,.278),(.012,.344,.300)]
+   radii=[(.047,.048),(.046,.047),(.042,.043),(.036,.038),(.030,.033),(.025,.028),(.020,.023),(.015,.018),(.012,.015),(.009,.012),(.0065,.009),(.005,.007)]
    ws=[interpweight(j,[(0,'Tail.01'),(2,'Tail.02'),(4,'Tail.03'),(6,'Tail.04'),(8.5,'Tail.05'),(10.5,'Tail.06')]) for j in range(len(points))]
-   radii=[(x*(1.08+.17*sin(j*pi/(len(radii)-1))),y*(1.10+.19*sin(j*pi/(len(radii)-1)))) for j,(x,y) in enumerate(radii)]
+   radii=radii
    points=[tailpose(p) for p in points];inds=tube(C,points,radii,ws,len(start),start=start)
    # Cylindrical UV follows tail tangent, with continuous rounded boundary instead of material steps.
    for j,(aa,bb) in enumerate(zip([start]+inds,inds)):
@@ -109,24 +110,43 @@ def cook(C):
    continue
   kind,side=nm.split('.');s=1 if side=='L' else -1;bn=lambda n:n+'.'+nm
   if kind=='Arm':
-   pts=[(.085,-.002,.296),(.104,.000,.282),(.121,.003,.262),(.131,-.007,.256),(.146,-.030,.250),(.154,-.042,.248),(.164,-.048,.249),(.174,-.054,.249)]
-   radii=[(.037,.039),(.034,.035),(.031,.031),(.028,.029),(.023,.023),(.022,.022),(.023,.024),(.016,.018)]
-   ws=[interpweight(j,[(0,bn('Upper')),(1.5,bn('Upper')),(3.6,bn('Lower')),(5.4,bn('End'))]) for j in range(len(pts))];sideaxis=(0,1,0)
+   pts=[(.089,-.006,.309),(.106,-.017,.292),(.125,-.035,.273),(.142,-.052,.252),(.154,-.072,.231),(.165,-.090,.212),(.175,-.101,.203),(.186,-.111,.194),(.195,-.118,.187)]
+   radii=[(.040,.041),(.037,.039),(.033,.035),(.030,.031),(.028,.028),(.024,.024),(.026,.023),(.028,.022),(.025,.020)]
+   ws=[interpweight(j,[(0,bn('Upper')),(1.8,bn('Upper')),(3.4,bn('Lower')),(5.2,bn('End'))]) for j in range(len(pts))];sideaxis=(s*.45,.82,.42)
   else:
-   pts=[(.083,.018,.137),(.095,.002,.120),(.098,-.015,.100),(.100,-.015,.083),(.100,.000,.060),(.100,.008,.041),(.102,.007,.031),(.105,-.001,.025),(.108,-.021,.023),(.111,-.040,.023),(.114,-.054,.023)]
-   radii=[(.048,.05),(.049,.049),(.047,.046),(.042,.043),(.033,.034),(.031,.029),(.037,.028),(.043,.024),(.047,.024),(.046,.023),(.035,.015)]
+   pts=[(.082,.022,.140),(.094,.008,.121),(.098,-.012,.099),(.100,-.017,.081),(.099,-.009,.059),(.099,.002,.042),(.101,.002,.032),(.104,-.007,.025),(.105,-.023,.022),(.107,-.043,.022),(.110,-.057,.021)]
+   radii=[(.052,.052),(.050,.050),(.047,.045),(.040,.041),(.033,.034),(.031,.028),(.037,.027),(.044,.023),(.048,.022),(.046,.020),(.036,.014)]
    ws=[interpweight(j,[(0,bn('Upper')),(1.7,bn('Upper')),(3.6,bn('Lower')),(5.4,bn('End'))]) for j in range(len(pts))];sideaxis=(1,0,0)
-  pts=[(s*x,y,z) for x,y,z in pts];tube(C,pts,radii,ws,len(start),sideaxis,start=start)
+  pts=[(s*x,y,z) for x,y,z in pts]
+  rings=tube(C,pts,radii,ws,len(start),sideaxis,start=start,cap=kind!='Arm')
+  if kind=='Arm':
+   q=V(pts[-1]);t=(q-V(pts[-2])).normalized();u=V(sideaxis);u=(u-u.dot(t)*t).normalized();vv=t.cross(u).normalized();raw=rings[-1];count=len(raw)
+   rr=[min(raw,key=lambda k:(V(C.v[k])-(q+radii[-1][0]*cos(2*pi*i/count)*u+radii[-1][1]*sin(2*pi*i/count)*vv)).length_squared) for i in range(count)]
+   assert len(set(rr))==18
+   wt=bn('End')
+   def chord(a,b):
+    return [C.vert(V(C.v[a]).lerp(V(C.v[b]),f),wt) for f in [.333,.667]]
+   c1=chord(rr[3],rr[15]);c2=chord(rr[6],rr[12])
+   loops=[rr[15:]+rr[:4]+c1,rr[3:7]+c2+rr[12:16]+list(reversed(c1)),rr[6:13]+list(reversed(c2))]
+   for k,loop in enumerate(loops):
+    sidek=[1,0,-1][k];base=sum((V(C.v[i]) for i in loop),V((0,0,0)))/len(loop)
+    # The distal branches curve gently down, with unequal silhouette lengths.
+    dist=[.023,.029,.024][k];out=base+t*dist+u*sidek*.012+V((0,-.002,-.004))
+    direction=out-base
+    centers=[base+direction*f for f in [.28,.54,.79,.95,1.]]
+    rs=[(.0091,.0082),(.0081,.0076),(.0058,.0051),(.0027,.0024),(.0009,.00085)]
+    tube(C,centers,rs,[wt]*len(rs),len(loop),u,'skin',start=loop)
+
  # Flatten the load-bearing plantar rows, retaining a curved toe and ankle profile.
  for k,(p,w) in enumerate(zip(C.v,C.w)):
   x,y,z=p
   if z<.020 and any(n.startswith('End.Leg.') for n in w):
    f=max(0,min(1,(z-.012)/.008));C.v[k]=(x,y,z*f*f*(3-2*f))
-  if any(n.endswith(('Arm.L','Arm.R')) for n in w):C.v[k]=(x,y,z+max(0,abs(x)-.077)*.21)
+
   # Add depth to the round skull and muzzle from the side-photo check; broaden neck and breast only.
-  x,y,z=C.v[k];q=max(0,min(1,(z-.333)/.099));q=q*q*(3-2*q);y=-.022+(y+.022)*(1+.22*q)
+  x,y,z=C.v[k];q=max(0,min(1,(z-.333)/.099));q=q*q*(3-2*q);y=-.030+(y+.030)*(1+.140*q);x*=1-.035*q
   if not any(n.startswith(('Tail.','Upper.','Lower.','End.')) for n in w):
-   egg=max(0,1-((z-.238)/.117)**2);y=.012+(y-.012)*(1+.06*egg);x*=1+.04*egg
+   egg=max(0,1-((z-.238)/.117)**2);y=.012+(y-.012)*(1+.03*egg);x*=1+.01*egg
   if not any(n.startswith('Tail.') for n in w):y-=upper_offset(z)
   C.v[k]=(x,y,z)
  body=C.done('Skin · continuous head body limbs and tail',0,1)
@@ -141,27 +161,25 @@ def parts(C,body):
  def blob(n,pts,rs,bone,mat,group,side=(1,0,0),sub=1):
   C.reset();tube(C,pts,rs,[bone]*len(pts),10,side,mat)
   if n.startswith('Digit.Hand'):
-   C.v=[(x,y-upper_offset(z+max(0,abs(x)-.077)*.21),z+max(0,abs(x)-.077)*.21) for x,y,z in C.v]
+   C.v=[(x,y-upper_offset(z),z) for x,y,z in C.v]
   if n.startswith(('Digit.Foot','Claw.')):
    C.v=[(x,y,max(.0008,z)) for x,y,z in C.v]
   return C.done(n,group,sub)
  for side,sg in [('L',1),('R',-1)]:
   # Three soft finger tips with a continuous skin-colored knuckle, short and tapering.
-  for k,(dy,dz,xext) in enumerate([(-.015,.016,.015),(-.003,.002,.028),(.012,-.014,.012)]):
-   a=V((sg*.165,-.049+dy*.40,.249+dz*.35));b=V((sg*(.174+xext),-.060+dy,.249+dz));d=b-a
-   blob('Digit.Hand.'+side+'.'+str(k+1),[a,a+d*.30,a+d*.62,a+d*.89,b],[.012,.011,.0075,.003,.0009],'End.Arm.'+side,'skin',2,side=(0,1,0))
-  for k,dx in enumerate([-.025,0,.025]):
-   a=V((sg*(.113+dx),-.044+abs(dx)*.20,.020));b=V((sg*(.12+dx*1.62),-.095+abs(dx)*.46,.0025));d=b-a
-   blob('Digit.Foot.'+side+'.'+str(k+1),[a,a+d*.15,a+d*.38,a+d*.57],[.018,.017,.014,.010],'End.Leg.'+side,'skin',2)
-   blob('Claw.'+side+'.'+str(k+1),[a+d*.37,a+d*.51,a+d*.74,b],[.0127,.013,.009,.0007],'End.Leg.'+side,'claw',2)
+  for k,dx in enumerate([-.024,0,.024]):
+   a=V((sg*(.109+dx),-.049+abs(dx)*.18,.022));b=V((sg*(.112+dx*1.20),-.103+abs(dx)*.35,.0033));d=b-a
+   blob('Digit.Foot.'+side+'.'+str(k+1),[a,a+d*.14,a+d*.30,a+d*.48],[(.018,.014),(.017,.014),(.016,.012),(.010,.008)],'End.Leg.'+side,'skin',2)
+   # Elongated coniform nails with a broad buried base and a tiny descending point.
+   blob('Claw.'+side+'.'+str(k+1),[a+d*.35,a+d*.47,a+d*.68,a+d*.88,b],[(.0115,.009),(.0115,.008),(.008,.0056),(.0037,.0028),(.0006,.00055)],'End.Leg.'+side,'claw',2)
   # eye plane is projected onto the finished head, not a flat sticker floating over it.
   C.reset();U=16;H=19;closed=[];grid=[]
   for j in range(H+1):
    tv=j/H;row=[]
    for i in range(U+1):
-    tu=i/U;th=sg*(.790+(tu-.5)*.58+.042*(tv-.5))
-    z=.495+(tv-.5)*.096-.0018*(tu-.5);xyz=project(th,z,.00064);row.append(C.vert(xyz,'Eye.'+side))
-    zz=.460+.0048*((tu-.5)**2*4)+.0018*(tv-.5);closed.append(project(th,zz,-.00165))
+    tu=i/U;th=sg*(.755+(tu-.5)*.60+.012*(tv-.5))
+    z=.502+(tv-.5)*.105-.0018*(tu-.5);xyz=project(th,z,.00064);row.append(C.vert(xyz,'Eye.'+side))
+    zz=.461+.0048*((tu-.5)**2*4)+.0018*(tv-.5);closed.append(project(th,zz,-.00165))
    grid.append(row)
   for j in range(H):
    for i in range(U):
@@ -170,7 +188,7 @@ def parts(C,body):
   # The ink ribbon is stowed below the skull at rest and comes to the surface in the same shape target.
   ribbon=[]
   for k in range(21):
-   u=k/20;th=sg*(.545+.50*u);zz=.461+.0062*(2*u-1)**2-.0010*(2*u-1);wd=.0018*sin(pi*u)**.7+.00009;bar=[]
+   u=k/20;th=sg*(.455+.60*u);zz=.462+.0062*(2*u-1)**2-.0010*(2*u-1);wd=.0018*sin(pi*u)**.7+.00009;bar=[]
    for h in [-1,1]:
     bar.append(C.vert(project(th,zz+h*wd,-.0024),'Eye.'+side));closed.append(project(th,zz+h*wd,.00108))
    ribbon.append(bar)
@@ -178,34 +196,31 @@ def parts(C,body):
   ob=C.done('Eye.Pigment.'+side,4,0);ob.shape_key_add(name='Basis');blink=ob.shape_key_add(name='Blink.'+side)
   for i,p in enumerate(closed):blink.data[i].co=p
   # Nostrils as little dark comma-shaped, conformal ovals, pointed slightly at the outside.
-  C.reset();center=project(sg*.225,.438,.00046);ci=C.vert(center,'Head');rr=[]
+  C.reset();center=project(sg*.210,.443,.00046);ci=C.vert(center,'Head');rr=[]
   for k in range(20):
-   a=2*pi*k/20;th=sg*(.225+.043*cos(a));z=.438+.0022*sin(a)+.0014*cos(a);rr.append(C.vert(project(th,z,.00048),'Head'))
+   a=2*pi*k/20;th=sg*(.210+.034*cos(a));z=.443+.0018*sin(a)+.0014*cos(a);rr.append(C.vert(project(th,z,.00048),'Head'))
   for k in range(len(rr)):C.face([ci,rr[k],rr[(k+1)%len(rr)]],'ink')
   C.done('Nostril.'+side,4,0)
-  # Short brow accent slopes into the eye's medial edge, like the HOME illustration.
-  C.reset();rows=[]
-  for j in range(9):
-   f=j/8;th=sg*(.505+.101*f);z=.527+.019*f-.002*f*f;dz=.00086*sin(pi*f)**.65+.00006
-   rows.append([C.vert(project(th,z-dz,.00048),'Head'),C.vert(project(th,z+dz,.00048),'Head')])
-  for aa,bb in zip(rows,rows[1:]):C.face([aa[0],bb[0],bb[1],aa[1]],'ink')
-  C.done('Brow.'+side,4,0)
   # Small upper fangs tucked inside the smile.
-  p=project(sg*.72,.4295,-.0025);blob('Fang.'+side,[p,p+V((0,-.0004,-.002)),p+V((-.0008*sg,0,-.0095))],[.0043,.0034,.00035],'Head','claw',4)
+  # Two small upper fang triangles and a lower corner tooth on each side, rooted in the actual lips.
+  p=project(sg*.66,.421,-.0010)
+  blob('Fang.'+side,[p,p+V((0,-.0009,-.003)),p+V((-.0008*sg,-.0012,-.0105))],[(.0050,.0038),(.0039,.0031),(.00045,.0004)],'Head','claw',4)
+  p=project(sg*.53,.399,-.0014)
+  blob('Fang.'+side+'.Lower',[p,p+V((0,-.0008,.002)),p+V((.0006*sg,-.0010,.0072))],[(.0038,.0030),(.003,.0024),(.0004,.00035)],'Jaw','claw',4)
+
  flame(C)
 def flame(C):
  C.reset()
- # A compact flickering volume. Surface crest folds into several unequal tongues around the longer centre.
- N=20;rr=[];holes=[(3,5,1,4,.037,.436),(3,5,8,11,.046,.431),(2,4,14,17,.039,.412)]
- for j,(z,rx,ry,ox,oy) in enumerate([(.309,.008,.008,0,0),(.321,.018,.015,0,0),(.341,.029,.022,0,.002),(.36,.036,.026,-.001,.004),(.382,.035,.023,-.003,.007),(.403,.028,.019,-.004,.011),(.428,.021,.015,-.008,.014),(.453,.013,.008,-.015,.017),(.474,.0048,.004,-.015,.020),(.486,.0007,.0008,-.010,.014)]):
+ # Unequal rising tongues carved from a single volume; a low lateral flare, two curling forks and the long off-center tip.
+ N=24;rr=[];holes=[(2,4,0,4, .032,.380),(3,5,7,11,.041,.420),(2,4,15,20,.040,.402)]
+ cfg=[(.286,.007,.007,0,0),(.298,.019,.014,-.002,.001),(.315,.033,.027,-.002,.002),(.333,.044,.036,-.003,.003),(.352,.039,.031,-.006,.001),(.373,.031,.024,-.009,.006),(.394,.019,.017,-.015,.010),(.413,.016,.011,-.007,.014),(.430,.009,.006,-.001,.016),(.449,.004,.003,-.007,.016),(.460,.0008,.0005,-.015,.014)]
+ for j,(z,rx,ry,ox,oy) in enumerate(cfg):
   row=[]
   for i in range(N):
-   a=2*pi*i/N;nu=(sin(3*a+.45)+.55*cos(5*a-.9));crest=max(0,nu)
-   z1=z+.010*nu*max(0,1-abs(j-4)/3)
-   x=.041+ox+rx*cos(a)*(1+.09*nu);y=.402+oy+ry*sin(a)*(1+.12*nu)
-   if j in (5,6):
-    z1+=.028*crest*(1 if j==5 else .55);mul=1+.25*crest;x=.041+ox+(x-.041-ox)*mul;y=.402+oy+(y-.402-oy)*mul
-   w=interpweight(z,[(.31,'Flame.Base'),(.355,'Flame.Base'),(.451,'Flame.Tip')])
+   a=2*pi*i/N;nu=.65*sin(3*a+.8)+.55*cos(5*a-1.1)+.30*cos(2*a+1.6)
+   z1=z+.007*nu*max(0,1-abs(j-5)/5)
+   x=.012+ox+rx*cos(a)*(1+.16*nu);y=.344+oy+ry*sin(a)*(1+.18*nu)
+   w=interpweight(z,[(.286,'Flame.Base'),(.345,'Flame.Base'),(.440,'Flame.Tip')])
    row.append(C.vert((x,y,z1),w))
   if rr:
    for i in range(N):
@@ -213,17 +228,20 @@ def flame(C):
   rr.append(row)
  for l,h,aa,bb,wide,height in holes:
   root=[rr[l][i] for i in range(aa,bb)]+[rr[j][bb] for j in range(l,h)]+[rr[h][i] for i in range(bb,aa,-1)]+[rr[j][aa] for j in range(h,l,-1)]
-  ang=2*pi*(aa+bb)/2/N;out=V((cos(ang),sin(ang),0));q=sum((V(C.v[i]) for i in root),V((0,0,0)))/len(root);a=V((.038,.408,q.z))+out*wide
-  cs=[q+out*.007+V((0,0,.004)),a+V((0,0,.019)),a+out*.004+V((0,0,.034)),a-out*.001+V((0,0,height-q.z-.009)),a-out*.003+V((0,0,height-q.z))]
-  tube(C,cs,[(.012,.009),(.010,.007),(.006,.004),(.002,.0018),(.00045,.00055)],[interpweight(p.z,[(.32,'Flame.Base'),(.36,'Flame.Base'),(.45,'Flame.Tip')]) for p in cs],len(root),(sin(ang),-cos(ang),0),'fire',start=root)
+  ang=2*pi*(aa+bb)/2/N;out=V((cos(ang),sin(ang),0));q=sum((V(C.v[i]) for i in root),V((0,0,0)))/len(root)
+  curl=V((-sin(ang),cos(ang),0))
+  cs=[q+out*.006+V((0,0,.004)),V((.008,.347,q.z+.012))+out*wide,V((.006,.350,height-.019))+out*(wide+.010),V((.006,.350,height-.006))+out*(wide+.004)+curl*.006,V((.006,.350,height))+out*(wide-.002)+curl*.011]
+  tube(C,cs,[(.010,.011),(.010,.009),(.0055,.004),(.002,.0018),(.00045,.00055)],[interpweight(p.z,[(.29,'Flame.Base'),(.345,'Flame.Base'),(.44,'Flame.Tip')]) for p in cs],len(root),(sin(ang),-cos(ang),0),'fire',start=root)
  C.tip(rr[0],'fire');C.tip(rr[-1],'fire')
- for k,(x,y,z) in enumerate(C.v):
-  C.v[k]=(.012+(x-.041)*1.40,.418+(y-.402)*1.45,.267+(z-.309)*1.39)
- ob=C.done('Tail flame · living crest',3,1)
- # Disc-independent, all-angle emissive color. Color attribute is used by both Principled channels.
+ C.v=[(.012+(x-.012)*1.34,.344+(y-.344)*1.20,z+.010*max(0,min(1,(z-.305)/.14))) for x,y,z in C.v]
+ ob=C.done('Tail flame · uneven rising tongues',3,1)
+ # Newly painted core and cooler silhouette, subject to export-safe vertex colors.
  attr=ob.data.color_attributes.new(name='Flame pigment',type='FLOAT_COLOR',domain='POINT')
  for i,v in enumerate(ob.data.vertices):
-  x,y,z=v.co;a=math.atan2((y-.425)/1.45,(x-.008)/1.40);z=.309+(z-.267)/1.39;edge=.363+.021*sin(3*a+.35)+.008*cos(5*a)
-  p=max(0,min(1,(z-edge+.004)/.018));q=max(0,min(1,(z-.383)/.042));colors=[colrgb(h) for h in ('fff047','ff9426','f14621')];attr.data[i].color=tuple((colors[0][k]*(1-p)+colors[1][k]*p)*(1-q)+colors[2][k]*q for k in range(4))
+  x,y,z=v.co;a=math.atan2((y-.347),(x-.009));edge=.342+.023*sin(3*a+.35)+.010*cos(5*a)
+  p=max(0,min(1,(z-edge+.005)/.016));rho=sqrt(((x-.006)/.043)**2+((y-.347)/.036)**2);q=max(0,min(1,(z-.356)/.044+.42*max(0,rho-.67)))
+  colors=[colrgb(h) for h in ('fff05a','ff9e22','e83b1a')]
+  attr.data[i].color=tuple((colors[0][k]*(1-p)+colors[1][k]*p)*(1-q)+colors[2][k]*q for k in range(4))
+ ob.data.transform(Matrix.Translation((0,.075,.050)))
  node=ob.data.materials[0].node_tree;vc=node.nodes.new('ShaderNodeVertexColor');vc.layer_name=attr.name;bs=node.nodes.get('Principled BSDF');node.links.new(vc.outputs['Color'],bs.inputs['Base Color'])
  return ob

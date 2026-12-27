@@ -16,20 +16,24 @@ rigreset(r);s.frame_set(0);s.render.use_persistent_data=True;s.cycles.use_denois
 if os.getenv('DRAFT'):
  s.cycles.samples=22;render('draft',31,6,440);render('draft-front',0,0,380);render('draft-side',90,0,380)
 else:
- s.cycles.samples=72
- for n,a,e in [('front',0,0),('side',90,0),('back',180,0),('three-quarter',45,4),('art-match',30,4),('xy-game',16,4)]:render(n,a,e,500)
+ s.cycles.samples=48
+ render('three-quarter',45,4,500)
  # Comparison-only pose: HOME's splayed open arms, slightly opened jaw. Not a new model/shape.
  from motion import loc,rot
  # Sculpt photographs and Let's Go show lower arms. Match only pose, not geometry.
  for side,sign in [('L',1),('R',-1)]:loc(r,'IK.Arm.'+side,(-sign*.031,-.001,-.042))
  bpy.context.view_layer.update()
- for n,a,e in [('figure-quarter',51,6),('figure-side',86,4),('figure-back',180,5),('letsgo-match',-55,6)]:render(n,a,e,500)
+ if os.getenv('AUXILIARY'):
+  for n,a,e in [('figure-quarter',51,6),('figure-side',86,4),('figure-back',180,5),('letsgo-match',-55,6)]:render(n,a,e,500)
  rigreset(r)
- for side,sign in [('L',1),('R',-1)]:loc(r,'IK.Arm.'+side,(sign*.011,.019,.045))
- rot(r,'Jaw',6,0,0);rot(r,'Tail.02',-3.0,0,0);rot(r,'Tail.04',-2.0,0,0);bpy.context.view_layer.update();render('home-match',32,5,500);rigreset(r)
+ for side,sign in [('L',1),('R',-1)]:loc(r,'IK.Arm.'+side,(sign*.035,.028,.090))
+ rot(r,'Jaw',5,0,0);rot(r,'Tail.02',-3.0,0,0);rot(r,'Tail.04',-2.0,0,0);bpy.context.view_layer.update();render('home-match',29,8,500);render('art-match',30,4,500);rigreset(r)
  # Close facial inspection plate, orthographic framing of the actual production head.
- cam.location=V((.84,-1.9,.55));tar=V((0,-.109,.46));cam.rotation_euler=(tar-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=.325
+ cam.location=V((.84,-1.9,.55));tar=V((0,-.183,.46));cam.rotation_euler=(tar-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=.325
  s.render.resolution_x=s.render.resolution_y=410;s.render.filepath=str(Path(os.getenv('DEST',D/'.cache-render'))/'face-detail.png');bpy.ops.render.render(write_still=True)
+ # Close frames of actual rebuilt hand/forearm and sculpted flame.
+ for name,target,direction,size in [('hand-detail',V((.183,-.126,.197)),V((.65,-1.7,.48)),.19),('flame-detail',V((.008,.43,.425)),V((1.3,-.35,.20)),.25),('foot-detail',V((.08,-.04,.049)),V((.9,-1.65,.60)),.20)]:
+  cam.location=target+direction;cam.rotation_euler=(-direction).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=size;s.render.resolution_x=s.render.resolution_y=400;s.render.filepath=str(Path(os.getenv('DEST',D/'.cache-render'))/(name+'.png'));bpy.ops.render.render(write_still=True)
  s.cycles.samples=40
  for n,fr in {'Idle':[12,31],'Walk':[9,25],'Run':[7,18],'Jump':[7,18],'Attack':[8,17],'Hit':[10,19]}.items():
   rigreset(r);r.animation_data.action=bpy.data.actions[n]

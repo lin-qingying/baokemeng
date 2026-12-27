@@ -71,7 +71,7 @@ ind={}
 for side in 'LR':
  reset(r);q='Eye.Pigment.'+side;other='Eye.Pigment.'+('R' if side=='L' else 'L');loc(r,'Eye.'+side,(0,-.001,0));bpy.context.view_layer.update();cc=cloud([o for o in parts if o.name in (q,other)]);dd=float(np.linalg.norm(cc[q]-target[q],axis=1).max());od=float(np.abs(cc[other]-target[other]).max());ind['Eye.'+side]=[dd,od];verify('independent_eye_motion_'+side,dd>.0009 and od<1e-6)
 for bn,sign,x,threshold in [('Jaw',1,5,.006),('Tail.03',1,5,.008),('Flame.Tip',1,8,.005)]:
- reset(r);rot(r,bn,x=x);bpy.context.view_layer.update();q='Skin · continuous head body limbs and tail' if bn=='Jaw' else 'Tail flame · living crest';cc=cloud([o for o in parts if o.name==q]);dd=float(np.linalg.norm(cc[q]-target[q],axis=1).max());ind[bn]=dd;verify('dedicated_control_'+bn,dd>threshold)
+ reset(r);rot(r,bn,x=x);bpy.context.view_layer.update();q='Skin · continuous head body limbs and tail' if bn=='Jaw' else 'Tail flame · uneven rising tongues';cc=cloud([o for o in parts if o.name==q]);dd=float(np.linalg.norm(cc[q]-target[q],axis=1).max());ind[bn]=dd;verify('dedicated_control_'+bn,dd>threshold)
 reset(r);report['independent_controls_m']=ind
 report['source_blink_height_open_closed_other_delta_m']=blinkcheck
 source_frames={};bonesets={};source_profiles={};frames={n:sorted(set([1,1+int((f-1)*.25),1+int((f-1)*.5),1+int((f-1)*.75),f]+([31] if n=='Idle' else []))) for n,f in SPECS.items()}

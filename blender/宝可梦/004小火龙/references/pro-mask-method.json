@@ -1,0 +1,65 @@
+{
+  "front": {
+    "image": "1J6dfNaaLT8-hq3.png",
+    "crop_ltrb": [
+      144,
+      82,
+      330,
+      284
+    ],
+    "original_crop_alpha_bbox": [
+      11,
+      9,
+      175,
+      202
+    ],
+    "body_mask_width_height": [
+      164,
+      193
+    ],
+    "render_no_fire": true,
+    "note": "Warm body segmentation; closes internal eyes/mouth; removes smaller blobs. HUD clips low foot margin in front/side. Particle flame deliberately excluded."
+  },
+  "quarter": {
+    "image": "1J6dfNaaLT8-hq1.png",
+    "crop_ltrb": [
+      145,
+      82,
+      315,
+      284
+    ],
+    "original_crop_alpha_bbox": [
+      13,
+      9,
+      170,
+      202
+    ],
+    "body_mask_width_height": [
+      157,
+      193
+    ],
+    "render_no_fire": true,
+    "note": "Warm body segmentation; closes internal eyes/mouth; removes smaller blobs. HUD clips low foot margin in front/side. Particle flame deliberately excluded."
+  },
+  "side": {
+    "image": "1J6dfNaaLT8-hq2.png",
+    "crop_ltrb": [
+      94,
+      88,
+      330,
+      284
+    ],
+    "original_crop_alpha_bbox": [
+      14,
+      12,
+      224,
+      196
+    ],
+    "body_mask_width_height": [
+      210,
+      184
+    ],
+    "render_no_fire": true,
+    "note": "Warm body segmentation; closes internal eyes/mouth; removes smaller blobs. HUD clips low foot margin in front/side. Particle flame deliberately excluded."
+  }
+}

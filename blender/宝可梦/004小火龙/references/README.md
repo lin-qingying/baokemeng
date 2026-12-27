@@ -19,3 +19,16 @@
 - [《Pokémon X/Y》游戏官网 · 布拉塔诺博士的初代搭档](https://www.pokemon.co.jp/ex/xy/story/02.html)：xy-official.jpg 为官方公开的实际草地战斗截图（199×120）；xy-near-front-mask.png 从同一截图提取小火龙像素（保留原 RGB，按色差、连通域去掉天空/草地）。属于接近正面且略带偏角的低清游戏图，不是精确零度。
 - 《Pokémon Mystery Dungeon》指南针朝南 / 朝北的 Walk 画面提供正、背方向校核，32×32 原始单格裁透明空边。PMDCollab 存档自身 credits 将 Walk 标为 CHUNSOFT；见随附 pmd-credit.txt 及 [原工作表](https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/sprite/0004/Walk-Anim.png)。它是二维游戏像素图，不代表 HOME 三维尺寸。没有将手办图或像素图宣称为第一方游戏模型转台。
 文件已按用途裁去透明边与缩小；四张授权商品照采用索引色 PNG 减少仓库体积，未作形体扭曲。官方原始发布 URL 可用于取得未经索引色压缩的图像。网格材质只引用 `textures/` 下自行生成的色层。
+
+## V2 返工新增的同源真实游戏参照（优先于授权实物）
+
+- 直接核实了 [Gym Leader Draven: Pokémon #004: Charmander (Pokédex 3D Pro)](https://www.youtube.com/watch?v=1J6dfNaaLT8)，发布于 2020-05-21。其内容为 Nintendo 3DS 游戏《Pokédex 3D Pro》的第三方摄录，不是官方发布的校准模型工程或原始 3D 网格。
+- `1J6dfNaaLT8-hq1.png`、`hq2.png`、`hq3.png` 与 `hqdefault.png` 是该同一视频的公开 480×360 YouTube 预览缩略图。hq1 为近斜前、hq2 为近右侧、hq3 为近正面；镜头估角分别约 38°/−90°/0°。公开预览不提供精确时间，**不为 hq1–3 虚标时间**。
+- `pro-draven-front-35s.jpg`（正前）、`pro-draven-front-quarter-07s.jpg`（斜前）、`pro-draven-side-left-10s.jpg`/ `pro-draven-side-right-22s.jpg`（左右侧）、`pro-draven-rear-25s.jpg`（正背）、`pro-draven-rear-oblique-26s.jpg`（后斜）、`pro-draven-opposite-quarter-34s.jpg`（反向斜前）、`pro-draven-attack-03s.jpg`（张颌）均为同一视频公开 storyboard 中的相应时间帧，实际格为 160×90、1 秒间隔、41 格。未下载视频原始媒体、游戏模型或纹理。参考图片不得视作精确正交图。
+- `pro-{front,quarter,side}-body-mask.png` 是 hq3/hq1/hq2 RGB 像素去背景形成的近似全身体掩膜；见 `pro-mask-method.json` 与 `../scripts/reference_masks_v2.py`。采用暖色阈值、内孔填充和最大连通域，正面眼睛的深色缺口在原像素范围内补入；尾部的白粉动态粒子和下方 HUD 排除，脚底少量被 HUD 遮挡。背部火焰遮挡严重，不制造背部掩膜。该组掩膜只用于比较量级与辨认差异，非官方精确尺寸。
+- 同时检查 [PokémonDB 普通色各世代](https://pokemondb.net/sprites/charmander)：红蓝（第一代黑白）、金、红蓝宝石/火红、钻珍、黑白（另存背）、X/Y、Let's Go、剑盾、晶灿钻石明亮珍珠、朱紫、HOME/Bank、GO。文件 `db-*.png` 对应网站 **normal** 图像，`v2-fetch-urls.json` 记录成功来源。作为不同代造型演化和色彩交叉验证，非异色，不混入装饰变体。
+- V2 仍核对第一方官方图鉴、立绘、HOME 游戏渲染和 Let's Go 官网实机图。Bandai 授权商品摄影仅作辅助；不同游戏光照与尾火粒子不要求模仿其渲染器。
+
+## V3 二次返工
+
+继续使用上述真实同源游戏影像与官方立绘、HOME、普通色各代图。C7 冻结，V3 因根审查发现形态问题重新构造肩肘掌指、腹与膝胯足、尖白爪、眉额眼鼻口和尾焰。3DS 手自然前下垂，HOME 与立绘为较张开的不同动作，V3 中立与此区分；不把 HOME 张臂用于替代中立形体。尾火为实体多分支配色近似，不把 3DS 粒子或光效误作静态模型轮廓。

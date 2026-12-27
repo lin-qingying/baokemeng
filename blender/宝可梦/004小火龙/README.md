@@ -1,30 +1,36 @@
-# 004 小火龙 · Charmander
+# 004 小火龙 · Charmander | V3 二次返工候选
 
-标准非异色小火龙，**0.600 m**。只含一套资产；未向游戏目录写入或接入游戏。
+依据用户反馈，在独立 V3 工程重建，V1 与被拒收的 V2 C7 已冻结。标准普通色形态，**0.600 m**。未接入游戏，不把工程全检通过当作美术批准。
 
-- `model.blend`：在 Blender 4.3.2 中制作。头、颈、躯干、肢体和尾根均为作者独立重建的连续四边面编辑笼，保留细分、细分后四权重限制、蒙皮、双眼独立眨眼形态与六段动作。动画师改动源笼时，运行表面与游戏蒙皮实时更新。外部参考板集合默认关闭；三张模型材质图已内嵌。
-- `exports/charmander.glb`：仅运行网格、形变骨、内嵌纹理及六段动作；没有灯、相机、参考、控制骨或场景摆件。火焰为可弯、近根黄向端部橙红的彩色体积表面，不使用透明排序特效或粒子。橙色皮肤无额外鳞片/毛发/饰件。
-- `renders/comparison.png`：真实参考、模型、彩色半透明叠图和轮廓差值。`turnaround.webp`：中立正、侧、背、45°。`game-study.webp`：官网实机与吻部细节；`motion.webp`：六组动作各两帧。
-- `references/README.md` 与 `reports/validation.md`：数据来源、设计/实测比例、已查事项和参考限制。官方名义高度以外的内部尺寸均为重建估计，不是原作品定位数据。
+- `model.blend`：Blender 4.3.2，连续可编辑四边面主体（颅、颈、躯干、臂腿、尾与手掌三个真实分叉手指），保留细分、权重限制、蒙皮、双眼独立眨眼形态和六段动作。参考集合默认关闭；作者绘制的 3 张材质图内嵌。
+- `exports/charmander.glb`：仅导出运行网格、形变骨、内嵌材质/纹理及六段动作；无灯、相机、参考、控制骨或场景摆件。尾焰用闭合不等火舌、黄芯橙红外缘的体积着色表面；不冒称还原 3DS 动态粒子。
+- `renders/004-小火龙-V3-返工前后对照.png`：C7 与 V3 同尺度、同相机、同灯光、同中立姿态的真实渲染。 `004-小火龙-V3-官方多角度对照.png`：同一 3DS 视频正、侧、背、斜图与 C7、V3 两版重建；正、侧、斜真实叠图与体轮廓差。 `004-小火龙-V3-局部细节复核.png`：官方立绘/HOME 与眼、嘴、掌、足、尾火实际近景。 `004-小火龙-V3-历代普通色参照.png`：普通色跨代来源。 `004-小火龙-V3-六动作检查.png`：六组关键帧。另有 004-小火龙-V3-局部返工前后对照.png，证明眼鼻口、掌指、尖爪、火焰与 C7 的同相机形体差异。
+- `references/README.md`、`reports/validation.md`、`reports/iterations.md` 分别为来源、规格与回读、实际返工迭代记录。官方高度外，其余尺寸都是重建估计。
 
-## 控制和测试
+## 控制
 
-`Creature.Rig` 的 `ik_fk=1`：移动 `IK.Arm/Leg.L/R`（可旋转末端），`Pole.*` 调肘/膝面；`ik_fk=0`：转动 `Upper.* → Lower.* → End.*`。两者均与两足模板约定一致。Root → Hips → Spine → Chest → Neck → Head → Jaw；左右 Eye 以及 `blink_L`、`blink_R` 分开。尾为六节 FK，Tail.06 接 Flame.Base / Flame.Tip。不要把极限随意拉伸当作已校验动作。动作编辑器可打开 Idle、Walk、Run、Jump、Attack、Hit，24 fps；静止工程默认不播放。要编辑骨架可启用视口 Overlays 与 Rig 集合。
+`Creature.Rig` 的 `ik_fk=1`：移动 `IK.Arm/Leg.L/R`（可旋转末端），`Pole.*` 调肘/膝面；`ik_fk=0`：转动 `Upper.* → Lower.* → End.*`。与两足模板约定一致。Root → Hips → Spine → Chest → Neck → Head → Jaw；左右 Eye 及 `blink_L`、`blink_R` 独立。尾为六节 FK，Tail.06 接 Flame.Base / Flame.Tip。动作编辑器：Idle、Walk、Run、Jump、Attack、Hit，24 fps。静止工程默认不播放。打开视口 Overlays 和 Rig 集合即可编辑骨架。
 
-## 重建（此资产目录内）
+## 重建
 
-需要 Blender 4.3.2；系统 Python 需要 Pillow、NumPy。构建不下载官方资料，不依赖物种目录以外的模型或脚本。软件会覆盖本目录生成物；请在副本重建。图像参考应保留。为控制运行资源示例使用两线程。
+需要 Blender 4.3.2；系统 Python Pillow、NumPy。构建不下载任何官方素材，不依赖物种目录外模型。请在副本重建，命令会覆盖生成物。两线程示例：
 
 ```sh
 export OPENBLAS_NUM_THREADS=1
 python scripts/paint.py
 blender -b -t 2 --python-exit-code 1 -P scripts/build.py
-for job in export verify topology clearance measure render; do
+for job in export verify topology clearance measure; do
   blender -b model.blend -t 2 --python-exit-code 1 -P "scripts/$job.py" || exit 1
 done
 DEX_CHECK_GLB=1 blender -b -t 2 --python-exit-code 1 -P scripts/clearance.py
-python scripts/boards.py
+DEST="$PWD/.production" blender -b model.blend -t 2 -P scripts/render.py
+DEST="$PWD/.v3" blender -b model.blend -t 2 -P scripts/render_equal.py
+# 将冻结的 C7 model.blend 作为输入重渲；不要覆写 V3。
+DEST="$PWD/.c7" blender -b /path/to/frozen-c7/model.blend -t 2 -P scripts/render_equal.py
+DEST="$PWD/.c7details" blender -b /path/to/frozen-c7/model.blend -t 2 -P scripts/render_details_equal.py
+DEST="$PWD/.v3details" blender -b model.blend -t 2 -P scripts/render_details_equal.py
+C7_DIR="$PWD/.c7" V3_DIR="$PWD/.v3" PROD_DIR="$PWD/.production" C7_DETAILS="$PWD/.c7details" V3_DETAILS="$PWD/.v3details" python scripts/boards_v3.py
 python scripts/make_reports.py
 ```
 
-原始相机渲染默认生成于 `.cache-render/`（未随发行包重复保存）；面板脚本从此生成紧凑交付图。检验报告同时记录局部自交、非相邻区域碰撞、脚底接触、IK/FK、贴图、骨架层级、真实 GLB 重导入与动作顶点测量，不能仅以静姿包围盒代替。参考图片权利归原权利人；本资产不代表官方授权。
+原始相机渲染用于比较，未随发行包重复保存。最终的成品板保留。覆盖前请确认冻结 C7 工程的来源；V3 源可完全独立重建，不需要 C7 资产。参考图片版权归其权利人；本资产不代表官方授权。

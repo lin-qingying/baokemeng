@@ -7,10 +7,11 @@ from motion import make_actions
 bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.unit_settings.system='METRIC';s.unit_settings.scale_length=1.;s.render.fps=24
 def col(n,parent):cc=bpy.data.collections.new(n);parent.children.link(cc);return cc
 top=col('模型 · Creature',s.collection);cols=[col(n,top) for n in ['01 · 主体','02 · 头部','03 · 四肢与翼','04 · 饰件','05 · 五官']]
-mats={n:material(n,h,t,e) for n,h,t,e in [('skin','f98229',None,0),('belly','f98229','ventral.png',0),('tailpaint','f98229','tail-ventral.png',0),('cream','ffe191',None,0),('eye','143b40','eye.png',0),('ink','573625',None,0),('mouth','743e46',None,0),('tongue','d58085',None,0),('claw','fff5dc',None,0),('fire','ff8423',None,.09)]}
+mats={n:material(n,h,t,e) for n,h,t,e in [('skin','f38728',None,0),('belly','f38728','ventral.png',0),('tailpaint','f38728','tail-ventral.png',0),('cream','ffe29d',None,0),('eye','143b40','eye.png',0),('ink','573625',None,0),('mouth','743e46',None,0),('tongue','c16b71',None,0),('claw','fff5dc',None,0),('fire','ff9b31',None,.12)]}
 C=Context(cols,mats);body=cook(C)
 from fair import untangle
 history=untangle(body);parts(C,body)
+flame=next(o for o in C.objects if o.name.startswith('Tail flame'));flame_history=untangle(flame)
 def meshpts(ob):
  ev=ob.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();a=np.empty(len(me.vertices)*3,'f');me.vertices.foreach_get('co',a);ev.to_mesh_clear();return a.reshape(-1,3)
 bpy.context.view_layer.update();pts=np.concatenate([meshpts(o) for o in C.objects]);z0,z1=pts[:,2].min(),pts[:,2].max();sole=pts[pts[:,2]<z0+.0005];off=V(((sole[:,0].max()+sole[:,0].min())/2,(sole[:,1].max()+sole[:,1].min())/2,z0));fac=float(.6/(z1-z0))
@@ -29,9 +30,9 @@ allp=np.vstack([meshpts(o) for o in C.objects]);bot,topz=float(allp[:,2].min()),
 for ob in C.objects:ob.data.transform(Matrix.Scale(subfac,4)@Matrix.Translation((0,0,-bot)),shape_keys=True)
 make_actions(r);s.frame_set(0)
 from tune_motion import groom
-motion_history=groom(body,r);s.frame_set(0);s.frame_start=1;s.frame_end=49
+motion_history=[] if os.getenv('FORM_DRAFT') else groom(body,r);flame_motion=[] if os.getenv('FORM_DRAFT') else groom(flame,r);s.frame_set(0);s.frame_start=1;s.frame_end=49
 refs=col('观察依据 · References (not exported)',s.collection);refs.hide_render=True;refs.hide_viewport=True
-for ix,(fn,label) in enumerate([('dex-art.png','Official illustration'),('home.png','HOME raster, mirror'),('lets-go-game.jpg',"Let's Go screen"),('xy-official.jpg','X/Y official front view'),('scale-2.png','Bandai scale figure side'),('scale-3.png','Bandai scale figure rear')]):
+for ix,(fn,label) in enumerate([('dex-art.png','Official illustration'),('home.png','HOME raster, mirror'),('lets-go-game.jpg',"Let's Go screen"),('xy-official.jpg','X/Y official front view'),('1J6dfNaaLT8-hq1.png','3DS Pokedex Pro front quarter frame'),('1J6dfNaaLT8-hq2.png','3DS Pokedex Pro side frame'),('1J6dfNaaLT8-hq3.png','3DS Pokedex Pro front frame'),('pro-draven-rear-25s.jpg','3DS Pokedex Pro rear frame')]):
  im=bpy.data.images.load(str(D/'references'/fn),check_existing=True);im.filepath='//references/'+fn;em=bpy.data.objects.new('REF '+label,None);refs.objects.link(em);em.empty_display_type='IMAGE';em.data=im;em.empty_display_size=.6;em.rotation_euler=(math.radians(90),0,0);em.location=(.65*(ix-2.5),.7,.3);em.hide_render=True
 st=col('Review · cameras and illumination',s.collection);camdata=bpy.data.cameras.new('Ortho');cam=bpy.data.objects.new('Review camera',camdata);st.objects.link(cam);cam.data.type='ORTHO';cam.data.ortho_scale=.76
 cam.location=(1.15,-1.8,.60);cam.rotation_euler=(V((0,.075,.30))-cam.location).to_track_quat('-Z','Y').to_euler();s.camera=cam
@@ -43,5 +44,5 @@ for a in bpy.context.screen.areas:
  if a.type=='VIEW_3D':
   sp=a.spaces.active;sp.region_3d.view_perspective='CAMERA';sp.overlay.show_overlays=False;sp.shading.type='MATERIAL'
 bpy.ops.object.select_all(action='DESELECT');bpy.context.view_layer.objects.active=r
-D.joinpath('reports','source.json').write_text(json.dumps({'height_m':.6,'branch_relaxation_hit_counts':history,'pose_fairing_hit_counts':motion_history,'normalization_factor':fac,'authoring_offset_before_normalization_m':list(off),'collider_rest':list(sole.min(axis=0).astype(float)),'mesh_count':len(C.objects),'cage_vertices':sum(len(o.data.vertices) for o in C.objects),'cage_faces':sum(len(o.data.polygons) for o in C.objects),'cage_quads':sum(len(p.vertices)==4 for o in C.objects for p in o.data.polygons),'bones':dict((p.name,{'parent':p.parent.name if p.parent else None,'deform':p.use_deform}) for p in r.data.bones),'modifiers':{o.name:[m.type for m in o.modifiers] for o in C.objects},'runtime_materials':sorted(set(m.name for o in C.objects for m in o.data.materials))},indent=2,ensure_ascii=False))
+D.joinpath('reports','source.json').write_text(json.dumps({'height_m':.6,'branch_relaxation_hit_counts':history,'pose_fairing_hit_counts':motion_history,'flame_local_fairing_hit_counts':flame_history,'flame_pose_fairing_hit_counts':flame_motion,'normalization_factor':fac,'authoring_offset_before_normalization_m':list(off),'collider_rest':list(sole.min(axis=0).astype(float)),'mesh_count':len(C.objects),'cage_vertices':sum(len(o.data.vertices) for o in C.objects),'cage_faces':sum(len(o.data.polygons) for o in C.objects),'cage_quads':sum(len(p.vertices)==4 for o in C.objects for p in o.data.polygons),'bones':dict((p.name,{'parent':p.parent.name if p.parent else None,'deform':p.use_deform}) for p in r.data.bones),'modifiers':{o.name:[m.type for m in o.modifiers] for o in C.objects},'runtime_materials':sorted(set(m.name for o in C.objects for m in o.data.materials))},indent=2,ensure_ascii=False))
 bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(D/'model.blend'),compress=True)

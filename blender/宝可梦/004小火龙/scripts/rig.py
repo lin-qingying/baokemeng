@@ -10,11 +10,11 @@ def make_rig(col,fac,off):
  b('Root',(0,0,0),(0,0,.058),g=0,normalize=False)
  body=[(0,.027,.134),(0,.022,.195),(0,.008,.255),(0,-.001,.321),(0,-.012,.36),(0,-.036,.495)];parent='Root'
  for i,n in enumerate(['Hips','Spine','Chest','Neck','Head']):b(n,body[i],body[i+1],parent,2 if n=='Head' else 1);parent=n
- b('Jaw',(0,-.025,.412),(0,-.138,.394),'Head',2)
+ b('Jaw',(0,-.024,.415),(0,-.153,.399),'Head',2)
  for j in range(6):b('Tail.%02d'%(j+1),tail[j],tail[j+1],'Hips' if j==0 else 'Tail.%02d'%j,4)
- b('Flame.Base',tail[-1],(.011,.430,.370),'Tail.06',4);b('Flame.Tip',(.011,.430,.370),(.004,.447,.51),'Flame.Base',4)
+ b('Flame.Base',tail[-1],(.012,.425,.395),'Tail.06',4);b('Flame.Tip',(.012,.425,.395),(.004,.428,.515),'Flame.Base',4)
  for side,s in [('L',1),('R',-1)]:
-  b('Eye.'+side,(s*.078,-.096,.497),(s*.090,-.11,.497),'Head',2)
+  b('Eye.'+side,(s*.078,-.107,.499),(s*.090,-.121,.499),'Head',2)
   for li in ['Arm','Leg']:
    name=li+'.'+side;a,j,ank,toe=limb(side,li);p=j+(V((s*.05,.12,0)) if li=='Arm' else V((s*.02,-.18,0)))
    b('Upper.'+name,a,j,'Chest' if li=='Arm' else 'Hips',3);b('Lower.'+name,j,ank,'Upper.'+name,3);b('End.'+name,ank,toe,'Lower.'+name,3)

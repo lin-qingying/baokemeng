@@ -9,10 +9,10 @@
   "up": "+Z",
   "root": "Creature.Rig",
   "single_standard_form": true,
-  "source_meshes": 28,
+  "source_meshes": 22,
   "source_bones": 41,
   "deform_bones": 29,
-  "triangles_runtime": 26840,
+  "triangles_runtime": 29464,
   "six_actions": [
     "Idle",
     "Walk",
@@ -28,6 +28,7 @@
   "editor": "Blender 4.3.2",
   "source": "model.blend",
   "runtime": "exports/charmander.glb",
-  "review_image": "renders/comparison.png",
-  "author_review": "model, rig, export and documented reference comparison checked; no official source-mesh equivalence claim"
+  "review_image": "renders/004-小火龙-V3-官方多角度对照.png",
+  "revision": "V3 C3 independently revised from frozen C7",
+  "author_review": "technical gates passed; V3 candidate for independent aesthetic review, not official certification"
 }

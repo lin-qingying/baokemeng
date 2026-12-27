@@ -4,32 +4,8 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 16916,
+      "evaluated_triangles": 20084,
       "nonadjacent_self_intersections_checked": true,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.L.1": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 360,
-      "nonadjacent_self_intersections_checked": false,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.L.2": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 360,
-      "nonadjacent_self_intersections_checked": false,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.L.3": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 360,
-      "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
     "Digit.Foot.L.1": {
@@ -44,7 +20,7 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
+      "evaluated_triangles": 360,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
@@ -60,7 +36,7 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
+      "evaluated_triangles": 360,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
@@ -73,30 +49,6 @@
       "nonadjacent_self_intersections": 0
     },
     "Claw.L.3": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
-      "nonadjacent_self_intersections_checked": false,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.R.1": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 360,
-      "nonadjacent_self_intersections_checked": false,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.R.2": {
-      "edit_boundary_edges": 0,
-      "multi_or_zero_faces_per_edge": 0,
-      "zero_area_cage_faces": 0,
-      "evaluated_triangles": 360,
-      "nonadjacent_self_intersections_checked": false,
-      "nonadjacent_self_intersections": 0
-    },
-    "Digit.Hand.R.3": {
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
@@ -116,7 +68,7 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
+      "evaluated_triangles": 360,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
@@ -132,7 +84,7 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
+      "evaluated_triangles": 360,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
@@ -148,15 +100,15 @@
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 280,
+      "evaluated_triangles": 360,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
-    "Tail flame · living crest": {
+    "Tail flame · uneven rising tongues": {
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 2636,
+      "evaluated_triangles": 3404,
       "nonadjacent_self_intersections_checked": true,
       "nonadjacent_self_intersections": 0
     },
@@ -176,15 +128,15 @@
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
-    "Brow.L": {
-      "edit_boundary_edges": 18,
+    "Fang.L": {
+      "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 16,
+      "evaluated_triangles": 200,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
-    "Fang.L": {
+    "Fang.L.Lower": {
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
@@ -208,15 +160,15 @@
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
-    "Brow.R": {
-      "edit_boundary_edges": 18,
+    "Fang.R": {
+      "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
-      "evaluated_triangles": 16,
+      "evaluated_triangles": 200,
       "nonadjacent_self_intersections_checked": false,
       "nonadjacent_self_intersections": 0
     },
-    "Fang.R": {
+    "Fang.R.Lower": {
       "edit_boundary_edges": 0,
       "multi_or_zero_faces_per_edge": 0,
       "zero_area_cage_faces": 0,
