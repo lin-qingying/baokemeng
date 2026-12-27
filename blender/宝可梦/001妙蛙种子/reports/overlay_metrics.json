@@ -1,0 +1,27 @@
+{
+  "正面": {
+    "silhouette_iou": 0.9137,
+    "reference": "go_front_mask.png",
+    "own": "front_e28.png"
+  },
+  "侧面": {
+    "silhouette_iou": 0.6836,
+    "reference": "band2.png",
+    "own": "band_side_match.png"
+  },
+  "背面": {
+    "silhouette_iou": 0.7147,
+    "reference": "band3.png",
+    "own": "band_back_match.png"
+  },
+  "前斜": {
+    "silhouette_iou": 0.8826,
+    "reference": "home_render.png",
+    "own": "home_match.png"
+  },
+  "背斜": {
+    "silhouette_iou": 0.7631,
+    "reference": "xy_rear.gif",
+    "own": "rear_e151.png"
+  }
+}

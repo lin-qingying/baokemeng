@@ -1,0 +1,7 @@
+{
+  "camera": "shared orthographic, 480x480, identical 34 samples/light rig; no relighting or repaint",
+  "alpha_mask_iou": 1.0,
+  "opaque_common_pixels": 99443,
+  "mean_absolute_srgb_8bit_channels": 0.007669385141907089,
+  "per_pixel_mean_abs_p95_8bit": 0.0
+}

@@ -1,0 +1,1021 @@
+{
+  "glb_bytes": 1623216,
+  "mesh_count": 19,
+  "exported_triangles": 31792,
+  "exported_vertices": 22095,
+  "glb_skin_joints": 27,
+  "runtime_bones": {
+    "Root": null,
+    "Hips": "Root",
+    "Spine": "Hips",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "Jaw": "Head",
+    "Ear.Base.L": "Head",
+    "Ear.Tip.L": "Ear.Base.L",
+    "Eye.L": "Head",
+    "Ear.Base.R": "Head",
+    "Ear.Tip.R": "Ear.Base.R",
+    "Eye.R": "Head",
+    "Upper.Fore.L": "Chest",
+    "Lower.Fore.L": "Upper.Fore.L",
+    "End.Fore.L": "Lower.Fore.L",
+    "Upper.Fore.R": "Chest",
+    "Lower.Fore.R": "Upper.Fore.R",
+    "End.Fore.R": "Lower.Fore.R",
+    "Seed.Base": "Spine",
+    "Seed.Crown": "Seed.Base",
+    "Upper.Hind.L": "Hips",
+    "Lower.Hind.L": "Upper.Hind.L",
+    "End.Hind.L": "Lower.Hind.L",
+    "Upper.Hind.R": "Hips",
+    "Lower.Hind.R": "Upper.Hind.R",
+    "End.Hind.R": "Lower.Hind.R"
+  },
+  "gltf_materials": [
+    "Skin | patterned back and legs",
+    "Claw and tooth | warm ivory",
+    "Eyes | vermilion",
+    "Lid | closed eye crease",
+    "Skin | face marks",
+    "Mouth | recessed tongue and corners",
+    "Skin | seafoam",
+    "Seed | green"
+  ],
+  "embedded_images": [
+    "body_marks",
+    "eye",
+    "face_marks",
+    "oral_cavity",
+    "seed_folds"
+  ],
+  "runtime_mesh_morphs": {
+    "Eye.L | independent eyelid | cage.001": [
+      "Blink.L"
+    ],
+    "Eye.R | independent eyelid | cage.001": [
+      "Blink.R"
+    ]
+  },
+  "nodes_by_type": {
+    "ARMATURE": 1,
+    "MESH": 19,
+    "EMPTY": 2
+  },
+  "animation_vertex_comparison": {
+    "Idle": {
+      "1": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.9116782270350914e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 3.6257401347938867e-07,
+        "rms_m": 1.746893478333305e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 3.6256091107134125e-07,
+        "rms_m": 1.5139165055904096e-07,
+        "worst_mesh": "Seed | overlapping closed bud",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 3.335331371090433e-07,
+        "rms_m": 1.5939215996351186e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 3.998401041371835e-07,
+        "rms_m": 1.6456634454522123e-07,
+        "worst_mesh": "Seed | overlapping closed bud",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 3.339489467180101e-07,
+        "rms_m": 1.6227902550829487e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 3.891145468060131e-07,
+        "rms_m": 1.8602543537465944e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 3.339489467180101e-07,
+        "rms_m": 1.5486172549324437e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 3.436971383052878e-07,
+        "rms_m": 1.687242923658011e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 3.281640204022551e-07,
+        "rms_m": 1.5723465899283476e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 2.995096224367444e-07,
+        "rms_m": 1.501580126967245e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 3.335331371090433e-07,
+        "rms_m": 1.5775413768032095e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 3.640887769051915e-07,
+        "rms_m": 1.691620895219802e-07,
+        "worst_mesh": "Seed | overlapping closed bud",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 4.485224849304359e-07,
+        "rms_m": 1.643202083133541e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 4.4790323272536625e-07,
+        "rms_m": 1.6320809586611013e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 4.6701532596671314e-07,
+        "rms_m": 1.7930353349025068e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 4.512985753990506e-07,
+        "rms_m": 1.6297851964689504e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "18": {
+        "max_m": 4.6701532596671314e-07,
+        "rms_m": 1.7617270951508553e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "19": {
+        "max_m": 4.4790323272536625e-07,
+        "rms_m": 1.6155646741504717e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "20": {
+        "max_m": 4.554615031793219e-07,
+        "rms_m": 1.6120249944842665e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "21": {
+        "max_m": 3.585773242775758e-07,
+        "rms_m": 1.5665234053397413e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "22": {
+        "max_m": 3.6286698446019727e-07,
+        "rms_m": 1.839627165178281e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "23": {
+        "max_m": 3.3527612686157227e-07,
+        "rms_m": 1.584917806183068e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "24": {
+        "max_m": 3.8807442592769803e-07,
+        "rms_m": 1.727939037314366e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "25": {
+        "max_m": 3.579381768759049e-07,
+        "rms_m": 1.6876532383010105e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "26": {
+        "max_m": 3.9085378489289724e-07,
+        "rms_m": 1.6251331271776538e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "27": {
+        "max_m": 3.644697414983966e-07,
+        "rms_m": 1.7663827127e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "28": {
+        "max_m": 3.637836982761655e-07,
+        "rms_m": 1.6919814907196581e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "29": {
+        "max_m": 3.2098083124765253e-07,
+        "rms_m": 1.5345215985844506e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "30": {
+        "max_m": 3.040165665879613e-07,
+        "rms_m": 1.3955226765545376e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "31": {
+        "max_m": 3.6865318975287664e-07,
+        "rms_m": 1.4873939249404336e-07,
+        "worst_mesh": "Seed | overlapping closed bud",
+        "compared_runtime_vertices": 22095
+      },
+      "32": {
+        "max_m": 3.335331371090433e-07,
+        "rms_m": 1.6242303645448574e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "33": {
+        "max_m": 3.3881715921779687e-07,
+        "rms_m": 1.927791128010514e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      }
+    },
+    "Walk": {
+      "1": {
+        "max_m": 6.41442625237687e-07,
+        "rms_m": 1.9308461401708716e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 6.664418492619006e-07,
+        "rms_m": 1.247199657284183e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 7.259729386532854e-07,
+        "rms_m": 1.1196188362459735e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 7.599592208862305e-07,
+        "rms_m": 1.1191615113980577e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 7.904026801952568e-07,
+        "rms_m": 1.4120846050448984e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 7.563348276562465e-07,
+        "rms_m": 1.0423524942017106e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 8.283557804134034e-07,
+        "rms_m": 1.1932943134065918e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 7.56224778797332e-07,
+        "rms_m": 1.0376510747023092e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 4.3528547166715725e-07,
+        "rms_m": 1.0725534290862626e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 4.153824022523622e-07,
+        "rms_m": 1.0761298593556073e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 3.295145063475502e-07,
+        "rms_m": 1.119916282316659e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 4.489708942401194e-07,
+        "rms_m": 1.471284274413088e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 6.483717811534007e-07,
+        "rms_m": 1.9794988518252962e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 7.37917844162439e-07,
+        "rms_m": 1.4155256761516285e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 7.543965807599307e-07,
+        "rms_m": 1.0408905541705429e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 7.329360869334778e-07,
+        "rms_m": 1.3481006370420354e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 7.758984565953142e-07,
+        "rms_m": 1.1720284807379003e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "18": {
+        "max_m": 7.292059649444127e-07,
+        "rms_m": 1.5973260354743563e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "19": {
+        "max_m": 8.155578825608245e-07,
+        "rms_m": 1.1504644712677705e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "20": {
+        "max_m": 7.590456334582996e-07,
+        "rms_m": 1.3797240961934203e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "21": {
+        "max_m": 4.51114033239719e-07,
+        "rms_m": 9.659496462801941e-08,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "22": {
+        "max_m": 4.476552817322954e-07,
+        "rms_m": 1.4866443479801335e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "23": {
+        "max_m": 3.223614157832344e-07,
+        "rms_m": 1.0269418679081219e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "24": {
+        "max_m": 4.848605499319092e-07,
+        "rms_m": 1.3157273834900342e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "25": {
+        "max_m": 6.41442625237687e-07,
+        "rms_m": 1.909281345239952e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      }
+    },
+    "Run": {
+      "1": {
+        "max_m": 9.54408960751607e-07,
+        "rms_m": 2.010070898738846e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 9.58153009378293e-07,
+        "rms_m": 1.9406308857095234e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 1.049057914315199e-06,
+        "rms_m": 1.471135884057252e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 1.0137993058378925e-06,
+        "rms_m": 1.3661120996123704e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 8.381571774407348e-07,
+        "rms_m": 1.3422982450352596e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 7.791469442963717e-07,
+        "rms_m": 1.2976244819471107e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 5.710762138733116e-07,
+        "rms_m": 1.5048534922742722e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 4.1804662487265887e-07,
+        "rms_m": 1.0440828573589355e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.8650139041298451e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 7.636390932930226e-07,
+        "rms_m": 1.5254114338605944e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 8.870963483786909e-07,
+        "rms_m": 1.3388782921547311e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 8.359687626580126e-07,
+        "rms_m": 1.2817863700538796e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 8.893462677406205e-07,
+        "rms_m": 1.3655965333863256e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 9.189997740577383e-07,
+        "rms_m": 1.2582311063168192e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 9.271408885069832e-07,
+        "rms_m": 1.4754765592887834e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 7.146054485929199e-07,
+        "rms_m": 1.4709392710706187e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 9.528080795462301e-07,
+        "rms_m": 1.9889030366227133e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      }
+    },
+    "Jump": {
+      "1": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.9116782270350914e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 3.7610675462929066e-07,
+        "rms_m": 1.5411168632425615e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 7.166997875174275e-07,
+        "rms_m": 1.3250153484087696e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 8.039035037654685e-07,
+        "rms_m": 1.4702433074512513e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 8.591782716393936e-07,
+        "rms_m": 1.450718719672213e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 8.200801744351338e-07,
+        "rms_m": 1.8432632200517872e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 5.256356985228194e-07,
+        "rms_m": 1.4571900756809842e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 2.7516759359969e-07,
+        "rms_m": 1.39214930411709e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 5.210747531236848e-07,
+        "rms_m": 1.3383730662456375e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 4.466621419396688e-07,
+        "rms_m": 1.1257833450203445e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 4.726863380710711e-07,
+        "rms_m": 1.4692559545386068e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 5.952105652795581e-07,
+        "rms_m": 1.885681350428891e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 6.250055548662203e-07,
+        "rms_m": 1.893720074849275e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 5.114512759973877e-07,
+        "rms_m": 1.6765402303931496e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 4.982427981303772e-07,
+        "rms_m": 1.5149694697248307e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 4.988134492123208e-07,
+        "rms_m": 1.362938055917679e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 4.962332695868099e-07,
+        "rms_m": 1.2387340433158775e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "18": {
+        "max_m": 4.630911973890761e-07,
+        "rms_m": 1.414796445184303e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "19": {
+        "max_m": 4.392842356537585e-07,
+        "rms_m": 1.2053340642669134e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "20": {
+        "max_m": 4.4808908228333166e-07,
+        "rms_m": 1.5461760642014056e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "21": {
+        "max_m": 7.218224595817446e-07,
+        "rms_m": 1.3101624863581304e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "22": {
+        "max_m": 8.327336331603874e-07,
+        "rms_m": 1.544973605876351e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "23": {
+        "max_m": 7.866627811381477e-07,
+        "rms_m": 1.288202318972694e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "24": {
+        "max_m": 5.229225052971742e-07,
+        "rms_m": 1.8077352459933203e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "25": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.8777055591854894e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      }
+    },
+    "Attack": {
+      "1": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.9116782270350914e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 3.5270454645797145e-07,
+        "rms_m": 1.4521229652675193e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 4.462424953999289e-07,
+        "rms_m": 1.31459728950668e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 5.625681751553202e-07,
+        "rms_m": 1.828050375263203e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 5.296859626469086e-07,
+        "rms_m": 1.4119683746121003e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 5.387650503507757e-07,
+        "rms_m": 1.430124908101434e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 3.2175813657886465e-07,
+        "rms_m": 1.3034135742007287e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 3.2818516615407134e-07,
+        "rms_m": 1.3159833391546887e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 5.167422045815329e-07,
+        "rms_m": 1.150035509816073e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 6.963104510759877e-07,
+        "rms_m": 1.4023027190532068e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 8.56946314797824e-07,
+        "rms_m": 1.3670365414054478e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 1.3831015621690312e-06,
+        "rms_m": 1.9044642037251072e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 1.6195203897950705e-06,
+        "rms_m": 1.8747362295808763e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 1.8457000123817124e-06,
+        "rms_m": 2.3879294416121607e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 2.014138772210572e-06,
+        "rms_m": 2.3603561679017262e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 1.7933471099240705e-06,
+        "rms_m": 2.2319419726006424e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 1.4136483059701277e-06,
+        "rms_m": 1.8102455541000216e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "18": {
+        "max_m": 1.0715634743974078e-06,
+        "rms_m": 1.8197722223153413e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "19": {
+        "max_m": 5.266248308544164e-07,
+        "rms_m": 1.7115440899724405e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "20": {
+        "max_m": 4.124823362872121e-07,
+        "rms_m": 1.629105383495063e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "21": {
+        "max_m": 2.908590488459595e-07,
+        "rms_m": 9.943651254876244e-08,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "22": {
+        "max_m": 2.8361179715830076e-07,
+        "rms_m": 1.1034838580962012e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "23": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.7829528901967037e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "24": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.809534808686922e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "25": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.911678227097242e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      }
+    },
+    "Hit": {
+      "1": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.9116782270350914e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "2": {
+        "max_m": 3.0692413588440104e-07,
+        "rms_m": 1.3829071910671476e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "3": {
+        "max_m": 2.6679424536268925e-07,
+        "rms_m": 1.0814571040547792e-07,
+        "worst_mesh": "Seed | overlapping closed bud",
+        "compared_runtime_vertices": 22095
+      },
+      "4": {
+        "max_m": 3.3618550787650747e-07,
+        "rms_m": 1.329819913986155e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "5": {
+        "max_m": 4.622363292128284e-07,
+        "rms_m": 1.1423928466935236e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "6": {
+        "max_m": 4.409239409142174e-07,
+        "rms_m": 1.1908695483147845e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "7": {
+        "max_m": 4.702874605300167e-07,
+        "rms_m": 1.0547870716275489e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "8": {
+        "max_m": 5.39022607881634e-07,
+        "rms_m": 1.427910029733823e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "9": {
+        "max_m": 5.773118232355046e-07,
+        "rms_m": 1.2594221094286504e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "10": {
+        "max_m": 5.960930025139533e-07,
+        "rms_m": 1.2940144267169186e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "11": {
+        "max_m": 7.028863819869002e-07,
+        "rms_m": 1.1547995286589073e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "12": {
+        "max_m": 5.947878207734902e-07,
+        "rms_m": 1.1528016317144779e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "13": {
+        "max_m": 4.936677555633651e-07,
+        "rms_m": 1.2981333837022427e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "14": {
+        "max_m": 3.4691234418460226e-07,
+        "rms_m": 1.3057325403663074e-07,
+        "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+        "compared_runtime_vertices": 22095
+      },
+      "15": {
+        "max_m": 3.637836982761655e-07,
+        "rms_m": 2.0980802659049373e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "16": {
+        "max_m": 2.4027400513659813e-07,
+        "rms_m": 1.1124344208054955e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      },
+      "17": {
+        "max_m": 3.686343745812337e-07,
+        "rms_m": 1.9117642845287965e-07,
+        "worst_mesh": "Head | cheeks, lips and grown ears",
+        "compared_runtime_vertices": 22095
+      }
+    }
+  },
+  "clip_seconds": {
+    "Idle": 1.3333333333333333,
+    "Walk": 1.0,
+    "Run": 0.6666666666666666,
+    "Jump": 1.0,
+    "Attack": 1.0,
+    "Hit": 0.6666666666666666
+  },
+  "rig_matrix_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "glb_node_counts": {
+    "skinned_meshes": 19,
+    "joints": 27,
+    "skeleton_container": 1
+  },
+  "importer_only_helpers": [
+    "Export | Eye.L | independent eyelid",
+    "Export | Eye.R | independent eyelid"
+  ],
+  "runtime_root_joint_translation": [
+    0,
+    0,
+    0
+  ],
+  "reimport_bbox_m": [
+    [
+      -0.3087943196296692,
+      -0.4357748031616211,
+      -1.6312226591708168e-07
+    ],
+    [
+      0.3087943196296692,
+      0.4826928973197937,
+      0.7000001668930054
+    ]
+  ],
+  "dimensions_xyz_m": [
+    0.6175886392593384,
+    0.9184677004814148,
+    0.7000003457069397
+  ],
+  "gltf_axis_landmarks": {
+    "left_eye_mean": [
+      0.19708622992038727,
+      0.3871499001979828,
+      0.3465193212032318
+    ],
+    "seed_mean": [
+      0.00293359556235373,
+      0.5209673047065735,
+      -0.2629072368144989
+    ],
+    "fore_claw_min_Y": 0.002711968030780554,
+    "seed_max_Y": 0.7000001668930054
+  },
+  "neutral_vertex_comparison": {
+    "max_m": 3.099443688370229e-07,
+    "rms_m": 1.7551370278776496e-07,
+    "worst_mesh": "Body | continuous shoulder, thigh and foot loops",
+    "compared_runtime_vertices": 22095
+  },
+  "max_skin_geometry_delta_m": 2.014138772210572e-06,
+  "reimport_weight_max_error": 1.1734664440155029e-07,
+  "reimport_influences_max": 4,
+  "pass": true
+}

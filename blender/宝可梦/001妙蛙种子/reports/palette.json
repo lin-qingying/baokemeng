@@ -1,0 +1,30 @@
+{
+  "HOME": {
+    "skin_median_rgb": [
+      130.0,
+      205.0,
+      192.0
+    ],
+    "seed_median_rgb": [
+      77.0,
+      165.0,
+      50.0
+    ],
+    "skin_pixels": 67636,
+    "seed_pixels": 22399
+  },
+  "MODEL": {
+    "skin_median_rgb": [
+      128.0,
+      204.0,
+      193.0
+    ],
+    "seed_median_rgb": [
+      77.0,
+      165.0,
+      51.0
+    ],
+    "skin_pixels": 121703,
+    "seed_pixels": 36027
+  }
+}
