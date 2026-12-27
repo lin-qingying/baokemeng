@@ -1,0 +1,34 @@
+{
+  "letsgo": {
+    "cranial_width_35H": 0.4063,
+    "cranial_width_43H": 0.4359,
+    "near_eye_center_from_top_H": 0.3682,
+    "near_eye_dark_width_H": 0.0848,
+    "near_cheek_center_from_top_H": 0.47,
+    "foot_split_from_top_H": 0.929
+  },
+  "bdsp": {
+    "cranial_width_35H": 0.4207,
+    "cranial_width_43H": 0.4451,
+    "near_eye_center_from_top_H": 0.3438,
+    "near_eye_dark_width_H": 0.0793,
+    "near_cheek_center_from_top_H": 0.4482,
+    "foot_split_from_top_H": 0.9126
+  },
+  "checkpoint": {
+    "cranial_width_35H": 0.4052,
+    "cranial_width_43H": 0.4399,
+    "near_eye_center_from_top_H": 0.369,
+    "near_eye_dark_width_H": 0.0793,
+    "near_cheek_center_from_top_H": 0.4656,
+    "foot_split_from_top_H": 0.9306
+  },
+  "revised": {
+    "cranial_width_35H": 0.4139,
+    "cranial_width_43H": 0.4486,
+    "near_eye_center_from_top_H": 0.3768,
+    "near_eye_dark_width_H": 0.083,
+    "near_cheek_center_from_top_H": 0.4595,
+    "foot_split_from_top_H": 0.9356
+  }
+}

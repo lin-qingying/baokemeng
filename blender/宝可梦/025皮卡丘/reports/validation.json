@@ -1,0 +1,121 @@
+{
+  "asset": "Pikachu #0025 · standard male",
+  "blender_version": "4.3.2",
+  "blender_sha256": "7358577e3c706c07b84369db9fb335fd80db5fbf827c267ac5b399ac31c33abc",
+  "glb_sha256": "00d617f348a74b8c2e67437b42852d558af547e4efcd78a32507a3e964963426",
+  "units": "1 BU = 1 metre",
+  "evaluated_geometry_z_min_m": -2.151411937489911e-09,
+  "evaluated_geometry_z_max_m": 0.3999999761581421,
+  "height_m": 0.399999978309554,
+  "ear_highest": true,
+  "ear_tip_weight_at_highest_min": 1.0,
+  "raw_geometry_z_min_m": 0.0,
+  "raw_geometry_z_max_m": 0.4000000059604645,
+  "sole_contact_center_xyz_m": [
+    0.0,
+    -9.313225746154785e-10,
+    -1.9703246256774776e-09
+  ],
+  "comparison_tolerance_m": 1e-07,
+  "armature_root": "Creature.Rig",
+  "root_trs": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation_euler": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "front_blender": "-Y",
+  "up_blender": "+Z",
+  "front_gltf": "+Z",
+  "up_gltf": "+Y",
+  "glb_root": "Creature.Rig",
+  "glb_single_root": true,
+  "glb_cameras": 0,
+  "glb_lights": 0,
+  "glb_evaluated_axis_y_accessor_bounds_m": [
+    0.0,
+    0.4000000059604645
+  ],
+  "glb_reimport_bounds_max_abs_delta_m": 5.960464477539063e-08,
+  "shape_keys": 0,
+  "blender_meshes": 4,
+  "bones": 19,
+  "total_vertices": 32212,
+  "total_faces": 32022,
+  "triangles": 64408,
+  "all_vertices_weighted": true,
+  "maximum_influences_per_vertex": 4,
+  "max_weight_sum_deviation": 4.470348358154297e-08,
+  "pose_smoke_tests": {
+    "EarTip.L": {
+      "max_moved_m": 0.014028702798026253,
+      "rest_return_max_abs_m": 0.0
+    },
+    "Tail.Blade": {
+      "max_moved_m": 0.04103535345481592,
+      "rest_return_max_abs_m": 0.0
+    },
+    "Forepaw.R": {
+      "max_moved_m": 0.015558006371415814,
+      "rest_return_max_abs_m": 0.0
+    },
+    "Head": {
+      "max_moved_m": 0.049918528783268856,
+      "rest_return_max_abs_m": 0.0
+    }
+  },
+  "glb_skins": 1,
+  "glb_images_embedded": 1,
+  "geometry": [
+    {
+      "mesh": "01 • Body",
+      "vertices": 29442,
+      "faces": 29182,
+      "nonmanifold_edges": 0,
+      "connected_components": 1,
+      "extremely_small_faces": 0,
+      "signed_volume_m3": 0.00579395694592117
+    },
+    {
+      "mesh": "02 • Nose",
+      "vertices": 288,
+      "faces": 254,
+      "nonmanifold_edges": 0,
+      "connected_components": 1,
+      "extremely_small_faces": 0,
+      "signed_volume_m3": 1.768019602432319e-08
+    },
+    {
+      "mesh": "03 • Mouth crease",
+      "vertices": 910,
+      "faces": 902,
+      "nonmanifold_edges": 0,
+      "connected_components": 1,
+      "extremely_small_faces": 0,
+      "signed_volume_m3": 3.1013623951708516e-08
+    },
+    {
+      "mesh": "07 • Lightning tail",
+      "vertices": 1572,
+      "faces": 1684,
+      "nonmanifold_edges": 0,
+      "connected_components": 1,
+      "extremely_small_faces": 0,
+      "signed_volume_m3": 0.00010349008679451503
+    }
+  ],
+  "warnings": [
+    "Public reference images do not define unique hidden geometry, exact RGB or an official production skeleton. Independent reconstruction, not official asset."
+  ]
+}

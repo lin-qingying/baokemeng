@@ -1,0 +1,264 @@
+{
+  "alert": {
+    "bone_world_rest_axes_and_degrees": {
+      "Head": [
+        [
+          0,
+          1,
+          0
+        ],
+        -9
+      ],
+      "Ear.L": [
+        [
+          0,
+          1,
+          0
+        ],
+        -12
+      ],
+      "EarTip.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        8
+      ],
+      "Ear.R": [
+        [
+          0,
+          1,
+          0
+        ],
+        -11
+      ],
+      "EarTip.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        -10
+      ],
+      "Arm.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        -25
+      ],
+      "Forepaw.L": [
+        [
+          0,
+          1,
+          0
+        ],
+        9
+      ],
+      "Arm.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        -9
+      ],
+      "Tail.Base": [
+        [
+          1,
+          0,
+          0
+        ],
+        10
+      ],
+      "Tail.Mid": [
+        [
+          0,
+          0,
+          1
+        ],
+        -12
+      ]
+    },
+    "meshes": {
+      "01 • Body": {
+        "moved_mm": 66.17656315767141,
+        "edge_stretch_p01_p50_p99": [
+          0.835250059474999,
+          1.0,
+          1.1693111749988252
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "02 • Nose": {
+        "moved_mm": 11.015693731506099,
+        "edge_stretch_p01_p50_p99": [
+          0.9999637096508865,
+          0.9999999133189069,
+          1.0000321245732837
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "03 • Mouth crease": {
+        "moved_mm": 8.949928520832726,
+        "edge_stretch_p01_p50_p99": [
+          0.9999621147647427,
+          1.000000426035864,
+          1.0000346424491011
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "07 • Lightning tail": {
+        "moved_mm": 69.57414510249689,
+        "edge_stretch_p01_p50_p99": [
+          0.9784451151214312,
+          1.000000041500067,
+          1.0173452431995995
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      }
+    },
+    "reset_max_m": 0.0
+  },
+  "step": {
+    "bone_world_rest_axes_and_degrees": {
+      "Chest": [
+        [
+          0,
+          1,
+          0
+        ],
+        -4
+      ],
+      "Head": [
+        [
+          0,
+          1,
+          0
+        ],
+        5
+      ],
+      "Ear.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        10
+      ],
+      "Ear.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        -8
+      ],
+      "Hip.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        14
+      ],
+      "Foot.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        -13
+      ],
+      "Hip.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        -8
+      ],
+      "Foot.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        9
+      ],
+      "Arm.L": [
+        [
+          1,
+          0,
+          0
+        ],
+        18
+      ],
+      "Arm.R": [
+        [
+          1,
+          0,
+          0
+        ],
+        -17
+      ],
+      "Tail.Base": [
+        [
+          0,
+          0,
+          1
+        ],
+        7
+      ]
+    },
+    "meshes": {
+      "01 • Body": {
+        "moved_mm": 33.10130047937667,
+        "edge_stretch_p01_p50_p99": [
+          0.8691696300625593,
+          1.0,
+          1.1393742725341913
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "02 • Nose": {
+        "moved_mm": 3.7322976939755983,
+        "edge_stretch_p01_p50_p99": [
+          0.9999893546347083,
+          1.0000000395573072,
+          1.0000107200007633
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "03 • Mouth crease": {
+        "moved_mm": 4.1318770886051945,
+        "edge_stretch_p01_p50_p99": [
+          0.9999593154432043,
+          1.0000005941661945,
+          1.000050240455682
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      },
+      "07 • Lightning tail": {
+        "moved_mm": 25.8491809670405,
+        "edge_stretch_p01_p50_p99": [
+          0.9999093660068509,
+          0.9999999966810119,
+          1.000095073619676
+        ],
+        "collapsed_edges_below_0.2": 0,
+        "stretched_edges_above_3": 0
+      }
+    },
+    "reset_max_m": 0.0
+  }
+}
