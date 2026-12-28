@@ -1,0 +1,181 @@
+{
+  "objects": {
+    "Shell · 盾缝白缘一体甲": {
+      "vertices": 15490,
+      "triangles": 30976,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "ShellRim · 一体环抱甲唇": {
+      "vertices": 6656,
+      "triangles": 13312,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Neck · 渐收颈座": {
+      "vertices": 782,
+      "triangles": 1560,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Head · 颅颊短吻口腔连续曲面": {
+      "vertices": 17476,
+      "triangles": 34948,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Ear.R · 双曲羽鳍": {
+      "vertices": 10202,
+      "triangles": 20400,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Ear.L · 双曲羽鳍": {
+      "vertices": 10202,
+      "triangles": 20400,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Arm.R · 肩前掌三爪共面环": {
+      "vertices": 3198,
+      "triangles": 6392,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Leg.R · 连续髋踝与三趾掌垫": {
+      "vertices": 4498,
+      "triangles": 8992,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Arm.L · 肩前掌三爪共面环": {
+      "vertices": 3198,
+      "triangles": 6392,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Leg.L · 连续髋踝与三趾掌垫": {
+      "vertices": 4498,
+      "triangles": 8992,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Tail · 连续底弧与双层回卷": {
+      "vertices": 15554,
+      "triangles": 31104,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Naris.R": {
+      "vertices": 146,
+      "triangles": 288,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "CheekPigment.R": {
+      "vertices": 838,
+      "triangles": 1672,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Eye.R": {
+      "vertices": 2786,
+      "triangles": 5568,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "UpperLid.R": {
+      "vertices": 274,
+      "triangles": 544,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Fang.R · 上唇牙槽": {
+      "vertices": 366,
+      "triangles": 728,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Naris.L": {
+      "vertices": 146,
+      "triangles": 288,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "CheekPigment.L": {
+      "vertices": 838,
+      "triangles": 1672,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Eye.L": {
+      "vertices": 2786,
+      "triangles": 5568,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "UpperLid.L": {
+      "vertices": 274,
+      "triangles": 544,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    },
+    "Fang.L · 上唇牙槽": {
+      "vertices": 366,
+      "triangles": 728,
+      "nonadjacent": 0,
+      "closed": true,
+      "bad_sample": []
+    }
+  },
+  "contacts": {
+    "Shell · 盾缝白缘一体甲 / ShellRim · 一体环抱甲唇": 1358,
+    "Shell · 盾缝白缘一体甲 / Neck · 渐收颈座": 197,
+    "Shell · 盾缝白缘一体甲 / Head · 颅颊短吻口腔连续曲面": 324,
+    "Shell · 盾缝白缘一体甲 / Arm.R · 肩前掌三爪共面环": 320,
+    "Shell · 盾缝白缘一体甲 / Leg.R · 连续髋踝与三趾掌垫": 360,
+    "Shell · 盾缝白缘一体甲 / Arm.L · 肩前掌三爪共面环": 330,
+    "Shell · 盾缝白缘一体甲 / Leg.L · 连续髋踝与三趾掌垫": 364,
+    "Shell · 盾缝白缘一体甲 / Tail · 连续底弧与双层回卷": 246,
+    "ShellRim · 一体环抱甲唇 / Arm.R · 肩前掌三爪共面环": 196,
+    "ShellRim · 一体环抱甲唇 / Leg.R · 连续髋踝与三趾掌垫": 204,
+    "ShellRim · 一体环抱甲唇 / Arm.L · 肩前掌三爪共面环": 196,
+    "ShellRim · 一体环抱甲唇 / Leg.L · 连续髋踝与三趾掌垫": 204,
+    "Neck · 渐收颈座 / Head · 颅颊短吻口腔连续曲面": 208,
+    "Head · 颅颊短吻口腔连续曲面 / Ear.R · 双曲羽鳍": 448,
+    "Head · 颅颊短吻口腔连续曲面 / Ear.L · 双曲羽鳍": 436,
+    "Head · 颅颊短吻口腔连续曲面 / Naris.R": 50,
+    "Head · 颅颊短吻口腔连续曲面 / CheekPigment.R": 138,
+    "Head · 颅颊短吻口腔连续曲面 / Eye.R": 464,
+    "Head · 颅颊短吻口腔连续曲面 / UpperLid.R": 224,
+    "Head · 颅颊短吻口腔连续曲面 / Fang.R · 上唇牙槽": 99,
+    "Head · 颅颊短吻口腔连续曲面 / Naris.L": 50,
+    "Head · 颅颊短吻口腔连续曲面 / CheekPigment.L": 134,
+    "Head · 颅颊短吻口腔连续曲面 / Eye.L": 448,
+    "Head · 颅颊短吻口腔连续曲面 / UpperLid.L": 160,
+    "Head · 颅颊短吻口腔连续曲面 / Fang.L · 上唇牙槽": 97,
+    "Eye.R / UpperLid.R": 172,
+    "Eye.L / UpperLid.L": 172
+  },
+  "scope": "静态艺术闸门通过时的 R23 雕塑（绑定前）。不作为实时拓扑或动作验收；最终固定网格、口腔/眼睑附件和云尾另行逐帧验证。"
+}

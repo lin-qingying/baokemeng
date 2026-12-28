@@ -1,0 +1,187 @@
+{
+  "node_types": {
+    "ARMATURE": 1,
+    "MESH": 22,
+    "EMPTY": 5
+  },
+  "root_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "joints": 44,
+  "joint_names": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Ear.Base.L",
+    "Ear.Tip.L",
+    "Eye.R",
+    "Ear.Base.R",
+    "Ear.Tip.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Finger.1.L",
+    "Finger.2.L",
+    "Finger.3.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Finger.1.R",
+    "Finger.2.R",
+    "Finger.3.R",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Toe.1.L",
+    "Toe.2.L",
+    "Toe.3.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R",
+    "Toe.1.R",
+    "Toe.2.R",
+    "Toe.3.R",
+    "Tail.Root",
+    "Tail.Stem",
+    "Tail.Fork",
+    "Tail.Upper",
+    "Tail.UpperTip",
+    "Tail.Lower",
+    "Tail.LowerTip"
+  ],
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit",
+    "Face"
+  ],
+  "image_names": [
+    "eyes",
+    "plastron",
+    "carapace",
+    "云卷自产点色"
+  ],
+  "all_images_embedded": true,
+  "fixed_triangle_count": 201068,
+  "materials": [
+    "皮肤 · 青蓝紫",
+    "爪牙 · 象牙",
+    "颊斑 · 靛",
+    "羽鳍 · 内折微色",
+    "眼 · 单侧巩膜琥珀虹膜",
+    "口腔 · 唇腭内缘",
+    "口腔 · 舌面",
+    "唇缘 · 渐变青紫",
+    "鼻孔",
+    "弧面腹甲与盾缝",
+    "弓形背盾与分区",
+    "壳缘 · 暖白",
+    "云尾 · 原雕塑点色烘焙",
+    "嘴线 · 深蓝"
+  ],
+  "morph_nodes": [
+    [
+      "Eye.L.001",
+      [
+        "Basis",
+        "合睑.L"
+      ]
+    ],
+    [
+      "Eye.R.001",
+      [
+        "Basis",
+        "合睑.R"
+      ]
+    ],
+    [
+      "Head · 颅颊短吻口腔连续曲面.001",
+      [
+        "Basis",
+        "合睑.L",
+        "合睑.R"
+      ]
+    ],
+    [
+      "UpperLid.L.001",
+      [
+        "Basis",
+        "合睑.L"
+      ]
+    ],
+    [
+      "UpperLid.R.001",
+      [
+        "Basis",
+        "合睑.R"
+      ]
+    ]
+  ],
+  "geometry_nodes": [
+    "Arm.L · 肩前掌三爪共面环",
+    "Arm.R · 肩前掌三爪共面环",
+    "CheekPigment.L",
+    "CheekPigment.R",
+    "Ear.L · 双曲羽鳍",
+    "Ear.R · 双曲羽鳍",
+    "Eye.L",
+    "Eye.R",
+    "Fang.L · 上唇牙槽",
+    "Fang.R · 上唇牙槽",
+    "Head · 颅颊短吻口腔连续曲面",
+    "Leg.L · 连续髋踝与三趾掌垫",
+    "Leg.R · 连续髋踝与三趾掌垫",
+    "Naris.L",
+    "Naris.R",
+    "Neck · 渐收颈座",
+    "Shell · 盾缝白缘一体甲",
+    "ShellRim · 一体环抱甲唇",
+    "Tail · 连续底弧与双层回卷",
+    "UpperLid.L",
+    "UpperLid.R"
+  ],
+  "raw_meshes": 21,
+  "helper_meshes_created_only_by_blender_importer": [
+    "Icosphere"
+  ],
+  "facial_weight_channels_per_clip": {
+    "Idle": 5,
+    "Walk": 5,
+    "Run": 5,
+    "Jump": 5,
+    "Attack": 5,
+    "Hit": 5,
+    "Face": 5
+  }
+}

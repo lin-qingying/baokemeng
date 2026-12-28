@@ -1,0 +1,16 @@
+{
+  "version": "11ae47820f939583a19688b96345838c2654e8b7564914df51f77d9ed090ca9e",
+  "source": "cold",
+  "scope": "全帧",
+  "samples": 340,
+  "meshes": 21,
+  "pairs_checked_every_sample": 210,
+  "required_connections": 20,
+  "errors": 0,
+  "max_cold_deviation_mm": 0.009697485438664444,
+  "max_sole_z_vs_goal_mm": 0.0003398507913074389,
+  "max_planar_plant_vs_goal_mm": 0.00036205994054305893,
+  "time_seconds": 512.3714470863342,
+  "unintended_self_pairs_total": 0,
+  "unintended_cross_pairs_total": 0
+}

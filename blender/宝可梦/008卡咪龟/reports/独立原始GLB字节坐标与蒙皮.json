@@ -1,0 +1,72 @@
+{
+  "raw_Y_up_bounds": [
+    [
+      -0.4330662786960602,
+      4.5957506245031254e-08,
+      -0.5315617918968201
+    ],
+    [
+      0.43306615948677063,
+      1.000000238418579,
+      0.3084254860877991
+    ]
+  ],
+  "height_m": 1.000000238418579,
+  "sole_area_centroid_XZ_m": [
+    7.450580596923828e-09,
+    -2.2757625117719726e-08
+  ],
+  "facing_plus_Z_muzzle_ahead_of_shell_m": 0.3395635485649109,
+  "root_identity": true,
+  "max_skin_weight_sum_error": 1.371372491121292e-07,
+  "bad_weight_sum_vertices": 0,
+  "weighted_joint_limit": 4,
+  "action_channel_checks": {
+    "Idle": {
+      "dynamic": 33,
+      "constant": 104,
+      "weights": 5,
+      "max_step_value_delta": 5.960464477539063e-08
+    },
+    "Walk": {
+      "dynamic": 41,
+      "constant": 96,
+      "weights": 5,
+      "max_step_value_delta": 1.7881393432617188e-07
+    },
+    "Run": {
+      "dynamic": 40,
+      "constant": 97,
+      "weights": 5,
+      "max_step_value_delta": 1.7881393432617188e-07
+    },
+    "Jump": {
+      "dynamic": 40,
+      "constant": 97,
+      "weights": 5,
+      "max_step_value_delta": 1.1920928955078125e-07
+    },
+    "Attack": {
+      "dynamic": 45,
+      "constant": 92,
+      "weights": 5,
+      "max_step_value_delta": 1.1920928955078125e-07
+    },
+    "Hit": {
+      "dynamic": 36,
+      "constant": 101,
+      "weights": 5,
+      "max_step_value_delta": 1.1920928955078125e-07
+    },
+    "Face": {
+      "dynamic": 20,
+      "constant": 117,
+      "weights": 5,
+      "max_step_value_delta": 1.1920928955078125e-07
+    }
+  },
+  "mesh_count": 21,
+  "raw_root_names": [
+    "Creature.Rig"
+  ]
+}

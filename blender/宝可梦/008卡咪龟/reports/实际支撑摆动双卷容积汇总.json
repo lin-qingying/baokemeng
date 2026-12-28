@@ -1,0 +1,998 @@
+{
+  "source": {
+    "Rest": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 4.5957506245031254e-05,
+      "swing_peak_left_right_mm": {
+        "L": 6.55336975796672e-05,
+        "R": 4.5957506245031254e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              0.0,
+              0.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              6.55336975796672e-05,
+              6.55336975796672e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              0.0,
+              0.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              4.5957506245031254e-05,
+              4.5957506245031254e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        100.0,
+        100.0
+      ],
+      "ear_volume_percent_range": [
+        100.0,
+        100.0
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Attack": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 3.586885100048676e-05,
+      "swing_peak_left_right_mm": {
+        "L": 17.948653548955917,
+        "R": 3.586885100048676e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 3.347765431187529e-05,
+            "actual_z_range_mm": [
+              -3.506305290557066e-05,
+              4.155731403443497e-05
+            ]
+          },
+          {
+            "source_frames": [
+              12.0,
+              19.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 7.450580596923828e-05,
+            "actual_z_range_mm": [
+              -4.463547043087601e-05,
+              2.55388670211687e-05
+            ]
+          },
+          {
+            "source_frames": [
+              25.0,
+              25.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              1.895696755127574e-05,
+              1.895696755127574e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 4.646954937877637e-05,
+            "actual_z_range_mm": [
+              -3.5664072584040696e-05,
+              3.586885100048676e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        97.00652297662745,
+        103.06500658826803
+      ],
+      "ear_volume_percent_range": [
+        99.25176360350673,
+        100.54968567027794
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Run": {
+      "both_above_1mm_frames": [
+        8.5,
+        9.0,
+        9.5,
+        17.5,
+        18.0,
+        18.5
+      ],
+      "true_peak_clearance_mm": 27.902256697416306,
+      "swing_peak_left_right_mm": {
+        "L": 51.98167636990547,
+        "R": 51.98165029287338
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              8.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 6.8690959045983e-05,
+            "actual_z_range_mm": [
+              -4.716238777291437e-05,
+              2.806581278491649e-05
+            ]
+          },
+          {
+            "source_frames": [
+              19.0,
+              19.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              -6.032792043697555e-06,
+              -6.032792043697555e-06
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              10.0,
+              17.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 6.143906154658885e-05,
+            "actual_z_range_mm": [
+              -5.1389946520430385e-05,
+              2.6793628649102175e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        96.98587370933097,
+        102.94442392215961
+      ],
+      "ear_volume_percent_range": [
+        99.33516760925598,
+        100.55259908446192
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Hit": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 2.2462160131908604e-05,
+      "swing_peak_left_right_mm": {
+        "L": 2.799708909151377e-05,
+        "R": 3.586885100048676e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              19.0
+            ],
+            "count": 37,
+            "actual_world_plant_drift_mm": 5.961601237516736e-05,
+            "actual_z_range_mm": [
+              -5.9811526398334536e-05,
+              2.799708909151377e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              19.0
+            ],
+            "count": 37,
+            "actual_world_plant_drift_mm": 5.978626700380457e-05,
+            "actual_z_range_mm": [
+              -3.028409878425009e-05,
+              3.586885100048676e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        98.04807415857043,
+        102.40562904992998
+      ],
+      "ear_volume_percent_range": [
+        98.98979664804376,
+        100.68737862480073
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Walk": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 4.872416070611507e-05,
+      "swing_peak_left_right_mm": {
+        "L": 31.99615702033043,
+        "R": 31.996145844459534
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              14.5
+            ],
+            "count": 28,
+            "actual_world_plant_drift_mm": 8.940696716308594e-05,
+            "actual_z_range_mm": [
+              -3.7451002299349057e-05,
+              4.872416070611507e-05
+            ]
+          },
+          {
+            "source_frames": [
+              25.0,
+              25.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              5.516710643860279e-06,
+              5.516710643860279e-06
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              2.5
+            ],
+            "count": 4,
+            "actual_world_plant_drift_mm": 2.6863450374185957e-05,
+            "actual_z_range_mm": [
+              -5.9605326896416955e-05,
+              1.6498802324349526e-05
+            ]
+          },
+          {
+            "source_frames": [
+              13.0,
+              25.0
+            ],
+            "count": 25,
+            "actual_world_plant_drift_mm": 4.712160915387242e-05,
+            "actual_z_range_mm": [
+              -4.6371241069209646e-05,
+              4.169478984294983e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        97.91140549821304,
+        102.054752809744
+      ],
+      "ear_volume_percent_range": [
+        99.59720846257542,
+        100.35888361836271
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Jump": {
+      "both_above_1mm_frames": [
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5
+      ],
+      "true_peak_clearance_mm": 166.80893301963806,
+      "swing_peak_left_right_mm": {
+        "L": 166.80893301963806,
+        "R": 166.80897772312164
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 4.471576007432864e-05,
+            "actual_z_range_mm": [
+              -3.506305290557066e-05,
+              2.754961769824149e-05
+            ]
+          },
+          {
+            "source_frames": [
+              21.0,
+              27.0
+            ],
+            "count": 13,
+            "actual_world_plant_drift_mm": 7.957223565613414e-05,
+            "actual_z_range_mm": [
+              -2.1141715933481464e-05,
+              3.347938104525383e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 4.474227186092851e-05,
+            "actual_z_range_mm": [
+              -3.007789928233251e-05,
+              3.870428599839215e-05
+            ]
+          },
+          {
+            "source_frames": [
+              21.0,
+              27.0
+            ],
+            "count": 13,
+            "actual_world_plant_drift_mm": 7.785356790264393e-05,
+            "actual_z_range_mm": [
+              -2.1587624132735073e-05,
+              3.801702064265555e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        96.85551862254353,
+        103.06824019915672
+      ],
+      "ear_volume_percent_range": [
+        99.43766301443392,
+        100.44419143259424
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Face": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 1.895696755127574e-05,
+      "swing_peak_left_right_mm": {
+        "L": 1.895696755127574e-05,
+        "R": 3.586885100048676e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              33.0
+            ],
+            "count": 65,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              1.895696755127574e-05,
+              1.895696755127574e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              33.0
+            ],
+            "count": 65,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              3.586885100048676e-05,
+              3.586885100048676e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        99.34905438752634,
+        100.64767008068063
+      ],
+      "ear_volume_percent_range": [
+        99.60048312368183,
+        100.35664506116207
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Idle": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 1.001916416498716e-05,
+      "swing_peak_left_right_mm": {
+        "L": 3.801699222094612e-05,
+        "R": 3.801702064265555e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 5.271647758068482e-05,
+            "actual_z_range_mm": [
+              -4.491036520448688e-05,
+              3.801699222094612e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 6.086862799444464e-05,
+            "actual_z_range_mm": [
+              -4.9585452188694035e-05,
+              3.801702064265555e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        98.69770395645111,
+        101.28909542344529
+      ],
+      "ear_volume_percent_range": [
+        99.6810544101742,
+        100.29077973535851
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    }
+  },
+  "cold": {
+    "Rest": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 4.582071966297008e-05,
+      "swing_peak_left_right_mm": {
+        "L": 6.740759062040524e-05,
+        "R": 4.582071966297008e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              0.0,
+              0.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              6.740759062040524e-05,
+              6.740759062040524e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              0.0,
+              0.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              4.582071966297008e-05,
+              4.582071966297008e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        100.0,
+        100.0
+      ],
+      "ear_volume_percent_range": [
+        100.0,
+        100.0
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Attack": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 7.85729525887291e-06,
+      "swing_peak_left_right_mm": {
+        "L": 17.948580905795097,
+        "R": 7.85729525887291e-06
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 0.00013407007320699813,
+            "actual_z_range_mm": [
+              -0.00015444122425378737,
+              6.529612051053846e-05
+            ]
+          },
+          {
+            "source_frames": [
+              12.0,
+              19.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 0.00018128044993574082,
+            "actual_z_range_mm": [
+              -0.0001314957103204506,
+              9.33626438381907e-05
+            ]
+          },
+          {
+            "source_frames": [
+              25.0,
+              25.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              -9.842798931458674e-05,
+              -9.842798931458674e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 0.00016340398937062404,
+            "actual_z_range_mm": [
+              -0.0002446728899485606,
+              7.85729525887291e-06
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        97.00640448621134,
+        103.06492325203152
+      ],
+      "ear_volume_percent_range": [
+        99.25177372635717,
+        100.5496850176483
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Run": {
+      "both_above_1mm_frames": [
+        8.5,
+        9.0,
+        9.5,
+        17.5,
+        18.0,
+        18.5
+      ],
+      "true_peak_clearance_mm": 27.902251109480858,
+      "swing_peak_left_right_mm": {
+        "L": 51.98165401816368,
+        "R": 51.981642842292786
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              8.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 0.00016118070224511576,
+            "actual_z_range_mm": [
+              -7.433018822666781e-05,
+              7.498991294596635e-05
+            ]
+          },
+          {
+            "source_frames": [
+              19.0,
+              19.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              -4.196891723040608e-05,
+              -4.196891723040608e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              10.0,
+              17.0
+            ],
+            "count": 15,
+            "actual_world_plant_drift_mm": 0.00019428737179048804,
+            "actual_z_range_mm": [
+              -0.0001110771279400069,
+              4.0993654693011194e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        96.98579165648991,
+        102.944365409456
+      ],
+      "ear_volume_percent_range": [
+        99.33521346721015,
+        100.5526532394187
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Hit": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": -3.4474339827283984e-05,
+      "swing_peak_left_right_mm": {
+        "L": 1.5041678125271574e-05,
+        "R": -3.4474339827283984e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              19.0
+            ],
+            "count": 37,
+            "actual_world_plant_drift_mm": 0.0001650176818303817,
+            "actual_z_range_mm": [
+              -0.00012792025927410577,
+              1.5041678125271574e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              19.0
+            ],
+            "count": 37,
+            "actual_world_plant_drift_mm": 0.00010931745852377324,
+            "actual_z_range_mm": [
+              -0.00022633371088431886,
+              -3.4474339827283984e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        98.04791001465416,
+        102.40546717458021
+      ],
+      "ear_volume_percent_range": [
+        98.98981159477933,
+        100.68732628221646
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Walk": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": 0.000184487831234037,
+      "swing_peak_left_right_mm": {
+        "L": 31.99630230665207,
+        "R": 31.9962278008461
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              14.5
+            ],
+            "count": 28,
+            "actual_world_plant_drift_mm": 0.00010803341865539551,
+            "actual_z_range_mm": [
+              2.5128684910669108e-05,
+              0.000184487831234037
+            ]
+          },
+          {
+            "source_frames": [
+              25.0,
+              25.0
+            ],
+            "count": 1,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              0.00016681991610312252,
+              0.00016681991610312252
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              2.5
+            ],
+            "count": 4,
+            "actual_world_plant_drift_mm": 4.6079296159941633e-05,
+            "actual_z_range_mm": [
+              3.78832964997855e-05,
+              0.00015430831012963608
+            ]
+          },
+          {
+            "source_frames": [
+              13.0,
+              25.0
+            ],
+            "count": 25,
+            "actual_world_plant_drift_mm": 0.00016049041769309352,
+            "actual_z_range_mm": [
+              -1.6790522749943193e-05,
+              0.00016068401009761146
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        97.91132042436858,
+        102.05459277914454
+      ],
+      "ear_volume_percent_range": [
+        99.59714419020261,
+        100.35883452466507
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Jump": {
+      "both_above_1mm_frames": [
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5
+      ],
+      "true_peak_clearance_mm": 166.80879890918732,
+      "swing_peak_left_right_mm": {
+        "L": 166.8088585138321,
+        "R": 166.80879890918732
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 0.00012897982340936214,
+            "actual_z_range_mm": [
+              -0.00013261293929645035,
+              3.611233978517703e-05
+            ]
+          },
+          {
+            "source_frames": [
+              21.0,
+              27.0
+            ],
+            "count": 13,
+            "actual_world_plant_drift_mm": 0.00017165071083843922,
+            "actual_z_range_mm": [
+              -0.00011496106822050933,
+              3.477140353425057e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              6.5
+            ],
+            "count": 12,
+            "actual_world_plant_drift_mm": 0.0001817397915235761,
+            "actual_z_range_mm": [
+              -0.0001693407796210522,
+              -5.6524754654674325e-05
+            ]
+          },
+          {
+            "source_frames": [
+              21.0,
+              27.0
+            ],
+            "count": 13,
+            "actual_world_plant_drift_mm": 9.191245856846454e-05,
+            "actual_z_range_mm": [
+              -0.00014364610478878603,
+              -6.64774688630132e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        96.85542498726969,
+        103.0681668105768
+      ],
+      "ear_volume_percent_range": [
+        99.43764671125932,
+        100.44413616693943
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Face": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": -9.842798931458674e-05,
+      "swing_peak_left_right_mm": {
+        "L": -9.842798931458674e-05,
+        "R": -9.804915634958888e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              33.0
+            ],
+            "count": 65,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              -9.842798931458674e-05,
+              -9.842798931458674e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              33.0
+            ],
+            "count": 65,
+            "actual_world_plant_drift_mm": 0.0,
+            "actual_z_range_mm": [
+              -9.804915634958888e-05,
+              -9.804915634958888e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        99.34897282219164,
+        100.64755557803491
+      ],
+      "ear_volume_percent_range": [
+        99.60041351320797,
+        100.35661950513524
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    },
+    "Idle": {
+      "both_above_1mm_frames": [],
+      "true_peak_clearance_mm": -2.271863763780857e-05,
+      "swing_peak_left_right_mm": {
+        "L": -1.797488380361756e-05,
+        "R": -2.271863763780857e-05
+      },
+      "stance": {
+        "L": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 0.00011436346382143103,
+            "actual_z_range_mm": [
+              -0.0001418416388787591,
+              -1.797488380361756e-05
+            ]
+          }
+        ],
+        "R": [
+          {
+            "source_frames": [
+              1.0,
+              25.0
+            ],
+            "count": 49,
+            "actual_world_plant_drift_mm": 0.0001317551973707623,
+            "actual_z_range_mm": [
+              -0.00016547436132441362,
+              -2.271863763780857e-05
+            ]
+          }
+        ]
+      },
+      "tail_volume_percent_range": [
+        98.6976061515885,
+        101.28898749787618
+      ],
+      "ear_volume_percent_range": [
+        99.68096918720431,
+        100.29070046784257
+      ],
+      "max_completed_blink_coloured_exposures": 0
+    }
+  }
+}

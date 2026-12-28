@@ -1,0 +1,435 @@
+{
+  "Arm.L": {
+    "ik_tip_move_mm": 8.602287268961433,
+    "ik_target_error_mm": 0.00017881393432617188,
+    "pole_elbow_knee_change_mm": 1.2850276273962788,
+    "pole_endpoint_error_mm": 0.00016118070224511576,
+    "actual_plant_or_hand_move_mm": 9.027077674865723,
+    "fk_target_leak_mm": 0.0,
+    "real_fk_tip_rotation_move_mm": 24.210012402908294
+  },
+  "Leg.L": {
+    "ik_tip_move_mm": 8.602335771263949,
+    "ik_target_error_mm": 6.317223564576962e-05,
+    "pole_elbow_knee_change_mm": 4.096326703628757,
+    "pole_endpoint_error_mm": 7.698495148842247e-05,
+    "actual_plant_or_hand_move_mm": 13.99400520324707,
+    "fk_target_leak_mm": 0.0,
+    "real_fk_tip_rotation_move_mm": 22.224367767380567
+  },
+  "Blink.L": {
+    "open_max_vertical_band_mm": 120.83452939987183,
+    "closed_max_vertical_band_mm": 6.712496280670166,
+    "coloured_eye_outside_skin_fraction": 0.0,
+    "max_signed_pigment_mm": -3.1019355332224663,
+    "upper_lid_signed_extent_mm": [
+      -1.7759968275968818,
+      3.6950062811867967
+    ],
+    "visible_upper_lid_fraction": 0.7664233576642335,
+    "opposite_eye_noise_mm": 0.0
+  },
+  "EyeAim.L": {
+    "actual_mm": 2.8290185928344727,
+    "opposite_mm": 0.0
+  },
+  "Ear.L": {
+    "tip_mm": 50.616451263427734,
+    "root_mm": 0.005371450446546078,
+    "opposite_mm": 0.0
+  },
+  "Arm.R": {
+    "ik_tip_move_mm": 8.602344432442207,
+    "ik_target_error_mm": 0.00017120130796843851,
+    "pole_elbow_knee_change_mm": 1.2850276273962788,
+    "pole_endpoint_error_mm": 0.00019140888122715248,
+    "actual_plant_or_hand_move_mm": 9.027180671691895,
+    "fk_target_leak_mm": 0.0,
+    "real_fk_tip_rotation_move_mm": 24.210012402908294
+  },
+  "Leg.R": {
+    "ik_tip_move_mm": 8.602349629133359,
+    "ik_target_error_mm": 7.819228153136507e-05,
+    "pole_elbow_knee_change_mm": 4.0963260598316795,
+    "pole_endpoint_error_mm": 7.698495148842247e-05,
+    "actual_plant_or_hand_move_mm": 13.994006156921387,
+    "fk_target_leak_mm": 0.0,
+    "real_fk_tip_rotation_move_mm": 22.224367767380567
+  },
+  "Blink.R": {
+    "open_max_vertical_band_mm": 120.83470821380615,
+    "closed_max_vertical_band_mm": 6.712436676025391,
+    "coloured_eye_outside_skin_fraction": 0.0,
+    "max_signed_pigment_mm": -3.0947715517793126,
+    "upper_lid_signed_extent_mm": [
+      -1.8448818572626702,
+      3.5766390651899016
+    ],
+    "visible_upper_lid_fraction": 0.7591240875912408,
+    "opposite_eye_noise_mm": 0.0
+  },
+  "EyeAim.R": {
+    "actual_mm": 2.829028606414795,
+    "opposite_mm": 0.0
+  },
+  "Ear.R": {
+    "tip_mm": 60.17292022705078,
+    "root_mm": 0.005390843842178583,
+    "opposite_mm": 0.0
+  },
+  "Jaw": {
+    "0": {
+      "pair_separation_mm": 6.216799736022949,
+      "lip_dz_mm": 2.7144551277160645,
+      "anchored_upper_change_mm": 0.0,
+      "lower_drop_mm": 0.0
+    },
+    "4": {
+      "pair_separation_mm": 17.767723083496094,
+      "lip_dz_mm": 16.05534553527832,
+      "anchored_upper_change_mm": 0.0,
+      "lower_drop_mm": 13.340890884399414
+    },
+    "10": {
+      "pair_separation_mm": 37.802162170410156,
+      "lip_dz_mm": 35.72166061401367,
+      "anchored_upper_change_mm": 0.0,
+      "lower_drop_mm": 33.007205963134766
+    },
+    "17": {
+      "pair_separation_mm": 61.40190887451172,
+      "lip_dz_mm": 57.88621139526367,
+      "anchored_upper_change_mm": 0.0,
+      "lower_drop_mm": 55.171756744384766
+    }
+  },
+  "Tail.Stem": {
+    "peak_mm": 63.79512023925781,
+    "root_peak_mm": 0.0,
+    "upper_tip_mm": 61.02146530151367,
+    "lower_curl_mm": 63.79512023925781
+  },
+  "Tail.Upper": {
+    "peak_mm": 32.015445709228516,
+    "root_peak_mm": 0.0,
+    "upper_tip_mm": 32.015445709228516,
+    "lower_curl_mm": 29.29619789123535
+  },
+  "Tail.Lower": {
+    "peak_mm": 33.0148811340332,
+    "root_peak_mm": 0.0,
+    "upper_tip_mm": 0.0,
+    "lower_curl_mm": 33.0148811340332
+  },
+  "standard": {
+    "dimensions_xyz_m": [
+      0.8661324381828308,
+      0.8399872779846191,
+      1.000000238418579
+    ],
+    "ground_z_m": 4.5957506245031254e-08,
+    "height_m": 1.000000238418579,
+    "root_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plant_marker_mean_xy_m_not_area_centroid": [
+      -7.450580596923828e-09,
+      0.0015566728543490171
+    ],
+    "bones": 64,
+    "deform_bones": 44,
+    "weight_stats": {
+      "Shell": {
+        "vertices": 3904,
+        "faces": 3842,
+        "quads": 3840,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "ShellRim": {
+        "vertices": 1664,
+        "faces": 1664,
+        "quads": 1664,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Neck": {
+        "vertices": 184,
+        "faces": 208,
+        "quads": 156,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Head": {
+        "vertices": 4341,
+        "faces": 4398,
+        "quads": 4280,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": [
+          "Basis",
+          "合睑.L",
+          "合睑.R"
+        ]
+      },
+      "Ear.R": {
+        "vertices": 2522,
+        "faces": 2580,
+        "quads": 2460,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Ear.L": {
+        "vertices": 2522,
+        "faces": 2580,
+        "quads": 2460,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Arm.R": {
+        "vertices": 736,
+        "faces": 864,
+        "quads": 604,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Leg.R": {
+        "vertices": 1114,
+        "faces": 1136,
+        "quads": 1088,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Arm.L": {
+        "vertices": 736,
+        "faces": 864,
+        "quads": 604,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Leg.L": {
+        "vertices": 1114,
+        "faces": 1136,
+        "quads": 1088,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Tail": {
+        "vertices": 962,
+        "faces": 984,
+        "quads": 936,
+        "modifiers": [
+          "MULTIRES",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Naris.R": {
+        "vertices": 34,
+        "faces": 40,
+        "quads": 24,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "CheekPigment.R": {
+        "vertices": 200,
+        "faces": 220,
+        "quads": 176,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Eye.R": {
+        "vertices": 720,
+        "faces": 674,
+        "quads": 672,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": [
+          "Basis",
+          "合睑.R"
+        ]
+      },
+      "UpperLid.R": {
+        "vertices": 66,
+        "faces": 72,
+        "quads": 56,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": [
+          "Basis",
+          "合睑.R"
+        ]
+      },
+      "Fang.R": {
+        "vertices": 86,
+        "faces": 98,
+        "quads": 70,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Naris.L": {
+        "vertices": 34,
+        "faces": 40,
+        "quads": 24,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "CheekPigment.L": {
+        "vertices": 200,
+        "faces": 220,
+        "quads": 176,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      },
+      "Eye.L": {
+        "vertices": 720,
+        "faces": 674,
+        "quads": 672,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": [
+          "Basis",
+          "合睑.L"
+        ]
+      },
+      "UpperLid.L": {
+        "vertices": 66,
+        "faces": 72,
+        "quads": 56,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": [
+          "Basis",
+          "合睑.L"
+        ]
+      },
+      "Fang.L": {
+        "vertices": 86,
+        "faces": 98,
+        "quads": 70,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ],
+        "face_only_keys": []
+      }
+    },
+    "sole_area_centroid_xy_m": [
+      7.450580596923828e-09,
+      2.2757625117719726e-08
+    ],
+    "unit": [
+      "METRIC",
+      1.0
+    ]
+  },
+  "controls_passed": {
+    "Arm.L_real_IK_FK": true,
+    "Leg.L_real_IK_FK": true,
+    "Blink.L_skin_seal": true,
+    "Ear.L": true,
+    "Arm.R_real_IK_FK": true,
+    "Leg.R_real_IK_FK": true,
+    "Blink.R_skin_seal": true,
+    "Ear.R": true,
+    "jaw_hinges_without_translating_roof": true,
+    "real_stance_and_official_height": true,
+    "root_identity": true
+  }
+}

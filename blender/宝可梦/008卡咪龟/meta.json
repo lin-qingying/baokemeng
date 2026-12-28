@@ -1,77 +1,34 @@
 {
-  "dex": 8,
-  "revision": "V2",
-  "slug": "wartortle",
-  "name_zh": "卡咪龟",
-  "form": "standard",
-  "height_official_m": 1.0,
-  "weight_official_kg": 22.5,
-  "source": "model.blend",
-  "runtime": "exports/wartortle.glb",
-  "units": "METRIC / 1 BU = 1 m",
-  "forward_source": "-Y",
-  "up_source": "+Z",
-  "forward_gltf": "+Z",
-  "up_gltf": "+Y",
-  "root": "Creature.Rig",
-  "root_origin": "sole center",
-  "type": "water",
-  "cage_vertices": 13972,
-  "cage_faces": 13236,
-  "cage_quads": 13088,
-  "mesh_objects": 24,
-  "GLB_triangles": 105104,
-  "source_bones": 45,
-  "deform_joints": 33,
-  "controls": 4,
-  "target_mechanisms": 4,
-  "pole_helpers": 4,
-  "independent_blink_targets": 2,
-  "clips": [
-    "Idle",
-    "Walk",
-    "Run",
-    "Jump",
-    "Attack",
-    "Hit"
-  ],
-  "runtime_maps": 5,
-  "runtime_materials": 12,
-  "source_bbox_m": [
-    [
-      -0.3928934335708618,
-      -0.22328531742095947,
-      1.9028334463655483e-11
-    ],
-    [
-      0.3919253945350647,
-      0.6426565051078796,
-      1.0
-    ]
-  ],
-  "readback_bbox_m": [
-    [
-      -0.3928934335708618,
-      -0.22328528761863708,
-      -1.9539271534085856e-07
-    ],
-    [
-      0.3919253945350647,
-      0.6426565647125244,
-      1.000000238418579
-    ]
-  ],
-  "max_frame_surface_error_m": 7.386227593997319e-07,
-  "pose_samples_checked": 386,
-  "source_contact_samples": 386,
-  "source_pair_count": 153,
-  "source_attachment_pairs": 19,
-  "authoring_fps": 24,
-  "bake_fps": 48,
-  "art_review": "multi-reference silhouette/appearance study, uncalibrated; reference pose and source differences documented",
-  "game_integration": false,
-  "sha256": {
-    "model.blend": "67299a061dd4787597f6de0f565fce19c707b2931c6624a880e4acbc577390bd",
-    "exports/wartortle.glb": "6997e916932e379f6a14fab32743bedf9befd9d3185dd323fa79e0bd3a8def72"
-  }
+  "全国图鉴编号": 8,
+  "中文名": "卡咪龟",
+  "English": "Wartortle",
+  "标准形态": true,
+  "官方身高米": 1.0,
+  "源正面": "-Y",
+  "源向上": "+Z",
+  "运行时正面": "+Z",
+  "运行时向上": "+Y",
+  "状态": "通过独立全项终审（动态v6，2026-12-28）；独立重建非官方原始模型",
+  "模型": "model.blend",
+  "导出": "exports/model.glb",
+  "对照": "renders/008-卡咪龟-官方多角度对照.png",
+  "官图": "renders/008-卡咪龟-立绘与家园及实体侧面对照.png",
+  "独立终审": "reports/dot_review.md",
+  "运行时网格数": 21,
+  "固定三角": 201068,
+  "形变骨": 44,
+  "总骨": 64,
+  "动作与帧数": {
+    "Idle": 25,
+    "Walk": 25,
+    "Run": 19,
+    "Jump": 27,
+    "Attack": 25,
+    "Hit": 19,
+    "Face": 33
+  },
+  "源与独立冷读每端姿态数": 340,
+  "最大源与回读位移毫米": 0.0096975,
+  "游戏性能预算": "尚未在目标引擎核定",
+  "官方资料": "https://zukan.pokemon.co.jp/detail/0008"
 }

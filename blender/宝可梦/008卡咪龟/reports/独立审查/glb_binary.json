@@ -1,0 +1,902 @@
+{
+ "header": "(b'glTF', 2, 7873320)",
+ "roots": [
+  65
+ ],
+ "root_node": {
+  "children": [
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   43
+  ],
+  "name": "Creature.Rig"
+ },
+ "skins": [
+  {
+   "joints": 44,
+   "inverse_bind_finite": true,
+   "joint_names": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Eye.L",
+    "Ear.Base.L",
+    "Ear.Tip.L",
+    "Eye.R",
+    "Ear.Base.R",
+    "Ear.Tip.R",
+    "Upper.Arm.L",
+    "Lower.Arm.L",
+    "End.Arm.L",
+    "Finger.1.L",
+    "Finger.2.L",
+    "Finger.3.L",
+    "Upper.Arm.R",
+    "Lower.Arm.R",
+    "End.Arm.R",
+    "Finger.1.R",
+    "Finger.2.R",
+    "Finger.3.R",
+    "Upper.Leg.L",
+    "Lower.Leg.L",
+    "End.Leg.L",
+    "Toe.1.L",
+    "Toe.2.L",
+    "Toe.3.L",
+    "Upper.Leg.R",
+    "Lower.Leg.R",
+    "End.Leg.R",
+    "Toe.1.R",
+    "Toe.2.R",
+    "Toe.3.R",
+    "Tail.Root",
+    "Tail.Stem",
+    "Tail.Fork",
+    "Tail.Upper",
+    "Tail.UpperTip",
+    "Tail.Lower",
+    "Tail.LowerTip"
+   ]
+  }
+ ],
+ "meshes": {
+  "Arm.L · 肩前掌三爪共面环.001": {
+   "primitives": [
+    {
+     "points": 2403,
+     "tris": 4736,
+     "max_influences": 4,
+     "sum_error": 1.1920928955078125e-07,
+     "morph_targets": 0,
+     "joint_max": 18,
+     "embedded_position_min": [
+      0.12113844603300095,
+      0.39889904856681824,
+      -0.08165270835161209
+     ],
+     "embedded_position_max": [
+      0.4068508744239807,
+      0.5642850995063782,
+      0.2243759036064148
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {}
+    },
+    {
+     "points": 867,
+     "tris": 1656,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 18,
+     "embedded_position_min": [
+      0.372295618057251,
+      0.4440746605396271,
+      0.11802954226732254
+     ],
+     "embedded_position_max": [
+      0.43306615948677063,
+      0.5099692344665527,
+      0.22038432955741882
+     ],
+     "material": "爪牙 · 象牙",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Arm.R · 肩前掌三爪共面环.001": {
+   "primitives": [
+    {
+     "points": 2403,
+     "tris": 4736,
+     "max_influences": 4,
+     "sum_error": 1.1920928955078125e-07,
+     "morph_targets": 0,
+     "joint_max": 24,
+     "embedded_position_min": [
+      -0.4068509638309479,
+      0.39889901876449585,
+      -0.08165270835161209
+     ],
+     "embedded_position_max": [
+      -0.12113844603300095,
+      0.5642850995063782,
+      0.2243758738040924
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {}
+    },
+    {
+     "points": 867,
+     "tris": 1656,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 24,
+     "embedded_position_min": [
+      -0.4330662786960602,
+      0.4440746605396271,
+      0.11802954226732254
+     ],
+     "embedded_position_max": [
+      -0.37229564785957336,
+      0.5099691152572632,
+      0.22038428485393524
+     ],
+     "material": "爪牙 · 象牙",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "CheekPigment.L.001": {
+   "primitives": [
+    {
+     "points": 838,
+     "tris": 1672,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      0.16562409698963165,
+      0.5738071203231812,
+      0.21775630116462708
+     ],
+     "embedded_position_max": [
+      0.1817236989736557,
+      0.5888449549674988,
+      0.2462521493434906
+     ],
+     "material": "颊斑 · 靛",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "CheekPigment.R.001": {
+   "primitives": [
+    {
+     "points": 838,
+     "tris": 1672,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      -0.1817236840724945,
+      0.5738070607185364,
+      0.21775630116462708
+     ],
+     "embedded_position_max": [
+      -0.16562409698963165,
+      0.5888449549674988,
+      0.2462521493434906
+     ],
+     "material": "颊斑 · 靛",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Ear.L · 双曲羽鳍.001": {
+   "primitives": [
+    {
+     "points": 10202,
+     "tris": 20400,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 9,
+     "embedded_position_min": [
+      0.12073278427124023,
+      0.6788546442985535,
+      -0.10030209273099899
+     ],
+     "embedded_position_max": [
+      0.30076876282691956,
+      1.000000238418579,
+      0.19877691566944122
+     ],
+     "material": "羽鳍 · 内折微色",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Ear.R · 双曲羽鳍.001": {
+   "primitives": [
+    {
+     "points": 10202,
+     "tris": 20400,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 12,
+     "embedded_position_min": [
+      -0.30076876282691956,
+      0.6788546442985535,
+      -0.10030209273099899
+     ],
+     "embedded_position_max": [
+      -0.12073277682065964,
+      1.000000238418579,
+      0.19877693057060242
+     ],
+     "material": "羽鳍 · 内折微色",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Eye.L.001": {
+   "primitives": [
+    {
+     "points": 3172,
+     "tris": 5568,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 1,
+     "joint_max": 7,
+     "embedded_position_min": [
+      0.06888339668512344,
+      0.5754410624504089,
+      0.23084178566932678
+     ],
+     "embedded_position_max": [
+      0.16674891114234924,
+      0.701782763004303,
+      0.28996866941452026
+     ],
+     "material": "眼 · 单侧巩膜琥珀虹膜",
+     "morph_fields": {
+      "POSITION": true,
+      "NORMAL": true
+     }
+    }
+   ],
+   "targetNames": [
+    "合睑.L"
+   ]
+  },
+  "Eye.R.001": {
+   "primitives": [
+    {
+     "points": 3162,
+     "tris": 5568,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 1,
+     "joint_max": 10,
+     "embedded_position_min": [
+      -0.16674889624118805,
+      0.5754410028457642,
+      0.23084180057048798
+     ],
+     "embedded_position_max": [
+      -0.06888339668512344,
+      0.7017828226089478,
+      0.2899686396121979
+     ],
+     "material": "眼 · 单侧巩膜琥珀虹膜",
+     "morph_fields": {
+      "POSITION": true,
+      "NORMAL": true
+     }
+    }
+   ],
+   "targetNames": [
+    "合睑.R"
+   ]
+  },
+  "Fang.L · 上唇牙槽.001": {
+   "primitives": [
+    {
+     "points": 366,
+     "tris": 728,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      0.14742158353328705,
+      0.5326708555221558,
+      0.21370923519134521
+     ],
+     "embedded_position_max": [
+      0.16372394561767578,
+      0.5524061918258667,
+      0.23273414373397827
+     ],
+     "material": "爪牙 · 象牙",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Fang.R · 上唇牙槽.001": {
+   "primitives": [
+    {
+     "points": 366,
+     "tris": 728,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      -0.1637239307165146,
+      0.532670795917511,
+      0.2137092500925064
+     ],
+     "embedded_position_max": [
+      -0.14742158353328705,
+      0.5524061918258667,
+      0.23273414373397827
+     ],
+     "material": "爪牙 · 象牙",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Head · 颅颊短吻口腔连续曲面.001": {
+   "primitives": [
+    {
+     "points": 15273,
+     "tris": 30392,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 2,
+     "joint_max": 6,
+     "embedded_position_min": [
+      -0.2080690711736679,
+      0.4925360679626465,
+      -0.056250058114528656
+     ],
+     "embedded_position_max": [
+      0.2080690711736679,
+      0.8578858375549316,
+      0.30613645911216736
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {
+      "POSITION": "sparse",
+      "NORMAL": "sparse"
+     }
+    },
+    {
+     "points": 1750,
+     "tris": 3244,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 2,
+     "joint_max": 6,
+     "embedded_position_min": [
+      -0.1668872833251953,
+      0.5290123224258423,
+      0.18074458837509155
+     ],
+     "embedded_position_max": [
+      0.1668872833251953,
+      0.5578233003616333,
+      0.2835601568222046
+     ],
+     "material": "口腔 · 唇腭内缘",
+     "morph_fields": {
+      "POSITION": "sparse",
+      "NORMAL": "sparse"
+     }
+    },
+    {
+     "points": 405,
+     "tris": 704,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 2,
+     "joint_max": 6,
+     "embedded_position_min": [
+      -0.11321156471967697,
+      0.5267282724380493,
+      0.18956072628498077
+     ],
+     "embedded_position_max": [
+      0.11321157217025757,
+      0.5394129157066345,
+      0.26226606965065
+     ],
+     "material": "口腔 · 舌面",
+     "morph_fields": {
+      "POSITION": "sparse",
+      "NORMAL": "sparse"
+     }
+    },
+    {
+     "points": 456,
+     "tris": 608,
+     "max_influences": 2,
+     "sum_error": 0.0,
+     "morph_targets": 2,
+     "joint_max": 6,
+     "embedded_position_min": [
+      -0.1686623990535736,
+      0.53093421459198,
+      0.1944415122270584
+     ],
+     "embedded_position_max": [
+      0.16866238415241241,
+      0.5562548041343689,
+      0.28561723232269287
+     ],
+     "material": "唇缘 · 渐变青紫",
+     "morph_fields": {
+      "POSITION": "sparse",
+      "NORMAL": "sparse"
+     }
+    }
+   ],
+   "targetNames": [
+    "合睑.L",
+    "合睑.R"
+   ]
+  },
+  "Leg.L · 连续髋踝与三趾掌垫.001": {
+   "primitives": [
+    {
+     "points": 4498,
+     "tris": 8992,
+     "max_influences": 4,
+     "sum_error": 1.1920928955078125e-07,
+     "morph_targets": 0,
+     "joint_max": 30,
+     "embedded_position_min": [
+      0.0737004354596138,
+      6.55336975796672e-08,
+      -0.0995827317237854
+     ],
+     "embedded_position_max": [
+      0.313687801361084,
+      0.2638234496116638,
+      0.11145399510860443
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Leg.R · 连续髋踝与三趾掌垫.001": {
+   "primitives": [
+    {
+     "points": 4498,
+     "tris": 8992,
+     "max_influences": 4,
+     "sum_error": 1.1920928955078125e-07,
+     "morph_targets": 0,
+     "joint_max": 36,
+     "embedded_position_min": [
+      -0.31368783116340637,
+      4.5957506245031254e-08,
+      -0.099582739174366
+     ],
+     "embedded_position_max": [
+      -0.0737004205584526,
+      0.26382333040237427,
+      0.11145399510860443
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Naris.L.001": {
+   "primitives": [
+    {
+     "points": 146,
+     "tris": 288,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      0.022822540253400803,
+      0.5585256814956665,
+      0.30406761169433594
+     ],
+     "embedded_position_max": [
+      0.02859177626669407,
+      0.5695506930351257,
+      0.3084254562854767
+     ],
+     "material": "鼻孔",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Naris.R.001": {
+   "primitives": [
+    {
+     "points": 146,
+     "tris": 288,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      -0.02859177440404892,
+      0.5585256814956665,
+      0.30406758189201355
+     ],
+     "embedded_position_max": [
+      -0.022822540253400803,
+      0.5695506930351257,
+      0.3084254860877991
+     ],
+     "material": "鼻孔",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Neck · 渐收颈座.001": {
+   "primitives": [
+    {
+     "points": 782,
+     "tris": 1560,
+     "max_influences": 3,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 5,
+     "embedded_position_min": [
+      -0.06622524559497833,
+      0.4678857922554016,
+      -0.04928130656480789
+     ],
+     "embedded_position_max": [
+      0.06622524559497833,
+      0.5520249009132385,
+      0.10769590735435486
+     ],
+     "material": "皮肤 · 青蓝紫",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Shell · 盾缝白缘一体甲.001": {
+   "primitives": [
+    {
+     "points": 7467,
+     "tris": 14464,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 2,
+     "embedded_position_min": [
+      -0.22186464071273804,
+      0.14533689618110657,
+      -0.08298704028129578
+     ],
+     "embedded_position_max": [
+      0.22186464071273804,
+      0.6212527751922607,
+      0.14612865447998047
+     ],
+     "material": "弧面腹甲与盾缝",
+     "morph_fields": {}
+    },
+    {
+     "points": 7171,
+     "tris": 13952,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 2,
+     "embedded_position_min": [
+      -0.22174778580665588,
+      0.14767047762870789,
+      -0.24016058444976807
+     ],
+     "embedded_position_max": [
+      0.2217477709054947,
+      0.6254660487174988,
+      0.020741010084748268
+     ],
+     "material": "弓形背盾与分区",
+     "morph_fields": {}
+    },
+    {
+     "points": 1593,
+     "tris": 2560,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 2,
+     "embedded_position_min": [
+      -0.22200967371463776,
+      0.1453719288110733,
+      -0.12522289156913757
+     ],
+     "embedded_position_max": [
+      0.22200964391231537,
+      0.6255797743797302,
+      0.06357230991125107
+     ],
+     "material": "壳缘 · 暖白",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "ShellRim · 一体环抱甲唇.001": {
+   "primitives": [
+    {
+     "points": 6656,
+     "tris": 13312,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 0,
+     "joint_max": 2,
+     "embedded_position_min": [
+      -0.23770762979984283,
+      0.13318344950675964,
+      -0.1258058100938797
+     ],
+     "embedded_position_max": [
+      0.23770764470100403,
+      0.6384899616241455,
+      0.06503042578697205
+     ],
+     "material": "壳缘 · 暖白",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "Tail · 连续底弧与双层回卷": {
+   "primitives": [
+    {
+     "points": 16184,
+     "tris": 31104,
+     "max_influences": 4,
+     "sum_error": 1.7881393432617188e-07,
+     "morph_targets": 0,
+     "joint_max": 43,
+     "embedded_position_min": [
+      0.012087981216609478,
+      0.14482800662517548,
+      -0.5315617918968201
+     ],
+     "embedded_position_max": [
+      0.3680756092071533,
+      0.7070437669754028,
+      -0.08667337894439697
+     ],
+     "material": "云尾 · 原雕塑点色烘焙",
+     "morph_fields": {}
+    }
+   ],
+   "targetNames": []
+  },
+  "UpperLid.L.001": {
+   "primitives": [
+    {
+     "points": 274,
+     "tris": 544,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 1,
+     "joint_max": 5,
+     "embedded_position_min": [
+      0.05697669833898544,
+      0.624347984790802,
+      0.24838052690029144
+     ],
+     "embedded_position_max": [
+      0.14719049632549286,
+      0.7076025605201721,
+      0.29257601499557495
+     ],
+     "material": "嘴线 · 深蓝",
+     "morph_fields": {
+      "POSITION": true,
+      "NORMAL": true
+     }
+    }
+   ],
+   "targetNames": [
+    "合睑.L"
+   ]
+  },
+  "UpperLid.R.001": {
+   "primitives": [
+    {
+     "points": 274,
+     "tris": 544,
+     "max_influences": 1,
+     "sum_error": 0.0,
+     "morph_targets": 1,
+     "joint_max": 5,
+     "embedded_position_min": [
+      -0.14719049632549286,
+      0.6243481040000916,
+      0.24838052690029144
+     ],
+     "embedded_position_max": [
+      -0.05697669833898544,
+      0.7076025605201721,
+      0.29257604479789734
+     ],
+     "material": "嘴线 · 深蓝",
+     "morph_fields": {
+      "POSITION": true,
+      "NORMAL": true
+     }
+    }
+   ],
+   "targetNames": [
+    "合睑.R"
+   ]
+  }
+ },
+ "animations": {
+  "Idle": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 1.0208333730697632,
+   "max_sample_keys": 49,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Walk": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 1.0208333730697632,
+   "max_sample_keys": 49,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Run": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 0.7708333134651184,
+   "max_sample_keys": 37,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Jump": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 1.1041666269302368,
+   "max_sample_keys": 53,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Attack": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 1.0208333730697632,
+   "max_sample_keys": 49,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Hit": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 0.7708333134651184,
+   "max_sample_keys": 37,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  },
+  "Face": {
+   "channels": 137,
+   "min_sec": 0.02083333395421505,
+   "max_sec": 1.3541666269302368,
+   "max_sample_keys": 65,
+   "shape_nodes": [
+    "Eye.L",
+    "Eye.R",
+    "Head · 颅颊短吻口腔连续曲面",
+    "UpperLid.L",
+    "UpperLid.R"
+   ]
+  }
+ },
+ "embedded_images": [
+  [
+   "eyes",
+   "image/png",
+   true
+  ],
+  [
+   "plastron",
+   "image/png",
+   true
+  ],
+  [
+   "carapace",
+   "image/png",
+   true
+  ],
+  [
+   "云卷自产点色",
+   "image/png",
+   true
+  ]
+ ]
+}

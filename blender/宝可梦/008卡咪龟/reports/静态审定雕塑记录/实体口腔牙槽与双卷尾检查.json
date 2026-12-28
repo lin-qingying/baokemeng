@@ -1,0 +1,40 @@
+{
+  "Fang.R · 上唇牙槽": {
+    "attachment_pairs": 99,
+    "contact_head_faces": 34,
+    "jaw_weight_minmax": [
+      0.0,
+      0.0
+    ],
+    "head_faces_with_lower_jaw_weight_above_0.26": 0,
+    "contact_vertex_z_range": [
+      0.5453885793685913,
+      0.5523184537887573
+    ],
+    "physical_tooth_z_range": [
+      0.532670795917511,
+      0.5524061918258667
+    ]
+  },
+  "Fang.L · 上唇牙槽": {
+    "attachment_pairs": 97,
+    "contact_head_faces": 32,
+    "jaw_weight_minmax": [
+      0.0,
+      0.0
+    ],
+    "head_faces_with_lower_jaw_weight_above_0.26": 0,
+    "contact_vertex_z_range": [
+      0.5453885793685913,
+      0.5523184537887573
+    ],
+    "physical_tooth_z_range": [
+      0.5326708555221558,
+      0.5524061918258667
+    ]
+  },
+  "tail_guide_coverage": {
+    "uncovered_interior_sweep_samples": 0
+  },
+  "scope": "静态艺术闸门通过时的 R23 雕塑（绑定前）。不作为实时拓扑或动作验收；最终固定网格、口腔/眼睑附件和云尾另行逐帧验证。"
+}

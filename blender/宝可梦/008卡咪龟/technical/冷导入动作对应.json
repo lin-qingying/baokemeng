@@ -1,0 +1,56 @@
+{
+  "Creature.Rig": {
+    "Face": "Face_Creature.Rig",
+    "Hit": "Hit_Creature.Rig",
+    "Attack": "Attack_Creature.Rig",
+    "Jump": "Jump_Creature.Rig",
+    "Run": "Run_Creature.Rig",
+    "Walk": "Walk_Creature.Rig",
+    "Idle": "Idle_Creature.Rig"
+  },
+  "Eye.L.001": {
+    "Face": "Face_Eye.L.001",
+    "Hit": "Hit_Eye.L.001",
+    "Attack": "Attack_Eye.L.001",
+    "Jump": "Jump_Eye.L.001",
+    "Run": "Run_Eye.L.001",
+    "Walk": "Walk_Eye.L.001",
+    "Idle": "Idle_Eye.L.001"
+  },
+  "Eye.R.001": {
+    "Face": "Face_Eye.R.001",
+    "Hit": "Hit_Eye.R.001",
+    "Attack": "Attack_Eye.R.001",
+    "Jump": "Jump_Eye.R.001",
+    "Run": "Run_Eye.R.001",
+    "Walk": "Walk_Eye.R.001",
+    "Idle": "Idle_Eye.R.001"
+  },
+  "Head · 颅颊短吻口腔连续曲面.001": {
+    "Face": "Face_Head · 颅颊短吻口腔连续曲面.001",
+    "Hit": "Hit_Head · 颅颊短吻口腔连续曲面.001",
+    "Attack": "Attack_Head · 颅颊短吻口腔连续曲面.001",
+    "Jump": "Jump_Head · 颅颊短吻口腔连续曲面.001",
+    "Run": "Run_Head · 颅颊短吻口腔连续曲面.001",
+    "Walk": "Walk_Head · 颅颊短吻口腔连续曲面.001",
+    "Idle": "Idle_Head · 颅颊短吻口腔连续曲面.001"
+  },
+  "UpperLid.L.001": {
+    "Face": "Face_UpperLid.L.001",
+    "Hit": "Hit_UpperLid.L.001",
+    "Attack": "Attack_UpperLid.L.001",
+    "Jump": "Jump_UpperLid.L.001",
+    "Run": "Run_UpperLid.L.001",
+    "Walk": "Walk_UpperLid.L.001",
+    "Idle": "Idle_UpperLid.L.001"
+  },
+  "UpperLid.R.001": {
+    "Face": "Face_UpperLid.R.001",
+    "Hit": "Hit_UpperLid.R.001",
+    "Attack": "Attack_UpperLid.R.001",
+    "Jump": "Jump_UpperLid.R.001",
+    "Run": "Run_UpperLid.R.001",
+    "Walk": "Walk_UpperLid.R.001",
+    "Idle": "Idle_UpperLid.R.001"
+  }
+}

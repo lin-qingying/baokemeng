@@ -1,0 +1,233 @@
+{
+  "Arm.L": {
+    "vertices": 3198,
+    "edges": 9588,
+    "triangles": 6392,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 5.33085567963302e-08,
+    "signed_volume_m3": 0.005431644715932739
+  },
+  "Arm.R": {
+    "vertices": 3198,
+    "edges": 9588,
+    "triangles": 6392,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 5.3321472261358094e-08,
+    "signed_volume_m3": 0.0054316444043066596
+  },
+  "CheekPigment.L": {
+    "vertices": 838,
+    "edges": 2508,
+    "triangles": 1672,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 2.0573871839290945e-10,
+    "signed_volume_m3": 8.480554709311603e-07
+  },
+  "CheekPigment.R": {
+    "vertices": 838,
+    "edges": 2508,
+    "triangles": 1672,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 2.1298839590536478e-10,
+    "signed_volume_m3": 8.480545190915323e-07
+  },
+  "Ear.L": {
+    "vertices": 10202,
+    "edges": 30600,
+    "triangles": 20400,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 2.0487511061243626e-08,
+    "signed_volume_m3": 0.0009359736425658378
+  },
+  "Ear.R": {
+    "vertices": 10202,
+    "edges": 30600,
+    "triangles": 20400,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 2.0796890716065863e-08,
+    "signed_volume_m3": 0.000935973616877706
+  },
+  "Eye.L": {
+    "vertices": 2786,
+    "edges": 8352,
+    "triangles": 5568,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 8.356282722861203e-08,
+    "signed_volume_m3": 0.00015704491650732938
+  },
+  "Eye.R": {
+    "vertices": 2786,
+    "edges": 8352,
+    "triangles": 5568,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 8.343090882866782e-08,
+    "signed_volume_m3": 0.00015704491470394522
+  },
+  "Fang.L": {
+    "vertices": 366,
+    "edges": 1092,
+    "triangles": 728,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 4.171186694138879e-08,
+    "signed_volume_m3": 1.2724444272363529e-06
+  },
+  "Fang.R": {
+    "vertices": 366,
+    "edges": 1092,
+    "triangles": 728,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 4.1685608529445766e-08,
+    "signed_volume_m3": 1.272445754222662e-06
+  },
+  "Head": {
+    "vertices": 17476,
+    "edges": 52422,
+    "triangles": 34948,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 1.156535113155409e-07,
+    "signed_volume_m3": 0.029691297227264563
+  },
+  "Leg.L": {
+    "vertices": 4498,
+    "edges": 13488,
+    "triangles": 8992,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 1.3360322827128843e-06,
+    "signed_volume_m3": 0.004052004164989587
+  },
+  "Leg.R": {
+    "vertices": 4498,
+    "edges": 13488,
+    "triangles": 8992,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 1.3360457422867123e-06,
+    "signed_volume_m3": 0.0040520048687271515
+  },
+  "Naris.L": {
+    "vertices": 146,
+    "edges": 432,
+    "triangles": 288,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 4.049402763694569e-09,
+    "signed_volume_m3": 8.040463513085355e-08
+  },
+  "Naris.R": {
+    "vertices": 146,
+    "edges": 432,
+    "triangles": 288,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 4.049314507846954e-09,
+    "signed_volume_m3": 8.041424546006066e-08
+  },
+  "Neck": {
+    "vertices": 782,
+    "edges": 2340,
+    "triangles": 1560,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 1.5085060418393069e-05,
+    "signed_volume_m3": 0.0007779587000305265
+  },
+  "ShellRim": {
+    "vertices": 6656,
+    "edges": 19968,
+    "triangles": 13312,
+    "components": 1,
+    "euler": 0,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 7.49435625218912e-06,
+    "signed_volume_m3": 0.0013963454016506702
+  },
+  "Shell": {
+    "vertices": 15490,
+    "edges": 46464,
+    "triangles": 30976,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 1.9311569867731238e-07,
+    "signed_volume_m3": 0.042578732169324535
+  },
+  "Tail": {
+    "vertices": 15554,
+    "edges": 46656,
+    "triangles": 31104,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 2.795211075626826e-07,
+    "signed_volume_m3": 0.011048379975607233
+  },
+  "UpperLid.L": {
+    "vertices": 274,
+    "edges": 816,
+    "triangles": 544,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 3.873860057497983e-09,
+    "signed_volume_m3": 1.7904507272489095e-06
+  },
+  "UpperLid.R": {
+    "vertices": 274,
+    "edges": 816,
+    "triangles": 544,
+    "components": 1,
+    "euler": 2,
+    "non_two_sided_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "min_area_m2": 3.874919922190362e-09,
+    "signed_volume_m3": 1.7903453409180738e-06
+  }
+}

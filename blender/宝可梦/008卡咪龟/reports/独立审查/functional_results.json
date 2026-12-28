@@ -1,0 +1,148 @@
+{
+ "Leg.L": {
+  "move_mm": 14.277218156741567,
+  "goal_error_mm": 7.54543732871454e-05,
+  "pole_joint_shift_mm": 8.625499488251664,
+  "pole_endpoint_error_mm": 5.86954923592088e-05,
+  "mesh_change_mm": 31.714913509595156,
+  "FK_ignores_IK_mm": 0.0,
+  "FK_movement_mm": 28.52772872787664
+ },
+ "Arm.L": {
+  "move_mm": 8.67675275558042,
+  "goal_error_mm": 0.00016118070224511576,
+  "pole_joint_shift_mm": 2.297045273343567,
+  "pole_endpoint_error_mm": 0.00016049041769309352,
+  "mesh_change_mm": 14.874888460166199,
+  "FK_ignores_IK_mm": 0.0,
+  "FK_movement_mm": 31.076550338047475
+ },
+ "Blink.L": {
+  "coloured_cap_vertices": 2786,
+  "outside_skin_over_0.1mm": 0,
+  "max_signed_mm": -3.0919637143007606,
+  "eyelid_surface_visible_fraction": 0.7627737226277372,
+  "own_cap_motion_mm": 60.49024332017759,
+  "opposite_eye_motion_mm": 0.0,
+  "opposite_lid_motion_mm": 0.0
+ },
+ "EyeAim.L": {
+  "own_mm": 3.771690130776983,
+  "opp_mm": 0.0
+ },
+ "Ear.L": {
+  "tip_mm": 53.779003472123996,
+  "root_mm": 0.006057592366286783,
+  "opp_mm": 0.0
+ },
+ "Leg.R": {
+  "move_mm": 14.277214059911872,
+  "goal_error_mm": 6.971868601520696e-05,
+  "pole_joint_shift_mm": 8.625499488251664,
+  "pole_endpoint_error_mm": 5.86954923592088e-05,
+  "mesh_change_mm": 31.71492220607904,
+  "FK_ignores_IK_mm": 0.0,
+  "FK_movement_mm": 28.52772872787664
+ },
+ "Arm.R": {
+  "move_mm": 8.676790702586567,
+  "goal_error_mm": 0.00017120130796843851,
+  "pole_joint_shift_mm": 2.297055393043939,
+  "pole_endpoint_error_mm": 0.00015269146510898468,
+  "mesh_change_mm": 14.87487297521292,
+  "FK_ignores_IK_mm": 0.0,
+  "FK_movement_mm": 31.076550338047475
+ },
+ "Blink.R": {
+  "coloured_cap_vertices": 2786,
+  "outside_skin_over_0.1mm": 0,
+  "max_signed_mm": -3.086229146504138,
+  "eyelid_surface_visible_fraction": 0.7627737226277372,
+  "own_cap_motion_mm": 60.489484198431114,
+  "opposite_eye_motion_mm": 0.0,
+  "opposite_lid_motion_mm": 0.0
+ },
+ "EyeAim.R": {
+  "own_mm": 3.7716988787890626,
+  "opp_mm": 0.0
+ },
+ "Ear.R": {
+  "tip_mm": 62.966849586793884,
+  "root_mm": 0.006060725608665853,
+  "opp_mm": 0.0
+ },
+ "Jaw": {
+  "0": {
+   "stable_upper_max_mm": 0.0,
+   "lower_max_drop_mm": 0.0,
+   "lower_motion_mm": 0.0
+  },
+  "5": {
+   "stable_upper_max_mm": 0.0,
+   "lower_max_drop_mm": 16.651511192321777,
+   "lower_motion_mm": 16.863731748787767
+  },
+  "12": {
+   "stable_upper_max_mm": 0.0,
+   "lower_max_drop_mm": 39.43866491317749,
+   "lower_motion_mm": 40.41182377136979
+  },
+  "17": {
+   "stable_upper_max_mm": 0.0,
+   "lower_max_drop_mm": 55.17175793647766,
+   "lower_motion_mm": 57.14466697957102
+  }
+ },
+ "Tail.Stem": {
+  "max_move_mm": 63.79512347987258,
+  "root_move_mm": 0.0,
+  "upper_move_mm": 60.908549525094834,
+  "lower_move_mm": 63.79512347987258
+ },
+ "Tail.Upper": {
+  "max_move_mm": 32.015445372966475,
+  "root_move_mm": 0.0,
+  "upper_move_mm": 31.90471766526141,
+  "lower_move_mm": 29.196351195723466
+ },
+ "Tail.Lower": {
+  "max_move_mm": 33.014884839014734,
+  "root_move_mm": 0.0,
+  "upper_move_mm": 0.0,
+  "lower_move_mm": 33.014884839014734
+ },
+ "images": [
+  {
+   "name": "carapace.png",
+   "size": [
+    640,
+    640
+   ],
+   "packed": true
+  },
+  {
+   "name": "eyes.png",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true
+  },
+  {
+   "name": "plastron.png",
+   "size": [
+    640,
+    640
+   ],
+   "packed": true
+  },
+  {
+   "name": "云卷自产点色.png",
+   "size": [
+    640,
+    900
+   ],
+   "packed": true
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+  "images": {
+    "eyes": {
+      "size": [
+        512,
+        512,
+        4
+      ],
+      "max_delta_per_byte": 0,
+      "mean_absolute_delta": 0.0,
+      "exact_pixel_match": true,
+      "embedded_bytes_sha256": "acfb6eb797f14b2c164130013babc6de6c3a46eab5588a3526f929f910047025"
+    },
+    "plastron": {
+      "size": [
+        640,
+        640,
+        4
+      ],
+      "max_delta_per_byte": 0,
+      "mean_absolute_delta": 0.0,
+      "exact_pixel_match": true,
+      "embedded_bytes_sha256": "fdfb482d3d636c3a87c605ed5f82e70d137ab64ac80ca1a00146d530200a34c3"
+    },
+    "carapace": {
+      "size": [
+        640,
+        640,
+        4
+      ],
+      "max_delta_per_byte": 0,
+      "mean_absolute_delta": 0.0,
+      "exact_pixel_match": true,
+      "embedded_bytes_sha256": "56c72abcd27567b2a47a776ecb5923d946d9fb21146140adecd4a23c862d1771"
+    },
+    "云卷自产点色": {
+      "size": [
+        900,
+        640,
+        4
+      ],
+      "max_delta_per_byte": 0,
+      "mean_absolute_delta": 0.0,
+      "exact_pixel_match": true,
+      "embedded_bytes_sha256": "9ba12cab76168313c244f00bafb120fe60ac29fe86bc770ed71e0f5ce7ae385a"
+    }
+  },
+  "runtime_material_count": 14,
+  "primitive_bindings": {
+    "Arm.L": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      },
+      {
+        "material": "爪牙 · 象牙",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Arm.R": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      },
+      {
+        "material": "爪牙 · 象牙",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "CheekPigment.L": [
+      {
+        "material": "颊斑 · 靛",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "CheekPigment.R": [
+      {
+        "material": "颊斑 · 靛",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Ear.L": [
+      {
+        "material": "羽鳍 · 内折微色",
+        "has_uv": false,
+        "has_point_color": true,
+        "texture": null
+      }
+    ],
+    "Ear.R": [
+      {
+        "material": "羽鳍 · 内折微色",
+        "has_uv": false,
+        "has_point_color": true,
+        "texture": null
+      }
+    ],
+    "Eye.L": [
+      {
+        "material": "眼 · 单侧巩膜琥珀虹膜",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": "eyes"
+      }
+    ],
+    "Eye.R": [
+      {
+        "material": "眼 · 单侧巩膜琥珀虹膜",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": "eyes"
+      }
+    ],
+    "Fang.L": [
+      {
+        "material": "爪牙 · 象牙",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Fang.R": [
+      {
+        "material": "爪牙 · 象牙",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Head": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      },
+      {
+        "material": "口腔 · 唇腭内缘",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      },
+      {
+        "material": "口腔 · 舌面",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      },
+      {
+        "material": "唇缘 · 渐变青紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Leg.L": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Leg.R": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Naris.L": [
+      {
+        "material": "鼻孔",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Naris.R": [
+      {
+        "material": "鼻孔",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Neck": [
+      {
+        "material": "皮肤 · 青蓝紫",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Shell": [
+      {
+        "material": "弧面腹甲与盾缝",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": "plastron"
+      },
+      {
+        "material": "弓形背盾与分区",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": "carapace"
+      },
+      {
+        "material": "壳缘 · 暖白",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "ShellRim": [
+      {
+        "material": "壳缘 · 暖白",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "Tail": [
+      {
+        "material": "云尾 · 原雕塑点色烘焙",
+        "has_uv": true,
+        "has_point_color": false,
+        "texture": "云卷自产点色"
+      }
+    ],
+    "UpperLid.L": [
+      {
+        "material": "嘴线 · 深蓝",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ],
+    "UpperLid.R": [
+      {
+        "material": "嘴线 · 深蓝",
+        "has_uv": false,
+        "has_point_color": false,
+        "texture": null
+      }
+    ]
+  }
+}

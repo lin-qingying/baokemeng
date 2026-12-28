@@ -1,0 +1,41 @@
+{
+  "Fang.R · 上唇牙槽": {
+    "attachment_pairs": 95,
+    "contact_head_faces": 29,
+    "jaw_weight_minmax": [
+      0.0,
+      0.0
+    ],
+    "head_faces_with_lower_jaw_weight_above_0.26": 0,
+    "contact_vertex_z_range": [
+      0.5453997850418091,
+      0.5523184537887573
+    ],
+    "physical_tooth_z_range": [
+      0.532670795917511,
+      0.5524061918258667
+    ]
+  },
+  "Fang.L · 上唇牙槽": {
+    "attachment_pairs": 97,
+    "contact_head_faces": 31,
+    "jaw_weight_minmax": [
+      0.0,
+      0.0
+    ],
+    "head_faces_with_lower_jaw_weight_above_0.26": 0,
+    "contact_vertex_z_range": [
+      0.5454317927360535,
+      0.5523184537887573
+    ],
+    "physical_tooth_z_range": [
+      0.5326708555221558,
+      0.5524061918258667
+    ]
+  },
+  "tail_guide_coverage": {
+    "uncovered_interior_sweep_samples": 0
+  },
+  "scope": "最终绑定文件第0帧真实表面，根对象恒等；原R23历史记录另存子目录。",
+  "source_sha256": "11ae47820f939583a19688b96345838c2654e8b7564914df51f77d9ed090ca9e"
+}

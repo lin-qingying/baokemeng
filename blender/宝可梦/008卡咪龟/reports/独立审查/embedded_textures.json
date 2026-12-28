@@ -1,0 +1,46 @@
+{
+ "eyes": {
+  "embedded_sha256": "acfb6eb797f14b2c164130013babc6de6c3a46eab5588a3526f929f910047025",
+  "size": [
+   512,
+   512,
+   4
+  ],
+  "equal_decoded_texture": [
+   "eyes.png"
+  ]
+ },
+ "plastron": {
+  "embedded_sha256": "fdfb482d3d636c3a87c605ed5f82e70d137ab64ac80ca1a00146d530200a34c3",
+  "size": [
+   640,
+   640,
+   4
+  ],
+  "equal_decoded_texture": [
+   "plastron.png"
+  ]
+ },
+ "carapace": {
+  "embedded_sha256": "56c72abcd27567b2a47a776ecb5923d946d9fb21146140adecd4a23c862d1771",
+  "size": [
+   640,
+   640,
+   4
+  ],
+  "equal_decoded_texture": [
+   "carapace.png"
+  ]
+ },
+ "云卷自产点色": {
+  "embedded_sha256": "9ba12cab76168313c244f00bafb120fe60ac29fe86bc770ed71e0f5ce7ae385a",
+  "size": [
+   900,
+   640,
+   4
+  ],
+  "equal_decoded_texture": [
+   "云卷自产点色.png"
+  ]
+ }
+}

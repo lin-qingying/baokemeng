@@ -1,0 +1,25 @@
+{
+  "frozen_sha256": "dfa3f33b69a8267d64b9d8c0c6815fdb99d69335bcbbc93f6e4e8dc05e15bd14",
+  "old_cage_vertices": 14210,
+  "new_base_vertices": 962,
+  "new_base_faces": 984,
+  "quad_count": 936,
+  "multires_levels": 2,
+  "game_vertices": 15554,
+  "game_triangles": 31104,
+  "original_to_lod_mm": {
+    "max": 1.9515014719218016,
+    "mean": 0.07365411953673434,
+    "p99": 0.5422687681857497
+  },
+  "lod_to_original_mm": {
+    "max": 0.0011842439562315121,
+    "mean": 1.0750478147570293e-05,
+    "p99": 6.664001972467304e-05
+  },
+  "reshape_error_vs_targets_mm": {
+    "max": 0.0001264405455326821,
+    "mean": 1.0119753844775888e-06,
+    "p99": 2.9802322387695312e-05
+  }
+}

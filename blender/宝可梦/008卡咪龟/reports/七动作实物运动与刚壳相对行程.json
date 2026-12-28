@@ -1,0 +1,453 @@
+{
+  "scope": "由真实源网格计算。先用40个固定背甲点消除刚体旋转平移，再量掌端、耳尖、双卷、鼻；冷文件另有全表面逐点对应检验。",
+  "actions": {
+    "Idle": {
+      "shell_net_world_motion_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_peak_world_excursion_z_mm": 6.0078486800193565,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 11.487414962387339,
+        "frontmost_delta_mm": 6.184801974084497,
+        "backmost_delta_mm": 6.3727409030898405,
+        "lowest_delta_mm": 3.3576950256190563,
+        "highest_delta_mm": 9.536474905931847
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 12.339201220155852,
+        "frontmost_delta_mm": 5.216553352100556,
+        "backmost_delta_mm": 5.505091518781064,
+        "lowest_delta_mm": 3.4949002842840637,
+        "highest_delta_mm": 9.399397749217442
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 22.302826513564792,
+        "frontmost_delta_mm": 17.03372957450787,
+        "backmost_delta_mm": 18.136358555893363,
+        "lowest_delta_mm": 6.229092617325738,
+        "highest_delta_mm": 5.050269042145339
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 33.67673628513592,
+        "frontmost_delta_mm": 15.487257469349771,
+        "backmost_delta_mm": 0.19720672694073516,
+        "lowest_delta_mm": 5.960707990223413,
+        "highest_delta_mm": 4.1539903145549895
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 7.81861320176929,
+        "frontmost_delta_mm": 1.4333520582122672,
+        "backmost_delta_mm": 1.6665727795281415,
+        "lowest_delta_mm": 1.5090500952181785,
+        "highest_delta_mm": 2.1987743675270233
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 7.498070084209776,
+        "frontmost_delta_mm": 0.03536276735294219,
+        "backmost_delta_mm": 0.23190684678409124,
+        "lowest_delta_mm": 2.209530662982462,
+        "highest_delta_mm": 1.4981680761700922
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 57.54190308675465,
+        "frontmost_delta_mm": 9.847827152013656,
+        "backmost_delta_mm": 1.1908487709050841,
+        "lowest_delta_mm": 0.20229090736179067,
+        "highest_delta_mm": 20.22100303104113
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 41.55212277914291,
+        "frontmost_delta_mm": 2.360741635040131,
+        "backmost_delta_mm": 8.314320119345908,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 23.925128412710663
+      }
+    },
+    "Walk": {
+      "shell_net_world_motion_m": [
+        0.0,
+        -0.16379308379255234,
+        -2.90572643169007e-08
+      ],
+      "shell_peak_world_excursion_z_mm": 8.100704103708278,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 52.153198230358576,
+        "frontmost_delta_mm": 49.87660303941011,
+        "backmost_delta_mm": 1.080540321929252,
+        "lowest_delta_mm": 15.417107216782355,
+        "highest_delta_mm": 5.165196660460669
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 53.00466727079801,
+        "frontmost_delta_mm": 0.23475062670025304,
+        "backmost_delta_mm": 50.72249532800727,
+        "lowest_delta_mm": 0.1546692346613976,
+        "highest_delta_mm": 20.427469566184854
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 43.757657219088884,
+        "frontmost_delta_mm": 39.48626610416295,
+        "backmost_delta_mm": 3.877619786514158,
+        "lowest_delta_mm": 15.219331678764991,
+        "highest_delta_mm": 14.957994278961051
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 59.05771889135474,
+        "frontmost_delta_mm": 48.60904218201911,
+        "backmost_delta_mm": 1.949955106790413,
+        "lowest_delta_mm": 1.8670938398839265,
+        "highest_delta_mm": 15.843840109749818
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 16.705401042676325,
+        "frontmost_delta_mm": 2.082839650669188,
+        "backmost_delta_mm": 0.00017813849989556374,
+        "lowest_delta_mm": 16.361161409611192,
+        "highest_delta_mm": 2.5222095190180482e-05
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 16.705339737930775,
+        "frontmost_delta_mm": 2.082850703744532,
+        "backmost_delta_mm": 0.00014851130769599763,
+        "lowest_delta_mm": 16.36110247221001,
+        "highest_delta_mm": 3.190461295154989e-05
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 93.40345986686766,
+        "frontmost_delta_mm": 13.08743347293384,
+        "backmost_delta_mm": 4.139472985823678,
+        "lowest_delta_mm": 0.07743042247565501,
+        "highest_delta_mm": 32.5347864847606
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 88.42540002946518,
+        "frontmost_delta_mm": 22.41009665939253,
+        "backmost_delta_mm": 27.928704393701874,
+        "lowest_delta_mm": 0.04553128728984612,
+        "highest_delta_mm": 38.23953069289282
+      }
+    },
+    "Run": {
+      "shell_net_world_motion_m": [
+        0.0,
+        -0.35220117792487143,
+        -2.7567148230822625e-08
+      ],
+      "shell_peak_world_excursion_z_mm": 23.09669554233551,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 146.74782373366648,
+        "frontmost_delta_mm": 136.90404868928186,
+        "backmost_delta_mm": 0.2176772759312079,
+        "lowest_delta_mm": 33.497012768367526,
+        "highest_delta_mm": 1.3393198960732766
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 133.99571875552172,
+        "frontmost_delta_mm": 10.964338597607231,
+        "backmost_delta_mm": 126.15720459860341,
+        "lowest_delta_mm": 17.191004846094593,
+        "highest_delta_mm": 17.645343434434913
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 58.23906061771265,
+        "frontmost_delta_mm": 50.07006723696986,
+        "backmost_delta_mm": 9.693274044211748,
+        "lowest_delta_mm": 23.475356050337126,
+        "highest_delta_mm": 18.613413440915938
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 82.62719492656369,
+        "frontmost_delta_mm": 65.27584638206831,
+        "backmost_delta_mm": 4.568273379491422,
+        "lowest_delta_mm": 4.521474135954939,
+        "highest_delta_mm": 22.252076700651546
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 13.925378176287767,
+        "frontmost_delta_mm": 1.5113700606866898,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": 13.480332209875435,
+        "highest_delta_mm": 1.0735731637012691e-05
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 13.925348808533121,
+        "frontmost_delta_mm": 1.5114042354047452,
+        "backmost_delta_mm": 0.0001167635505505693,
+        "lowest_delta_mm": 13.48030733990624,
+        "highest_delta_mm": 0.0
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 133.3486870471814,
+        "frontmost_delta_mm": 16.598825592932908,
+        "backmost_delta_mm": 4.891545199799118,
+        "lowest_delta_mm": 2.3930955883599836e-05,
+        "highest_delta_mm": 48.80524720132762
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 120.30488998418478,
+        "frontmost_delta_mm": 27.11154507579555,
+        "backmost_delta_mm": 37.22621266698706,
+        "lowest_delta_mm": 0.10244248397411893,
+        "highest_delta_mm": 54.07687106170511
+      }
+    },
+    "Jump": {
+      "shell_net_world_motion_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_peak_world_excursion_z_mm": 167.12543964385983,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 49.52734917367517,
+        "frontmost_delta_mm": 13.31309678381487,
+        "backmost_delta_mm": 35.34654934150369,
+        "lowest_delta_mm": 7.249711328468078,
+        "highest_delta_mm": 34.692647080743214
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 49.527297586332566,
+        "frontmost_delta_mm": 13.313117508376966,
+        "backmost_delta_mm": 35.346504227815075,
+        "lowest_delta_mm": 7.249730077491911,
+        "highest_delta_mm": 34.69261939843737
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 71.56685786469858,
+        "frontmost_delta_mm": 37.185716439143505,
+        "backmost_delta_mm": 61.39361222963456,
+        "lowest_delta_mm": 36.77793769973403,
+        "highest_delta_mm": 5.569098652692062
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 79.92485322243371,
+        "frontmost_delta_mm": 64.96353674045446,
+        "backmost_delta_mm": 50.84076296731188,
+        "lowest_delta_mm": 29.182216721242327,
+        "highest_delta_mm": 22.195799385336446
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 21.92060268926835,
+        "frontmost_delta_mm": 1.0512876960886985,
+        "backmost_delta_mm": 3.2613668605862567,
+        "lowest_delta_mm": 13.155108757427424,
+        "highest_delta_mm": 21.676630468350666
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 21.92064753304767,
+        "frontmost_delta_mm": 1.0514173301545693,
+        "backmost_delta_mm": 3.2613362494192666,
+        "lowest_delta_mm": 13.15493223264852,
+        "highest_delta_mm": 21.676680422433982
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 150.247478810199,
+        "frontmost_delta_mm": 42.00087304530897,
+        "backmost_delta_mm": 28.425565829301057,
+        "lowest_delta_mm": 35.89278430309939,
+        "highest_delta_mm": 69.72585919947916
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 124.79133367479375,
+        "frontmost_delta_mm": 17.346120310492264,
+        "backmost_delta_mm": 26.104574259077474,
+        "lowest_delta_mm": 40.12881973863636,
+        "highest_delta_mm": 84.57795520862632
+      }
+    },
+    "Attack": {
+      "shell_net_world_motion_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_peak_world_excursion_z_mm": 33.55146571993828,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 212.96643085056922,
+        "frontmost_delta_mm": 147.47113247731554,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": 15.437719515015658,
+        "highest_delta_mm": 21.35939943783277
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 158.37282235518182,
+        "frontmost_delta_mm": 113.35329897838614,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 13.608112558621821
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 102.752686191679,
+        "frontmost_delta_mm": 58.44193512214107,
+        "backmost_delta_mm": 102.13857937376024,
+        "lowest_delta_mm": 21.919402062985927,
+        "highest_delta_mm": 30.860853270842203
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 95.85575071583673,
+        "frontmost_delta_mm": 30.19145288520686,
+        "backmost_delta_mm": 13.881362974643707,
+        "lowest_delta_mm": 12.473106384277344,
+        "highest_delta_mm": 59.19392996232131
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 75.10946996772117,
+        "frontmost_delta_mm": 7.034650485304272,
+        "backmost_delta_mm": 36.26895086125892,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 63.2232817413404
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 73.18837721286692,
+        "frontmost_delta_mm": 1.6351554605870122,
+        "backmost_delta_mm": 28.279429687118828,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 64.83810908010379
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 171.00962190907723,
+        "frontmost_delta_mm": 92.95302027722136,
+        "backmost_delta_mm": 80.0648273316345,
+        "lowest_delta_mm": 26.38518793276523,
+        "highest_delta_mm": 80.14041831217145
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 119.78260673483335,
+        "frontmost_delta_mm": 16.305387020111084,
+        "backmost_delta_mm": 49.23591550335055,
+        "lowest_delta_mm": 27.973951836273603,
+        "highest_delta_mm": 103.83344390200877
+      }
+    },
+    "Hit": {
+      "shell_net_world_motion_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_peak_world_excursion_z_mm": 38.87192718684673,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 62.038309649189934,
+        "frontmost_delta_mm": 4.116432366845696,
+        "backmost_delta_mm": 15.723689268966556,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 41.20804299819064
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 23.40514570064934,
+        "frontmost_delta_mm": 7.133091594151708,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": 19.279659464680577,
+        "highest_delta_mm": 0.20192509646754786
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 206.34588770042055,
+        "frontmost_delta_mm": 39.480490986931656,
+        "backmost_delta_mm": 81.14824921326844,
+        "lowest_delta_mm": 142.21440977780097,
+        "highest_delta_mm": 8.76809172940396
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 184.14656687030248,
+        "frontmost_delta_mm": 76.80288084106368,
+        "backmost_delta_mm": 165.0002352447755,
+        "lowest_delta_mm": 40.690588712185225,
+        "highest_delta_mm": 35.1051463937978
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 93.36900635746363,
+        "frontmost_delta_mm": 1.2695018216961618,
+        "backmost_delta_mm": 12.934189179997112,
+        "lowest_delta_mm": 17.514185057801114,
+        "highest_delta_mm": 85.87299212277067
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 101.50784102408328,
+        "frontmost_delta_mm": 1.2474486208203794,
+        "backmost_delta_mm": 22.14590994732324,
+        "lowest_delta_mm": 17.514182832382154,
+        "highest_delta_mm": 93.44151537892864
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 170.4259326238651,
+        "frontmost_delta_mm": 141.9954288145715,
+        "backmost_delta_mm": 93.96942518249679,
+        "lowest_delta_mm": 46.36625677052897,
+        "highest_delta_mm": 94.47038973714983
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 155.86083021279367,
+        "frontmost_delta_mm": 21.969338542128515,
+        "backmost_delta_mm": 41.20864955342957,
+        "lowest_delta_mm": 47.987701355267646,
+        "highest_delta_mm": 147.2933640501225
+      }
+    },
+    "Face": {
+      "shell_net_world_motion_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_peak_world_excursion_z_mm": 0.0,
+      "Arm.L": {
+        "relative_to_shell_peak_travel_mm": 0.0,
+        "frontmost_delta_mm": -0.0,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 0.0
+      },
+      "Arm.R": {
+        "relative_to_shell_peak_travel_mm": 0.0,
+        "frontmost_delta_mm": -0.0,
+        "backmost_delta_mm": 0.0,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 0.0
+      },
+      "Ear.L": {
+        "relative_to_shell_peak_travel_mm": 33.09279681466876,
+        "frontmost_delta_mm": 6.427064538002,
+        "backmost_delta_mm": 19.84883844852446,
+        "lowest_delta_mm": 19.32084560394287,
+        "highest_delta_mm": 5.744576454162487
+      },
+      "Ear.R": {
+        "relative_to_shell_peak_travel_mm": 47.47085951466618,
+        "frontmost_delta_mm": 36.89720481634137,
+        "backmost_delta_mm": 16.859211027622223,
+        "lowest_delta_mm": 7.183074951171875,
+        "highest_delta_mm": 12.153983116149792
+      },
+      "Naris.L": {
+        "relative_to_shell_peak_travel_mm": 9.360391976173915,
+        "frontmost_delta_mm": 0.7323026657104492,
+        "backmost_delta_mm": 1.0494887828826904,
+        "lowest_delta_mm": 0.00011920928955078125,
+        "highest_delta_mm": 8.736014366149902
+      },
+      "Naris.R": {
+        "relative_to_shell_peak_travel_mm": 9.453321912355026,
+        "frontmost_delta_mm": 0.7437765598297119,
+        "backmost_delta_mm": 1.513361930847168,
+        "lowest_delta_mm": -0.0,
+        "highest_delta_mm": 8.736133575439453
+      },
+      "Tail.Upper": {
+        "relative_to_shell_peak_travel_mm": 29.056477095824647,
+        "frontmost_delta_mm": 5.316823720932007,
+        "backmost_delta_mm": 0.8884966373443604,
+        "lowest_delta_mm": 0.4515647888183594,
+        "highest_delta_mm": 10.55687665939331
+      },
+      "Tail.Lower": {
+        "relative_to_shell_peak_travel_mm": 23.916146426424447,
+        "frontmost_delta_mm": 2.69317626953125,
+        "backmost_delta_mm": 5.741000175476074,
+        "lowest_delta_mm": 0.880807638168335,
+        "highest_delta_mm": 12.882083654403687
+      }
+    }
+  }
+}

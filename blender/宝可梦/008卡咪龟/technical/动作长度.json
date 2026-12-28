@@ -1,0 +1,9 @@
+{
+  "Idle": 25,
+  "Walk": 25,
+  "Run": 19,
+  "Jump": 27,
+  "Attack": 25,
+  "Hit": 19,
+  "Face": 33
+}

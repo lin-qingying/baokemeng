@@ -1,0 +1,95 @@
+{
+  "source_sha256": "11ae47820f939583a19688b96345838c2654e8b7564914df51f77d9ed090ca9e",
+  "glb_sha256": "e5b20e882d0d9ce99210896ce2e7c85447090749b15d2bd855fa94b9744b6705",
+  "scope": "同一时间和机位；此处的像差低不表示接近官方，是成品源与自身出口在同一机位成像的差异。底格图的轮廓包含地面。",
+  "pairs": {
+    "云尾-Attack-14.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 8.556756146577981e-06,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "云尾-Hit-6.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 4.4660180353856255e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Attack-14.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.972174293495545e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Hit-6.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.26344309427739e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Idle-16.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.6711758365090244e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Jump-13.5.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.003271427735736e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Run-9.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.545432574155439e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "动作-Walk-7.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.90718580409447e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "定侧全身-Attack-14.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.9571437853662895e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "定侧全身-Attack-7.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.74013127626307e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "定侧全身-Hit-6.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 4.57393547153759e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "定侧全身-Run-9.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.529341476401934e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "收掌与受击-Attack-14.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 4.239852173553859e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "收掌与受击-Attack-7.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 4.412199063215141e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "收掌与受击-Hit-6.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 4.32649160663751e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "足底-Jump-13.5.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 1.257287348281804e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "足底-Jump-5.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.7208706560687912e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "足底-Run-9.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.6870130672320168e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "颜面-Face-18.5.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 5.340279600270317e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "颜面-Face-29.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.148657462096038e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "颜面-Face-4.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 2.908870961610707e-05,
+      "mask_overlap_not_art_score": 1.0
+    },
+    "颜面-Face-9.png": {
+      "foreground_rgb_average_absolute_delta_0_to_1": 3.094618957625732e-05,
+      "mask_overlap_not_art_score": 1.0
+    }
+  }
+}

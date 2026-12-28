@@ -1,0 +1,23 @@
+{
+  "current_source_sha256": "11ae47820f939583a19688b96345838c2654e8b7564914df51f77d9ed090ca9e",
+  "same_camera_direction_center_ortho": true,
+  "render_resolution_may_differ_scaled_only_for_display": true,
+  "images": {
+    "008-卡咪龟-灰模卷尾与背壳.png": {
+      "accepted_R23_png": "8297f784f6ef3ba110729f30b1f8508033c17cd890ecca8aa0b17507bc8c3454",
+      "rendered_final_bind_png": "c2f9e183c183b6869f16ed5d9669fcdb7f50275c6108c0a88aa87f39107197df"
+    },
+    "008-卡咪龟-裸彩卷尾与背壳.png": {
+      "accepted_R23_png": "1827ef02da2c16d0a6e33515367368acc161e37f356ee594f8ac371d34e64641",
+      "rendered_final_bind_png": "5682c9eb25f60e2e0e18238fefe5b373d90bb0c463e550e7dac95ccac4c446c3"
+    },
+    "008-卡咪龟-裸彩斜前.png": {
+      "accepted_R23_png": "8ff770fe2153064755acf79fd13534ef420d85b1cb1e5a9d176b6eb53668e5a2",
+      "rendered_final_bind_png": "ffc7f30304cde5f3ce648887950f37e60a06497125769f8392cc31f06f3bc89c"
+    },
+    "008-卡咪龟-裸彩颜面耳鳍.png": {
+      "accepted_R23_png": "ca9f54db8817fe4f89dd98c9993476a24ccead814459fd5fdd04dcf29e7d1a4a",
+      "rendered_final_bind_png": "671f59a61b45de6020a21ea540c4931d44f8002522388051d6d3aaa3f0baff01"
+    }
+  }
+}
