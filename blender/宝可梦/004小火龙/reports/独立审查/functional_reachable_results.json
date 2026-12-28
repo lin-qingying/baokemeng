@@ -1,0 +1,668 @@
+{
+  "Leg.L": {
+    "IK_shift_mm": 14.09255710495887,
+    "IK_goal_error_mm": 2.3853496601554932e-05,
+    "pole_error_mm": 3.161013638317052e-05,
+    "pole_bend_mm": 8.907079839027917,
+    "mesh_max_deformation_mm": 25.410789489746094,
+    "FK_IK_suppression_mm": 0.0,
+    "FK_movement_mm": 19.220671057788056
+  },
+  "Arm.L": {
+    "IK_shift_mm": 11.399083156434457,
+    "IK_goal_error_mm": 6.664001874625056e-05,
+    "pole_error_mm": 6.006850114687196e-05,
+    "pole_bend_mm": 0.40608171655475056,
+    "mesh_max_deformation_mm": 17.49360466003418,
+    "FK_IK_suppression_mm": 0.0,
+    "FK_movement_mm": 22.367748525675395
+  },
+  "Leg.R": {
+    "IK_shift_mm": 14.092540100707645,
+    "IK_goal_error_mm": 4.214684851089403e-05,
+    "pole_error_mm": 3.668985441996196e-05,
+    "pole_bend_mm": 8.907012051680049,
+    "mesh_max_deformation_mm": 25.410480499267578,
+    "FK_IK_suppression_mm": 0.0,
+    "FK_movement_mm": 19.220667938295296
+  },
+  "Arm.R": {
+    "IK_shift_mm": 11.399083156434457,
+    "IK_goal_error_mm": 4.280032699210963e-05,
+    "pole_error_mm": 3.332000937312528e-05,
+    "pole_bend_mm": 0.40608121343741743,
+    "mesh_max_deformation_mm": 17.493202209472656,
+    "FK_IK_suppression_mm": 0.0,
+    "FK_movement_mm": 22.367735904582485
+  },
+  "blink_L": {
+    "own_iris_max_move_mm": 0.0,
+    "opposite_iris_max_move_mm": 0.0,
+    "own_lid_move_mm": 47.17711639404297,
+    "opposite_lid_move_mm": 0.0
+  },
+  "blink_R": {
+    "own_iris_max_move_mm": 0.0,
+    "opposite_iris_max_move_mm": 0.0,
+    "own_lid_move_mm": 47.17570495605469,
+    "opposite_lid_move_mm": 0.0
+  },
+  "mouth_0": {
+    "front_vertical_span_mm": 35.02806854248047,
+    "front_verts": 101
+  },
+  "mouth_1": {
+    "front_vertical_span_mm": 2.390444278717041,
+    "front_verts": 101
+  },
+  "mouth_-1": {
+    "front_vertical_span_mm": 48.305152893066406,
+    "front_verts": 101
+  },
+  "images": [
+    {
+      "name": "眼彩.png",
+      "width": 1024,
+      "height": 1024,
+      "packed": true,
+      "filepath": "//../textures/眼彩.png"
+    },
+    {
+      "name": "胸腹底色.png",
+      "width": 1024,
+      "height": 1024,
+      "packed": true,
+      "filepath": "//../textures/胸腹底色.png"
+    }
+  ],
+  "drivers": [
+    [
+      "pose.bones[\"Lid.Depth.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Depth.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Depth.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Depth.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Depth.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Depth.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Upper.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.01.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.02.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.03.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.04.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.05.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.06.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Lid.Lower.07.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Upper.Arm.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Lower.Arm.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"End.Arm.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Upper.Leg.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Lower.Leg.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"End.Leg.L\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Upper.Arm.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Lower.Arm.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"End.Arm.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Upper.Leg.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Lower.Leg.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"End.Leg.R\"].constraints[\"世界约束 / IK–FK\"].influence",
+      true
+    ],
+    [
+      "pose.bones[\"Mouth.Mid\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Mouth.Corner.L\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Mouth.Corner.R\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Bank.Mid\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Bank.Corner.L\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Bank.Corner.R\"].scale",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Lip.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Mid\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.L\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Alveolar.Roll.Corner.R\"].rotation_quaternion",
+      true
+    ],
+    [
+      "pose.bones[\"Chin.Support\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Chin.Support\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Chin.Support\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.R\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Upper.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.L\"].location",
+      true
+    ],
+    [
+      "pose.bones[\"Dental.Lower.L\"].location",
+      true
+    ]
+  ]
+}

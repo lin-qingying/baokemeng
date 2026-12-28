@@ -1,0 +1,368 @@
+{
+  "mode": "source",
+  "art_specimen": "十二稿",
+  "frame_counts": {
+    "Idle": 41,
+    "Walk": 33,
+    "Run": 25,
+    "Jump": 33,
+    "Attack": 29,
+    "Hit": 25,
+    "Face": 49
+  },
+  "objects": {
+    "上犬齿.右": {
+      "points": 674,
+      "canonical_points": 674,
+      "triangles": 1344,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2016
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "2d98ce6caedcd4a1d34d26a65e6c1905b9331d6c35bf3c65df285495fdf2778f"
+    },
+    "上犬齿.左": {
+      "points": 674,
+      "canonical_points": 674,
+      "triangles": 1344,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2016
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "2d98ce6caedcd4a1d34d26a65e6c1905b9331d6c35bf3c65df285495fdf2778f"
+    },
+    "上眼睑 · L": {
+      "points": 638,
+      "canonical_points": 638,
+      "triangles": 1272,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 1908
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "66a5f480d25c775b178cc5906b007604329d3d1352575e4a048ed329b8c36e63"
+    },
+    "上眼睑 · R": {
+      "points": 638,
+      "canonical_points": 638,
+      "triangles": 1272,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 1908
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "66a5f480d25c775b178cc5906b007604329d3d1352575e4a048ed329b8c36e63"
+    },
+    "下犬齿.右": {
+      "points": 674,
+      "canonical_points": 674,
+      "triangles": 1344,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2016
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "2d98ce6caedcd4a1d34d26a65e6c1905b9331d6c35bf3c65df285495fdf2778f"
+    },
+    "下犬齿.左": {
+      "points": 674,
+      "canonical_points": 674,
+      "triangles": 1344,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2016
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "2d98ce6caedcd4a1d34d26a65e6c1905b9331d6c35bf3c65df285495fdf2778f"
+    },
+    "下眼睑 · L": {
+      "points": 638,
+      "canonical_points": 638,
+      "triangles": 1272,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 1908
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "66a5f480d25c775b178cc5906b007604329d3d1352575e4a048ed329b8c36e63"
+    },
+    "下眼睑 · R": {
+      "points": 638,
+      "canonical_points": 638,
+      "triangles": 1272,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 1908
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "66a5f480d25c775b178cc5906b007604329d3d1352575e4a048ed329b8c36e63"
+    },
+    "尾端火焰 · 连续实体与明暗色舌": {
+      "points": 1378,
+      "canonical_points": 1378,
+      "triangles": 2752,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 4128
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "299b2aa9d099792aa2a659dcc0d1050225679ba228a8b67e3d12c28fe0a753ad"
+    },
+    "皮肤 · 颅面口腔胸腹四肢尾一体": {
+      "points": 29130,
+      "canonical_points": 29130,
+      "triangles": 58256,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 87384
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "431ff6dfe2f88538fdfd593e5433804790e27c525798f99271c82af8069de9fd"
+    },
+    "眼上褶线 · -1": {
+      "points": 834,
+      "canonical_points": 834,
+      "triangles": 1664,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2496
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "4858f2ee301f582738b1ce3617555e8bdfff9489e5855e19a807dd23327a89aa"
+    },
+    "眼上褶线 · 1": {
+      "points": 834,
+      "canonical_points": 834,
+      "triangles": 1664,
+      "split_count": 0,
+      "closed_edge_face_counts": {
+        "2": 2496
+      },
+      "rest_error_mm": 0.0,
+      "tri_hash": "4858f2ee301f582738b1ce3617555e8bdfff9489e5855e19a807dd23327a89aa"
+    }
+  },
+  "skin_attachments": {
+    "上犬齿.右": {
+      "skin_domain": 56,
+      "part_domain": 372,
+      "neutral_tri_contacts": 134
+    },
+    "上犬齿.左": {
+      "skin_domain": 66,
+      "part_domain": 380,
+      "neutral_tri_contacts": 142
+    },
+    "上眼睑 · L": {
+      "skin_domain": 3436,
+      "part_domain": 1272,
+      "neutral_tri_contacts": 0
+    },
+    "上眼睑 · R": {
+      "skin_domain": 3430,
+      "part_domain": 1272,
+      "neutral_tri_contacts": 0
+    },
+    "下犬齿.右": {
+      "skin_domain": 126,
+      "part_domain": 332,
+      "neutral_tri_contacts": 164
+    },
+    "下犬齿.左": {
+      "skin_domain": 96,
+      "part_domain": 336,
+      "neutral_tri_contacts": 140
+    },
+    "下眼睑 · L": {
+      "skin_domain": 3436,
+      "part_domain": 1272,
+      "neutral_tri_contacts": 0
+    },
+    "下眼睑 · R": {
+      "skin_domain": 3430,
+      "part_domain": 1272,
+      "neutral_tri_contacts": 0
+    },
+    "尾端火焰 · 连续实体与明暗色舌": {
+      "skin_domain": 448,
+      "part_domain": 74,
+      "neutral_tri_contacts": 136
+    },
+    "眼上褶线 · -1": {
+      "skin_domain": 48,
+      "part_domain": 414,
+      "neutral_tri_contacts": 134
+    },
+    "眼上褶线 · 1": {
+      "skin_domain": 40,
+      "part_domain": 396,
+      "neutral_tri_contacts": 126
+    }
+  },
+  "tested_frames": 464,
+  "pairings_per_frame": 66,
+  "max_roundtrip_mm": 0.0,
+  "filtered_edge_minmax": [
+    0.08193110674619675,
+    6.557632923126221
+  ],
+  "issues": [],
+  "neutral": {
+    "action": "Rest",
+    "frame": 0,
+    "self": {
+      "上犬齿.右": 0,
+      "上犬齿.左": 0,
+      "上眼睑 · L": 0,
+      "上眼睑 · R": 0,
+      "下犬齿.右": 0,
+      "下犬齿.左": 0,
+      "下眼睑 · L": 0,
+      "下眼睑 · R": 0,
+      "尾端火焰 · 连续实体与明暗色舌": 0,
+      "皮肤 · 颅面口腔胸腹四肢尾一体": 0,
+      "眼上褶线 · -1": 0,
+      "眼上褶线 · 1": 0
+    },
+    "attach": {
+      "上犬齿.右": 134,
+      "上犬齿.左": 142,
+      "上眼睑 · L": 0,
+      "上眼睑 · R": 0,
+      "下犬齿.右": 164,
+      "下犬齿.左": 140,
+      "下眼睑 · L": 0,
+      "下眼睑 · R": 0,
+      "尾端火焰 · 连续实体与明暗色舌": 136,
+      "眼上褶线 · -1": 134,
+      "眼上褶线 · 1": 126
+    },
+    "intersections": {
+      "上犬齿.右 ↔ 上犬齿.左": 0,
+      "上犬齿.右 ↔ 上眼睑 · L": 0,
+      "上犬齿.右 ↔ 上眼睑 · R": 0,
+      "上犬齿.右 ↔ 下犬齿.右": 0,
+      "上犬齿.右 ↔ 下犬齿.左": 0,
+      "上犬齿.右 ↔ 下眼睑 · L": 0,
+      "上犬齿.右 ↔ 下眼睑 · R": 0,
+      "上犬齿.右 ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "上犬齿.右 ↔ 皮肤 · 颅面口腔胸腹四肢尾一体": 134,
+      "上犬齿.右 ↔ 眼上褶线 · -1": 0,
+      "上犬齿.右 ↔ 眼上褶线 · 1": 0,
+      "上犬齿.左 ↔ 上眼睑 · L": 0,
+      "上犬齿.左 ↔ 上眼睑 · R": 0,
+      "上犬齿.左 ↔ 下犬齿.右": 0,
+      "上犬齿.左 ↔ 下犬齿.左": 0,
+      "上犬齿.左 ↔ 下眼睑 · L": 0,
+      "上犬齿.左 ↔ 下眼睑 · R": 0,
+      "上犬齿.左 ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "上犬齿.左 ↔ 皮肤 · 颅面口腔胸腹四肢尾一体": 142,
+      "上犬齿.左 ↔ 眼上褶线 · -1": 0,
+      "上犬齿.左 ↔ 眼上褶线 · 1": 0,
+      "上眼睑 · L ↔ 上眼睑 · R": 0,
+      "上眼睑 · L ↔ 下犬齿.右": 0,
+      "上眼睑 · L ↔ 下犬齿.左": 0,
+      "上眼睑 · L ↔ 下眼睑 · L": 0,
+      "上眼睑 · L ↔ 下眼睑 · R": 0,
+      "上眼睑 · L ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "上眼睑 · L ↔ 眼上褶线 · -1": 0,
+      "上眼睑 · L ↔ 眼上褶线 · 1": 0,
+      "上眼睑 · R ↔ 下犬齿.右": 0,
+      "上眼睑 · R ↔ 下犬齿.左": 0,
+      "上眼睑 · R ↔ 下眼睑 · L": 0,
+      "上眼睑 · R ↔ 下眼睑 · R": 0,
+      "上眼睑 · R ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "上眼睑 · R ↔ 眼上褶线 · -1": 0,
+      "上眼睑 · R ↔ 眼上褶线 · 1": 0,
+      "下犬齿.右 ↔ 下犬齿.左": 0,
+      "下犬齿.右 ↔ 下眼睑 · L": 0,
+      "下犬齿.右 ↔ 下眼睑 · R": 0,
+      "下犬齿.右 ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "下犬齿.右 ↔ 皮肤 · 颅面口腔胸腹四肢尾一体": 164,
+      "下犬齿.右 ↔ 眼上褶线 · -1": 0,
+      "下犬齿.右 ↔ 眼上褶线 · 1": 0,
+      "下犬齿.左 ↔ 下眼睑 · L": 0,
+      "下犬齿.左 ↔ 下眼睑 · R": 0,
+      "下犬齿.左 ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "下犬齿.左 ↔ 皮肤 · 颅面口腔胸腹四肢尾一体": 140,
+      "下犬齿.左 ↔ 眼上褶线 · -1": 0,
+      "下犬齿.左 ↔ 眼上褶线 · 1": 0,
+      "下眼睑 · L ↔ 下眼睑 · R": 0,
+      "下眼睑 · L ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "下眼睑 · L ↔ 眼上褶线 · -1": 0,
+      "下眼睑 · L ↔ 眼上褶线 · 1": 0,
+      "下眼睑 · R ↔ 尾端火焰 · 连续实体与明暗色舌": 0,
+      "下眼睑 · R ↔ 眼上褶线 · -1": 0,
+      "下眼睑 · R ↔ 眼上褶线 · 1": 0,
+      "尾端火焰 · 连续实体与明暗色舌 ↔ 皮肤 · 颅面口腔胸腹四肢尾一体": 136,
+      "尾端火焰 · 连续实体与明暗色舌 ↔ 眼上褶线 · -1": 0,
+      "尾端火焰 · 连续实体与明暗色舌 ↔ 眼上褶线 · 1": 0,
+      "皮肤 · 颅面口腔胸腹四肢尾一体 ↔ 眼上褶线 · -1": 134,
+      "皮肤 · 颅面口腔胸腹四肢尾一体 ↔ 眼上褶线 · 1": 126,
+      "眼上褶线 · -1 ↔ 眼上褶线 · 1": 0
+    },
+    "ground": [
+      [
+        -2.8066438062523957e-13,
+        0
+      ],
+      [
+        2.231624307569291e-08,
+        0
+      ]
+    ],
+    "dental": {
+      "上犬齿.右": {
+        "root_signed_depth_m": -0.005707352979205993,
+        "socket_distance_m": 0.005610199645161629,
+        "enclosed": false
+      },
+      "上犬齿.左": {
+        "root_signed_depth_m": -0.0056875393402076035,
+        "socket_distance_m": 0.005579495336860418,
+        "enclosed": false
+      },
+      "下犬齿.右": {
+        "root_signed_depth_m": -0.004668600970310521,
+        "socket_distance_m": 0.0012273583561182022,
+        "enclosed": false
+      },
+      "下犬齿.左": {
+        "root_signed_depth_m": -0.0046691552119400015,
+        "socket_distance_m": 0.00446678139269352,
+        "enclosed": false
+      }
+    },
+    "roundtrip_mm": 0,
+    "short_edge_ratio": 1.0,
+    "long_edge_ratio": 1.0,
+    "plant": {
+      "L": [
+        0.12716835737228394,
+        -0.01723330095410347,
+        0.000791238562669605
+      ],
+      "R": [
+        -0.12716837227344513,
+        -0.017233306542038918,
+        0.0007912464789114892
+      ]
+    },
+    "bounds_m": [
+      [
+        -0.24439217150211334,
+        -0.17653857171535492,
+        -2.8066438062523957e-13
+      ],
+      [
+        0.24439220130443573,
+        0.4939735531806946,
+        0.5999999046325684
+      ]
+    ],
+    "height_m": 0.5999999046325684
+  },
+  "seconds": 256.9584815502167
+}

@@ -1,0 +1,62 @@
+{
+  "上犬齿.右": {
+    "maximum_original": 1,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "上犬齿.左": {
+    "maximum_original": 1,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "上眼睑 · L": {
+    "maximum_original": 4,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "上眼睑 · R": {
+    "maximum_original": 4,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "下犬齿.右": {
+    "maximum_original": 1,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "下犬齿.左": {
+    "maximum_original": 1,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "下眼睑 · L": {
+    "maximum_original": 4,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "下眼睑 · R": {
+    "maximum_original": 4,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "尾端火焰 · 连续实体与明暗色舌": {
+    "maximum_original": 2,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "皮肤 · 颅面口腔胸腹四肢尾一体": {
+    "maximum_original": 4,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "眼上褶线 · -1": {
+    "maximum_original": 2,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  },
+  "眼上褶线 · 1": {
+    "maximum_original": 2,
+    "vertices_above_four": 0,
+    "max_discarded_weight": 0.0
+  }
+}

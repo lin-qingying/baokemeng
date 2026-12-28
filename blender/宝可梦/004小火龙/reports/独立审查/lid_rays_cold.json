@@ -1,0 +1,132 @@
+{
+ "Face_1_L": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  }
+ },
+ "Face_7_L": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6023,
+   "not_covered": 133,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6018,
+   "not_covered": 138,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6023,
+   "not_covered": 133,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6020,
+   "not_covered": 136,
+   "nearcover": 0
+  }
+ },
+ "Face_15_R": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6069,
+   "not_covered": 87,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6064,
+   "not_covered": 92,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6065,
+   "not_covered": 91,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6067,
+   "not_covered": 89,
+   "nearcover": 0
+  }
+ },
+ "Idle_22_L": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6109,
+   "not_covered": 47,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6108,
+   "not_covered": 48,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6105,
+   "not_covered": 51,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6110,
+   "not_covered": 46,
+   "nearcover": 0
+  }
+ },
+ "Idle_22_R": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6109,
+   "not_covered": 47,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6106,
+   "not_covered": 50,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6107,
+   "not_covered": 49,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6115,
+   "not_covered": 41,
+   "nearcover": 0
+  }
+ }
+}

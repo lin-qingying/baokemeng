@@ -1,0 +1,223 @@
+{
+  "Arm.L": {
+    "IK_target_move_mm": 8.602325377913386,
+    "IK_error_mm": 4.280032699210963e-05,
+    "pole_joint_response_mm": 0.5699983701376462,
+    "pole_keeps_endpoint_error_mm": 4.012260442327338e-05,
+    "FK_target_suppressed_mm": 0.0,
+    "FK_rotation_response_mm": 15.375175451295668
+  },
+  "Leg.L": {
+    "IK_target_move_mm": 8.602327543186378,
+    "IK_error_mm": 2.812532497670781e-05,
+    "pole_joint_response_mm": 4.7825937831934,
+    "pole_keeps_endpoint_error_mm": 2.1721988524665313e-05,
+    "FK_target_suppressed_mm": 0.0,
+    "FK_rotation_response_mm": 15.600464976395966
+  },
+  "Arm.R": {
+    "IK_target_move_mm": 8.602353093534306,
+    "IK_error_mm": 6.006850114687196e-05,
+    "pole_joint_response_mm": 0.570092885633188,
+    "pole_keeps_endpoint_error_mm": 6.006850114687196e-05,
+    "FK_target_suppressed_mm": 0.0,
+    "FK_rotation_response_mm": 15.375182689816743
+  },
+  "Leg.R": {
+    "IK_target_move_mm": 8.602319748174436,
+    "IK_error_mm": 3.247632789269592e-05,
+    "pole_joint_response_mm": 4.782238861721229,
+    "pole_keeps_endpoint_error_mm": 3.003425057343598e-05,
+    "FK_target_suppressed_mm": 0.0,
+    "FK_rotation_response_mm": 15.600460749875626
+  },
+  "眨眼-1": {
+    "实体上睑最大行程毫米": 47.17570495605469,
+    "本侧原虹膜位移毫米": 0.0,
+    "对侧睑最大位移毫米": 0.0,
+    "说明": "眼彩表面不缩放；原虹膜由实心上下睑遮住。四向光线遮盖率另见眼睑空间数据。"
+  },
+  "眨眼1": {
+    "实体上睑最大行程毫米": 47.17711639404297,
+    "本侧原虹膜位移毫米": 0.0,
+    "对侧睑最大位移毫米": 0.0,
+    "说明": "眼彩表面不缩放；原虹膜由实心上下睑遮住。四向光线遮盖率另见眼睑空间数据。"
+  },
+  "嘴0.0": {
+    "center_vertical_gap_mm": 39.25809097290039
+  },
+  "嘴1.0": {
+    "center_vertical_gap_mm": 2.096891403198242
+  },
+  "嘴-1.0": {
+    "center_vertical_gap_mm": 54.176151275634766
+  },
+  "rest": {
+    "height_m": 0.5999999046325684,
+    "min_z": -2.8066438062523957e-13,
+    "sole_envelope_center_m": [
+      7.450580596923828e-09,
+      4.470348358154297e-08,
+      0.0006496545975096524
+    ],
+    "rig_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_bones": 108,
+    "deforming_bones": 88,
+    "no_morph_keys": true,
+    "source_meshes": [
+      {
+        "name": "皮肤 · 颅面口腔胸腹四肢尾一体",
+        "points": 7342,
+        "quads": 7110,
+        "faces": 7224,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "NODES",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "尾端火焰 · 连续实体与明暗色舌",
+        "points": 1378,
+        "quads": 0,
+        "faces": 2752,
+        "modifiers": [
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "上犬齿.右",
+        "points": 48,
+        "quads": 36,
+        "faces": 38,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "下犬齿.右",
+        "points": 48,
+        "quads": 36,
+        "faces": 38,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "眼上褶线 · -1",
+        "points": 56,
+        "quads": 48,
+        "faces": 50,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "上犬齿.左",
+        "points": 48,
+        "quads": 36,
+        "faces": 38,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "下犬齿.左",
+        "points": 48,
+        "quads": 36,
+        "faces": 38,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "眼上褶线 · 1",
+        "points": 56,
+        "quads": 48,
+        "faces": 50,
+        "modifiers": [
+          "SUBSURF",
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "上眼睑 · L",
+        "points": 638,
+        "quads": 76,
+        "faces": 1196,
+        "modifiers": [
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "下眼睑 · L",
+        "points": 638,
+        "quads": 76,
+        "faces": 1196,
+        "modifiers": [
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "上眼睑 · R",
+        "points": 638,
+        "quads": 76,
+        "faces": 1196,
+        "modifiers": [
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "下眼睑 · R",
+        "points": 638,
+        "quads": 76,
+        "faces": 1196,
+        "modifiers": [
+          "TRIANGULATE",
+          "ARMATURE"
+        ]
+      }
+    ]
+  }
+}

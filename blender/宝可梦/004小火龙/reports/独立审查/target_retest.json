@@ -1,0 +1,151 @@
+{
+ "rows": [
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "part": "上眼睑 · L",
+   "signed_min_mm": -3.453043580520898,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "part": "上眼睑 · R",
+   "signed_min_mm": -3.4645729465410113,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "part": "下眼睑 · L",
+   "signed_min_mm": -1.1553108124644496,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "part": "下眼睑 · R",
+   "signed_min_mm": -1.1580066930036992,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "part": "上眼睑 · L",
+   "signed_min_mm": -3.4530237317085266,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "part": "上眼睑 · R",
+   "signed_min_mm": -3.464571083895862,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "part": "下眼睑 · L",
+   "signed_min_mm": -1.1553127696970478,
+   "root_inside_count": 8,
+   "witnesses": 8
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "part": "下眼睑 · R",
+   "signed_min_mm": -1.1606879415921867,
+   "root_inside_count": 8,
+   "witnesses": 8
+  }
+ ],
+ "dental": [
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "tooth": "上犬齿.右",
+   "crossings": 0,
+   "root_signed_min_mm": -13.020649552345276,
+   "socket_distance_mm": 13.921026229858398,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "tooth": "上犬齿.左",
+   "crossings": 0,
+   "root_signed_min_mm": -13.177626766264439,
+   "socket_distance_mm": 13.926518440246582,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "tooth": "下犬齿.右",
+   "crossings": 0,
+   "root_signed_min_mm": -5.889877676963806,
+   "socket_distance_mm": 8.204198837280273,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 6.0,
+   "tooth": "下犬齿.左",
+   "crossings": 0,
+   "root_signed_min_mm": -5.863025435246527,
+   "socket_distance_mm": 12.369186401367188,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "tooth": "上犬齿.右",
+   "crossings": 0,
+   "root_signed_min_mm": -12.720509665086865,
+   "socket_distance_mm": 13.008950233459473,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "tooth": "上犬齿.左",
+   "crossings": 0,
+   "root_signed_min_mm": -12.876894325017929,
+   "socket_distance_mm": 13.014389991760254,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "tooth": "下犬齿.右",
+   "crossings": 0,
+   "root_signed_min_mm": -5.241261038463563,
+   "socket_distance_mm": 7.811993598937988,
+   "inside_count": 12,
+   "witnesses": 12
+  },
+  {
+   "action": "Attack",
+   "frame": 9.0,
+   "tooth": "下犬齿.左",
+   "crossings": 0,
+   "root_signed_min_mm": -5.3172631887719035,
+   "socket_distance_mm": 11.860548973083496,
+   "inside_count": 12,
+   "witnesses": 12
+  }
+ ],
+ "issues": []
+}

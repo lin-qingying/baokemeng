@@ -1,0 +1,605 @@
+{
+ "header": "(b'glTF', 2, 5431884)",
+ "roots": [
+  100
+ ],
+ "root_node": {
+  "children": [
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   87
+  ],
+  "name": "Creature.Rig"
+ },
+ "skins": [
+  {
+   "joints": 88,
+   "inverse_bind_finite": true,
+   "joint_firstlast": [
+    "Root",
+    "Flame"
+   ]
+  }
+ ],
+ "meshes": {
+  "上犬齿.右.001": [
+   {
+    "points": 1068,
+    "tris": 1344,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 20,
+    "embedded_position_min": [
+     -0.07837752252817154,
+     0.4086322784423828,
+     0.14058800041675568
+    ],
+    "embedded_position_max": [
+     -0.06981677561998367,
+     0.42177456617355347,
+     0.15373265743255615
+    ],
+    "material": "角质 · 温白"
+   }
+  ],
+  "上犬齿.左.001": [
+   {
+    "points": 1068,
+    "tris": 1344,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 22,
+    "embedded_position_min": [
+     0.06981679797172546,
+     0.4086322486400604,
+     0.14058800041675568
+    ],
+    "embedded_position_max": [
+     0.07837753742933273,
+     0.4217745363712311,
+     0.15373267233371735
+    ],
+    "material": "角质 · 温白"
+   }
+  ],
+  "真实滑动眼睑.004": [
+   {
+    "points": 611,
+    "tris": 1160,
+    "max_influences": 4,
+    "sum_error": 1.7881393432617188e-07,
+    "morph_targets": 0,
+    "joint_max": 34,
+    "embedded_position_min": [
+     0.05448756366968155,
+     0.4580311179161072,
+     0.08010508865118027
+    ],
+    "embedded_position_max": [
+     0.10039646178483963,
+     0.5379498600959778,
+     0.13974739611148834
+    ],
+    "material": "体色 · 橙"
+   },
+   {
+    "points": 87,
+    "tris": 112,
+    "max_influences": 3,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 34,
+    "embedded_position_min": [
+     0.05448756366968155,
+     0.4580311179161072,
+     0.08010508865118027
+    ],
+    "embedded_position_max": [
+     0.09860418736934662,
+     0.5302373170852661,
+     0.13922879099845886
+    ],
+    "material": "睑缘 · 暖橘"
+   }
+  ],
+  "真实滑动眼睑.005": [
+   {
+    "points": 611,
+    "tris": 1160,
+    "max_influences": 4,
+    "sum_error": 1.7881393432617188e-07,
+    "morph_targets": 0,
+    "joint_max": 49,
+    "embedded_position_min": [
+     -0.10040051490068436,
+     0.4580310881137848,
+     0.08010714501142502
+    ],
+    "embedded_position_max": [
+     -0.054490894079208374,
+     0.5379498600959778,
+     0.13974842429161072
+    ],
+    "material": "体色 · 橙"
+   },
+   {
+    "points": 87,
+    "tris": 112,
+    "max_influences": 3,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 49,
+    "embedded_position_min": [
+     -0.09860648214817047,
+     0.4580310881137848,
+     0.08010714501142502
+    ],
+    "embedded_position_max": [
+     -0.054490894079208374,
+     0.5302373170852661,
+     0.1392296403646469
+    ],
+    "material": "睑缘 · 暖橘"
+   }
+  ],
+  "下犬齿.右.001": [
+   {
+    "points": 1068,
+    "tris": 1344,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 21,
+    "embedded_position_min": [
+     -0.05557900667190552,
+     0.3904925584793091,
+     0.1439623385667801
+    ],
+    "embedded_position_max": [
+     -0.04721689596772194,
+     0.39974820613861084,
+     0.15698567032814026
+    ],
+    "material": "角质 · 温白"
+   }
+  ],
+  "下犬齿.左.001": [
+   {
+    "points": 1068,
+    "tris": 1344,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 23,
+    "embedded_position_min": [
+     0.04721691086888313,
+     0.3904925584793091,
+     0.1439623236656189
+    ],
+    "embedded_position_max": [
+     0.05557902529835701,
+     0.39974817633628845,
+     0.15698568522930145
+    ],
+    "material": "角质 · 温白"
+   }
+  ],
+  "真实滑动眼睑.006": [
+   {
+    "points": 638,
+    "tris": 1216,
+    "max_influences": 4,
+    "sum_error": 1.7881393432617188e-07,
+    "morph_targets": 0,
+    "joint_max": 41,
+    "embedded_position_min": [
+     0.05919211730360985,
+     0.4396830201148987,
+     0.08156390488147736
+    ],
+    "embedded_position_max": [
+     0.10600919276475906,
+     0.48103809356689453,
+     0.1456814408302307
+    ],
+    "material": "体色 · 橙"
+   },
+   {
+    "points": 58,
+    "tris": 56,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 41,
+    "embedded_position_min": [
+     0.05919211730360985,
+     0.4468753933906555,
+     0.08156390488147736
+    ],
+    "embedded_position_max": [
+     0.1000620499253273,
+     0.48103809356689453,
+     0.14101934432983398
+    ],
+    "material": "睑缘 · 暖橘"
+   }
+  ],
+  "真实滑动眼睑.007": [
+   {
+    "points": 638,
+    "tris": 1216,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 56,
+    "embedded_position_min": [
+     -0.1060088649392128,
+     0.43968304991722107,
+     0.08156393468379974
+    ],
+    "embedded_position_max": [
+     -0.059193216264247894,
+     0.4810381233692169,
+     0.1456807255744934
+    ],
+    "material": "体色 · 橙"
+   },
+   {
+    "points": 58,
+    "tris": 56,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 56,
+    "embedded_position_min": [
+     -0.10006207972764969,
+     0.4468754231929779,
+     0.08156393468379974
+    ],
+    "embedded_position_max": [
+     -0.059193216264247894,
+     0.4810381233692169,
+     0.14101938903331757
+    ],
+    "material": "睑缘 · 暖橘"
+   }
+  ],
+  "尾端火焰 · 连续实体与明暗色舌.001": [
+   {
+    "points": 8256,
+    "tris": 2752,
+    "max_influences": 2,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 87,
+    "embedded_position_min": [
+     0.0262393020093441,
+     0.28816840052604675,
+     -0.49397361278533936
+    ],
+    "embedded_position_max": [
+     0.14590878784656525,
+     0.47879865765571594,
+     -0.407276451587677
+    ],
+    "material": "尾焰 · 连续体积原绘.001"
+   }
+  ],
+  "皮肤 · 颅面口腔胸腹四肢尾一体.001": [
+   {
+    "points": 15959,
+    "tris": 14320,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 26,
+    "embedded_position_min": [
+     -0.12392226606607437,
+     0.35444194078445435,
+     -0.10632377862930298
+    ],
+    "embedded_position_max": [
+     0.12392227351665497,
+     0.5999998450279236,
+     0.1765385866165161
+    ],
+    "material": "体色 · 橙"
+   },
+   {
+    "points": 18926,
+    "tris": 32264,
+    "max_influences": 4,
+    "sum_error": 1.7881393432617188e-07,
+    "morph_targets": 0,
+    "joint_max": 86,
+    "embedded_position_min": [
+     -0.24439212679862976,
+     1.517150849394966e-10,
+     -0.4579363465309143
+    ],
+    "embedded_position_max": [
+     0.24439212679862976,
+     0.37676361203193665,
+     0.14017441868782043
+    ],
+    "material": "喉腹 · 连续腹侧底色"
+   },
+   {
+    "points": 336,
+    "tris": 304,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 19,
+    "embedded_position_min": [
+     -0.10531681030988693,
+     0.3958520293235779,
+     0.1113799437880516
+    ],
+    "embedded_position_max": [
+     0.10531683266162872,
+     0.42661184072494507,
+     0.1754339635372162
+    ],
+    "material": "口腔 · 暗莓红"
+   },
+   {
+    "points": 2029,
+    "tris": 1800,
+    "max_influences": 4,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 19,
+    "embedded_position_min": [
+     -0.07331442832946777,
+     0.3750155568122864,
+     0.12055876106023788
+    ],
+    "embedded_position_max": [
+     0.07331445068120956,
+     0.4107149541378021,
+     0.1485038548707962
+    ],
+    "material": "舌面 · 暖粉"
+   },
+   {
+    "points": 4918,
+    "tris": 4368,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 80,
+    "embedded_position_min": [
+     -0.18695849180221558,
+     0.00046477216528728604,
+     -0.003576064482331276
+    ],
+    "embedded_position_max": [
+     0.18695850670337677,
+     0.015517587773501873,
+     0.059771060943603516
+    ],
+    "material": "角质 · 温白"
+   },
+   {
+    "points": 1368,
+    "tris": 1216,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 26,
+    "embedded_position_min": [
+     -0.10319356620311737,
+     0.4473952651023865,
+     0.08563140034675598
+    ],
+    "embedded_position_max": [
+     0.10319358110427856,
+     0.5302295684814453,
+     0.1409330666065216
+    ],
+    "material": "眼缘 · 炭灰"
+   },
+   {
+    "points": 2075,
+    "tris": 2888,
+    "max_influences": 1,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 26,
+    "embedded_position_min": [
+     -0.10190584510564804,
+     0.4507460296154022,
+     0.08739517629146576
+    ],
+    "embedded_position_max": [
+     0.10190585255622864,
+     0.5274574756622314,
+     0.13833573460578918
+    ],
+    "material": "眼彩 · 原绘"
+   },
+   {
+    "points": 586,
+    "tris": 520,
+    "max_influences": 3,
+    "sum_error": 1.1920928955078125e-07,
+    "morph_targets": 0,
+    "joint_max": 17,
+    "embedded_position_min": [
+     -0.03712821751832962,
+     0.4218609631061554,
+     0.17176446318626404
+    ],
+    "embedded_position_max": [
+     0.03712823614478111,
+     0.42781323194503784,
+     0.1752597689628601
+    ],
+    "material": "鼻腔 · 深棕"
+   },
+   {
+    "points": 648,
+    "tris": 576,
+    "max_influences": 4,
+    "sum_error": 1.7881393432617188e-07,
+    "morph_targets": 0,
+    "joint_max": 19,
+    "embedded_position_min": [
+     -0.0950901061296463,
+     0.3729251027107239,
+     0.12235157191753387
+    ],
+    "embedded_position_max": [
+     0.0950901210308075,
+     0.42295876145362854,
+     0.1521817296743393
+    ],
+    "material": "口底 · 湿润暗粉"
+   }
+  ],
+  "眼上褶线 · -1.001": [
+   {
+    "points": 1318,
+    "tris": 1664,
+    "max_influences": 2,
+    "sum_error": 0.0,
+    "morph_targets": 0,
+    "joint_max": 26,
+    "embedded_position_min": [
+     -0.06991685926914215,
+     0.5293633937835693,
+     0.10329113900661469
+    ],
+    "embedded_position_max": [
+     -0.06412068754434586,
+     0.5362909436225891,
+     0.11073492467403412
+    ],
+    "material": "额褶 · 橙褐"
+   }
+  ],
+  "眼上褶线 · 1.001": [
+   {
+    "points": 1318,
+    "tris": 1664,
+    "max_influences": 2,
+    "sum_error": 5.960464477539063e-08,
+    "morph_targets": 0,
+    "joint_max": 25,
+    "embedded_position_min": [
+     0.06412070244550705,
+     0.5293633937835693,
+     0.10329115390777588
+    ],
+    "embedded_position_max": [
+     0.06991687417030334,
+     0.5362908840179443,
+     0.11073492467403412
+    ],
+    "material": "额褶 · 橙褐"
+   }
+  ]
+ },
+ "animations": {
+  "Idle": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.6666666269302368
+   ],
+   "keys": [
+    2
+   ]
+  },
+  "Walk": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.3333333730697632
+   ],
+   "keys": [
+    129
+   ]
+  },
+  "Run": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.0
+   ],
+   "keys": [
+    97
+   ]
+  },
+  "Jump": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.3333333730697632
+   ],
+   "keys": [
+    129
+   ]
+  },
+  "Attack": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.1666666269302368
+   ],
+   "keys": [
+    2
+   ]
+  },
+  "Hit": {
+   "channels": 264,
+   "times": [
+    0.0,
+    1.0
+   ],
+   "keys": [
+    2
+   ]
+  },
+  "Face": {
+   "channels": 264,
+   "times": [
+    0.0,
+    2.0
+   ],
+   "keys": [
+    2
+   ]
+  }
+ },
+ "embedded_images": [
+  [
+   "尾焰原绘自发光",
+   "image/png",
+   true
+  ],
+  [
+   "胸腹底色",
+   "image/png",
+   true
+  ],
+  [
+   "眼彩",
+   "image/png",
+   true
+  ]
+ ]
+}

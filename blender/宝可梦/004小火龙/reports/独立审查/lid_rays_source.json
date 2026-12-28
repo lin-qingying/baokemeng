@@ -1,0 +1,316 @@
+{
+ "L_0": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  }
+ },
+ "L_0.25": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2535,
+   "not_covered": 3621,
+   "nearcover": 19
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2551,
+   "not_covered": 3605,
+   "nearcover": 24
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2559,
+   "not_covered": 3597,
+   "nearcover": 25
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2545,
+   "not_covered": 3611,
+   "nearcover": 21
+  }
+ },
+ "L_0.5": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3628,
+   "not_covered": 2528,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3699,
+   "not_covered": 2457,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3701,
+   "not_covered": 2455,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3678,
+   "not_covered": 2478,
+   "nearcover": 0
+  }
+ },
+ "L_0.75": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4535,
+   "not_covered": 1621,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4528,
+   "not_covered": 1628,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4553,
+   "not_covered": 1603,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4556,
+   "not_covered": 1600,
+   "nearcover": 0
+  }
+ },
+ "L_1": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6147,
+   "not_covered": 9,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  }
+ },
+ "R_0": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 0,
+   "not_covered": 6156,
+   "nearcover": 0
+  }
+ },
+ "R_0.25": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2552,
+   "not_covered": 3604,
+   "nearcover": 17
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2551,
+   "not_covered": 3605,
+   "nearcover": 26
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2560,
+   "not_covered": 3596,
+   "nearcover": 23
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 2546,
+   "not_covered": 3610,
+   "nearcover": 20
+  }
+ },
+ "R_0.5": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3632,
+   "not_covered": 2524,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3711,
+   "not_covered": 2445,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3697,
+   "not_covered": 2459,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 3669,
+   "not_covered": 2487,
+   "nearcover": 0
+  }
+ },
+ "R_0.75": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4537,
+   "not_covered": 1619,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4545,
+   "not_covered": 1611,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4546,
+   "not_covered": 1610,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 4557,
+   "not_covered": 1599,
+   "nearcover": 0
+  }
+ },
+ "R_1": {
+  "5": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  },
+  "28": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  },
+  "54": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  },
+  "82": {
+   "eye_surface_visible": 6156,
+   "physically_covered": 6156,
+   "not_covered": 0,
+   "nearcover": 0
+  }
+ },
+ "both": {
+  "L": {
+   "5": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6147,
+    "not_covered": 9,
+    "nearcover": 0
+   },
+   "28": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   },
+   "54": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   },
+   "82": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   }
+  },
+  "R": {
+   "5": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   },
+   "28": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   },
+   "54": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   },
+   "82": {
+    "eye_surface_visible": 6156,
+    "physically_covered": 6156,
+    "not_covered": 0,
+    "nearcover": 0
+   }
+  }
+ }
+}

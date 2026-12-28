@@ -1,0 +1,1 @@
+三张图为本项目作者从原先冻结、随后被退回的首轮源工程 / GLB 实际渲染的同角度参考，不是官方图。首轮源 SHA256：3b6010eecfa17b999894fe1c5f8fbcee1d204bff037a8cd7993968a37a898788；首轮 GLB SHA256：adc230ceb7ff581bc4104f65d2528aeb24b59ae7142b5b79a254d0397fda3d1c。

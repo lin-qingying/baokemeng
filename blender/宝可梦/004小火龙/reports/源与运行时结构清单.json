@@ -1,0 +1,910 @@
+{
+  "source_role_counts": {
+    "DEF": 88,
+    "MCH": 12,
+    "CTRL": 8
+  },
+  "source_bones": {
+    "Root": {
+      "parent": null,
+      "deform": true,
+      "role": "DEF"
+    },
+    "Hips": {
+      "parent": "Root",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Spine": {
+      "parent": "Hips",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Chest": {
+      "parent": "Spine",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Neck": {
+      "parent": "Chest",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Head": {
+      "parent": "Neck",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Jaw": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Mouth.Mid": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lip.Roll.Mid": {
+      "parent": "Mouth.Mid",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tongue": {
+      "parent": "Lip.Roll.Mid",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Bank.Mid": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Roll.Mid": {
+      "parent": "Alveolar.Bank.Mid",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Mouth.Corner.L": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lip.Roll.Corner.L": {
+      "parent": "Mouth.Corner.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Bank.Corner.L": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Roll.Corner.L": {
+      "parent": "Alveolar.Bank.Corner.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Mouth.Corner.R": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lip.Roll.Corner.R": {
+      "parent": "Mouth.Corner.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Bank.Corner.R": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Alveolar.Roll.Corner.R": {
+      "parent": "Alveolar.Bank.Corner.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Dental.Upper.R": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Dental.Lower.R": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Dental.Upper.L": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Dental.Lower.L": {
+      "parent": "Jaw",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Chin.Support": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Eye.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Eye.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Depth.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.01.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.02.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.03.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.04.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.05.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.06.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.07.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.01.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.02.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.03.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.04.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.05.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.06.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.07.L": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Depth.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.01.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.02.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.03.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.04.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.05.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.06.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Upper.07.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.01.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.02.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.03.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.04.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.05.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.06.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lid.Lower.07.R": {
+      "parent": "Head",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Upper.Arm.L": {
+      "parent": "Chest",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lower.Arm.L": {
+      "parent": "Upper.Arm.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "End.Arm.L": {
+      "parent": "Lower.Arm.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.1.L": {
+      "parent": "End.Arm.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.2.L": {
+      "parent": "End.Arm.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.3.L": {
+      "parent": "End.Arm.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "MCH.Upper.Arm.L": {
+      "parent": "Chest",
+      "deform": false,
+      "role": "MCH"
+    },
+    "MCH.Lower.Arm.L": {
+      "parent": "MCH.Upper.Arm.L",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Upper.Arm.R": {
+      "parent": "Chest",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lower.Arm.R": {
+      "parent": "Upper.Arm.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "End.Arm.R": {
+      "parent": "Lower.Arm.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.1.R": {
+      "parent": "End.Arm.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.2.R": {
+      "parent": "End.Arm.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Finger.3.R": {
+      "parent": "End.Arm.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "MCH.Upper.Arm.R": {
+      "parent": "Chest",
+      "deform": false,
+      "role": "MCH"
+    },
+    "MCH.Lower.Arm.R": {
+      "parent": "MCH.Upper.Arm.R",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Upper.Leg.L": {
+      "parent": "Hips",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lower.Leg.L": {
+      "parent": "Upper.Leg.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "End.Leg.L": {
+      "parent": "Lower.Leg.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.1.L": {
+      "parent": "End.Leg.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.2.L": {
+      "parent": "End.Leg.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.3.L": {
+      "parent": "End.Leg.L",
+      "deform": true,
+      "role": "DEF"
+    },
+    "MCH.Upper.Leg.L": {
+      "parent": "Hips",
+      "deform": false,
+      "role": "MCH"
+    },
+    "MCH.Lower.Leg.L": {
+      "parent": "MCH.Upper.Leg.L",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Upper.Leg.R": {
+      "parent": "Hips",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Lower.Leg.R": {
+      "parent": "Upper.Leg.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "End.Leg.R": {
+      "parent": "Lower.Leg.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.1.R": {
+      "parent": "End.Leg.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.2.R": {
+      "parent": "End.Leg.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Toe.3.R": {
+      "parent": "End.Leg.R",
+      "deform": true,
+      "role": "DEF"
+    },
+    "MCH.Upper.Leg.R": {
+      "parent": "Hips",
+      "deform": false,
+      "role": "MCH"
+    },
+    "MCH.Lower.Leg.R": {
+      "parent": "MCH.Upper.Leg.R",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Tail.01": {
+      "parent": "Hips",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tail.02": {
+      "parent": "Tail.01",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tail.03": {
+      "parent": "Tail.02",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tail.04": {
+      "parent": "Tail.03",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tail.05": {
+      "parent": "Tail.04",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Tail.06": {
+      "parent": "Tail.05",
+      "deform": true,
+      "role": "DEF"
+    },
+    "Flame": {
+      "parent": "Tail.06",
+      "deform": true,
+      "role": "DEF"
+    },
+    "IK.Arm.L": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "Target.Arm.L": {
+      "parent": "IK.Arm.L",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Pole.Arm.L": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "IK.Leg.L": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "Target.Leg.L": {
+      "parent": "IK.Leg.L",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Pole.Leg.L": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "IK.Arm.R": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "Target.Arm.R": {
+      "parent": "IK.Arm.R",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Pole.Arm.R": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "IK.Leg.R": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    },
+    "Target.Leg.R": {
+      "parent": "IK.Leg.R",
+      "deform": false,
+      "role": "MCH"
+    },
+    "Pole.Leg.R": {
+      "parent": "Root",
+      "deform": false,
+      "role": "CTRL"
+    }
+  },
+  "gltf_parent_map": {
+    "Tongue": "Lip.Roll.Mid",
+    "Lip.Roll.Mid": "Mouth.Mid",
+    "Alveolar.Roll.Mid": "Alveolar.Bank.Mid",
+    "Lip.Roll.Corner.L": "Mouth.Corner.L",
+    "Alveolar.Roll.Corner.L": "Alveolar.Bank.Corner.L",
+    "Lip.Roll.Corner.R": "Mouth.Corner.R",
+    "Alveolar.Roll.Corner.R": "Alveolar.Bank.Corner.R",
+    "Mouth.Mid": "Jaw",
+    "Alveolar.Bank.Mid": "Jaw",
+    "Mouth.Corner.L": "Jaw",
+    "Alveolar.Bank.Corner.L": "Jaw",
+    "Mouth.Corner.R": "Jaw",
+    "Alveolar.Bank.Corner.R": "Jaw",
+    "Dental.Upper.R": "Jaw",
+    "Dental.Lower.R": "Jaw",
+    "Dental.Upper.L": "Jaw",
+    "Dental.Lower.L": "Jaw",
+    "Jaw": "Head",
+    "Chin.Support": "Head",
+    "Eye.L": "Head",
+    "Eye.R": "Head",
+    "Lid.Depth.L": "Head",
+    "Lid.Upper.01.L": "Head",
+    "Lid.Upper.02.L": "Head",
+    "Lid.Upper.03.L": "Head",
+    "Lid.Upper.04.L": "Head",
+    "Lid.Upper.05.L": "Head",
+    "Lid.Upper.06.L": "Head",
+    "Lid.Upper.07.L": "Head",
+    "Lid.Lower.01.L": "Head",
+    "Lid.Lower.02.L": "Head",
+    "Lid.Lower.03.L": "Head",
+    "Lid.Lower.04.L": "Head",
+    "Lid.Lower.05.L": "Head",
+    "Lid.Lower.06.L": "Head",
+    "Lid.Lower.07.L": "Head",
+    "Lid.Depth.R": "Head",
+    "Lid.Upper.01.R": "Head",
+    "Lid.Upper.02.R": "Head",
+    "Lid.Upper.03.R": "Head",
+    "Lid.Upper.04.R": "Head",
+    "Lid.Upper.05.R": "Head",
+    "Lid.Upper.06.R": "Head",
+    "Lid.Upper.07.R": "Head",
+    "Lid.Lower.01.R": "Head",
+    "Lid.Lower.02.R": "Head",
+    "Lid.Lower.03.R": "Head",
+    "Lid.Lower.04.R": "Head",
+    "Lid.Lower.05.R": "Head",
+    "Lid.Lower.06.R": "Head",
+    "Lid.Lower.07.R": "Head",
+    "Head": "Neck",
+    "Finger.1.L": "End.Arm.L",
+    "Finger.2.L": "End.Arm.L",
+    "Finger.3.L": "End.Arm.L",
+    "End.Arm.L": "Lower.Arm.L",
+    "Lower.Arm.L": "Upper.Arm.L",
+    "Finger.1.R": "End.Arm.R",
+    "Finger.2.R": "End.Arm.R",
+    "Finger.3.R": "End.Arm.R",
+    "End.Arm.R": "Lower.Arm.R",
+    "Lower.Arm.R": "Upper.Arm.R",
+    "Neck": "Chest",
+    "Upper.Arm.L": "Chest",
+    "Upper.Arm.R": "Chest",
+    "Chest": "Spine",
+    "Toe.1.L": "End.Leg.L",
+    "Toe.2.L": "End.Leg.L",
+    "Toe.3.L": "End.Leg.L",
+    "End.Leg.L": "Lower.Leg.L",
+    "Lower.Leg.L": "Upper.Leg.L",
+    "Toe.1.R": "End.Leg.R",
+    "Toe.2.R": "End.Leg.R",
+    "Toe.3.R": "End.Leg.R",
+    "End.Leg.R": "Lower.Leg.R",
+    "Lower.Leg.R": "Upper.Leg.R",
+    "Flame": "Tail.06",
+    "Tail.06": "Tail.05",
+    "Tail.05": "Tail.04",
+    "Tail.04": "Tail.03",
+    "Tail.03": "Tail.02",
+    "Tail.02": "Tail.01",
+    "Spine": "Hips",
+    "Upper.Leg.L": "Hips",
+    "Upper.Leg.R": "Hips",
+    "Tail.01": "Hips",
+    "Hips": "Root",
+    "上犬齿.右": "Creature.Rig",
+    "上犬齿.左": "Creature.Rig",
+    "上眼睑 · L": "Creature.Rig",
+    "上眼睑 · R": "Creature.Rig",
+    "下犬齿.右": "Creature.Rig",
+    "下犬齿.左": "Creature.Rig",
+    "下眼睑 · L": "Creature.Rig",
+    "下眼睑 · R": "Creature.Rig",
+    "尾端火焰 · 连续实体与明暗色舌": "Creature.Rig",
+    "皮肤 · 颅面口腔胸腹四肢尾一体": "Creature.Rig",
+    "眼上褶线 · -1": "Creature.Rig",
+    "眼上褶线 · 1": "Creature.Rig",
+    "Root": "Creature.Rig"
+  },
+  "exported_meshes": 12,
+  "runtime_materials": [
+    "角质 · 温白",
+    "体色 · 橙",
+    "睑缘 · 暖橘",
+    "尾焰 · 连续体积原绘.001",
+    "喉腹 · 连续腹侧底色",
+    "口腔 · 暗莓红",
+    "舌面 · 暖粉",
+    "眼缘 · 炭灰",
+    "眼彩 · 原绘",
+    "鼻腔 · 深棕",
+    "口底 · 湿润暗粉",
+    "额褶 · 橙褐"
+  ],
+  "embedded_textures": [
+    "尾焰原绘自发光",
+    "胸腹底色",
+    "眼彩"
+  ],
+  "packed_source_images": [
+    "眼彩.png",
+    "胸腹底色.png"
+  ],
+  "source_weights": {
+    "皮肤 · 颅面口腔胸腹四肢尾一体": {
+      "nonzero_groups": {
+        "Hips": 3424,
+        "Lower.Leg.L": 2155,
+        "Upper.Leg.L": 1871,
+        "Lower.Leg.R": 2155,
+        "End.Leg.L": 3118,
+        "Tail.01": 653,
+        "Upper.Leg.R": 1865,
+        "End.Leg.R": 3121,
+        "Spine": 2085,
+        "Chest": 2267,
+        "Upper.Arm.L": 1232,
+        "Upper.Arm.R": 1232,
+        "Lower.Arm.L": 1294,
+        "Lower.Arm.R": 1294,
+        "Neck": 1439,
+        "Head": 8076,
+        "Jaw": 781,
+        "Chin.Support": 373,
+        "Lip.Roll.Mid": 2558,
+        "Lip.Roll.Corner.L": 1224,
+        "Lip.Roll.Corner.R": 1224,
+        "Alveolar.Roll.Mid": 822,
+        "Alveolar.Roll.Corner.L": 401,
+        "Alveolar.Roll.Corner.R": 401,
+        "Eye.R": 1901,
+        "Eye.L": 1901,
+        "End.Arm.R": 1726,
+        "Finger.1.R": 482,
+        "Finger.2.R": 457,
+        "Finger.3.R": 421,
+        "Toe.2.R": 565,
+        "Toe.1.R": 761,
+        "Toe.3.R": 761,
+        "End.Arm.L": 1726,
+        "Finger.1.L": 482,
+        "Finger.2.L": 457,
+        "Finger.3.L": 421,
+        "Toe.2.L": 565,
+        "Toe.1.L": 761,
+        "Toe.3.L": 761,
+        "Tail.02": 504,
+        "Tail.03": 504,
+        "Tail.04": 504,
+        "Tail.05": 504,
+        "Tail.06": 337
+      },
+      "zero_groups": [
+        "Tongue",
+        "Mouth.Mid",
+        "Mouth.Corner.L",
+        "Mouth.Corner.R"
+      ],
+      "max_influences": 4,
+      "max_normalization_error": 1.210719347000122e-07
+    },
+    "尾端火焰 · 连续实体与明暗色舌": {
+      "nonzero_groups": {
+        "Tail.06": 1378,
+        "Flame": 1257
+      },
+      "zero_groups": [],
+      "max_influences": 2,
+      "max_normalization_error": 2.9802322387695312e-08
+    },
+    "上犬齿.右": {
+      "nonzero_groups": {
+        "Dental.Upper.R": 674
+      },
+      "zero_groups": [],
+      "max_influences": 1,
+      "max_normalization_error": 1.1920928955078125e-07
+    },
+    "下犬齿.右": {
+      "nonzero_groups": {
+        "Dental.Lower.R": 674
+      },
+      "zero_groups": [],
+      "max_influences": 1,
+      "max_normalization_error": 1.1920928955078125e-07
+    },
+    "眼上褶线 · -1": {
+      "nonzero_groups": {
+        "Eye.R": 834,
+        "Head": 834
+      },
+      "zero_groups": [],
+      "max_influences": 2,
+      "max_normalization_error": 8.940696716308594e-08
+    },
+    "上犬齿.左": {
+      "nonzero_groups": {
+        "Dental.Upper.L": 674
+      },
+      "zero_groups": [],
+      "max_influences": 1,
+      "max_normalization_error": 1.1920928955078125e-07
+    },
+    "下犬齿.左": {
+      "nonzero_groups": {
+        "Dental.Lower.L": 674
+      },
+      "zero_groups": [],
+      "max_influences": 1,
+      "max_normalization_error": 1.1920928955078125e-07
+    },
+    "眼上褶线 · 1": {
+      "nonzero_groups": {
+        "Eye.L": 834,
+        "Head": 834
+      },
+      "zero_groups": [],
+      "max_influences": 2,
+      "max_normalization_error": 1.1920928955078125e-07
+    },
+    "上眼睑 · L": {
+      "nonzero_groups": {
+        "Head": 638,
+        "Lid.Depth.L": 210,
+        "Lid.Upper.01.L": 100,
+        "Lid.Upper.02.L": 180,
+        "Lid.Upper.03.L": 180,
+        "Lid.Upper.04.L": 180,
+        "Lid.Upper.05.L": 180,
+        "Lid.Upper.06.L": 180,
+        "Lid.Upper.07.L": 100
+      },
+      "zero_groups": [],
+      "max_influences": 4,
+      "max_normalization_error": 3.725290298461914e-08
+    },
+    "下眼睑 · L": {
+      "nonzero_groups": {
+        "Head": 636,
+        "Lid.Depth.L": 598,
+        "Lid.Lower.01.L": 100,
+        "Lid.Lower.02.L": 180,
+        "Lid.Lower.03.L": 180,
+        "Lid.Lower.04.L": 180,
+        "Lid.Lower.05.L": 180,
+        "Lid.Lower.06.L": 180,
+        "Lid.Lower.07.L": 100
+      },
+      "zero_groups": [],
+      "max_influences": 4,
+      "max_normalization_error": 3.725290298461914e-08
+    },
+    "上眼睑 · R": {
+      "nonzero_groups": {
+        "Head": 638,
+        "Lid.Depth.R": 210,
+        "Lid.Upper.01.R": 100,
+        "Lid.Upper.02.R": 180,
+        "Lid.Upper.03.R": 180,
+        "Lid.Upper.04.R": 180,
+        "Lid.Upper.05.R": 180,
+        "Lid.Upper.06.R": 180,
+        "Lid.Upper.07.R": 100
+      },
+      "zero_groups": [],
+      "max_influences": 4,
+      "max_normalization_error": 3.725290298461914e-08
+    },
+    "下眼睑 · R": {
+      "nonzero_groups": {
+        "Head": 636,
+        "Lid.Depth.R": 598,
+        "Lid.Lower.01.R": 100,
+        "Lid.Lower.02.R": 180,
+        "Lid.Lower.03.R": 180,
+        "Lid.Lower.04.R": 180,
+        "Lid.Lower.05.R": 180,
+        "Lid.Lower.06.R": 180,
+        "Lid.Lower.07.R": 100
+      },
+      "zero_groups": [],
+      "max_influences": 4,
+      "max_normalization_error": 3.725290298461914e-08
+    }
+  },
+  "indirect_driver_only": [
+    "Alveolar.Bank.Corner.L",
+    "Alveolar.Bank.Corner.R",
+    "Alveolar.Bank.Mid",
+    "Mouth.Corner.L",
+    "Mouth.Corner.R",
+    "Mouth.Mid",
+    "Root",
+    "Tongue"
+  ],
+  "all_12_parented": true,
+  "source_camera": "源工程保留检视摄影机和灯；GLB没有摄影机、灯光或展示附件",
+  "rest_mesh_bounds_m": [
+    [
+      -0.24439212679862976,
+      -0.1765385866165161,
+      -2.1732661892315264e-08
+    ],
+    [
+      0.24439211189746857,
+      0.4939735531806946,
+      0.5999997854232788
+    ]
+  ],
+  "canonical_triangles": 74800,
+  "runtime_gltf_root": {
+    "children": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      87
+    ],
+    "name": "Creature.Rig"
+  },
+  "glb_local_axes": "glTF Y-up, +Z front; cold-imported mouth and head vertex orientation matches -Y Blender source throughout all poses",
+  "gltf_actions": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Attack",
+    "Hit",
+    "Face"
+  ]
+}

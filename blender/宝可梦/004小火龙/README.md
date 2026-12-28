@@ -1,36 +1,22 @@
-# 004 小火龙 · Charmander | V3 二次返工候选
+# 004 小火龙｜普通形态
+**本包状态：通过独立全项终审（动态二版，2026-12-28）；按参考独立重建，非官方原模型。**
+独立终审结论和证据见 [审查报告](reports/dot_review.md)。
+本资产是从参考图像重建的标准个体，未导入游戏网格、游戏原纹理或旧版模型。没有游戏接入，无运行时大小变体。标准身高 0.600 m；Blender 4.3.2，1 BU = 1 m，-Y 朝前、+Z 朝上；GLB +Z 朝前、+Y 朝上。
 
-依据用户反馈，在独立 V3 工程重建，V1 与被拒收的 V2 C7 已冻结。标准普通色形态，**0.600 m**。未接入游戏，不把工程全检通过当作美术批准。
+## 直接打开
+- `model.blend`：中立姿态，完整可编辑笼体、材质、制作控制和动作。没有附加人体装备、台座或皮肤变体。源工程有检视摄影机/灯光，不导出。
+- `exports/model.glb`：单根 Creature.Rig；12 个实体，74,800 个固定三角面、88 根运行时形变骨、七个动画、三张内嵌图。角色身高以中立足底到头顶实测。
+- `renders/`：中文多向官方对照、真正 0°/90°/180°/45° 正交彩色/灰模、实机轮廓叠线、动作、眼嘴近景、真实回读图与足底轨迹。图板分别记录中立与动作证据，整体终审结论见独立报告。
+- `references/README.md`：逐项来源、原图分辨率和相机限制。立绘是官方图鉴，HOME图为游戏渲染的第三方镜像，截帧来自公开 3DS 同源录像。背面受焰遮挡，不能当作标定侧背正投影。
+- `technical/冻结造型/` 是非运行时的十二稿存档（非另一标准形态）。源笼点坐标的指纹、细分两级差异等见 `technical/`。原始主体笼体优先四边面。四片睑缘是薄闭合面，正反表面使用同方向的固定分面，避免动态时对角线相反穿插；火焰是独立非规则三角闭合体，非透明贴片。主体、五官、短指趾和胸腹纹为整体成形而非部件叠球。
 
-- `model.blend`：Blender 4.3.2，连续可编辑四边面主体（颅、颈、躯干、臂腿、尾与手掌三个真实分叉手指），保留细分、权重限制、蒙皮、双眼独立眨眼形态和六段动作。参考集合默认关闭；作者绘制的 3 张材质图内嵌。
-- `exports/charmander.glb`：仅导出运行网格、形变骨、内嵌材质/纹理及六段动作；无灯、相机、参考、控制骨或场景摆件。尾焰用闭合不等火舌、黄芯橙红外缘的体积着色表面；不冒称还原 3DS 动态粒子。
-- `renders/004-小火龙-V3-返工前后对照.png`：C7 与 V3 同尺度、同相机、同灯光、同中立姿态的真实渲染。 `004-小火龙-V3-官方多角度对照.png`：同一 3DS 视频正、侧、背、斜图与 C7、V3 两版重建；正、侧、斜真实叠图与体轮廓差。 `004-小火龙-V3-局部细节复核.png`：官方立绘/HOME 与眼、嘴、掌、足、尾火实际近景。 `004-小火龙-V3-历代普通色参照.png`：普通色跨代来源。 `004-小火龙-V3-六动作检查.png`：六组关键帧。另有 004-小火龙-V3-局部返工前后对照.png，证明眼鼻口、掌指、尖爪、火焰与 C7 的同相机形体差异。
-- `references/README.md`、`reports/validation.md`、`reports/iterations.md` 分别为来源、规格与回读、实际返工迭代记录。官方高度外，其余尺寸都是重建估计。
+## 动画与控制
+时间线 24 fps；从动作编辑器选择 Idle / Walk / Run / Jump / Attack / Hit / Face。Creature.Rig 自定义参数 `ik_fk`：1 是双手双足 IK，0 是 FK；每条肢链带 Pole。眼睛由各自的实体上、下眼睑覆合，原虹膜不挤扁。口由上下唇滚动、承托下颏和四个独立刚性牙槽形成。表情经 24 fps 源动作控制，运行时每秒 96 个样本烘焙。尾由六段控制到焰；火焰色由原绘几何颜色烘成 GLB 自发光，无官方提取材质。根骨用于全身位移。部分形变父骨通过带权子骨间接参与；见实测清单的 indirect_driver_only。
 
-## 控制
+## 证据与范围
+`reports/最终比例实测.json` 所列头、躯干、四肢、尾巴等是重建实测值，只有总高是官方数值。`reports/运动检查/` 有源工程和工厂空场景单独导入 GLB 的逐帧运行记录。每端 464 次：中立 + 七段动作每个整数帧和相邻帧正中间。每个闭合实体查所有无共顶点三角对；所有对象组合都检查。四颗牙、四道实体眼睑、额褶、焰根对皮肤只能在固定解剖连接区进入；闭唇时若牙冠全被包住，逐面无交加多方向包含性与本牙槽距离检查，不能将其当作‘牙消失’。对左右眼在四个朝向分别测试单眼/双眼闭合；保留另一眼睁开时实际虹膜的完整可见性。按源点标签校验全部三角拓扑和每个导出拆点，不用最近点猜配。最差源与回读位移 0.009882 mm。固定相位接触读数另见 `reports/足底支撑实测.json`。半帧采样不能证明其间任意时刻或任意新姿态均无问题；几何零穿插不能替代外观审查。
+主体游戏细分为一级，对比同原笼二级时有约 0.85 mm 的细小差异，见实测。点域辅助物仅储存细分后四权重，不含任何面、不渲染、不导出。若增删笼体拓扑需重新生成该表，不能沿用原点索引。源工程本身可编辑真实形变组。
 
-`Creature.Rig` 的 `ik_fk=1`：移动 `IK.Arm/Leg.L/R`（可旋转末端），`Pole.*` 调肘/膝面；`ik_fk=0`：转动 `Upper.* → Lower.* → End.*`。与两足模板约定一致。Root → Hips → Spine → Chest → Neck → Head → Jaw；左右 Eye 及 `blink_L`、`blink_R` 独立。尾为六节 FK，Tail.06 接 Flame.Base / Flame.Tip。动作编辑器：Idle、Walk、Run、Jump、Attack、Hit，24 fps。静止工程默认不播放。打开视口 Overlays 和 Rig 集合即可编辑骨架。
-
-## 重建
-
-需要 Blender 4.3.2；系统 Python Pillow、NumPy。构建不下载任何官方素材，不依赖物种目录外模型。请在副本重建，命令会覆盖生成物。两线程示例：
-
-```sh
-export OPENBLAS_NUM_THREADS=1
-python scripts/paint.py
-blender -b -t 2 --python-exit-code 1 -P scripts/build.py
-for job in export verify topology clearance measure; do
-  blender -b model.blend -t 2 --python-exit-code 1 -P "scripts/$job.py" || exit 1
-done
-DEX_CHECK_GLB=1 blender -b -t 2 --python-exit-code 1 -P scripts/clearance.py
-DEST="$PWD/.production" blender -b model.blend -t 2 -P scripts/render.py
-DEST="$PWD/.v3" blender -b model.blend -t 2 -P scripts/render_equal.py
-# 将冻结的 C7 model.blend 作为输入重渲；不要覆写 V3。
-DEST="$PWD/.c7" blender -b /path/to/frozen-c7/model.blend -t 2 -P scripts/render_equal.py
-DEST="$PWD/.c7details" blender -b /path/to/frozen-c7/model.blend -t 2 -P scripts/render_details_equal.py
-DEST="$PWD/.v3details" blender -b model.blend -t 2 -P scripts/render_details_equal.py
-C7_DIR="$PWD/.c7" V3_DIR="$PWD/.v3" PROD_DIR="$PWD/.production" C7_DETAILS="$PWD/.c7details" V3_DETAILS="$PWD/.v3details" python scripts/boards_v3.py
-python scripts/make_reports.py
-```
-
-原始相机渲染用于比较，未随发行包重复保存。最终的成品板保留。覆盖前请确认冻结 C7 工程的来源；V3 源可完全独立重建，不需要 C7 资产。参考图片版权归其权利人；本资产不代表官方授权。
+## 重建与复验
+建议解包至全新目录（脚本会重建工作文件）。严格坐标指纹使用原制作的 Blender 双线程（-t 2）；单线程下二级 OpenSubdiv 的少量浮点坐标字节可能不同，不属于本包指定重建配置。在有 Blender 4.3.2 及兼容 NumPy/SciPy、系统 Python Pillow/NumPy/SciPy 的环境执行 `bash scripts/rebuild.sh`。它使用本包的原始造型脚本、原画纹理、可追溯牙槽路径与七支已编排动作库；先检查未绑定笼体，再绑定、导出，并复跑源/冷导入整数及半帧。动作库保存完整原始曲线，`scripts/animate.py` 附上动作创作逻辑，不依赖仓库旧资产或外部下载。由于 Blender 会话内部编号不同，不承诺再存盘的 .blend 二进制完全相同；以真实网格、动作轨迹和运行时内容为准。
+如只复验交付文件，先 `blender -b model.blend -t 2 --python scripts/full_audit.py -- source`，后 `blender -b -t 2 --python scripts/full_audit.py -- cold`，最后 `blender -b model.blend -t 2 --python scripts/functional.py`。源端产生的顶点缓存由冷端按源点编号读取。SHA256SUMS.txt 可复核包内原始字节。图像比较脚本需要 Noto Sans CJK。
